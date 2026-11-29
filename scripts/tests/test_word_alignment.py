@@ -89,6 +89,16 @@ class GreekAlignmentTests(unittest.TestCase):
         dest[0]['Lemma'] = 'δέ'
         self.assertEqual(mapped_word_matches(source,dest,'org','eng'),{})
 
+    def test_identical_form_survives_different_lemma_conventions(self):
+        source = [mac('MAT_2:1w1','πολλοὶ','πολύς'), mac('MAT_2:1w2','οἶδεν','οἶδα')]
+        dest = [target('MAT_2:1w1','πολλοὶ','πολλός'), target('MAT_2:1w2','οἶδεν','εἴδω')]
+        self.assertEqual(mapped_word_matches(source,dest,'org','eng'),{0:0,1:1})
+
+    def test_same_lemma_preferred_over_identical_form_with_other_lemma(self):
+        source = [mac('MAT_2:1w1','αὐτοῦ','αὐτός')]
+        dest = [target('MAT_2:1w1','αὐτοῦ','ἑαυτοῦ'), target('MAT_2:1w2','αὐτοῦ','αὐτός')]
+        self.assertEqual(mapped_word_matches(source,dest,'org','eng'),{0:1})
+
     def test_combined_acts_passage_in_both_directions(self):
         source = [mac('ACT_19:40w1','λόγος'),mac('ACT_19:40w2','ἐκκλησίαν')]
         dest = [target('ACT_19:40w1','λόγος'),target('ACT_19:41w1','ἐκκλησίαν')]

@@ -43,6 +43,7 @@ CHANGELOG:
     2026-05-08 Upgraded to bos_books_codes_py
     2026-10-22 Normalize Theographic book codes with BOS (USFM EZK becomes BOS EZE).
                Match Hebrew metadata by validated native IDs, complete spelling, and morphology.
+    2026-11-30 Give ketiv words Macula's Role, Nesting and lemmas from a qere that is the same word.
 """
 from gettext import gettext as _
 from typing import Dict, List, Tuple, NamedTuple, Optional
@@ -59,13 +60,13 @@ import BibleOrgSysGlobals
 from BibleOrgSysGlobals import fnPrint, vPrint, dPrint
 import bos_books_codes_py
 from theographic import normalise_book_codes, mapped_verse_metadata
-from hebrew_word_alignment import matched_word_groups
+from hebrew_word_alignment import matched_word_groups, with_qere_rows
 from bible_transliterations import transliterate_Hebrew #, transliterate_Greek
 
-LAST_MODIFIED_DATE = '2026-10-22' # by RJH
+LAST_MODIFIED_DATE = '2026-11-30' # by RJH
 SHORT_PROGRAM_NAME = "Add_wordtable_people_places_referrents"
 PROGRAM_NAME = "Add People&Places tags to OET OT wordtable"
-PROGRAM_VERSION = '0.26'
+PROGRAM_VERSION = '0.27'
 PROGRAM_NAME_VERSION = f'{SHORT_PROGRAM_NAME} v{PROGRAM_VERSION}'
 
 DEBUGGING_THIS_MODULE = False
@@ -981,7 +982,12 @@ def fill_extra_columns_and_remove_some() -> bool:
                for line in state.newWordTable[1:]]
     maculaRows = [dict(zip(theirHeaderColumns, row, strict=True))
                   for row in state.macula_tsv_lines[1:]]
-    matches = matched_word_groups(maculaRows, ourRows)
+    # 2026-11-30: Macula follows the qere. Match its qere words to synthetic
+    # rows parsed from the OSHB variant notes, and give their data to the
+    # ketiv only when the two are spellings of the same word.
+    targets, origin = with_qere_rows(ourRows, words=True)
+    matches = {origin[index]:parts for index, parts in matched_word_groups(maculaRows, targets).items()
+               if origin[index] is not None}
     for index, parts in matches.items():
         row = ourRows[index]
         row['LemmaRowList'] = ','.join(state.lemmaDict.get(part['Lemma'], '###MISSING-A###')

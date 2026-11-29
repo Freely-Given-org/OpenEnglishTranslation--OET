@@ -51,9 +51,13 @@ def lexical_score(source, target):
     word1, word2 = source.get('Word', source.get('GreekWord', '')), target.get('Word', target.get('GreekWord', ''))
     lemma1, lemma2 = source.get('Lemma', source.get('GreekLemma', '')), target.get('Lemma', target.get('GreekLemma', ''))
     same_lemma = bool(lemma1 and lemma2 and words_match(lemma1, lemma2))
+    identical = bool(word1) and canonical_greek(word1) == canonical_greek(word2)
     if lemma1 and lemma2 and not same_lemma:
-        return None
-    if canonical_greek(word1) == canonical_greek(word2) and word1:
+        # 2026-11-30: Macula and CNTR lemmatise some identical forms differently
+        # (e.g. ἑαυτοῦ/αὐτός, οἶδα/εἴδω, πολύς/πολλός, middle/active verb lemmas).
+        # An identical accented form is still evidence, scored below a lemma match.
+        return 80 if identical else None
+    if identical:
         return 100
     # A weakened spelling needs independent lexical evidence. No prefix guesses.
     if same_lemma and words_match(word1, word2):

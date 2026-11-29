@@ -76,6 +76,7 @@ CHANGELOG:
                     and prevent duplicated leannoth in Psalm 88:1
     2026-10-22 Reorder complete subject phrases and transfer sentence capitalisation.
     2026-10-22 Validate OSHB identities and replace next-row guesses with unique same-verse matches.
+    2026-11-30 Match Macula qere words to parsed OSHB qere notes; fill ketiv glosses only from a qere that is the same word.
 """
 from gettext import gettext as _
 # from typing import Dict, List, Tuple
@@ -87,15 +88,15 @@ import unicodedata
 
 from BibleOrgSys import BibleOrgSysGlobals
 from BibleOrgSys.BibleOrgSysGlobals import vPrint, fnPrint, dPrint
-from hebrew_word_alignment import matched_morphemes
+from hebrew_word_alignment import matched_morphemes, with_qere_rows
 from hebrew_gloss_order import reorder_subject_phrases
 from ot_gloss_fallbacks import fix_known_gloss_duplication, recover_missing_word_glosses
 
 
-LAST_MODIFIED_DATE = '2026-10-22' # by RJH
+LAST_MODIFIED_DATE = '2026-11-30' # by RJH
 SHORT_PROGRAM_NAME = "apply_Clear_Macula_OT_glosses"
 PROGRAM_NAME = "Apply Macula OT glosses"
-PROGRAM_VERSION = '0.77'
+PROGRAM_VERSION = '0.78'
 PROGRAM_NAME_VERSION = f'{SHORT_PROGRAM_NAME} v{PROGRAM_VERSION}'
 
 DEBUGGING_THIS_MODULE = False
@@ -370,7 +371,10 @@ def fill_known_MaculaHebrew_English_contextual_glosses() -> bool:
     if (DEBUGGING_THIS_MODULE) or BibleOrgSysGlobals.verbosityLevel >= 1:
         vPrint( 'Quiet', DEBUGGING_THIS_MODULE, "\nFilling TSV table with Clear.Bible contextual English MaculaHebrew glosses…" )
 
-    matches = matched_morphemes(state.MaculaHebrew_morpheme_rows, state.WLC_morpheme_rows)
+    # Macula's qere words match synthetic qere rows; their data reaches the
+    # ketiv only when the two are spellings of the same word (origin not None).
+    targets, origin = with_qere_rows(state.WLC_morpheme_rows)
+    matches = matched_morphemes(state.MaculaHebrew_morpheme_rows, targets)
     unassigned = len(state.MaculaHebrew_morpheme_rows) - len(matches)
     if unassigned:
         logging.warning('Macula Hebrew: %s morphemes have no verified OSHB match; '
@@ -403,7 +407,10 @@ def fill_known_MaculaHebrew_English_contextual_glosses() -> bool:
 
         if macula_index not in matches:
             continue
-        n = matches[macula_index]
+        matched_row = targets[matches[macula_index]]
+        n = origin[matches[macula_index]]
+        if n is None:
+            continue  # A qere that isn't the same word as its ketiv.
         guessed = not MaculaHebrewRow['OSHBid']  # Verified unique same-verse fallback.
 
         WLC_morpheme_row = state.WLC_morpheme_rows[n]
@@ -412,7 +419,7 @@ def fill_known_MaculaHebrew_English_contextual_glosses() -> bool:
 
         # Not true if we just guessed above
         if not guessed:
-            assert WLC_morpheme_row['OSHBid'] == MaculaHebrewRow['OSHBid'], f"Should be equal: '{WLC_morpheme_row['OSHBid']}' vs '{MaculaHebrewRow['OSHBid']}'"
+            assert matched_row['OSHBid'] == MaculaHebrewRow['OSHBid'], f"Should be equal: '{matched_row['OSHBid']}' vs '{MaculaHebrewRow['OSHBid']}'"
         if WLC_morpheme_row['RowType'].endswith('K'):
             pass
             # if WLC_morpheme_row['RowType']!='mK' or MaculaHebrewRow['RowType']!='M': # We still have some problems, e.g., at 'JOS_24:8w1','SA1_2:3w13','SA1_7:9w6'

@@ -1,8 +1,11 @@
 # OET makefile
 #
-# Last updated: 2026-11-20
+# Last updated: 2026-11-30
 #
 # CHANGELOG:
+#   2026-11-30 Track the Macula inputs the scripts actually read (Hebrew nodes, Greek SBLGNT), the current CNTR lemma table,
+#              and the OT gloss-fallback helper and Macula table read by the OT ESFM extractor.
+#              Group multi-file outputs (&:) so each producer runs once, including with make -j.
 #   2026-11-20 Regenerate the OET-RV book titles table when RV books change.
 #   2026-11-06 Build incremental SILE print/screen PDF downloads after RV/LV producers.
 #   2026-11-05 Write manual release versions and stable content fingerprints per LV resource.
@@ -95,15 +98,15 @@ initial_OT_TSV_tables := ../intermediateTexts/glossed_OSHB/all_glosses.words.tsv
 expanded_NT_wordtable = ../intermediateTexts/modified_source_VLT_ESFM/OET-LV_NT_word_table.tsv
 original_NT_wordtable = ../intermediateTexts/modified_source_VLT_ESFM/OET-LV_NT_word_table.10columns.tsv
 
-CNTR_lemma_table = ../../CNTR-GNT/derivedFormats/lemmas.alphabetical.tsv
+CNTR_lemma_table = ../../CNTR-GNT/sourceExports/lemma_202602090922.csv
 CNTR_book_table = ../../CNTR-GNT/sourceExports/book.csv
 CNTR_collation_table = ../../CNTR-GNT/sourceExports/collation.csv
 CNTR_word_table = ../../CNTR-GNT/sourceExports/word.csv
 WLC_OT_TSV_table := ../intermediateTexts/glossed_OSHB/our_WLC_glosses.morphemes.tsv
 Clear_Bible_MaculaHebrew_OT_TSV := ../intermediateTexts/Clear.Bible_derived_Macula_data/Clear.Bible_MaculaHebrew.OT.morphemes.abbrev.tsv ../intermediateTexts/Clear.Bible_derived_Macula_data/Clear.Bible_MaculaHebrew.OT.lemmas.tsv
 Clear_Bible_NT_lowfat_TSV := ../intermediateTexts/Clear.Bible_derived_Macula_data/Clear.Bible_MaculaGreek_LowFatTrees.NT.words.abbrev.tsv
-Clear_Bible_OT_lowfat_XML := $(wildcard ../../Forked/macula-hebrew/WLC/lowfat/*.xml)
-Clear_Bible_NT_lowfat_XML := $(wildcard ../../Forked/macula-greek/Nestle1904/lowfat/*.xml)
+Clear_Bible_OT_nodes_XML := $(wildcard ../../Forked/macula-hebrew/WLC/nodes/*.xml)
+Clear_Bible_NT_lowfat_XML := $(wildcard ../../Forked/macula-greek/SBLGNT/lowfat/*.xml)
 WLC_XML := $(wildcard ../../Forked/OS-morphhb/wlc/*.xml)
 BibleTags_TSV = ../sourceTexts/BibleTagsOriginals/BibTags.OT.words.tsv ../sourceTexts/BibleTagsOriginals/BibTags.NT.words.tsv
 BibleTags_OT_TSV_table = ../sourceTexts/BibleTagsOriginals/BibTags.OT.words.tsv
@@ -267,7 +270,7 @@ $(final_LV_NT_ESFM) $(final_LV_NT_word_table) &: $(LV_NT_ESFM_sentinel)
 	@cp -a ../intermediateTexts/glossed_OSHB/all_glosses.lemmas.tsv ../intermediateTexts/modified_source_glossed_OSHB_ESFM/OET-LV_OT_lemma_table.tsv
 
 LV_OT_gloss_sentinel := ../intermediateTexts/.cache/OT-gloss-ESFM.stamp
-$(LV_OT_gloss_sentinel): $(expanded_OT_TSV_tables) extract_glossed_OSHB_OT_to_ESFM.py oet_esfm_output.py
+$(LV_OT_gloss_sentinel): $(expanded_OT_TSV_tables) $(Clear_Bible_MaculaHebrew_OT_TSV) extract_glossed_OSHB_OT_to_ESFM.py ot_gloss_fallbacks.py oet_esfm_output.py
 	@echo "\n\nExtract OT from TSV table to ESFM files…\n"
 	@$(UVrun) extract_glossed_OSHB_OT_to_ESFM.py -e
 	@mkdir -p $(dir $@)
@@ -276,7 +279,7 @@ $(LV_OT_gloss_sentinel): $(expanded_OT_TSV_tables) extract_glossed_OSHB_OT_to_ES
 $(intermediate_LV_OT_ESFM) &: $(LV_OT_gloss_sentinel)
 	@if test ! -f "$@"; then $(UVrun) extract_glossed_OSHB_OT_to_ESFM.py -e && touch $(LV_OT_gloss_sentinel); fi
 
-$(initial_OT_TSV_tables): $(WLC_OT_TSV_table) $(Clear_Bible_MaculaHebrew_OT_TSV) apply_Clear_Macula_OT_glosses.py hebrew_gloss_order.py hebrew_word_alignment.py word_sequence_alignment.py ot_gloss_fallbacks.py
+$(initial_OT_TSV_tables) &: $(WLC_OT_TSV_table) $(Clear_Bible_MaculaHebrew_OT_TSV) apply_Clear_Macula_OT_glosses.py hebrew_gloss_order.py hebrew_word_alignment.py word_sequence_alignment.py ot_gloss_fallbacks.py
 	@echo "\n\nApply glosses from Macula Hebrew to OT (and reorder)…\n"
 	@$(UVrun) apply_Clear_Macula_OT_glosses.py
 	# @echo "\n\nCopying and renaming OT word and morpheme tables from glossed_OSHB/ to modified_source_glossed_OSHB_ESFM/…\n"
@@ -287,7 +290,7 @@ $(WLC_OT_TSV_table): $(short_OSHB_TSV) prepare_OSHB_for_glossing.py ourWLCHebrew
 	@echo "\n\nExpand columns in OT TSV and add our custom glosses…\n"
 	@$(UVrun) prepare_OSHB_for_glossing.py
 
-$(Clear_Bible_MaculaHebrew_OT_TSV): $(Clear_Bible_OT_lowfat_XML) $(WLC_OT_TSV_table) convert_ClearMaculaOT_to_our_TSV.py hebrew_word_alignment.py word_sequence_alignment.py ot_gloss_fallbacks.py
+$(Clear_Bible_MaculaHebrew_OT_TSV) &: $(Clear_Bible_OT_nodes_XML) $(WLC_OT_TSV_table) convert_ClearMaculaOT_to_our_TSV.py hebrew_word_alignment.py word_sequence_alignment.py ot_gloss_fallbacks.py
 	@echo "\n\nConvert Macula Hebrew from XML files to TSV…\n"
 	@$(UVrun) convert_ClearMaculaOT_to_our_TSV.py
 
@@ -299,7 +302,7 @@ $(short_OSHB_TSV): $(WLC_XML) convert_OSHB_XML_to_TSV.py
 	@echo "\n\nConvert OSHB XML files to TSV…\n"
 	@$(UVrun) convert_OSHB_XML_to_TSV.py
 
-$(BibleTags_TSV): $(BibleTags_OT_USFM) $(BibleTags_NT_USFM) convert_BibTags_USFM_to_TSV.py
+$(BibleTags_TSV) &: $(BibleTags_OT_USFM) $(BibleTags_NT_USFM) convert_BibTags_USFM_to_TSV.py
 	@echo "\n\nConvert BibleTags USFM files to TSV…\n"
 	@$(UVrun) convert_BibTags_USFM_to_TSV.py
 

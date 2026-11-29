@@ -9,6 +9,68 @@ the command tables in [scripts/ScriptedVLTUpdates](../../scripts/ScriptedVLTUpda
 Please don’t edit them by hand: your changes will be overwritten by the next build.
 [version.json](version.json) records the build inputs and content fingerprint.
 
+## How these files are made
+
+Everything is driven by the [makefile](../../scripts/makefile): run `make LV_NT` (or just `make`) in the `scripts/` folder.
+Script paths below are relative to `scripts/`; folders are relative to the repository root unless they start with `../`
+(sibling repositories next to this one).
+
+| Step | Script | Reads | Writes |
+|---|---|---|---|
+| 1. Write draft ESFM from the CNTR data | [extract_VLT_NT_to_ESFM.py](../../scripts/extract_VLT_NT_to_ESFM.py) | `../CNTR-GNT/sourceExports/book.csv`, `collation.csv`, `word.csv`, `lemma_202602090922.csv` | `intermediateTexts/modified_source_VLT_ESFM/{BBB}_gloss.ESFM` and `OET-LV_NT_word_table.10columns.tsv` |
+| 2. Flatten Bible Tags | [convert_BibTags_USFM_to_TSV.py](../../scripts/convert_BibTags_USFM_to_TSV.py) | `../Forked/bibletags-usfm/usfm/ugnt/` (and `uhb/`) | `sourceTexts/BibleTagsOriginals/BibTags.{NT,OT}.words.tsv` |
+| 3. Flatten Macula Greek | [convert_ClearMaculaNT_to_TSV.py](../../scripts/convert_ClearMaculaNT_to_TSV.py) | `../Forked/macula-greek/SBLGNT/lowfat/*.xml`, step 2 | `intermediateTexts/Clear.Bible_derived_Macula_data/Clear.Bible_MaculaGreek_LowFatTrees.NT.words.tsv` (+ `.abbrev.tsv`) |
+| 4. Add OET glosses and tags | [add_tags_to_NT_word_table.py](../../scripts/add_tags_to_NT_word_table.py) | steps 1 and 3, `ScriptedVLTUpdates/`, Theographic data | `intermediateTexts/modified_source_VLT_ESFM/OET-LV_NT_word_table.tsv` |
+| 5. Scripted edits | ScriptedBibleEditor (Rust build in `../ScriptedBibleEditor/Rust/`) | step 1, [ScriptedVLTUpdates/](../../scripts/ScriptedVLTUpdates/) | this folder: `OET-LV_{BBB}.ESFM` |
+| 6. Version file | [write_OET-LV_version.py](../../scripts/write_OET-LV_version.py) | this folder | [version.json](version.json) |
+
+What each step does:
+
+1. **CNTR to ESFM.** Takes the _Statistical Restoration_ Greek text and the VLT English glosses from the CNTR collation table, in English gloss order.
+   It marks the parts of each gloss: ˱…˲ for a gloss pre-word (e.g. ˱of˲), ˓…˒ for a helper (e.g. ˓the˒), `\add …\add*` for a gloss post-word,
+   and ¬ for untranslated words (e.g. ¬the).
+   Each gloss gets its word-table row number (`gloss¦123`).
+   The 10-column word table also keeps the variant words that aren’t in the Statistical Restoration text (their `Probability` is empty).
+2. **Bible Tags to TSV.** One row per original-language word with its Bible Tags ID, lemma, Strong’s number and morphology.
+3. **Macula Greek.** Flattens the Clear.Bible low-fat SBLGNT trees into one row per word, including Role, referents, domains, frames and Nesting.
+   `greek_word_alignment.mapped_word_matches()` adds Bible Tags IDs.
+   It maps whole passages between the two versification systems with BibleOrgSys,
+   then keeps only the word pairs that agree in every best alignment (`word_sequence_alignment.certain_matches()`).
+4. **Word-table metadata.**
+   - Adds the `OETGlossWords` column by applying the `ScriptedVLTUpdates/` command tables to the VLT glosses.
+     It skips the tables that only tidy ESFM markers (`fixGlossPre`, `fixGlossHelpers`, `fixGlossPost`, `cleanupVLT`, `finalFixes`).
+   - Adds a `Tags` column with person, place, year, event and timeline tags (`P…`, `L…`, `Y…`, `E…`, `T…`) from the normalised Theographic data
+     (`../Bible_speaker_identification/outsideSources/TheographicBibleData/derivedFiles/normalised_Verses.json`).
+     Verses are mapped to KJV versification ([theographic.py](../../scripts/theographic.py)).
+     A person is tagged on a capitalised word whose gloss contains that person’s English name; there is a short list of KJV/Greek spelling pairs.
+   - Tags references to the persons of the Trinity.
+   - Copies Macula’s pronoun-referent links as `R{row}` (refers to) and `F{row}` (referred to from) tags.
+     The Macula words are matched to the VLT words with `mapped_word_matches()`, from Macula’s `org` versification to `VLT`.
+     A pair needs the same accented form, and the same lemma unless the two sources lemmatise that form differently.
+     Only words in the Statistical Restoration text can receive links.
+   - The makefile then copies the finished table to `translatedTexts/ReadersVersion/` and to the BSB and MSB folders in `../OpenBibleData/`.
+5. **Scripted edits.** [ScriptedVLTUpdates/ScriptedBibleEditor.control.toml](../../scripts/ScriptedVLTUpdates/ScriptedBibleEditor.control.toml)
+   applies these command tables in order, and rewrites a book only when its text changes:
+   `wordingAdjustments`, `adjustCapitalisation`, `adjustPunctuation`, `changeFromUSSpelling`,
+   `OTNames` and `NTNames` (name spellings, using `../BibleTransliterations/sourceTables/Greek.tsv` and `Hebrew.tsv`),
+   `fixGlossPre`, `fixGlossHelpers`, `fixGlossPost`, `cleanupVLT` and `finalFixes`.
+   (`removeAdds.commandTable.tsv` is in the folder but not listed in the control file.)
+   [OET-LV_NT_word_table.tsv](OET-LV_NT_word_table.tsv) in this folder is the step 4 table.
+6. **Version.** `write_OET-LV_version.py NT` records the resource version (`LV_NT_VERSION` in the makefile), the inputs and a content fingerprint.
+
+Later makefile steps use these files for the HTML ([convert_OET-LV_to_simple_HTML.py](../../scripts/convert_OET-LV_to_simple_HTML.py)),
+the USFM, VREF and VPL exports, the OET-RV word links and the PDFs.
+
+Shared helpers: `word_sequence_alignment.py`, `greek_word_alignment.py`, `theographic.py` and `oet_esfm_output.py`.
+Their tests are in [scripts/tests/](../../scripts/tests/), e.g. `test_word_alignment.py` and `test_nt_theographic_mapping.py`.
+
+### Known limits
+
+- Matching is deliberately conservative: a word that can’t be matched with certainty is left out, and the build logs a count.
+- Macula follows the SBLGNT, not the Statistical Restoration text, so words that differ between the two texts can’t receive referent links.
+- `OETGlossWords` in the word table doesn’t include the ESFM-only tidy-up tables, so it can differ slightly from the final ESFM text.
+- Name tags rely on the English gloss, so they can miss spelling variants or attach to a longer name that contains the tagged one.
+
 ## Sources and attribution
 
 The _OET-LV_ is a new work, but it’s built on these sources:

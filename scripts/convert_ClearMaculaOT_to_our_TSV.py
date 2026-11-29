@@ -37,6 +37,7 @@ CHANGELOG:
     2026-05-08 Upgraded to bos_books_codes_py
     2026-10-22 Align complete Hebrew words within native verses before assigning OSHB IDs.
     2026-10-24 Split the two-word Sharezer compound in Zechariah 7:2.
+    2026-11-30 Give Macula qere words the qere IDs from the OSHB variant notes.
 """
 from gettext import gettext as _
 # from typing import Dict, List, Tuple
@@ -54,14 +55,14 @@ from BibleOrgSys import BibleOrgSysGlobals
 from BibleOrgSys.BibleOrgSysGlobals import vPrint, fnPrint, dPrint
 from BibleOrgSys.OriginalLanguages import Hebrew
 import bos_books_codes_py
-from hebrew_word_alignment import align_morphemes_by_verse
+from hebrew_word_alignment import align_morphemes_by_verse, with_qere_rows
 from bible_transliterations import transliterate_Hebrew
 
 
-LAST_MODIFIED_DATE = '2026-10-24' # by RJH
+LAST_MODIFIED_DATE = '2026-11-30' # by RJH
 SHORT_PROGRAM_NAME = "convert_ClearMaculaOT_to_our_TSV"
 PROGRAM_NAME = "Extract and Apply Macula OT glosses"
-PROGRAM_VERSION = '0.61'
+PROGRAM_VERSION = '0.62'
 PROGRAM_NAME_VERSION = f'{SHORT_PROGRAM_NAME} v{PROGRAM_VERSION}'
 
 DEBUGGING_THIS_MODULE = False
@@ -1491,10 +1492,15 @@ def removeHebrewCantillationMarks( text:str, removeMetegOrSiluq=False ) -> str:
 
 
 def MacHeb_add_OSHB_ids() -> bool:
-    """Attach native OSHB IDs through certain, complete-word Hebrew matches."""
-    matches = align_morphemes_by_verse(state.maculaHebrewWordsAndMorphemes, state.our_WLC_rows)
+    """Attach native OSHB IDs through certain, complete-word Hebrew matches.
+
+    Macula follows the qere, so its qere words receive the qere IDs from the
+    OSHB variant notes (the ketiv rows are replaced by qere rows for matching).
+    """
+    targets, _origin = with_qere_rows(state.our_WLC_rows)
+    matches = align_morphemes_by_verse(state.maculaHebrewWordsAndMorphemes, targets)
     state.maculaHebrewWordsAndMorphemes = [
-        {**row, 'OSHBid':state.our_WLC_rows[matches[n]]['OSHBid'] if n in matches else ''}
+        {**row, 'OSHBid':targets[matches[n]]['OSHBid'] if n in matches else ''}
         for n,row in enumerate(state.maculaHebrewWordsAndMorphemes)]
     vPrint('Normal', DEBUGGING_THIS_MODULE,
            f'Attached {len(matches):,} verified native OSHB IDs; left '

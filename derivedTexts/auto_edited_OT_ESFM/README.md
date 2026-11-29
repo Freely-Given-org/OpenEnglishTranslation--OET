@@ -9,6 +9,81 @@ the command tables in [scripts/ScriptedOTUpdates](../../scripts/ScriptedOTUpdate
 Please don’t edit them by hand: your changes will be overwritten by the next build.
 [version.json](version.json) records the build inputs and content fingerprint.
 
+## How these files are made
+
+Everything is driven by the [makefile](../../scripts/makefile): run `make LV_OT` (or just `make`) in the `scripts/` folder.
+Script paths below are relative to `scripts/`; folders are relative to the repository root unless they start with `../`
+(sibling repositories next to this one).
+
+| Step | Script | Reads | Writes |
+|---|---|---|---|
+| 1. Flatten the OSHB | [convert_OSHB_XML_to_TSV.py](../../scripts/convert_OSHB_XML_to_TSV.py) | `../Forked/OS-morphhb/wlc/*.xml` | `sourceTexts/rawOSHB/OSHB.parsedOriginal.flat.morphemes.tsv` |
+| 2. Add our own glosses | [prepare_OSHB_for_glossing.py](../../scripts/prepare_OSHB_for_glossing.py) | step 1, [ourWLCHebrewGlosses.txt](../../scripts/ourWLCHebrewGlosses.txt) | `intermediateTexts/glossed_OSHB/our_WLC_glosses.morphemes.tsv` |
+| 3. Flatten Macula Hebrew and give it OSHB IDs | [convert_ClearMaculaOT_to_our_TSV.py](../../scripts/convert_ClearMaculaOT_to_our_TSV.py) | `../Forked/macula-hebrew/WLC/nodes/*.xml`, step 2 | `intermediateTexts/Clear.Bible_derived_Macula_data/Clear.Bible_MaculaHebrew.OT.morphemes.tsv` (+ `.abbrev.tsv`, `.lemmas.tsv`) |
+| 4. Fill in Macula glosses | [apply_Clear_Macula_OT_glosses.py](../../scripts/apply_Clear_Macula_OT_glosses.py) | steps 2 and 3 | `intermediateTexts/glossed_OSHB/all_glosses.{morphemes,words,lemmas}.tsv` |
+| 5. Add tags, Role and Nesting | [add_tags_to_OT_word_table.py](../../scripts/add_tags_to_OT_word_table.py) | step 4, step 3, `ScriptedOTUpdates/`, Theographic data | `intermediateTexts/modified_source_glossed_OSHB_ESFM/OET-LV_OT_{word,morpheme,lemma}_table.tsv` |
+| 6. Write draft ESFM | [extract_glossed_OSHB_OT_to_ESFM.py](../../scripts/extract_glossed_OSHB_OT_to_ESFM.py) | `all_glosses.words.tsv` from step 4, step 3 | `intermediateTexts/modified_source_glossed_OSHB_ESFM/{BBB}_gloss.ESFM` |
+| 7. Scripted edits | ScriptedBibleEditor (Rust build in `../ScriptedBibleEditor/Rust/`) | step 6, [ScriptedOTUpdates/](../../scripts/ScriptedOTUpdates/) | this folder: `OET-LV_{BBB}.ESFM` |
+| 8. Copy the tables, write the version file | makefile, [write_OET-LV_version.py](../../scripts/write_OET-LV_version.py) | step 5 | this folder: the three `OET-LV_OT_*_table.tsv` files and [version.json](version.json) |
+
+What each step does:
+
+1. **OSHB to TSV.** One row per word, or per morpheme when a word has prefixes or suffixes (`GEN_1:1w1a`, `w1b`, …).
+   Ketiv words are flagged `K` and keep their OSHB IDs.
+   OSHB notes stay as `note` rows; qere readings are kept as `variant` note text after the ketiv they replace.
+2. **Our glosses first.** Adds the gloss columns and fills them from our earlier interlinear glosses (Genesis, Ruth and scattered other passages).
+   These always take priority over later sources.
+3. **Macula Hebrew.** Reads the Clear.Bible _nodes_ XML (not _low-fat_, which lacks data for compound words) into one row per morpheme,
+   including English and contextual glosses, Role, Nesting (syntax path), Strong’s, lemma and referent data.
+   Macula numbers words its own way, so each Macula morpheme is given an OSHB ID only when
+   `hebrew_word_alignment.align_morphemes_by_verse()` finds a certain match:
+   complete words within the same verse, same pointed spelling (ignoring cantillation), compatible morphology,
+   and the same pairing in every best alignment of the verse (`word_sequence_alignment.certain_matches()`).
+   Macula follows the qere, so `hebrew_word_alignment.with_qere_rows()` first parses each OSHB qere note
+   into qere rows that take the ketiv’s place for matching. Macula’s qere words then receive the qere’s own OSHB ID.
+4. **Macula glosses.** `hebrew_word_alignment.matched_morphemes()` pairs Macula and OSHB morphemes by OSHB ID
+   (or by a unique same-verse spelling when the ID is missing), and fills only empty gloss fields.
+   A qere’s glosses go to its ketiv only when both are spellings of the same word:
+   one word each, the same number of morphemes, the same Strong’s numbers and compatible morphology
+   (`same_word_spelled_differently()`). A qere that is a different word (e.g. לֹא ‘not’ written, לוֹ ‘to him’ read) gives the ketiv nothing.
+   Then: plural and dual ‘you’ become `you(pl)` (`do_yalls`), ‘Yahweh’ becomes ‘yah’ where appropriate (`do_yahs`),
+   and complete subject phrases are moved before their verbs (`do_auto_reordering`, using [hebrew_gloss_order.py](../../scripts/hebrew_gloss_order.py)).
+5. **Word-table metadata.**
+   - Applies the `ScriptedOTUpdates/` command tables to the `WordGloss` column, so the table agrees with the edited ESFM.
+   - Adds person, place, year, event and timeline tags (`P…`, `L…`, `Y…`, `E…`, `T…`) from the normalised Theographic data
+     (`../Bible_speaker_identification/outsideSources/TheographicBibleData/derivedFiles/normalised_Verses.json`).
+     Verses are mapped to KJV versification with BibleOrgSys ([theographic.py](../../scripts/theographic.py)).
+     A person or place is tagged on a word when its English name appears in that word’s gloss.
+   - Tags references to the persons of the Trinity.
+   - Copies Role, Nesting and lemma row numbers from Macula, using `hebrew_word_alignment.matched_word_groups()`.
+     This needs every morpheme of the word to match by OSHB ID, spelling and morphology.
+     A ketiv gets these from its qere under the same same-word rule as in step 4.
+   - Drops the `OSHBid` and `CantillationHierarchy` columns, and also writes the word table to `translatedTexts/ReadersVersion/`.
+6. **Draft ESFM.** Puts the glosses into English order (`GlossOrder`, `GlossInsert`), preferring literal over contextual glosses,
+   and attaches the word-table row number to each gloss (`gloss¦123`).
+   [ot_gloss_fallbacks.py](../../scripts/ot_gloss_fallbacks.py) fills a few still-missing glosses conservatively and removes known duplications.
+7. **Scripted edits.** [ScriptedOTUpdates/ScriptedBibleEditor.control.toml](../../scripts/ScriptedOTUpdates/ScriptedBibleEditor.control.toml)
+   applies these command tables in order, and rewrites a book only when its text changes:
+   `wordingAdjustments`, `adjustCapitalisation`, `adjustPunctuation`, `changeFromUSSpelling`,
+   `restoreNames` (Hebrew-based name spellings, using `../BibleTransliterations/sourceTables/Hebrew.tsv`) and `finalCleanup`.
+   (`removeAdds.commandTable.tsv` is in the folder but not listed in the control file.)
+8. **Tables and version.** The makefile copies the three tables from step 5 into this folder.
+   It also copies the morpheme and lemma tables to `translatedTexts/ReadersVersion/`, and the word table to the BSB and MSB folders in `../OpenBibleData/`.
+   `write_OET-LV_version.py OT` records the resource version (`LV_OT_VERSION` in the makefile), the inputs and a content fingerprint.
+
+Later makefile steps use these files for the HTML ([convert_OET-LV_to_simple_HTML.py](../../scripts/convert_OET-LV_to_simple_HTML.py)),
+the USFM, VREF and VPL exports, the OET-RV word links and the PDFs.
+
+Shared helpers: `word_sequence_alignment.py`, `hebrew_word_alignment.py`, `hebrew_gloss_order.py`, `ot_gloss_fallbacks.py`, `theographic.py` and `oet_esfm_output.py`.
+Their tests are in [scripts/tests/](../../scripts/tests/), e.g. `test_hebrew_word_alignment.py` and `test_ot_gloss_fallbacks.py`.
+
+### Known limits
+
+- Matching is deliberately conservative: a Macula row that can’t be matched with certainty is left out, and the build logs a count.
+- Macula follows the qere, but the OSHB text is the ketiv. A ketiv whose qere is a different word, or more or fewer words,
+  keeps only our own glosses and has no Macula Role or Nesting.
+- Name tags rely on the English gloss, so they can miss spelling variants or attach to a longer name that contains the tagged one.
+
 ## Sources and attribution
 
 The _OET-LV_ is a new work, but it’s built on these open-licensed sources:

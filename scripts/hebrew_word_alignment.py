@@ -114,6 +114,115 @@ def matched_word_groups(macula_rows, oshb_words):
     return {n:parts for n,parts in matches.items() if len(claimed[parts[0]['FGRef']]) == 1}
 
 
+#=== Ketiv/qere bridge (2026-11-30) =========================================
+# Macula follows the qere; the OSHB text is the ketiv, with each qere kept only
+# as a 'variant note' after its ketiv. Parse those notes into synthetic qere
+# rows so Macula can be matched to them, then map a match back to the ketiv
+# only when both are spellings of the same word.
+
+QERE_WORD = re.compile(r"'([^']+)': lemma=(.*?) (?:n=\S+ )?morph=([HA])(\S+) id=(\w+)")
+WORD_REF = re.compile(r'([A-Z0-9]{3}_\d+:\d+)w(\d+)[a-z]?$')
+QERE_WORD_NUMBER = 900  # Synthetic qere word numbers start above any real verse length.
+
+
+def parse_qere_note(text):
+    """Return the qere words in an OSHB variant note (none for ketiv-only notes)."""
+    if '(x-qere)' not in text:
+        return []
+    return [dict(parts=word.split('/'), lemmas=[l.replace(' ', '') for l in lemma.split('/')],
+                 language=language, morphology=morph.split('/'), id=identifier)
+            for word, lemma, language, morph, identifier in QERE_WORD.findall(text)]
+
+
+def ketiv_qere_groups(rows, text_field):
+    """Yield (ketiv word groups, qere words) for each OSHB qere note.
+
+    Each ketiv group lists the row indexes of one ketiv word (one row in the
+    word table; one row per morpheme in the morpheme table). Only the K rows
+    immediately before the note in the same verse are its ketiv.
+    """
+    for n, row in enumerate(rows):
+        if row['RowType'] != 'variant note':
+            continue
+        qere = parse_qere_note(row[text_field])
+        if not qere:
+            continue
+        groups, i = {}, n - 1
+        while i >= 0 and rows[i]['RowType'] == 'seg':
+            i -= 1
+        while i >= 0 and 'K' in rows[i]['RowType'] and rows[i]['Ref'].startswith(row['Ref'] + 'w'):
+            groups.setdefault(WORD_REF.fullmatch(rows[i]['Ref'])[2], []).insert(0, i)
+            i -= 1
+        yield [groups[k] for k in reversed(groups)], qere
+
+
+def same_word_spelled_differently(ketiv_strongs, ketiv_morphology, qere):
+    """True when a one-word ketiv and qere differ only in spelling.
+
+    Same morpheme count, the same Strong's number for every part (suffixes
+    have none) and compatible morphology. Then the qere's glosses and syntax
+    data also describe the ketiv; otherwise they may be a different word.
+    """
+    count = len(qere['parts'])
+    lemmas = qere['lemmas'] + [''] * (count - len(qere['lemmas']))
+    return (len(ketiv_strongs) == count == len(ketiv_morphology) == len(lemmas)
+            and all(k.replace(' ', '') == q for k, q in zip(ketiv_strongs, lemmas))
+            and all(compatible_morphology(k, q) for k, q in zip(ketiv_morphology, qere['morphology'])))
+
+
+def with_qere_rows(rows, *, words=False):
+    """Return (targets, origin) with synthetic qere rows replacing ketiv rows.
+
+    targets keeps every other row in order and puts the qere rows where the
+    ketiv was, so sequence alignment sees the text Macula follows.
+    origin[i] is the original row index for target i: for a qere row, the
+    matching ketiv row when same_word_spelled_differently() holds, else None.
+    With words=True rows are word-table rows (comma-joined morphemes);
+    otherwise they are morpheme-table rows.
+    """
+    text_field = 'Word' if words else 'WordOrMorpheme'
+    replacements, counter = {}, QERE_WORD_NUMBER
+    for ketiv, qere in ketiv_qere_groups(rows, text_field):
+        position = ketiv[0][0] if ketiv else None
+        verse = rows[position]['Ref'].split('w')[0] if ketiv else None
+        if position is None:
+            continue  # A qere with no written ketiv has no word to receive data.
+        equivalent = None
+        if len(ketiv) == len(qere) == 1:
+            k = [rows[i] for i in ketiv[0]]
+            strongs = k[0]['Strongs'].split(',') if words else [r['Strongs'] for r in k]
+            morphology = k[0]['Morphology'].split(',') if words else [r['Morphology'] for r in k]
+            if same_word_spelled_differently(strongs, morphology, qere[0]):
+                equivalent = ketiv[0]
+        synthetic = []
+        for word in qere:
+            ref, counter = f"{verse}w{counter}", counter + 1
+            prefix = 'A' if word['language'] == 'A' else ''
+            if words:
+                synthetic.append((dict(Ref=ref, OSHBid=word['id'], RowType=prefix + 'w',
+                    NoCantillations=','.join(word['parts']), Morphology=','.join(word['morphology']),
+                    MorphemeRowList=','.join('' for _ in word['parts'])),
+                    equivalent[0] if equivalent else None))
+                continue
+            single = len(word['parts']) == 1
+            for p, (part, morph) in enumerate(zip(word['parts'], word['morphology'], strict=True)):
+                letter = '' if single else 'abcdefghij'[p]
+                kind = 'w' if single else 'M' if p == len(word['parts']) - 1 else 'm'
+                synthetic.append((dict(Ref=ref + letter, OSHBid=word['id'] + letter,
+                    RowType=prefix + kind, WordOrMorpheme=part, NoCantillations=part, Morphology=morph),
+                    equivalent[p] if equivalent else None))
+        for group in ketiv:
+            for i in group:
+                replacements[i] = []
+        replacements[position] = synthetic
+    targets, origin = [], []
+    for n, row in enumerate(rows):
+        for new_row, source in replacements.get(n, [(row, n)]):
+            targets.append(new_row)
+            origin.append(source)
+    return targets, origin
+
+
 def align_morphemes_by_verse(macula_rows, oshb_rows):
     """Assign IDs before import using complete-word sequences in native org verses.
 
