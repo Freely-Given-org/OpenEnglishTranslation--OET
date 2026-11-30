@@ -81,7 +81,8 @@ class LVNamesTests(unittest.TestCase):
                          'ScriptedVLTUpdates/OTNames.commandTable.tsv',
                          'ScriptedVLTUpdates/NTNames.commandTable.tsv',
                          'build_OET-LV_DC.py', 'DC/source_manifest.json', 'DC/LAO_latin_glosses.tsv',
-                         'create_OET-LV_TSV_name_table.py'):
+                         'create_OET-LV_TSV_name_table.py',
+                         'write_OET-LV_version.py', 'oet_esfm_output.py'):
             path = scripts / relative
             path.parent.mkdir(exist_ok=True)
             path.touch()
@@ -92,7 +93,10 @@ import sys
 root = Path.cwd().parent
 target = root / 'derivedTexts/OET-LV_names_table.tsv'
 table = root / 'derivedTexts/dc.tsv'
-if sys.argv[1] == 'build_OET-LV_DC.py':
+if sys.argv[1] == 'write_OET-LV_version.py':
+    # Manifests are written only after their producer has finished.
+    assert table.read_text() == (root / 'desired').read_text()
+elif sys.argv[1] == 'build_OET-LV_DC.py':
     if sys.argv[2] == 'build':
         table.parent.mkdir(exist_ok=True)
         table.write_text((root / 'desired').read_text())
@@ -105,6 +109,7 @@ else:
             (self.root / 'desired').write_text(spelling)
             result = subprocess.run(['make', '-f', str(SCRIPTS / 'makefile'), '-j4', target, 'LV_DC',
                 f'UVrun={sys.executable} {driver}', f'DC_PYTHON={sys.executable} {driver}',
+                f'VERSION_PYTHON={sys.executable} {driver}',
                 f'BTRANSLIT_RUST_DIR={self.root}', f'SBE_RUST_DIR={self.root}', f'SBE={driver}'],
                 cwd=scripts, capture_output=True, text=True, timeout=30)
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
