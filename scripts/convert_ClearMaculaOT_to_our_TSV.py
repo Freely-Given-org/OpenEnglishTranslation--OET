@@ -38,6 +38,7 @@ CHANGELOG:
     2026-10-22 Align complete Hebrew words within native verses before assigning OSHB IDs.
     2026-10-24 Split the two-word Sharezer compound in Zechariah 7:2.
     2026-11-30 Give Macula qere words the qere IDs from the OSHB variant notes.
+               Sort lemma glosses deterministically (case variants no longer swap between runs).
 """
 from gettext import gettext as _
 # from typing import Dict, List, Tuple
@@ -1664,7 +1665,7 @@ def save_lemma_TSV_file() -> bool:
     new_dict = {}
     # state.lemma_index_dict = {}
     for n, hebrew_lemma in enumerate( sorted( state.lemma_formation_dict ), start=1 ):
-        new_dict[hebrew_lemma] = ';'.join( sorted( state.lemma_formation_dict[hebrew_lemma], key=str.casefold ) )
+        new_dict[hebrew_lemma] = ';'.join( sorted( state.lemma_formation_dict[hebrew_lemma], key=lambda gloss: (gloss.casefold(), gloss) ) )
         # state.lemma_index_dict[hebrew_lemma] = n
     state.lemma_formation_dict = new_dict
     # print( f"{state.lemma_formation_dict=}" )

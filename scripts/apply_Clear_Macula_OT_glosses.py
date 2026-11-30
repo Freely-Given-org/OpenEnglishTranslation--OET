@@ -77,6 +77,7 @@ CHANGELOG:
     2026-10-22 Reorder complete subject phrases and transfer sentence capitalisation.
     2026-10-22 Validate OSHB identities and replace next-row guesses with unique same-verse matches.
     2026-11-30 Match Macula qere words to parsed OSHB qere notes; fill ketiv glosses only from a qere that is the same word.
+               Sort lemma glosses deterministically (case variants no longer swap between runs).
 """
 from gettext import gettext as _
 # from typing import Dict, List, Tuple
@@ -756,7 +757,7 @@ def save_lemma_TSV_file() -> bool:
             # print( f"{ord(char)=} {unicodedata.name(char)=} {char=} {unicodedata.category(char)=} {unicodedata.bidirectional(char)=} {unicodedata.combining(char)=} {unicodedata.mirrored(char)=}" )
             assert 'ACCENT' not in unicodedata.name(char), f"{unicodedata.name(char)=} {hebrew_lemma=} {state.lemma_formation_dict[hebrew_lemma]=}"
         assert hebrew_lemma not in new_dict, f"DUPLICATE {hebrew_lemma=}"
-        new_dict[hebrew_lemma] = ';'.join( sorted( state.lemma_formation_dict[hebrew_lemma], key=str.casefold ) )
+        new_dict[hebrew_lemma] = ';'.join( sorted( state.lemma_formation_dict[hebrew_lemma], key=lambda gloss: (gloss.casefold(), gloss) ) )
         # state.lemma_index_dict[hebrew_lemma] = n
     state.lemma_formation_dict = new_dict
     # print( f"{state.lemma_formation_dict=}" )

@@ -57,7 +57,9 @@ What each step does:
    - Tags references to the persons of the Trinity.
    - Copies Role, Nesting and lemma row numbers from Macula, using `hebrew_word_alignment.matched_word_groups()`.
      This needs every morpheme of the word to match by OSHB ID, spelling and morphology.
-     A ketiv gets these from its qere under the same same-word rule as in step 4.
+     A ketiv gets Role and Nesting from its qere when both are the same lexeme: one word each,
+     the same number of morphemes and the same Strong’s numbers, even if the grammar differs
+     (e.g. ‘his hand’ written, ‘his hands’ read). Lemma row numbers need the stricter same-word rule from step 4.
    - Drops the `OSHBid` and `CantillationHierarchy` columns, and also writes the word table to `translatedTexts/ReadersVersion/`.
 6. **Draft ESFM.** Puts the glosses into English order (`GlossOrder`, `GlossInsert`), preferring literal over contextual glosses,
    and attaches the word-table row number to each gloss (`gloss¦123`).
@@ -80,8 +82,8 @@ Their tests are in [scripts/tests/](../../scripts/tests/), e.g. `test_hebrew_wor
 ### Known limits
 
 - Matching is deliberately conservative: a Macula row that can’t be matched with certainty is left out, and the build logs a count.
-- Macula follows the qere, but the OSHB text is the ketiv. A ketiv whose qere is a different word, or more or fewer words,
-  keeps only our own glosses and has no Macula Role or Nesting.
+- Macula follows the qere, but the OSHB text is the ketiv. A ketiv whose qere differs in grammar keeps only our own glosses.
+  One whose qere is a different lexeme, or more or fewer words, also has no Macula Role or Nesting.
 - Name tags rely on the English gloss, so they can miss spelling variants or attach to a longer name that contains the tagged one.
 
 ## Sources and attribution

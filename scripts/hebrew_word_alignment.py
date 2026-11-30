@@ -156,27 +156,38 @@ def ketiv_qere_groups(rows, text_field):
         yield [groups[k] for k in reversed(groups)], qere
 
 
-def same_word_spelled_differently(ketiv_strongs, ketiv_morphology, qere):
-    """True when a one-word ketiv and qere differ only in spelling.
+def same_lexeme(ketiv_strongs, qere):
+    """True when a one-word ketiv and qere have the same morphemes by lexeme.
 
-    Same morpheme count, the same Strong's number for every part (suffixes
-    have none) and compatible morphology. Then the qere's glosses and syntax
-    data also describe the ketiv; otherwise they may be a different word.
+    Same morpheme count and the same Strong's number for every part (suffixes
+    have none). The grammar may still differ (e.g. singular ketiv, plural
+    qere), but the word fills the same place in the clause.
     """
     count = len(qere['parts'])
     lemmas = qere['lemmas'] + [''] * (count - len(qere['lemmas']))
-    return (len(ketiv_strongs) == count == len(ketiv_morphology) == len(lemmas)
-            and all(k.replace(' ', '') == q for k, q in zip(ketiv_strongs, lemmas))
+    return (len(ketiv_strongs) == count == len(lemmas)
+            and all(k.replace(' ', '') == q for k, q in zip(ketiv_strongs, lemmas)))
+
+
+def same_word_spelled_differently(ketiv_strongs, ketiv_morphology, qere):
+    """True when a one-word ketiv and qere differ only in spelling.
+
+    same_lexeme() plus compatible morphology for every part. Then the qere's
+    glosses and lemmas also describe the ketiv; otherwise they may not.
+    """
+    return (same_lexeme(ketiv_strongs, qere) and len(ketiv_morphology) == len(qere['morphology'])
             and all(compatible_morphology(k, q) for k, q in zip(ketiv_morphology, qere['morphology'])))
 
 
-def with_qere_rows(rows, *, words=False):
+def with_qere_rows(rows, *, words=False, same_lexeme_only=False):
     """Return (targets, origin) with synthetic qere rows replacing ketiv rows.
 
     targets keeps every other row in order and puts the qere rows where the
     ketiv was, so sequence alignment sees the text Macula follows.
     origin[i] is the original row index for target i: for a qere row, the
     matching ketiv row when same_word_spelled_differently() holds, else None.
+    With same_lexeme_only=True the ketiv only needs same_lexeme(); use that
+    for syntax data such as Role and Nesting, never for glosses or lemmas.
     With words=True rows are word-table rows (comma-joined morphemes);
     otherwise they are morpheme-table rows.
     """
@@ -192,7 +203,8 @@ def with_qere_rows(rows, *, words=False):
             k = [rows[i] for i in ketiv[0]]
             strongs = k[0]['Strongs'].split(',') if words else [r['Strongs'] for r in k]
             morphology = k[0]['Morphology'].split(',') if words else [r['Morphology'] for r in k]
-            if same_word_spelled_differently(strongs, morphology, qere[0]):
+            if (same_lexeme(strongs, qere[0]) if same_lexeme_only
+                    else same_word_spelled_differently(strongs, morphology, qere[0])):
                 equivalent = ketiv[0]
         synthetic = []
         for word in qere:

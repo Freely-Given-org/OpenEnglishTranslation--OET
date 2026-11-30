@@ -43,7 +43,8 @@ CHANGELOG:
     2026-05-08 Upgraded to bos_books_codes_py
     2026-10-22 Normalize Theographic book codes with BOS (USFM EZK becomes BOS EZE).
                Match Hebrew metadata by validated native IDs, complete spelling, and morphology.
-    2026-11-30 Give ketiv words Macula's Role, Nesting and lemmas from a qere that is the same word.
+    2026-11-30 Give ketiv words Macula's Role and Nesting from a qere of the same lexeme,
+               and its lemmas only from a qere that is the same word.
 """
 from gettext import gettext as _
 from typing import Dict, List, Tuple, NamedTuple, Optional
@@ -983,15 +984,22 @@ def fill_extra_columns_and_remove_some() -> bool:
     maculaRows = [dict(zip(theirHeaderColumns, row, strict=True))
                   for row in state.macula_tsv_lines[1:]]
     # 2026-11-30: Macula follows the qere. Match its qere words to synthetic
-    # rows parsed from the OSHB variant notes, and give their data to the
-    # ketiv only when the two are spellings of the same word.
-    targets, origin = with_qere_rows(ourRows, words=True)
-    matches = {origin[index]:parts for index, parts in matched_word_groups(maculaRows, targets).items()
-               if origin[index] is not None}
+    # rows parsed from the OSHB variant notes. A ketiv gets the qere's Role and
+    # Nesting when both are the same lexeme (its grammar may differ), but its
+    # lemmas only when the two are spellings of the same word.
+    targets, syntax_origin = with_qere_rows(ourRows, words=True, same_lexeme_only=True)
+    _targets, word_origin = with_qere_rows(ourRows, words=True)
+    matches, lemma_rows = {}, set()
+    for index, parts in matched_word_groups(maculaRows, targets).items():
+        if syntax_origin[index] is not None:
+            matches[syntax_origin[index]] = parts
+            if word_origin[index] is not None:
+                lemma_rows.add(word_origin[index])
     for index, parts in matches.items():
         row = ourRows[index]
-        row['LemmaRowList'] = ','.join(state.lemmaDict.get(part['Lemma'], '###MISSING-A###')
-                                      if part['Lemma'] else '###MISSING-B###' for part in parts)
+        if index in lemma_rows:
+            row['LemmaRowList'] = ','.join(state.lemmaDict.get(part['Lemma'], '###MISSING-A###')
+                                          if part['Lemma'] else '###MISSING-B###' for part in parts)
         # Preserve the established rendering convention for a multi-part word.
         role_part = parts[-2] if len(parts) > 1 else parts[0]
         row['Role'], row['Nesting'] = role_part['Role'], role_part['Nesting']

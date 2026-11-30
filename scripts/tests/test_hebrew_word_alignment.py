@@ -162,5 +162,17 @@ class QereTests(unittest.TestCase):
         matches = matched_word_groups(parts, targets)
         self.assertEqual({origin[n]:p for n,p in matches.items()}, {0:parts})
 
+    def test_same_lexeme_rows_for_syntax_but_not_for_glosses(self):
+        # EXO 32:19: ketiv ‘his hand’ (singular), qere ‘his hands’ (dual).
+        hands = "מ/יד/ו: (x-qere) 'מִ/יָּדָי/ו֙': lemma=m/3027 n=0.1.0 morph=HR/Ncbdc/Sp3ms id=02Qza מִ/יָּדָי/ו֙"
+        words = [oshb('EXO_32:19w14','02ggm','מ,יד,ו','R,Ncbsc,Sp3ms','K',Strongs='m,3027,',MorphemeRowList='1,2,3'),
+                 oshb('EXO_32:19','','','','variant note',Word=hands)]
+        self.assertEqual(with_qere_rows(words, words=True)[1], [None, 1])
+        self.assertEqual(with_qere_rows(words, words=True, same_lexeme_only=True)[1], [0, 1])
+        # A different lexeme (לֹא ‘not’ written, לוֹ ‘to him’ read) gets neither.
+        words = [oshb('EXO_21:8w6','023Xy','לא','Tn','K',Strongs='3808'),
+                 oshb('EXO_21:8','','','','variant note',Word=NOT_NOTE)]
+        self.assertEqual(with_qere_rows(words, words=True, same_lexeme_only=True)[1], [None, 1])
+
 if __name__ == '__main__':
     unittest.main()

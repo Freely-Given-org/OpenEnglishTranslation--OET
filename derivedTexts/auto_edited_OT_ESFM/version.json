@@ -5,7 +5,7 @@
   "version": "v0.2.0",
   "version_policy": "manual release; independent of the content fingerprint",
   "content": {
-    "sha256": "f527c13d74ab7c343da50547ba7de271c2f52ca217e201436006e85b9c1d4427",
+    "sha256": "7d008ffefcb0b641acf6d8997a57fa60a155f9663cf7ec01cba51e52a9c1fe6f",
     "files": {
       "OET-LV_AMO.ESFM": "a4f310bc5f750c2b65ebd7406a5d323e24e68363b9556f0fbfa4c95ff4aa782a",
       "OET-LV_CH1.ESFM": "55986787a4569c21f6acc5cfe877ebd5628e3ff95d8b4e5f7e81bfbb7464d953",
@@ -38,9 +38,9 @@
       "OET-LV_NEH.ESFM": "336f5c830d7f5c5f63e8880763be760f212ee9c1a1b5841b14713c75557f041a",
       "OET-LV_NUM.ESFM": "0648b55eb8e106e2f2d4b176e700477c78c5f3a643c9c3c0890110a54ec32e3e",
       "OET-LV_OBA.ESFM": "0fdcaaed6c7d49c85ea501efca662df50fbf6daebf1b478c8de8b4a7f04d1cfb",
-      "OET-LV_OT_lemma_table.tsv": "0ec7414891eb760a09fcc389d2af1e3c4cc22bfb85eb60ee423f1c5643956c7a",
+      "OET-LV_OT_lemma_table.tsv": "c1584a0784bdc4f1775680d695467185eda4085f4be2ece9ddc1f5a89367aaff",
       "OET-LV_OT_morpheme_table.tsv": "4efdfdb1747c76a84b95f57597336c874d19cf54fa62f31cc28f66ce37b4e39f",
-      "OET-LV_OT_word_table.tsv": "a4a67810009e597712febe28bc16ffdfe97af8b5816f0f607a65554c842a8a55",
+      "OET-LV_OT_word_table.tsv": "7b2a2be5af710a1939947d7bae4c943f25a6697798d170e7120e2be2100aaf2b",
       "OET-LV_PRO.ESFM": "2c9bdb20f038df773ee54c77e0103318d88b4b169953d4465f312cbcda348342",
       "OET-LV_PSA.ESFM": "bfc6f6516a18d0f611db5732bb37569d990cdaceacb48769f21ce99257e0d1a6",
       "OET-LV_RUT.ESFM": "0799f9c25d1fcbcd9e439d9c62cece8d3188aeb53be369735216ca51ef9f6362",
@@ -63,15 +63,15 @@
         "version": "0.53"
       },
       "convert_ClearMaculaOT_to_our_TSV.py": {
-        "sha256": "f90d86396a19202055af697965853aa45bb4d4e72bcd98189017aa5f71d0a02c",
+        "sha256": "a3a3024bf4e030a2c765bc06c5cb391feb40333b74d3c68a3525e718ac130135",
         "version": "0.62"
       },
       "apply_Clear_Macula_OT_glosses.py": {
-        "sha256": "6ac0614fb8bd405cef699ad840a2509a1cc183c86164471187a289ce224d2533",
+        "sha256": "a6bede5af49b332be89769bc645cd3f82201bb61f8ac3abdeb2ce9b107072097",
         "version": "0.78"
       },
       "add_tags_to_OT_word_table.py": {
-        "sha256": "4b74e12478f102494a1049e5aa5fa040a0c0cfb61f42bc1d2a2d4e5746065767",
+        "sha256": "0761e45e5b1f708e76f0da4b3b3bc1f736e37be26e5c98445545f046a8dc045a",
         "version": "0.27"
       },
       "extract_glossed_OSHB_OT_to_ESFM.py": {
@@ -82,7 +82,7 @@
         "sha256": "2b9eeea0af866ba9eaa3c0db298851a5afbe13de3169bc155d25778291ea9855"
       },
       "hebrew_word_alignment.py": {
-        "sha256": "ee04476c73c7fe51affa4cfb995486e838c37f9c780dbc4bf3b9c443a04419e6"
+        "sha256": "8181c7ff5b79cc65bc43b6a8de4e12d453ea7db83b936e0d6e172837e9890cbc"
       },
       "word_sequence_alignment.py": {
         "sha256": "9e6b7314783e9d38ee9b5db2142a24d5aed20389f8a093b3f88f409358dad88c"
