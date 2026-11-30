@@ -1575,7 +1575,7 @@ def pack_HTML_files() -> None:
         if bookType:
             source_ESFM_filename = f'OET-RV_{BBB}.ESFM'
             with open( OET_RV_ESFM_InputFolderPath.joinpath(source_ESFM_filename), 'rt', encoding='utf-8' ) as usfm_input_file:
-                rv_usfm_text = usfm_input_file.read()
+                rv_usfm_text = usfm_input_file.read().replace( "'", "’" ) # Replace apostrophes (as convert_OET-RV_to_simple_HTML.py does)
 
             source_RV_filename = f'{BBB}.html'
             source_LV_filename = f'{BBB}.html'
