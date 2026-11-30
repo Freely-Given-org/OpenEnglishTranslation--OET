@@ -7,9 +7,16 @@ path. Keep complete Hebrew words together, including articles and suffixes.
 Only GlossOrder, sentence capitalisation (S), and GlossInsert are changed.
 """
 from collections import Counter
+import re
 from itertools import groupby
 
 from hebrew_word_alignment import PART_REF, matched_morphemes
+
+
+# Clause constituents that may stand between a verb and its subject. Macula
+# rule names end with the role, e.g. Np2O, Adjp2O, Pp2PP, NP2PP, Np2ADV, Np2O2.
+BETWEEN_ROLES = frozenset(('O', 'O2', 'PP', 'ADV'))
+BETWEEN_RULE_ENDINGS = tuple('2' + role for role in BETWEEN_ROLES)
 
 
 def _word_ref(row):
@@ -35,12 +42,16 @@ def _word_spans(rows):
 
 
 def reorder_subject_phrases(oshb_rows, macula_rows):
-    """Mutate gloss metadata in place and return counts by VS/VOS pattern.
+    """Mutate gloss metadata in place and return counts by VS/VOS/VXS pattern.
 
     Use Np2S at the predicate's clause depth, so construct chains, determiners,
     appositions, coordinated nouns and embedded modifiers travel as a unit.
+    The subject may follow the verb directly (VS), after an object (VOS), or
+    after any run of object, prepositional and adverbial constituents (VXS,
+    e.g. 'and he said to him YHWH'); those constituents stay after the verb.
+    The verb word may end with pronoun suffixes (e.g. an object 'him').
     Leave missing/ambiguous alignments, partial words, copulas, existing manual
-    orders/inserts and non-adjacent clause constituents alone.
+    orders/inserts and unrecognised clause constituents alone.
 
     For a prefixed verb, subjects sort before the whole verb word and each subject
     word gets GlossInsert='_'. The ESFM exporter places that buffered phrase
@@ -59,15 +70,16 @@ def reorder_subject_phrases(oshb_rows, macula_rows):
         if roles.count('V') != 1:
             continue
         following = roles[roles.index('V') + 1:]
-        if following[:1] == ['S']:
-            pattern = 'VS'
-        elif following[:2] == ['O', 'S']:
-            pattern = 'VOS'
-        else:
+        if 'S' not in following:
             continue
-        if v not in spans or spans[v][1] != v + 1:
-            continue  # A verb with a suffix is not a simple V2VP word.
-        start, _ = spans[v]
+        between = following[:following.index('S')]
+        if any(role not in BETWEEN_ROLES for role in between):
+            continue
+        pattern = 'VS' if not between else 'VOS' if between == ['O'] else 'VXS'
+        if v not in spans or any(not macula_rows[i]['Morphology'].startswith('Sp')
+                                 for i in range(v + 1, spans[v][1])):
+            continue  # Only pronoun suffixes may follow the verb stem in its word.
+        start, verb_end = spans[v]
         # The supported insertion point is immediately before the verb stem.
         if v - start > 2:
             continue
@@ -90,11 +102,42 @@ def reorder_subject_phrases(oshb_rows, macula_rows):
                 return None
             return end
 
-        subject_start = v + 1
-        if pattern == 'VOS':
-            subject_start = end_of_phrase(subject_start, 'Np2O')
-            if subject_start is None:
-                continue
+        # A suffix on the verb is a clause constituent of its own: usually an
+        # object (Np2O), which stays with the verb. A suffix subject (an
+        # infinitive's 'he', Np2S) cannot be moved out of its word.
+        suffix_rules = []
+        for i in range(v + 1, verb_end):
+            rule = tuple(macula_rows[i]['Nesting'].split('/'))
+            rule = rule[len(clause)] if len(rule) > len(clause) and rule[:len(clause)] == clause else ''
+            if not rule.endswith(BETWEEN_RULE_ENDINGS):
+                break
+            if rule not in suffix_rules:
+                suffix_rules.append(rule)
+        else:
+            rule = None
+        if rule is not None:
+            continue
+        subject_start, skipped = verb_end, len(suffix_rules)
+        while subject_start is not None and subject_start < len(macula_rows):
+            # Skip whole constituents (Np2O, Pp2PP, Np2ADV, ...) up to the subject.
+            rule = tuple(macula_rows[subject_start]['Nesting'].split('/'))
+            if len(rule) <= len(clause) or rule[:len(clause)] != clause:
+                subject_start = None
+            elif rule[len(clause)] == 'Np2S':
+                break
+            elif rule[len(clause)].endswith(BETWEEN_RULE_ENDINGS):
+                subject_start = end_of_phrase(subject_start, rule[len(clause)])
+                skipped += 1
+            else:
+                subject_start = None
+        # Adjacent constituents with the same rule (e.g. PP PP) form one run.
+        if (subject_start is None or subject_start >= len(macula_rows)
+                or bool(skipped) != bool(between) or skipped > len(between)):
+            continue
+        if re.fullmatch(r'[NA][a-z]+c', macula_rows[subject_start - 1]['Morphology']):
+            # A construct noun needs the following noun: Macula sometimes splits
+            # 'by the spirit of YHWH' into a PP and a subject.
+            continue
         end = end_of_phrase(subject_start, 'Np2S')
         if end is None or any(i not in matches or i not in spans for i in range(start, end)):
             continue
@@ -119,7 +162,13 @@ def reorder_subject_phrases(oshb_rows, macula_rows):
             continue
         orders = [r['GlossOrder'] for r in rows]
         numbers = [int(order) for order in orders]
-        if (numbers != sorted(set(numbers)) or any(r['GlossInsert'] for r in rows)
+        # A clause inside a subject that an earlier verb has already buffered
+        # (every word flagged '_') can still be reordered when its own verb has
+        # no prefix: only GlossOrder changes, and the words stay buffered.
+        buffered = start == v and all(oshb_rows[matches[i]]['GlossInsert'] == '_'
+                                      for i in range(start, end) if spans[i][0] == i)
+        if (numbers != sorted(set(numbers))
+                or (any(r['GlossInsert'] for r in rows) and not buffered)
                 or any('S' in r['GlossCapitalisation'] for r in rows[v - start + 1:])):
             continue
         subjects = [oshb_rows[matches[i]] for i in range(subject_start, end)]

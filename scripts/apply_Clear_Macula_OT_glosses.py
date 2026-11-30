@@ -78,6 +78,7 @@ CHANGELOG:
     2026-10-22 Validate OSHB identities and replace next-row guesses with unique same-verse matches.
     2026-11-30 Match Macula qere words to parsed OSHB qere notes; fill ketiv glosses only from a qere that is the same word.
                Sort lemma glosses deterministically (case variants no longer swap between runs).
+               Move subjects past intervening object/PP/adverb phrases (V-X-S) and before verbs with pronoun suffixes.
 """
 from gettext import gettext as _
 # from typing import Dict, List, Tuple
@@ -97,7 +98,7 @@ from ot_gloss_fallbacks import fix_known_gloss_duplication, recover_missing_word
 LAST_MODIFIED_DATE = '2026-11-30' # by RJH
 SHORT_PROGRAM_NAME = "apply_Clear_Macula_OT_glosses"
 PROGRAM_NAME = "Apply Macula OT glosses"
-PROGRAM_VERSION = '0.78'
+PROGRAM_VERSION = '0.79'
 PROGRAM_NAME_VERSION = f'{SHORT_PROGRAM_NAME} v{PROGRAM_VERSION}'
 
 DEBUGGING_THIS_MODULE = False
@@ -668,7 +669,7 @@ def do_auto_reordering() -> bool:
     vPrint('Quiet', DEBUGGING_THIS_MODULE, "\nTrying to reorder WLC OT glosses…")
     counts = reorder_subject_phrases(state.WLC_morpheme_rows, state.MaculaHebrew_morpheme_rows)
     vPrint('Normal', DEBUGGING_THIS_MODULE,
-           f"    Reordered {counts['VS']:,} V-S and {counts['VOS']:,} V-O-S clauses"
+           f"    Reordered {counts['VS']:,} V-S, {counts['VOS']:,} V-O-S and {counts['VXS']:,} other V-…-S clauses"
            f" ({counts['multiword_subjects']:,} with multiword subjects).")
     return True
 # end of apply_Clear_Macula_OT_glosses.do_auto_reordering

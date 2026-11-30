@@ -65,6 +65,7 @@ CHANGELOG:
     2026-11-18 Don't give the articles and copulas that the English needed (in '\\add +...\\add*' spans,
                     e.g., '\\add +the\\add*') the word number of the Hebrew word
     2026-11-18 Use the '=' code (not '+', which is for articles) for added copulas, e.g., '\\add =was\\add*_over¦14'
+    2026-11-30 Insert a buffered subject before the stem of a verb that has pronoun suffixes, e.g., 'and= the king =he_struck=him'
 """
 from gettext import gettext as _
 from typing import Dict, List, Tuple
@@ -82,10 +83,10 @@ import bos_books_codes_py
 from ot_gloss_fallbacks import fix_known_gloss_duplication, recover_missing_word_glosses, select_gloss
 
 
-LAST_MODIFIED_DATE = '2026-11-21' # by RJH
+LAST_MODIFIED_DATE = '2026-11-30' # by RJH
 SHORT_PROGRAM_NAME = "extract_glossed_OSHB_OT_to_ESFM"
 PROGRAM_NAME = "Extract glossed OSHB OT ESFM files"
-PROGRAM_VERSION = '1.0.10'
+PROGRAM_VERSION = '1.0.11'
 PROGRAM_NAME_VERSION = f'{SHORT_PROGRAM_NAME} v{PROGRAM_VERSION}'
 
 DEBUGGING_THIS_MODULE = False
@@ -694,6 +695,13 @@ def preform_row_gloss(consecutive:bool, given_verse_row: Dict[str,str]) -> str: 
             # (The '=' of an '\add =was\add*' added copula is a code, not a morpheme separator, so hide it here.)
             maskedGloss = gloss.replace( '\\add =', '\\add \x00' ) # Same length, so the indexes still apply to gloss
             boundary = max(maskedGloss.rfind(separator) for separator in '=,÷')
+            # A verb with pronoun suffixes (e.g. 'and=he_struck=him') takes the subject
+            #   before its stem, not before its last suffix, when the gloss pieces line up with the morphemes.
+            morphologies = given_verse_row['Morphology'].split(',')
+            stem = next((n for n,morphology in enumerate(morphologies) if re.match(r'[HA]?V', morphology)), None)
+            separators = [n for n,char in enumerate(maskedGloss) if char in '=,÷']
+            if stem and stem < len(morphologies) - 1 and len(separators) == len(morphologies) - 1:
+                boundary = separators[stem-1]
             joiner = '='
             if boundary < 0 and gloss.count('_') == 1:
                 boundary, joiner = gloss.index('_'), '_'

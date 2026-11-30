@@ -48,6 +48,9 @@ What each step does:
    (`same_word_spelled_differently()`). A qere that is a different word (e.g. לֹא ‘not’ written, לוֹ ‘to him’ read) gives the ketiv nothing.
    Then: plural and dual ‘you’ become `you(pl)` (`do_yalls`), ‘Yahweh’ becomes ‘yah’ where appropriate (`do_yahs`),
    and complete subject phrases are moved before their verbs (`do_auto_reordering`, using [hebrew_gloss_order.py](../../scripts/hebrew_gloss_order.py)).
+   The subject may follow the verb directly, or after object, prepositional and adverb phrases, which stay after the verb
+   (‘and he said to him YHWH’ becomes ‘and YHWH he said to him’). A verb’s object suffix stays on the verb.
+   When the verb has prefixes, the exporter puts the subject between the prefixes and the verb stem (‘and= YHWH =he_said’).
 5. **Word-table metadata.**
    - Applies the `ScriptedOTUpdates/` command tables to the `WordGloss` column, so the table agrees with the edited ESFM.
    - Adds person, place, year, event and timeline tags (`P…`, `L…`, `Y…`, `E…`, `T…`) from the normalised Theographic data
@@ -84,6 +87,8 @@ Their tests are in [scripts/tests/](../../scripts/tests/), e.g. `test_hebrew_wor
 - Matching is deliberately conservative: a Macula row that can’t be matched with certainty is left out, and the build logs a count.
 - Macula follows the qere, but the OSHB text is the ketiv. A ketiv whose qere differs in grammar keeps only our own glosses.
   One whose qere is a different lexeme, or more or fewer words, also has no Macula Role or Nesting.
+- Subjects are moved only where Macula marks a clause’s roles cleanly. Copulas (‘was’, ‘there was’), clause objects,
+  and infinitives whose subject is their own suffix (‘when created÷they’) keep the Hebrew order.
 - Name tags rely on the English gloss, so they can miss spelling variants or attach to a longer name that contains the tagged one.
 
 ## Sources and attribution

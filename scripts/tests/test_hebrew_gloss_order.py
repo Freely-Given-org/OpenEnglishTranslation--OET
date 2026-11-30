@@ -120,6 +120,72 @@ class ReorderingTests(unittest.TestCase):
         self.assertEqual(reorder_subject_phrases(rows, macula)['VOS'], 1)
         self.assertEqual(self.render(rows)[0], 'The_king of_Bāⱱel he_saw DOM the÷people')
 
+    def test_subject_moves_past_prepositional_phrase(self):
+        # GEN 4:15 'And he said to him YHWH'
+        rows, macula = fixture([('1a', 'C', 'and', 'Cj2Cjp'), ('1b', 'Vqw3ms', 'he_said', 'V-PP-S/Vp2V/V2VP'),
+            ('2a', 'R', 'to', 'V-PP-S/Pp2PP/PrepNp/P2PP'), ('2b', 'Sp3ms', 'him', 'V-PP-S/Pp2PP/PrepNp/Pron2NP'),
+            ('3', 'Np', 'YHWH', 'V-PP-S/Np2S/N2NP')])
+        self.assertEqual(reorder_subject_phrases(rows, macula)['VXS'], 1)
+        self.assertEqual(self.render(rows)[0], 'And= YHWH =he_said to÷him')
+        self.assertFalse(reorder_subject_phrases(rows, macula))
+
+    def test_subject_moves_past_several_constituents_including_repeated_rule(self):
+        rows, macula = fixture([('1', 'Vqp3ms', 'he_spoke', 'V-PP-PP-ADV-S/Vp2V/V2VP'),
+            ('2', 'R', 'to_Mosheh', 'V-PP-PP-ADV-S/Pp2PP/P2PP'),
+            ('3', 'R', 'in_the_desert', 'V-PP-PP-ADV-S/Pp2PP/P2PP'),
+            ('4', 'D', 'again', 'V-PP-PP-ADV-S/Advp2ADV/Adv'),
+            ('5', 'Np', 'YHWH', 'V-PP-PP-ADV-S/Np2S/N2NP')])
+        self.assertEqual(reorder_subject_phrases(rows, macula)['VXS'], 1)
+        self.assertEqual(self.render(rows)[0], 'YHWH he_spoke to_Mosheh in_the_desert again')
+
+    def test_verb_with_object_suffix_keeps_suffix_after_stem(self):
+        rows, macula = fixture([('1a', 'C', 'and', 'Cj2Cjp'), ('1b', 'Vhw3ms', 'he_struck', 'V-O-S/Vp2V/V2VP'),
+            ('1c', 'Sp3ms', 'him', 'V-O-S/Np2O/Pron2NP'),
+            ('2a', 'Td', 'the', 'V-O-S/Np2S/DetNP'), ('2b', 'Ncmsa', 'king', 'V-O-S/Np2S/DetNP/N2NP')])
+        self.assertEqual(reorder_subject_phrases(rows, macula)['VOS'], 1)
+        text, words = self.render(rows)
+        self.assertEqual(text, 'And= the÷king =he_struck÷him')
+        self.assertEqual([w['GlossInsert'] for w in words], ['', '_'])
+        rows, macula = fixture([('1a', 'Vhp3ms', 'he_struck', 'V-O-S/Vp2V/V2VP'),
+            ('1b', 'Sp3ms', 'him', 'V-O-S/Np2O/Pron2NP'), ('2', 'Ncmsa', 'the_king', 'V-O-S/Np2S/N2NP')])
+        self.assertEqual(reorder_subject_phrases(rows, macula)['VOS'], 1)
+        self.assertEqual(self.render(rows)[0], 'The_king he_struck÷him')
+
+    def test_clause_inside_a_buffered_subject_is_still_reordered(self):
+        # EST 6:2 'And it was found [which told Mordecai ...]'
+        outer = 'V-S/Np2S/NpRel/relCL/'
+        rows, macula = fixture([('1a', 'C', 'and', 'Cj2Cjp'), ('1b', 'VNw3ms', 'it_was_found', 'V-S/Vp2V/V2VP'),
+            ('2', 'Tr', 'which', outer + 'Rel'),
+            ('3', 'Vhp3ms', 'he_had_told', outer + 'V-S/Vp2V/V2VP'),
+            ('4', 'Np', 'Mordecai', outer + 'V-S/Np2S/N2NP')])
+        self.assertEqual(reorder_subject_phrases(rows, macula)['VS'], 2)
+        text, words = self.render(rows)
+        self.assertEqual(text, 'And= which Mordecai he_had_told =it_was_found')
+        self.assertEqual([w['GlossInsert'] for w in words], ['', '_', '_', '_'])
+
+    def test_infinitive_subject_suffix_and_unlisted_constituents_are_unchanged(self):
+        cases = (
+            # The subject is the infinitive's own suffix, so nothing can move.
+            [('1a', 'R', 'when', 'V-S-PP/Ptcl'), ('1b', 'Vqc', 'eat', 'V-S-PP/Vp2V/V2VP'),
+             ('1c', 'Sp2ms', 'you', 'V-S-PP/Np2S/Pron2NP'), ('2', 'R', 'from_it', 'V-S-PP/Pp2PP/P2PP')],
+            # A clause object (CL2Ox) is not a supported intervening constituent.
+            [('1', 'Vqp3ms', 'he_said', 'V-O-S/Vp2V/V2VP'), ('2', 'Vqp3ms', 'go', 'V-O-S/CL2Ox/Vp2V/V2VP'),
+             ('3', 'Np', 'YHWH', 'V-O-S/Np2S/N2NP')],
+            # Macula splits 'by the spirit of YHWH': never strand a construct 'of'.
+            [('1', 'Vhp3ms', 'he_brought_out', 'V-PP-S/Vp2V/V2VP'),
+             ('2a', 'R', 'by', 'V-PP-S/Pp2PP/PrepNp/P2PP'),
+             ('2b', 'Ncfsc', 'the_spirit_of', 'V-PP-S/Pp2PP/PrepNp/N2NP'),
+             ('3', 'Np', 'YHWH', 'V-PP-S/Np2S/N2NP')],
+            # Roles say V-PP-S but no intervening phrase is present.
+            [('1', 'Vqp3ms', 'he_said', 'V-PP-S/Vp2V/V2VP'), ('2', 'Np', 'YHWH', 'V-PP-S/Np2S/N2NP')],
+        )
+        for specs in cases:
+            with self.subTest(specs=specs[0]):
+                rows, macula = fixture(specs)
+                before = deepcopy(rows)
+                self.assertFalse(reorder_subject_phrases(rows, macula))
+                self.assertEqual(rows, before)
+
     def test_non_sentence_capitals_and_earlier_sentence_start(self):
         rows, macula = jeremiah()
         rows[0]['GlossCapitalisation'] = 'SD'
