@@ -1,0 +1,150 @@
+OET-RV: OT characters in the New Testament
+Date: 2026-10-29
+
+Control: OET-RV_names_table.tsv, RVName and Explained columns.
+
+Applied scope and treatment
+- Updated actual OT characters, including patriarchs named in tribal ancestry and OT angels. Retained the established spellings for NT-only people with similar names.
+- Used the selected Hebrew/OT table entries where a separate Greek entry exists. The names table itself was not changed.
+- Added the traditional English name only where Explained is Y, at the first use within a section or after at least ten physical ESFM lines since the previous use.
+- Kept existing Greek-form notes. Where an English explanation was due, combined both in one span, e.g. Yehoshafat \add !(Jehoshaphat; Grk: Yosafat)\add*. Otherwise retained a Greek-only note.
+- Used nested \+add spans inside Yeshua's speech, as required by the existing ESFM markup.
+- Updated introductory/heading prose where relevant without adding explanations there. Preserved helpful traditional forms in discussions of names, quoted footnote text, and cross-references.
+- Normalized older plain-parenthesis and slash explanations of OT people in the Bible body, including Havah/Eve, Hevel/Abel, Shim'on/Simeon, and Yisakar/Issachar.
+
+Summary
+- 19 NT books changed; all 27 NT books reviewed.
+- 248 spelling substitutions (including repeated occurrences).
+- 275 resulting traditional-name explanation placements: 256 first uses in sections and 19 repeats prompted by the ten-line rule. These totals include retained/rebuilt existing explanations.
+- One of the 19 repeat explanations is deferred to the next paragraph: Eliyah/Elijah, Mark 9:11 -> 9:12 (line 648 -> 650).
+- Each changed book has its middle version digit increased by one and its final digit reset to zero.
+
+Versions and changed lines (including the version line)
+Matthew (MAT): 0.5.22 -> 0.6.0; 40 changed lines
+Mark (MRK): 0.4.2 -> 0.5.0; 11 changed lines
+Luke (LUK): 0.3.4 -> 0.4.0; 45 changed lines
+John (JHN): 0.2.81 -> 0.3.0; 27 changed lines
+Acts (ACT): 0.3.71 -> 0.4.0; 45 changed lines
+Romans (ROM): 0.1.41 -> 0.2.0; 27 changed lines
+1 Corinthians (CO1): 0.1.62 -> 0.2.0; 5 changed lines
+2 Corinthians (CO2): 0.1.523 -> 0.2.0; 4 changed lines
+Galatians (GAL): 0.1.64 -> 0.2.0; 16 changed lines
+Philippians (PHP): 0.1.52 -> 0.2.0; 2 changed lines
+1 Timothy (TI1): 0.1.57 -> 0.2.0; 2 changed lines
+2 Timothy (TI2): 0.1.57 -> 0.2.0; 2 changed lines
+Hebrews (HEB): 0.1.63 -> 0.2.0; 39 changed lines
+James (JAM): 0.1.52 -> 0.2.0; 6 changed lines
+1 Peter (PE1): 0.1.14 -> 0.2.0; 2 changed lines
+2 Peter (PE2): 0.1.55 -> 0.2.0; 2 changed lines
+1 John (JN1): 0.1.13 -> 0.2.0; 2 changed lines
+Jude (JDE): 0.1.53 -> 0.2.0; 4 changed lines
+Revelation (REV): 0.1.62 -> 0.2.0; 9 changed lines
+
+Spelling substitutions (counts and locations)
+Aaron -> Aharon: 5; LUK 1:5, ACT 7:40, HEB 5:4, HEB 7:11, HEB 9:4
+Abraham -> Avraham: 84; MAT 1:1, MAT 1:2, MAT 1:17, MAT 3:9, MAT 8:11, MAT 22:32, MRK 12:26, LUK 1:55, LUK 1:73, LUK 3:8, LUK 3:34, LUK 13:16, LUK 13:28, LUK 16:22, LUK 16:23, LUK 16:24, LUK 16:25, LUK 16:29, LUK 16:30, LUK 19:9, LUK 20:37, JHN 8:33, JHN 8:37, JHN 8:39, JHN 8:40, JHN 8:47, JHN 8:52, JHN 8:53, JHN 8:56, JHN 8:57, JHN 8:58, ACT 3:13, ACT 3:25, ACT 7:2, ACT 7:5, ACT 7:8, ACT 7:16, ACT 7:17, ACT 7:32, ACT 13:26, ROM 4:, ROM 4:1, ROM 4:2, ROM 4:3, ROM 4:9, ROM 4:12, ROM 4:13, ROM 4:16, ROM 4:23, ROM 9:7, ROM 11:1, CO2 11:22, GAL 3:5, GAL 3:6, GAL 3:7, GAL 3:8, GAL 3:9, GAL 3:14, GAL 3:16, GAL 3:17, GAL 3:18, GAL 3:29, GAL 4:22, HEB 2:16, HEB 6:13, HEB 6:15, HEB 7:1, HEB 7:2, HEB 7:4, HEB 7:5, HEB 7:6, HEB 7:9, HEB 7:10, HEB 11:8, HEB 11:17, HEB 11:19, JAM 2:21, JAM 2:23, PE1 3:6
+Aminadab -> Amminadav: 2; MAT 1:4
+Amminadab -> Amminadav: 1; LUK 3:33
+Aram -> Ram: 2; MAT 1:3, MAT 1:4
+Arphaxad -> Arpakshad: 1; LUK 3:36
+Baal -> Ba'al: 1; ROM 11:4
+Balaam -> Bil'am: 3; PE2 2:15, JDE 1:11, REV 2:14
+Bosor -> Be'or: 1; PE2 2:15
+Cain -> Kayin: 2; JN1 3:12, JDE 1:11
+Daniel -> Daniyel: 1; MAT 24:15
+Eber -> Ever: 1; LUK 3:35
+Enoch -> Hanok: 3; LUK 3:37, HEB 11:5, JDE 1:14
+Esau -> Esav: 3; ROM 9:13, HEB 11:20, HEB 12:16
+Eve -> Havah: 1; TI1 2:13
+Far'oh -> Par'oh: 7; ACT 7:10, ACT 7:13, ACT 7:18, ACT 7:21, ACT 8:27, HEB 11:24
+Gabriel -> Gavriel: 3; LUK 1:19, LUK 1:26, LUK 1:27
+Gideon -> Gid'on: 1; HEB 11:32
+Heva -> Havah: 1; CO2 11:3
+Hezekiah -> Hizkiyah: 2; MAT 1:9, MAT 1:10
+Hezron -> Hetsron: 3; MAT 1:3, LUK 3:33
+Hosea -> Hoshea: 1; ROM 9:25
+Isaac -> Yitshak: 17; MAT 1:2, MAT 8:11, MAT 22:32, MRK 12:26, LUK 3:34, LUK 20:37, ACT 3:13, ACT 7:8, ACT 7:32, GAL 4:28, HEB 11:9, HEB 11:17, HEB 11:18, HEB 11:20, JAM 2:21
+Isaak -> Yitshak: 1; LUK 13:28
+Jechoniah -> Yekaneyah: 2; MAT 1:11, MAT 1:12
+Jehoshapat -> Yehoshafat: 2; MAT 1:8
+Joram -> Yoram: 2; MAT 1:8
+Joshua -> Yehoshua: 2; ACT 7:45, HEB introduction
+Josiah -> Yoshiyah: 2; MAT 1:10, MAT 1:11
+Jotham -> Yotam: 2; MAT 1:9
+Judah -> Yehudah: 1; HEB 7:14
+Kenan -> Keynan: 1; LUK 3:37
+Lamech -> Lemek: 1; LUK 3:36
+Manasseh -> Menasheh: 2; MAT 1:10
+Menashsheh -> Menasheh: 1; REV 7:6
+Methuselah -> Metushelah: 1; LUK 3:37
+Micha'el -> Mika'el: 1; REV 12:7
+Michael -> Mika'el: 1; JDE 1:9
+Naaman -> Na'aman: 1; LUK 4:27
+Nathan -> Natan: 1; LUK 3:31
+Obed -> Oved: 3; MAT 1:5, LUK 3:32
+Perez -> Perets: 3; MAT 1:3, LUK 3:33
+Rahab -> Rahav: 3; MAT 1:5, HEB 11:31, JAM 2:25
+Rebekah -> Rivkah: 1; ROM 9:10
+Rehoboam -> Rehav'am: 2; MAT 1:7
+Reu -> Re'u: 1; LUK 3:35
+Reuben -> Re'uven: 1; REV 7:5
+Samson -> Shimshon: 1; HEB 11:32
+Saul -> Sha'ul: 1; ACT 13:22
+Seth -> Shet: 1; LUK 3:38
+Shaul -> Sha'ul: 1; ACT 13:21
+Shealtiel -> Shealtiyel: 3; MAT 1:12, LUK 3:27
+Shemuel -> Shmuel: 3; ACT 3:24, ACT 13:20, HEB 11:32
+Shimeon -> Shim'on: 1; REV 7:7
+Solomon -> Shelomoh: 13; MAT 1:6, MAT 1:7, MAT 6:29, MAT 12:42, LUK 11:31, LUK 12:27, JHN 10:23, ACT 3:11, ACT 5:12, ACT 7:47, HEB 12:5
+Uriah -> Uriyah: 1; MAT 1:6
+Uzziah -> Uziyah: 2; MAT 1:8, MAT 1:9
+Yacob -> Ya'akov: 25; MAT 1:2, MAT 8:11, MAT 22:32, MRK 12:26, LUK 1:33, LUK 3:34, LUK 13:28, LUK 20:37, JHN 4:5, JHN 4:6, JHN 4:12, ACT 3:13, ACT 7:8, ACT 7:12, ACT 7:14, ACT 7:15, ACT 7:32, ACT 7:46, ROM 9:13, ROM 11:26, HEB 11:9, HEB 11:20, HEB 11:21
+Yared -> Yered: 1; LUK 3:37
+Yesse -> Yishay: 1; LUK 3:32
+Yirmeyah -> Yirmiyah: 3; MAT 2:17, MAT 16:14, MAT 27:9
+Yissakar -> Yisakar: 1; REV 7:7
+Yob -> Iyov: 1; JAM 5:11
+Yoshua -> Yehoshua: 1; HEB 4:8
+Zebulun -> Zevulun: 1; REV 7:8
+Zerubbabel -> Zerubavel: 3; MAT 1:12, MAT 1:13, LUK 3:27
+
+Repeat explanation locations
+MAT 1:17: Avraham (Abraham)
+MAT 17:10: Eliyah (Elijah)
+MRK 9:12: Eliyah (Elijah) [deferred to next paragraph]
+LUK 20:37: Mosheh (Moses)
+JHN 1:25: Eliyah (Elijah)
+JHN 4:12: Ya'akov (Jacob)
+ACT 3:25: Avraham (Abraham)
+ACT 7:32: Avraham (Abraham)
+ACT 7:32: Yitshak (Isaac)
+ACT 7:32: Ya'akov (Jacob)
+ACT 7:46: Ya'akov (Jacob)
+ACT 8:34: Yeshayah (Isaiah)
+ACT 15:21: Mosheh (Moses)
+ROM 4:9: Avraham (Abraham)
+ROM 10:19: Mosheh (Moses)
+ROM 10:20: Yeshayah (Isaiah)
+HEB 11:17: Avraham (Abraham)
+HEB 11:17: Yitshak (Isaac)
+HEB 11:20: Ya'akov (Jacob)
+
+Identity distinctions retained
+- Ya'akov is the patriarch. Yacob referring to the apostles, Yeshua's brother, or Yeshua's grandfather remains unchanged.
+- Yehoshua is the OT leader in Acts 7:45 and Hebrews 4:8 (and the Hebrews outline). Yeshua/Jesus and the different ancestor Joshua in Luke 3:29 remain unchanged.
+- Sha'ul is the OT king in Acts 13:21-22. Saul referring to Paul remains unchanged.
+- Explanations for Yosef/Joseph distinguish the patriarch from NT people such as Mary's husband.
+- Zekaryah in Matthew 23:35 and Luke 11:51 is treated as the OT character. John's father remains unchanged.
+- Cainan in Luke 3:36 remains unchanged: he is the additional ancestor in the Greek genealogy, distinct from the Hebrew OT Kenan/Keynan in Luke 3:37.
+- Matthew 1:3-4 Aram is the OT ancestor Ram. Bosor in 2 Peter 2:15 is Be'or, Balaam's father.
+- Retained the RV's existing Asa/Amon identities and their existing Greek Asaf/Amos notes; retained the table's Yoram entry for Joram.
+- Place names, national names, NT-only names, and the woman called Jezebel in Revelation 2:20 were outside this pass.
+
+Validation
+- All 27 before/after books load in BibleOrgSys, with identical processed-line counts and no new parser diagnostics.
+- All 14,530 physical lines retained; chapter/verse structure, line markers, comments, and all 3,152 cross-reference spans preserved.
+- Every original source-word ID retained on its original line. Explanations repeat existing IDs where appropriate; no new source-word IDs introduced.
+- Existing Greek-form notes preserved in their original order.
+- No new character-span balance/nesting problems; remaining prose unchanged after accounting for name substitutions and explanation formatting.
+- Reapplying the transformation makes no further changes to any of the 27 books.
+- Installation checks ensure only the 19 listed ESFM files are changed; the control table, word tables, and other ESFM files remain unchanged.

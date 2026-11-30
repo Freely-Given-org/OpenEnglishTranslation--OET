@@ -1,0 +1,103 @@
+OET-RV Old Testament names update — 28 October 2026
+
+Updated all 39 Old Testament ESFM books using RVName and Explained in OET-RV_names_table.tsv.
+Each book version has its middle number increased by one and its final number reset to zero.
+The control table was not edited.
+
+Explanation rules applied
+- Names flagged Y receive the traditional name in \add !(TraditionalName)\add*.
+- Explain the first occurrence in a section, then again only after a gap of at least ten physical ESFM lines since the previous use of that name.
+- Active section headings reset the count. Each Psalm also starts a fresh count. Commented-out headings do not reset it.
+- Introductions, headings, and footnotes do not trigger new explanations or count as narrative occurrences. Helpful traditional forms were retained there.
+- Remove obsolete name-spelling explanations for rows without Y. Retain meaningful identity, etymological, and interpretive notes.
+- Distinguish people, places, and ethnic labels that share spellings by consulting the linked Hebrew source and context.
+
+Changes recorded
+- 7,807 lines changed across the 39 books, including version headers.
+- 8,126 name-spelling replacements and 119 compound-name adjustments.
+- 6,076 explanations generated, including replacements for older explanations; this is not a net-addition count.
+- 932 older simple explanation occurrences removed before applying the new rules.
+- 91 targeted contextual, possessive, or older-markup repairs.
+
+Selected contextual changes
+- Numbers 26:44: Yimnah's clan, Yishvi's clan, and Beriah's clan, with links to the explicit clan words in the source.
+- Judges 1:32: Asher's descendants, distinguished from Ashurites in 2 Samuel 2:9.
+- Job 1:15 and Joel 3:8: raiders/people from Sheva, distinguished from Seva and the Sava label in Ezekiel 23:42.
+- Isaiah 45:14: Seva, following the linked source name rather than Sava.
+- Jeremiah 26:18: Mikah from Morashet.
+- Jeremiah 31:18,20: Efrayim, with the contextual note identifying the northern kingdom.
+- Jeremiah 47:4: the island of Kaftor, using the linked source name.
+- Ezekiel 30:15: Sin, following the control-table form, with the obsolete reverse Pelusium/Hebrew explanation removed.
+- Genesis 50:11: Avel-Mitsrayim, using the place-name Avel rather than the personal name Hevel.
+- Genesis 4:17 and 5:18: Hanok explained as Enoch; the Hanoch entries in other genealogies remain unflagged.
+- Ezra 4:6: retained the helpful traditional identification Ahasuerus or Xerxes.
+- References to the Hebrew language and Hebrew source text remain Hebrew; the ethnic name follows the table.
+
+Checks completed
+- All 39 before/after books parsed with BibleOrgSys; processed-line counts match and there are no new parser diagnostics.
+- Chapter and verse markers, cross-reference spans, comment lines, and physical line counts are preserved.
+- No new unmatched or nested ordinary add spans were introduced.
+- A second transformation produces no further changes.
+- An independent scan checked 9,825 unambiguous flagged-name occurrences against the section/ten-line rule, with no discrepancies.
+- No unflagged traditional-name spelling explanations or doubled adjacent explanations were found in the checked narrative spans.
+- Every version change matches major.(minor+1).0.
+- Non-OT ESFM files and the control table were checked unchanged when the results were installed.
+
+Source-link consolidation
+- Joining Tsuri-Shaddai to Tsurishaddai and Asah-El to Asahel retains the first existing source anchor.
+- Five compound spellings were joined. Three Asahel occurrences therefore no longer carry a separate El-component anchor:
+  2 Samuel 2:30: retained 142807; separate component 142809 removed.
+  2 Samuel 3:27: retained 143417; separate component 143419 removed.
+  2 Samuel 23:24: retained 154864; separate component 154866 removed.
+- All other unique source-link numbers present on an original line remain on that line. Verified links were added for the explicit clan and place wording noted above.
+
+Notes retained because they explain meaning or identity rather than spelling
+- Exodus 3:14: I AM / Yahweh.
+- Isaiah 26:4: Yah / Yahweh.
+- Jeremiah 49:1: Molek / Malkom interpretive note.
+- Jeremiah 51:41: Bavel / Sheshak cryptic-name note.
+- Hosea 2:16: master / Ba'al wordplay.
+
+Book versions and changed-line counts
+GEN: 0.1.60 -> 0.2.0; 871 lines
+EXO: 0.1.45 -> 0.2.0; 415 lines
+LEV: 0.1.07 -> 0.2.0; 78 lines
+NUM: 0.1.11 -> 0.2.0; 393 lines
+DEU: 0.1.11 -> 0.2.0; 201 lines
+JOS: 0.1.34 -> 0.2.0; 386 lines
+JDG: 0.1.24 -> 0.2.0; 403 lines
+RUT: 0.1.19 -> 0.2.0; 49 lines
+SA1: 0.1.17 -> 0.2.0; 397 lines
+SA2: 0.1.19 -> 0.2.0; 342 lines
+KI1: 0.1.68 -> 0.2.0; 343 lines
+KI2: 0.1.76 -> 0.2.0; 337 lines
+CH1: 0.1.24 -> 0.2.0; 570 lines
+CH2: 0.1.34 -> 0.2.0; 347 lines
+EZR: 0.1.13 -> 0.2.0; 148 lines
+NEH: 0.1.13 -> 0.2.0; 178 lines
+EST: 0.1.06 -> 0.2.0; 119 lines
+JOB: 0.1.36 -> 0.2.0; 140 lines
+PSA: 0.3.17 -> 0.4.0; 206 lines
+PRO: 0.1.09 -> 0.2.0; 4 lines
+ECC: 0.1.7 -> 0.2.0; 5 lines
+SNG: 0.1.05 -> 0.2.0; 25 lines
+ISA: 0.1.16 -> 0.2.0; 360 lines
+JER: 0.1.8 -> 0.2.0; 616 lines
+LAM: 0.1.08 -> 0.2.0; 35 lines
+EZE: 0.2.1 -> 0.3.0; 273 lines
+DAN: 0.1.17 -> 0.2.0; 160 lines
+HOS: 0.1.59 -> 0.2.0; 103 lines
+JOL: 0.1.14 -> 0.2.0; 17 lines
+AMO: 0.1.60 -> 0.2.0; 70 lines
+OBA: 0.1.07 -> 0.2.0; 20 lines
+JNA: 0.3.05 -> 0.4.0; 8 lines
+MIC: 0.1.55 -> 0.2.0; 54 lines
+NAH: 0.1.05 -> 0.2.0; 10 lines
+HAB: 0.1.07 -> 0.2.0; 6 lines
+ZEP: 0.1.08 -> 0.2.0; 26 lines
+HAG: 0.1.04 -> 0.2.0; 22 lines
+ZEC: 0.1.11 -> 0.2.0; 59 lines
+MAL: 0.1.6 -> 0.2.0; 11 lines
+
+Control-table SHA-256: 32ed8b48a505d82637da1c0a77e110dcd56f2864a7b66f3d8aa2077b6486ddd7
+Temporary task-only before/after comparison: /tmp/oet-rv-names-20261028/changes.diff

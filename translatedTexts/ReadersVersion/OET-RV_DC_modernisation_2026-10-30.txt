@@ -1,0 +1,48 @@
+OET-RV DC modernisation — 30 October 2026
+
+Style pass across the 15 WEBBE-based DC books; 3,150 distinct chapter/verse references changed.
+Laodiceans already uses the modern style and was left unchanged.
+
+Changes:
+  3,237 contraction substitutions, including speech and auxiliary verbs.
+  308 nominal possessive substitutions, plus individually reworded possessives.
+  1,068 vocabulary substitutions and 306 contextual phrasing substitutions.
+  Counts are substitution operations; a phrase can receive more than one operation.
+  Examples: Re'uel's house (TOB 7:1), Mosheh's law (TOB 6:12),
+  and 'How can our small group fight against such a large, strong army?' (MA1 3:17).
+  Modernised shall according to context: predictions, commands, and questions differ.
+  Reworked older expressions including amongst, upon, behold, lest, alms, and came to pass.
+
+Book  Previous  Revised  Changed verse references
+TOB   v0.3.1    v0.4.1   108
+JDT   v0.3.0    v0.4.0   214
+ESG   v0.3.0    v0.4.0   94
+WIS   v0.3.1    v0.4.1   179
+SIR   v0.3.1    v0.4.1   643
+BAR   v0.3.0    v0.4.0   133
+DAG   v0.3.0    v0.4.0   254
+MAN   v0.3.0    v0.4.0   11
+PS2   v0.3.0    v0.4.0   5
+MA1   v0.3.0    v0.4.0   299
+MA2   v0.3.0    v0.4.0   259
+MA3   v0.3.0    v0.4.0   82
+MA4   v0.3.0    v0.4.0   143
+ES1   v0.3.1    v0.4.1   154
+ES2   v0.3.2    v0.4.2   572
+
+Validation:
+  All revised books loaded and passed validateMarkers() in the local BibleOrgSys ESFM reader.
+  Parser diagnostics matched the pre-edit copies.
+  Chapter/verse labels, ESFM marker sequences, headings, introductions, footnotes,
+  cross-references, name explanations, quotation marks, and brackets were preserved.
+  Existing word links on retained/reordered words remain in their original verse/line.
+  No new word-link numbers were invented; links belonging to removed wording were removed.
+  Newly rephrased words without a clear retained equivalent remain unlinked.
+  Numeric content unchanged; each changed book has exactly one middle-version increment.
+  The pass introduces no whitespace errors according to git diff --no-index --check.
+
+Editorial scope:
+  This is an English style revision of the existing draft, not a new translation from the sources.
+  Ancestry chains, ambiguous genitives, and expressions such as fear of God were not mechanically reversed.
+  Further passage-by-passage editorial and source-language review remains appropriate for these drafts.
+  No OT/NT texts, word tables, or generated exports were changed by this pass.

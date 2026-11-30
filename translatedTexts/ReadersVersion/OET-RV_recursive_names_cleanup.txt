@@ -1,0 +1,82 @@
+Recursive OT name cleanup
+
+Reviewed against the source glosses and the actual OET-LV build input.
+
+Sources:
+/srv/FreelyGiven/OpenEnglishTranslation--OET/intermediateTexts/glossed_OSHB/all_glosses.words.tsv
+/srv/FreelyGiven/OpenEnglishTranslation--OET/intermediateTexts/glossed_OSHB/all_glosses.morphemes.tsv
+/srv/FreelyGiven/OpenEnglishTranslation--OET/intermediateTexts/Clear.Bible_derived_Macula_data/Clear.Bible_MaculaHebrew.OT.morphemes.abbrev.tsv
+/srv/FreelyGiven/OpenEnglishTranslation--OET/intermediateTexts/modified_source_glossed_OSHB_ESFM
+
+The first four command tables were applied in a temporary build to obtain the exact input to restoreNames. The existing Rust executable selected by scripts/makefile was used.
+
+RESTORATION RULE DECISIONS (original line numbers)
+310: Bigvay — disable; 0 input occurrence(s).
+  Output-only alias of Bigvai; absent from upstream glosses and input; re-matches the generated Bigvay.
+344: Kanaan — restore; 2 input occurrence(s).
+  Examples: CH1_1:8, GEN_10:6
+345: Kenaan — restore; 2 input occurrence(s).
+  Examples: CH1_1:13, GEN_10:15
+890: Jehiel — disable; 16 input occurrence(s).
+  Duplicate Jehiel rule re-matches the earlier Jehiel explanation; the H3273 source name is handled by Jeiel above.
+925: Yishay — disable; 0 input occurrence(s).
+  Output-only alias of Jesse; absent from upstream glosses and input; would re-match the generated Yishay.
+1405: Regem- — disable; 0 input occurrence(s).
+  Output-only compound fragment; absent from upstream input; can remove the hyphen from generated Regem-melek.
+1453: Shemuel — restore; 1 input occurrence(s).
+  Examples: NUM_34:20
+1463: Shaul — restore; 10 input occurrence(s).
+  Examples: CH1_1:48, CH1_1:49
+1499: Shammay — disable; 0 input occurrence(s).
+  Output-only alias of Shammai; absent from upstream glosses and input; re-matches the generated Shammay.
+1812: Syrians — disable; 0 input occurrence(s).
+  Duplicate Syrians rule can re-match the earlier Syrians explanation; no independent source occurrence.
+1813: Syrian — disable; 0 input occurrence(s).
+  Can re-match Syrian inside the earlier Syrians explanation; no singular Syrian source occurrence.
+1840: Caphtorims — disable; 0 input occurrence(s).
+  Duplicate Caphtorims rule can re-match the explanation inserted by the preceding identical search.
+1887: Girgashi — restore; 4 input occurrence(s).
+  Examples: CH1_1:14, GEN_10:16
+1899: Hamati — restore; 2 input occurrence(s).
+  Examples: CH1_1:16, GEN_10:18
+1909: Hivvi — restore; 16 input occurrence(s).
+  Examples: CH1_1:15, DEU_20:17
+2042: Tsemari — restore; 2 input occurrence(s).
+  Examples: CH1_1:16, GEN_10:18
+2572: Mekonah — disable; 0 input occurrence(s).
+  Legacy output-form alias of Meconah; no Mekonah in upstream glosses or input.
+2663: Rekah — disable; 0 input occurrence(s).
+  Legacy output-form alias of Recah; no Rekah in upstream glosses or input.
+2750: Tarshiysh — disable; 0 input occurrence(s).
+  Output-only alias of Tarshish; absent from upstream glosses and input; re-matches generated Tarshiysh.
+2765: Token — disable; 0 input occurrence(s).
+  Output-only alias of Tochen; absent from upstream glosses and input; re-matches generated Token.
+2779: Yazer — disable; 0 input occurrence(s).
+  Legacy output-form alias of Jazer; no Yazer in upstream glosses or input. Keep the Jazer source rule.
+
+RV TABLE CLEANUP
+Removed redundant source-key rows; the selected name remains under its canonical lookup:
+  475: Bigvay	Bigvay
+  1731: Mekonah	Mekonah
+  2129: Regem-	Regem
+  2137: Rekah	Rekah
+  2273: Shammay	Shammay
+  2541: Token	Token
+  2584: Yishay	Yishay
+  2586: Yehezkel	Yehezkel
+Renamed the source key Arki to Arqi, matching the upstream source spelling; retained RVName Arki.
+All surviving spellings, comments and all 152 Explained=Y flags are preserved.
+
+NAMES-INDEX BUILDER
+Added a filter in create_OET-LV_TSV_name_table.py so the OT names index reads only active H-tagged source-name rules. Previously, commented rows and the four explicit final transliteration adjustments were imported as names. Those formatting adjustments remain active in the Bible-text build.
+
+VALIDATION
+Built all 39 OT books in temporary directories before and after the edits.
+Disabling redundant rules fixes 13 lines of nested Jehiel explanations.
+Restoring the eight required aliases changes 35 lines (39 source occurrences).
+All chapter/verse markers and ESFM word-link identifiers match the baseline build.
+Executed the edited names-index loader: required aliases are present, disabled aliases and final formatting keys are absent.
+RV table: 2701 to 2693 entries; eight removed, one source key corrected.
+The production Bible files and derived name index were not regenerated.
+
+Scope: this cleanup concerns redundant source-name aliases and duplicate rules. Valid source variants and intentional final formatting transformations were retained.

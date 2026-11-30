@@ -1,0 +1,56 @@
+OET-RV repeat-name explanations: paragraph/stanza placement — 29 October 2026
+
+Moved 22 repeat explanations to occurrences of the same name at the opening of the next paragraph or stanza, within the same section.
+This comprises 16 prose placements and six placements around poetry. First-use explanations were not moved.
+The final version number was increased by one in each of the 14 affected ESFM files.
+
+Moves (current RV name; traditional explanation; original verse -> new verse)
+GEN Yosef (Joseph): 44:12 -> 44:14
+EXO Mosheh (Moses): 14:11 -> 14:13
+NUM Aharon (Aaron): 4:15 -> 4:16
+NUM Mosheh (Moses): 31:41 -> 31:42
+JOS Yisrael (Israel): 10:14 -> 10:15
+JOS Menasheh (Manasseh): 21:25 -> 21:27
+SA2 Sha'ul (Saul): 1:21 -> 1:23
+SA2 Yonatan (Jonathan): 1:22 -> 1:23
+SA2 Yonatan (Jonathan): 1:25 -> 1:26
+KI1 Rehav'am (Rehoboam): 12:17 -> 12:18
+KI1 Yisrael (Israel): 18:31 -> 18:36
+KI1 Aram (Syria): 20:21 -> 20:22
+KI1 Izevel (Jezebel): 21:23 -> 21:25
+KI2 Yehudah (Judah): 14:9 -> 14:11
+CH1 Yisrael (Israel): 15:12 -> 15:14
+CH2 Yisrael (Israel): 33:16 -> 33:18
+EZR Yehudim (Jews): 4:21 -> 4:23
+EZR Yerushalem (Jerusalem): 5:14 -> 5:17
+JOB Iyov (Job): 34:5 -> 34:7
+ISA Yisrael (Israel): 44:5 -> 44:6
+JER Mitsrayim (Egypt): 46:19 -> 46:25
+JNA Yonah (Jonah): 1:15 -> 1:17
+
+Versions
+GEN: 0.2.0 -> 0.2.1
+EXO: 0.2.0 -> 0.2.1
+NUM: 0.2.0 -> 0.2.1
+JOS: 0.2.0 -> 0.2.1
+SA2: 0.2.0 -> 0.2.1
+KI1: 0.2.0 -> 0.2.1
+KI2: 0.2.0 -> 0.2.1
+CH1: 0.2.1 -> 0.2.2
+CH2: 0.2.0 -> 0.2.1
+EZR: 0.2.0 -> 0.2.1
+JOB: 0.2.1 -> 0.2.2
+ISA: 0.2.0 -> 0.2.1
+JER: 0.2.0 -> 0.2.1
+JNA: 0.4.0 -> 0.4.1
+
+Validation
+- All 14 books parsed before and after with matching processed-line counts and no new parser diagnostics.
+- Narrative wording, chapter/verse markers, cross-references, comments, and physical line counts are preserved.
+- Each explanation was removed once at its original location and inserted once at the audited destination.
+- Explanation counts are unchanged, including per-name counts within each book.
+- Existing source-word links are preserved. Relocated explanations use the link of the name at the destination when it has one.
+- Supplied-word spans were joined or split as needed; no new unbalanced or nested add spans were introduced.
+- Other ESFM files and the names control table were checked unchanged during installation.
+
+Temporary task-only comparison: /tmp/oet-rv-paragraph-moves-20261029/changes.diff

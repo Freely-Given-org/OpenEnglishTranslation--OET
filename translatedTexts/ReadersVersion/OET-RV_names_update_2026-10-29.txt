@@ -1,0 +1,144 @@
+OET-RV names-table application — 29 October 2026
+
+Control: OET-RV_names_table.tsv (unchanged)
+Control SHA-256: a59371725058438ba67d92d068b4e485471305532c0d889b96b1175dc51d5cfa
+
+Completed changes
+Applied current RVName spellings and Explained flags to 34 OT, 27 NT, and 15 DC books.
+Updated 76 ESFM files; 5 OT books already matched and did not need a new version.
+Retained Maria for Jesus’ mother; other NT women named Mary use Miryam.
+Added useful NT Greek forms from GrkName, with traditional English spellings only where Explained=Y.
+Example: Maria \add !(Mary; Heb. Miryam; Grk. Maria/Mariam)\add*.
+Example: Yohan \add !(John; Grk. Yoannes)\add*.
+Source-word links are present in the actual ESFM annotations where available.
+
+Explanation placement
+First narrative occurrence in each section; a repeat only after at least ten physical ESFM lines since the previous occurrence of the name.
+Where possible, repeats are deferred to that name on the opening line of the next paragraph/stanza in the same section.
+Introductions and headings use table spellings without requiring explanatory spans.
+Footnotes, cross-references, and editorial comments were preserved.
+Existing useful Greek notes can remain when an English explanation is removed.
+
+Version changes
+Final digit increased in the 34 changed OT books and the 19 NT books already updated by the earlier OT-name pass.
+Middle digit increased, final digit reset to zero, in the other 8 NT books and all 15 DC books.
+Major digits unchanged.
+
+OT books: old version -> new version (changed physical lines, including version)
+  GEN: 0.2.1 -> 0.2.2 (173)
+  EXO: 0.2.1 -> 0.2.2 (30)
+  LEV: 0.2.0 -> 0.2.1 (4)
+  NUM: 0.2.1 -> 0.2.2 (98)
+  DEU: 0.2.0 -> 0.2.1 (43)
+  JOS: 0.2.1 -> 0.2.2 (132)
+  JDG: 0.2.0 -> 0.2.1 (130)
+  RUT: 0.2.0 -> 0.2.1 (7)
+  SA1: 0.2.0 -> 0.2.1 (109)
+  SA2: 0.2.1 -> 0.2.2 (118)
+  KI1: 0.2.1 -> 0.2.2 (75)
+  KI2: 0.2.1 -> 0.2.2 (72)
+  CH1: 0.2.2 -> 0.2.3 (262)
+  CH2: 0.2.1 -> 0.2.2 (93)
+  EZR: 0.2.1 -> 0.2.2 (70)
+  NEH: 0.2.0 -> 0.2.1 (110)
+  EST: 0.2.0 -> 0.2.1 (39)
+  JOB: 0.2.2 -> 0.2.3 (17)
+  PSA: 0.4.0 -> 0.4.1 (20)
+  SNG: 0.2.0 -> 0.2.1 (3)
+  ISA: 0.2.1 -> 0.2.2 (35)
+  JER: 0.2.1 -> 0.2.2 (110)
+  EZE: 0.3.0 -> 0.3.1 (36)
+  DAN: 0.2.0 -> 0.2.1 (57)
+  HOS: 0.2.0 -> 0.2.1 (4)
+  JOL: 0.2.0 -> 0.2.1 (3)
+  AMO: 0.2.0 -> 0.2.1 (8)
+  OBA: 0.2.0 -> 0.2.1 (2)
+  JNA: 0.4.1 -> 0.4.2 (2)
+  MIC: 0.2.0 -> 0.2.1 (8)
+  HAB: 0.2.0 -> 0.2.1 (15)
+  ZEP: 0.2.0 -> 0.2.1 (5)
+  HAG: 0.2.0 -> 0.2.1 (16)
+  ZEC: 0.2.0 -> 0.2.1 (7)
+
+DC books: old version -> new version (changed physical lines, including version)
+  BAR: 0.0.5 -> 0.1.0 (56)
+  DAG: 0.0.10 -> 0.1.0 (222)
+  ES1: 0.0.13 -> 0.1.0 (259)
+  ES2: 0.0.9 -> 0.1.0 (89)
+  ESG: 0.0.7 -> 0.1.0 (136)
+  JDT: 0.0.07 -> 0.1.0 (176)
+  MA1: 0.0.26 -> 0.1.0 (557)
+  MA2: 0.0.14 -> 0.1.0 (293)
+  MA3: 0.0.12 -> 0.1.0 (70)
+  MA4: 0.0.07 -> 0.1.0 (60)
+  MAN: 0.0.02 -> 0.1.0 (9)
+  PS2: 0.0.01 -> 0.1.0 (4)
+  SIR: 0.0.12 -> 0.1.0 (110)
+  TOB: 0.0.7 -> 0.1.0 (114)
+  WIS: 0.0.04 -> 0.1.0 (11)
+
+NT books: old version -> new version (changed physical lines, including version)
+  MAT: 0.6.0 -> 0.6.1 (294)
+  MRK: 0.5.0 -> 0.5.1 (194)
+  LUK: 0.4.0 -> 0.4.1 (345)
+  JHN: 0.3.0 -> 0.3.1 (287)
+  ACT: 0.4.0 -> 0.4.1 (678)
+  ROM: 0.2.0 -> 0.2.1 (101)
+  CO1: 0.2.0 -> 0.2.1 (57)
+  CO2: 0.2.0 -> 0.2.1 (48)
+  GAL: 0.2.0 -> 0.2.1 (46)
+  EPH: 0.1.58 -> 0.2.0 (32)
+  PHP: 0.2.0 -> 0.2.1 (37)
+  COL: 0.1.57 -> 0.2.0 (28)
+  TH1: 0.1.52 -> 0.2.0 (33)
+  TH2: 0.1.53 -> 0.2.0 (20)
+  TI1: 0.2.0 -> 0.2.1 (31)
+  TI2: 0.2.0 -> 0.2.1 (37)
+  TIT: 0.1.07 -> 0.2.0 (13)
+  PHM: 0.1.53 -> 0.2.0 (22)
+  HEB: 0.2.0 -> 0.2.1 (41)
+  JAM: 0.2.0 -> 0.2.1 (15)
+  PE1: 0.2.0 -> 0.2.1 (18)
+  PE2: 0.2.0 -> 0.2.1 (14)
+  JN1: 0.2.0 -> 0.2.1 (14)
+  JN2: 0.1.05 -> 0.2.0 (4)
+  JN3: 0.1.03 -> 0.2.0 (10)
+  JDE: 0.2.0 -> 0.2.1 (14)
+  REV: 0.2.0 -> 0.2.1 (61)
+
+OT books unchanged: PRO, ECC, LAM, NAH, MAL
+
+OT traditional explanations removed for cleared flags (net counts)
+  Benjamin: 87
+  Abraham: 67
+  Ahab: 38
+  Daniel: 25
+
+Context and spelling decisions
+Used source-word data and verse context to distinguish shared names and people from places.
+Retained adjectival Italian, Alexandrian, Makedonian, and Efesian where required by the sentence.
+Used “person/people from …” where a demonym maps to a place name in the table.
+Kept language references such as Hebrew and Greek unchanged.
+Matched older spellings and spelling errors to their current table entries, including Yudea, Yoses, Gaddiyel, and doubled letters in compound names.
+Numbers 7:78: Enam -> Eynan (the man Enan, not the place Enam/Eynam).
+Acts 24:5: Nazarite -> Nazoraios (source Greek Ναζωραίων; the Nazarenes sect).
+Mark 8:27: Caesaria Philippi -> Kaisareia-Filippi; kept separate from Philippi/Filippou.
+2 Chronicles 14:9: removed the now-redundant “or Kushi (Ethiopian)” alternative.
+Merged-name source links remain attached to the respective components; reordered place names retain their corresponding source links.
+
+Placement counts in the resulting text (including unchanged annotations)
+  OT: 5149 section-first; 724 ten-line repeats; 31 paragraph/stanza deferrals.
+  DC: 411 section-first; 774 ten-line repeats; 58 paragraph/stanza deferrals.
+  NT: 1834 section-first; 92 ten-line repeats; 4 paragraph/stanza deferrals.
+
+Validation
+Checked 81 books and 84,208 physical lines.
+Preserved all chapter/verse markers, line counts, 6,686 cross-references, footnotes, and comments.
+No source-word link identifiers lost; no new links left unrenderable by the website’s word-link pattern.
+No new unbalanced or nested added-text spans.
+No remaining traditional name annotations for table labels with no Y flag.
+A second application produces no further changes.
+All 81 biblical books parsed before and after with identical processed-line counts and no new diagnostics.
+The names TSV, FRT, INT, and unchanged books were verified unchanged at installation.
+
+Task-only comparison and audit data: /tmp/oet-rv-all-names-20261029
