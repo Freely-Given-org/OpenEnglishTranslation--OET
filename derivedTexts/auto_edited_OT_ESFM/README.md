@@ -51,6 +51,8 @@ What each step does:
    The subject may follow the verb directly, or after object, prepositional and adverb phrases, which stay after the verb
    (‘and he said to him YHWH’ becomes ‘and YHWH he said to him’). A verb’s object suffix stays on the verb.
    When the verb has prefixes, the exporter puts the subject between the prefixes and the verb stem (‘and= YHWH =he_said’).
+   An infinitive whose own suffix is its subject is flagged (`GlossInsert` `<`), and the exporter puts that pronoun first
+   (‘after returned÷he’ becomes ‘after he÷returned’), but only when the gloss pieces match the morphemes and the suffix gloss is a bare pronoun.
 5. **Word-table metadata.**
    - Applies the `ScriptedOTUpdates/` command tables to the `WordGloss` column, so the table agrees with the edited ESFM.
    - Adds person, place, year, event and timeline tags (`P…`, `L…`, `Y…`, `E…`, `T…`) from the normalised Theographic data
@@ -87,8 +89,8 @@ Their tests are in [scripts/tests/](../../scripts/tests/), e.g. `test_hebrew_wor
 - Matching is deliberately conservative: a Macula row that can’t be matched with certainty is left out, and the build logs a count.
 - Macula follows the qere, but the OSHB text is the ketiv. A ketiv whose qere differs in grammar keeps only our own glosses.
   One whose qere is a different lexeme, or more or fewer words, also has no Macula Role or Nesting.
-- Subjects are moved only where Macula marks a clause’s roles cleanly. Copulas (‘was’, ‘there was’), clause objects,
-  and infinitives whose subject is their own suffix (‘when created÷they’) keep the Hebrew order.
+- Subjects are moved only where Macula marks a clause’s roles cleanly. Copulas (‘was’, ‘there was’) and clause objects keep the Hebrew order,
+  as do infinitives that have a whole-word gloss (the glossers usually wrote those in English order already).
 - Name tags rely on the English gloss, so they can miss spelling variants or attach to a longer name that contains the tagged one.
 
 ## Sources and attribution

@@ -190,3 +190,41 @@ def reorder_subject_phrases(oshb_rows, macula_rows):
         if len({_word_ref(macula_rows[i]) for i in range(subject_start, end)}) > 1:
             counts['multiword_subjects'] += 1
     return counts
+
+
+def mark_infinitive_subject_suffixes(oshb_rows, macula_rows):
+    """Flag a word whose infinitive has a subject suffix (GlossInsert='<' on its
+    first morpheme) and return the count.
+
+    Macula marks e.g. 'after returned÷he' (Np2S on the verb's own suffix). The
+    ESFM exporter moves such a pronoun before the verb stem when the gloss pieces
+    line up with the morphemes ('after he÷returned'). Run after
+    reorder_subject_phrases, so a word buffered there ('_') is never also flagged.
+    """
+    matches = matched_morphemes(macula_rows, oshb_rows)
+    spans = _word_spans(macula_rows)
+    count = 0
+    for v, verb in enumerate(macula_rows[:-1]):
+        path = tuple(verb['Nesting'].split('/'))
+        if (verb['PartOfSpeech'] != 'v' or path[-2:] != ('Vp2V', 'V2VP')
+                or not re.fullmatch(r'V.c', verb['Morphology'])
+                or v not in spans or spans[v][1] != v + 2):
+            continue
+        suffix = macula_rows[v + 1]
+        rule = tuple(suffix['Nesting'].split('/'))
+        clause = path[:-2]
+        if (not suffix['Morphology'].startswith('Sp') or rule[:len(clause)] != clause
+                or len(rule) <= len(clause) or rule[len(clause)] != 'Np2S'):
+            continue
+        word = range(spans[v][0], spans[v][1])
+        if any(i not in matches for i in word):
+            continue
+        targets = [matches[i] for i in word]
+        if targets != list(range(targets[0], targets[0] + len(targets))):
+            continue
+        if any(oshb_rows[i]['GlossInsert'] for i in targets):
+            continue
+        # Word-level fields come from a word's non-final morphemes.
+        oshb_rows[targets[0]]['GlossInsert'] = '<'
+        count += 1
+    return count

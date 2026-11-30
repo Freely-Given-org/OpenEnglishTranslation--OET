@@ -10,7 +10,7 @@ from unittest.mock import patch
 
 import apply_Clear_Macula_OT_glosses as apply
 import extract_glossed_OSHB_OT_to_ESFM as export
-from hebrew_gloss_order import reorder_subject_phrases
+from hebrew_gloss_order import mark_infinitive_subject_suffixes, reorder_subject_phrases
 
 HEADERS = ('Ref OSHBid RowType Strongs CantillationHierarchy Morphology WordOrMorpheme '
            'NoCantillations MorphemeGloss ContextualMorphemeGloss WordGloss '
@@ -162,6 +162,37 @@ class ReorderingTests(unittest.TestCase):
         text, words = self.render(rows)
         self.assertEqual(text, 'And= which Mordecai he_had_told =it_was_found')
         self.assertEqual([w['GlossInsert'] for w in words], ['', '_', '_', '_'])
+
+    def test_infinitive_subject_suffix_goes_before_the_stem(self):
+        # GEN 14:17 'after returned÷he'
+        I = 'PP/Pp2PP/PrepCL/V-S/'
+        rows, macula = fixture([('1', 'R', 'after', 'PP/Pp2PP/P2PP'),
+            ('2a', 'Vqc', 'returned', I + 'Vp2V/V2VP'), ('2b', 'Sp3ms', 'he', I + 'Np2S/Pron2NP')])
+        self.assertEqual(mark_infinitive_subject_suffixes(rows, macula), 1)
+        text, words = self.render(rows)
+        self.assertEqual(text, 'After he÷returned')
+        self.assertEqual([w['GlossInsert'] for w in words], ['', '<'])
+        self.assertEqual(mark_infinitive_subject_suffixes(rows, macula), 0)
+        # A prefix stays first; a gloss already in English order is left alone.
+        rows, macula = fixture([('1a', 'R', 'when', 'V-S/Ptcl'), ('1b', 'Vpc', 'I', 'V-S/Vp2V/V2VP'),
+            ('1c', 'Sp1cs', 'bring_cloud', 'V-S/Np2S/Pron2NP')])
+        self.assertEqual(mark_infinitive_subject_suffixes(rows, macula), 1)
+        self.assertEqual(self.render(rows)[0], 'When÷I÷bring_cloud')
+        rows, macula = fixture([('1a', 'C', 'and', 'V-S/Cj'), ('1b', 'R', 'when', 'V-S/Ptcl'),
+            ('1c', 'Vqc', 'arose', 'V-S/Vp2V/V2VP'), ('1d', 'Sp3fs', 'she', 'V-S/Np2S/Pron2NP')])
+        mark_infinitive_subject_suffixes(rows, macula)
+        self.assertEqual(self.render(rows)[0], 'And÷when÷she÷arose')
+
+    def test_infinitive_object_suffix_and_buffered_words_are_not_marked(self):
+        rows, macula = fixture([('1a', 'R', 'to', 'V-O/Ptcl'), ('1b', 'Vqc', 'meet', 'V-O/Vp2V/V2VP'),
+            ('1c', 'Sp3ms', 'him', 'V-O/Np2O/Pron2NP')])
+        self.assertEqual(mark_infinitive_subject_suffixes(rows, macula), 0)
+        self.assertEqual(self.render(rows)[0], 'To÷meet÷him')
+        rows, macula = fixture([('1a', 'Vqc', 'returned', 'V-S/Vp2V/V2VP'), ('1b', 'Sp3ms', 'he', 'V-S/Np2S/Pron2NP')])
+        rows[0]['GlossInsert'] = '_'
+        before = deepcopy(rows)
+        self.assertEqual(mark_infinitive_subject_suffixes(rows, macula), 0)
+        self.assertEqual(rows, before)
 
     def test_infinitive_subject_suffix_and_unlisted_constituents_are_unchanged(self):
         cases = (

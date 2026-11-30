@@ -66,6 +66,7 @@ CHANGELOG:
                     e.g., '\\add +the\\add*') the word number of the Hebrew word
     2026-11-18 Use the '=' code (not '+', which is for articles) for added copulas, e.g., '\\add =was\\add*_over¦14'
     2026-11-30 Insert a buffered subject before the stem of a verb that has pronoun suffixes, e.g., 'and= the king =he_struck=him'
+                    and put an infinitive's subject suffix first (GlossInsert '<'), e.g., 'after returned÷he' -> 'after he÷returned'
 """
 from gettext import gettext as _
 from typing import Dict, List, Tuple
@@ -576,6 +577,24 @@ def capitalise_gloss(gloss: str) -> str:
                   lambda m: m[1] + m[2].upper(), gloss)
 
 
+SUBJECT_PRONOUN = re.compile( r'(I|you|you\([a-z]+\)|he|she|it|we|they|my|your|your\([a-z]+\)|his|her|its|our|their)' )
+
+def put_infinitive_subject_first( gloss:str, morphology:str ) -> str:
+    """
+    An infinitive whose final suffix is its subject (flagged GlossInsert '<')
+        reads 'returned,he' in Hebrew order: put the pronoun before the stem ('he,returned').
+
+    Only when the comma-separated morpheme glosses line up with the morphemes,
+        and the suffix gloss is a bare pronoun (glossers often already wrote 'when,I,bring_cloud').
+    """
+    pieces, morphologies = gloss.split(','), morphology.split(',')
+    if (len(pieces) == len(morphologies) >= 2 and morphologies[-1].startswith('Sp')
+    and SUBJECT_PRONOUN.fullmatch(pieces[-1]) and pieces[-2] and not SUBJECT_PRONOUN.fullmatch(pieces[-2])):
+        pieces[-2:] = pieces[-1], pieces[-2]
+    return ','.join(pieces)
+# end of extract_glossed_OSHB_OT_to_ESFM.put_infinitive_subject_first
+
+
 def preform_row_gloss(consecutive:bool, given_verse_row: Dict[str,str]) -> str: #, last_given_verse_row: Dict[str,str]=None, last_glossWord:str=None) -> str:
     """
     Returns the gloss to display for this word row (may be nothing if we have a current GlossInsert)
@@ -588,11 +607,10 @@ def preform_row_gloss(consecutive:bool, given_verse_row: Dict[str,str]) -> str: 
     """
     # DEBUGGING_THIS_MODULE = 99
     global saved_gloss, saved_capitalisation, saved_punctuation, just_had_insert, mmmCount, wwwwCount
-    if given_verse_row['GlossInsert']:
+    if given_verse_row['GlossInsert'] == '_':
         # Every word in a subject NP can be queued, including words with
         # articles/suffixes. Format each independently so it cannot consume the
         # previously queued subject as though it were the receiving verb.
-        assert given_verse_row['GlossInsert'] == '_'
         pending = saved_gloss, saved_capitalisation, saved_punctuation, just_had_insert
         saved_gloss = saved_capitalisation = saved_punctuation = ''
         just_had_insert = False
@@ -643,6 +661,8 @@ def preform_row_gloss(consecutive:bool, given_verse_row: Dict[str,str]) -> str: 
     elif ',' in given_verse_row['MorphemeRowList']: # then the word consists of two or more morphemes
         # We give priority to the contextual word gloss (as the word gloss can be overwhelming with so many options e.g., 'on/upon/above/on_account_of')
         src, gloss = select_gloss(given_verse_row)
+        if given_verse_row['GlossInsert'] == '<' and src in ('CMG','MG'):
+            gloss = put_infinitive_subject_first( gloss, given_verse_row['Morphology'] )
         if gloss:
             # Try to check and clean up the gloss a bit
             assert '.' not in gloss,  f"{src=} {gloss=} {given_verse_row}"

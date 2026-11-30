@@ -79,6 +79,7 @@ CHANGELOG:
     2026-11-30 Match Macula qere words to parsed OSHB qere notes; fill ketiv glosses only from a qere that is the same word.
                Sort lemma glosses deterministically (case variants no longer swap between runs).
                Move subjects past intervening object/PP/adverb phrases (V-X-S) and before verbs with pronoun suffixes.
+               Mark infinitive subject suffixes (GlossInsert '<') so the exporter can put the pronoun first.
 """
 from gettext import gettext as _
 # from typing import Dict, List, Tuple
@@ -91,7 +92,7 @@ import unicodedata
 from BibleOrgSys import BibleOrgSysGlobals
 from BibleOrgSys.BibleOrgSysGlobals import vPrint, fnPrint, dPrint
 from hebrew_word_alignment import matched_morphemes, with_qere_rows
-from hebrew_gloss_order import reorder_subject_phrases
+from hebrew_gloss_order import mark_infinitive_subject_suffixes, reorder_subject_phrases
 from ot_gloss_fallbacks import fix_known_gloss_duplication, recover_missing_word_glosses
 
 
@@ -668,9 +669,11 @@ def do_auto_reordering() -> bool:
     """Put complete, aligned Macula subject phrases before their verbs."""
     vPrint('Quiet', DEBUGGING_THIS_MODULE, "\nTrying to reorder WLC OT glosses…")
     counts = reorder_subject_phrases(state.WLC_morpheme_rows, state.MaculaHebrew_morpheme_rows)
+    counts['infinitive_subjects'] = mark_infinitive_subject_suffixes(state.WLC_morpheme_rows, state.MaculaHebrew_morpheme_rows)
     vPrint('Normal', DEBUGGING_THIS_MODULE,
            f"    Reordered {counts['VS']:,} V-S, {counts['VOS']:,} V-O-S and {counts['VXS']:,} other V-…-S clauses"
-           f" ({counts['multiword_subjects']:,} with multiword subjects).")
+           f" ({counts['multiword_subjects']:,} with multiword subjects)"
+           f" and marked {counts['infinitive_subjects']:,} infinitive subject suffixes.")
     return True
 # end of apply_Clear_Macula_OT_glosses.do_auto_reordering
 
