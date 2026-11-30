@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "resource": "OET-LV",
+  "group": "DC",
+  "version": "v0.2.0",
+  "version_policy": "manual release; independent of the content fingerprint",
+  "content": {
+    "sha256": "9a8b0a8b9f99e891375d25333177f82e83583f5da25b7b6f78b0a59ba41eaac1",
+    "files": {
+      "OET-LV_BAR.ESFM": "5a19f246766453d0e2676c88f8c695621b537d659a4e16c8afc25553ad10b3e2",
+      "OET-LV_DC_word_table.tsv": "15be38cf1200dd8a0bd2e74b891fbbec45a4bb64c0004c3940dc2bfe4f266b6c",
+      "OET-LV_DNG.ESFM": "e852f82f393c4c39032a4e8323a30d67d6b7fc9e46c21b520705b5395d6142a3",
+      "OET-LV_ESG.ESFM": "ad81d60e8b9314b1e17d7e94b000d7eb42c17840341b8aa3bcdc33e4b09a0b65",
+      "OET-LV_GES.ESFM": "48bcc53dd3d9a1bba782b4ca1914e5765468ec86f0bd9858a02dbf8027159ba9",
+      "OET-LV_JDT.ESFM": "82322ada77017f8216081720ec9af3cac2b21077d5fda28ea8672e33c92ffe7a",
+      "OET-LV_LAO.ESFM": "492d0d39d8fca17edecc82458e45e9142e5d07418a84397b787b4af6633fc086",
+      "OET-LV_MA1.ESFM": "542e033323d58deca669719a4c6c23c696e0742ed702fe2b47eb82f9de7cb667",
+      "OET-LV_MA2.ESFM": "7a8be7cb12d440ba51c7dce1893cdd628d979fd0c43d3464878a96958badc5e7",
+      "OET-LV_MA3.ESFM": "70473616cfbb60887b07cb847a8090b97f1c7d44fad3499db2b58401b1aec281",
+      "OET-LV_MA4.ESFM": "91cbc8987b7a6e90b5f4b93e576694194c98b7238a242337666bfa17ece9d5a6",
+      "OET-LV_MAN.ESFM": "50effa080254fb9cc76992dbc187ce4362c3b5c92677865837b33f44bc09cdf1",
+      "OET-LV_ODE.ESFM": "015da7f4539d10be0d883d3c3c8d9ca86914ad2c124abd943b0d355bc785e46a",
+      "OET-LV_PS2.ESFM": "add39a80dc37d49e415742dab2fdf90b7e00047f41ec90c5a03834598de27b18",
+      "OET-LV_PSS.ESFM": "1ffcf741a0e8bd82b9e80b3c8f2771811a3279415238122db7e3a28fb34fc30c",
+      "OET-LV_SIR.ESFM": "7d045a1d60bb5abc91293d77db1a416f9d2fd94f8345b54f7a992fa23425633e",
+      "OET-LV_TOB.ESFM": "695946d6f440539d13437a57f135511b94871a8fec117032c909373c407427e5",
+      "OET-LV_WIS.ESFM": "25741413414640075e38f4e668868fa124ce6b096f644506168722c3549d244c"
+    },
+    "normalisation": "ESFM generated creation/editor header remarks excluded; all other bytes retained"
+  },
+  "build_inputs": {
+    "scripts": {
+      "build_OET-LV_DC.py": {
+        "sha256": "1e35688743ae9b0b46df6e8d9424ce80598594853703b8688d363885afc1c454"
+      }
+    },
+    "source_repositories": {},
+    "tools": {
+      "BibleTransliterations": {
+        "version": "0.8.0",
+        "version_source": "BibleTransliterations/Rust/Cargo.toml"
+      },
+      "ScriptedBibleEditor": {
+        "version": "0.8.3",
+        "sha256": "9e27bd232e06d3392085f3a4944e775f09db5b365807d80a7b8288b36a3ce1eb"
+      }
+    },
+    "source_manifest": {
+      "schema_version": 1,
+      "snapshot_date": "2026-10-29",
+      "step_commit": "be4191f0082aeedddb0eff0c02c966292b2bd641",
+      "openscriptures_commit": "dd5a2fd530ab3c6b748c174cec38966c356d8111",
+      "files": [
+        {
+          "filename": "grcbrent_usfm.zip",
+          "url": "https://ebible.org/Scriptures/grcbrent_usfm.zip",
+          "sha256": "e8a6051afa366ff63c0c161fa5d5c8412de0e9fcfc7ba1a03e7d3b2eb02572ea",
+          "bytes": 1729129,
+          "license": "Public Domain",
+          "attribution": "Brenton Greek Septuagint, eBible.org; source files dated 2026-04-08"
+        },
+        {
+          "filename": "STEPBible-README.md",
+          "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/be4191f0082aeedddb0eff0c02c966292b2bd641/README.md",
+          "sha256": "261d5157c0ffeadeedad3f734db945a4c3642e3e4ce5fa28002985b6c52437b1",
+          "bytes": 14495,
+          "license": "CC-BY-4.0",
+          "attribution": "STEPBible.org, based on work at Tyndale House Cambridge"
+        },
+        {
+          "filename": "TBESG.txt",
+          "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/be4191f0082aeedddb0eff0c02c966292b2bd641/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+          "sha256": "312f723d7b8ef263bbdfb0451c9b8057125804dfff390b6f8544cff2a84b57f4",
+          "bytes": 4736912,
+          "license": "CC-BY-4.0",
+          "attribution": "STEPBible.org, based on work at Tyndale House Cambridge"
+        },
+        {
+          "filename": "TAGNT-Mat-Jhn.txt",
+          "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/be4191f0082aeedddb0eff0c02c966292b2bd641/Translators%20Amalgamated%20OT%2BNT/TAGNT%20Mat-Jhn%20-%20Translators%20Amalgamated%20Greek%20NT%20-%20STEPBible.org%20CC-BY.txt",
+          "sha256": "ab8eaaeb68e17a1dcfa34e1e9350358f22f03bc2a97244d848750ad81044bc8e",
+          "bytes": 14189032,
+          "license": "CC-BY-4.0",
+          "attribution": "STEPBible.org, based on work at Tyndale House Cambridge"
+        },
+        {
+          "filename": "TAGNT-Act-Rev.txt",
+          "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/be4191f0082aeedddb0eff0c02c966292b2bd641/Translators%20Amalgamated%20OT%2BNT/TAGNT%20Act-Rev%20-%20Translators%20Amalgamated%20Greek%20NT%20-%20STEPBible.org%20CC-BY.txt",
+          "sha256": "524e32375361e6d3fa2f7ef00b87605fdc4317a762f395651a05fdc31ad031b7",
+          "bytes": 15939932,
+          "license": "CC-BY-4.0",
+          "attribution": "STEPBible.org, based on work at Tyndale House Cambridge"
+        },
+        {
+          "filename": "OpenScriptures-README.md",
+          "url": "https://raw.githubusercontent.com/openscriptures/GreekResources/dd5a2fd530ab3c6b748c174cec38966c356d8111/README.md",
+          "sha256": "3e7f9d9202a4c09f604ba7a79be15df919e9d32901b14b968ded89756bfadf18",
+          "bytes": 1711,
+          "license": "CC-BY-4.0",
+          "attribution": "Open Scriptures Septuagint Project"
+        },
+        {
+          "filename": "GreekWordList.js",
+          "url": "https://raw.githubusercontent.com/openscriptures/GreekResources/dd5a2fd530ab3c6b748c174cec38966c356d8111/GreekWordList.js",
+          "sha256": "84703d5de9fae423c141ff374ffab73fcda288d0a400fcd500445302a5dbe483",
+          "bytes": 1662647,
+          "license": "CC-BY-4.0",
+          "attribution": "Open Scriptures Septuagint Project"
+        },
+        {
+          "filename": "GreekWordList.md",
+          "url": "https://raw.githubusercontent.com/openscriptures/GreekResources/dd5a2fd530ab3c6b748c174cec38966c356d8111/GreekWordList.md",
+          "sha256": "4d143a9503aa6b63425be919461eb1fca8ef46512a20fe48b25014db45d1516e",
+          "bytes": 3072,
+          "license": "CC-BY-4.0",
+          "attribution": "Open Scriptures Septuagint Project"
+        },
+        {
+          "filename": "tlg0527.tlg035.1st1K-grc1.xml",
+          "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg035/tlg0527.tlg035.1st1K-grc1.xml",
+          "sha256": "539ddb781c11a4cc5e8d954f872e11a37711d9dd8a4a4851f803a14494fd067e",
+          "bytes": 105648,
+          "license": "CC-BY-SA-4.0",
+          "attribution": "Open Greek and Latin / First1KGreek; Harvard College Library; Digital Divide Data transcription of H. B. Swete, The Old Testament in Greek, volume III (1905)"
+        },
+        {
+          "filename": "tlg0527.tlg028.1st1K-grc1.xml",
+          "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg028/tlg0527.tlg028.1st1K-grc1.xml",
+          "sha256": "5155ba48f1474ef03abeea7a1a74e39b28cc54b4e8159c13208084f80d9b99a8",
+          "bytes": 91500,
+          "license": "CC-BY-SA-4.0",
+          "attribution": "Open Greek and Latin / First1KGreek; Harvard College Library; Digital Divide Data transcription of H. B. Swete, The Old Testament in Greek, volume III (1905)"
+        },
+        {
+          "filename": "Lightfoot-1875.html",
+          "url": "https://www.gutenberg.org/files/50857/50857-h/50857-h.htm",
+          "sha256": "792d85add364d0328666376d4a2e9daed7556643d3b8483c63ac4b0a8c447129",
+          "bytes": 1908026,
+          "license": "Public Domain",
+          "attribution": "J. B. Lightfoot, St. Paul’s Epistles to the Colossians and Philemon (1875), pp. 353–355, Latin text; digitised by Project Gutenberg, KD Weeks, Colin Bell and the Online Distributed Proofreading Team. https://www.gutenberg.org/ebooks/50857"
+        },
+        {
+          "filename": "James-1924-LAO.html",
+          "url": "https://en.wikisource.org/w/index.php?title=The_Apocryphal_New_Testament_(1924)/Epistles/The_Epistle_to_the_Laodiceans&oldid=11900163",
+          "sha256": "72486aaa42e683a37b5362bdcf3075ab854af74c98a4e373cf61e68310c8a73d",
+          "bytes": 68611,
+          "license": "Public Domain",
+          "attribution": "M. R. James, The Apocryphal New Testament (1924), pp. 478–479, English translation of Laodiceans; Wikisource revision 11900163. Public-domain notice: https://en.wikisource.org/wiki/The_Apocryphal_New_Testament_(1924)"
+        }
+      ],
+      "first1kgreek_commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "lao_snapshot_date": "2026-10-30"
+    },
+    "recorded_dc_build": {
+      "source_manifest_sha256": "3f1fb7507b3304b471f7bab0a360b8382b27bd2d51e65c71e40731aef0b18e2a",
+      "transliteration": {
+        "package": "bible-transliterations",
+        "version": "0.8.0",
+        "implementation_sha256": "ee84ce620135a07347554bc630467d9d02db51b5fc1756bf7cebb4b3f0cfff5a"
+      },
+      "spelling": {
+        "editor": "ScriptedBibleEditor",
+        "editor_sha256": "9e27bd232e06d3392085f3a4944e775f09db5b365807d80a7b8288b36a3ce1eb",
+        "control_sha256": "6ab8dfa7e83725e8f9dbc873bd0442344c349b43159126d77100650df592a0f5",
+        "table": "changeFromUSSpelling.commandTable.tsv",
+        "table_sha256": "4499486a013cc0c8dbb8a4d9ceef2163a66ebe3e02097efd7909442334c43535",
+        "rules": 92,
+        "changed_words": 231,
+        "changed_books": 15
+      }
+    },
+    "files": {
+      "../BibleTransliterations/sourceTables/Greek.tsv": {
+        "sha256": "e91efff7b90c10334f1b2392d4f29e3679d24f7ae27da912942ab31c9db98a2c"
+      },
+      "scripts/DC/LAO_latin_glosses.tsv": {
+        "sha256": "76da96c3082c2e337398ea3411a27b9efbf22459310ae41d258406f230f5942e"
+      },
+      "scripts/DC/gloss_overrides.tsv": {
+        "sha256": "02fdf5a30bdbe374d49b83156fd1343bd547ebf610b1554ce2708a382b06df39"
+      },
+      "scripts/DC/proper_name_aliases.tsv": {
+        "sha256": "9806f33ea00e9fa6643dafeb00288431e034b2ddc5c10fc3235eaba3d02759db"
+      },
+      "scripts/DC/source_manifest.json": {
+        "sha256": "3f1fb7507b3304b471f7bab0a360b8382b27bd2d51e65c71e40731aef0b18e2a"
+      },
+      "scripts/ScriptedDCUpdates/ScriptedBibleEditor.control.toml": {
+        "sha256": "6ab8dfa7e83725e8f9dbc873bd0442344c349b43159126d77100650df592a0f5"
+      },
+      "scripts/ScriptedDCUpdates/changeFromUSSpelling.commandTable.tsv": {
+        "sha256": "4499486a013cc0c8dbb8a4d9ceef2163a66ebe3e02097efd7909442334c43535"
+      }
+    }
+  },
+  "metadata_generator_version": "1.0.1"
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "resource": "OET-LV",
+  "group": "names",
+  "version": "v0.2.0",
+  "version_policy": "manual release; independent of the content fingerprint",
+  "content": {
+    "sha256": "f38f53f9a7af237631d48c63a238adcae416756b0f8e69c1679a8f6cf5d2f3e2",
+    "files": {
+      "OET-LV_names_table.tsv": "788c40b101cf5378b198b880636dab422552952324ce1f9babd9b08731899632"
+    },
+    "normalisation": "ESFM generated creation/editor header remarks excluded; all other bytes retained"
+  },
+  "build_inputs": {
+    "scripts": {
+      "create_OET-LV_TSV_name_table.py": {
+        "sha256": "42c415474a745722d3b30fd919edd5cb0f50798cf31d480ec659886a2966f0f2",
+        "version": "0.23"
+      }
+    },
+    "source_repositories": {},
+    "tools": {
+      "BibleOrgSys": {
+        "version": "0.3.6",
+        "version_source": "BibleOrgSys/pyproject.toml"
+      },
+      "BibleTransliterations": {
+        "version": "0.8.0",
+        "version_source": "BibleTransliterations/Rust/Cargo.toml"
+      }
+    },
+    "files": {
+      "../BibleTransliterations/sourceTables/Greek.tsv": {
+        "sha256": "e91efff7b90c10334f1b2392d4f29e3679d24f7ae27da912942ab31c9db98a2c"
+      },
+      "../BibleTransliterations/sourceTables/Hebrew.tsv": {
+        "sha256": "df6f00bdb11f3a48b08daef5c0a7b41b53ba60b74800d4c11cf6255029fb31c2"
+      },
+      "derivedTexts/auto_edited_DC_ESFM/OET-LV_DC_word_table.tsv": {
+        "sha256": "15be38cf1200dd8a0bd2e74b891fbbec45a4bb64c0004c3940dc2bfe4f266b6c"
+      },
+      "scripts/ScriptedOTUpdates/restoreNames.commandTable.tsv": {
+        "sha256": "4ea4ea413e129e8a0d3e7181be6c62a7f6060dde574ec413144ea9a93764cd9a"
+      },
+      "scripts/ScriptedVLTUpdates/NTNames.commandTable.tsv": {
+        "sha256": "68fc8fcbb23dd210fe53753f5a094b54f618a42bb172c0525ebe3e7db2eb84cb"
+      },
+      "scripts/ScriptedVLTUpdates/OTNames.commandTable.tsv": {
+        "sha256": "4952ff74f9aac95cd508f55ae0ed6893e951314c3210e4fbf43af586375cbe00"
+      }
+    }
+  },
+  "metadata_generator_version": "1.0.1"
+}
