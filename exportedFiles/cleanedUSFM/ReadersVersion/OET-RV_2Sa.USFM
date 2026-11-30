@@ -1,4 +1,4 @@
-\id 2SA - Open English Translation—Readers’ Version (OET-RV) v0.3.0
+\id 2SA - Open English Translation—Readers’ Version (OET-RV) v0.3.1
 \usfm 3.0
 \ide UTF-8
 \rem ESFM v0.6 SA2
@@ -225,7 +225,7 @@
 \v 2 \add He\add* had two men who were \add leaders of raiding parties\add*. They were Rimon’s sons Ba’anah and Rekav from Be’erot in the Benyamite region,
 \v 3 \add but\add* the \add people from Be’erot\add* had fled to Gitayim where they’ve stayed until now.
 \p
-\v 4 (Sha’ul’s son Yonatan \add (Jonathan)\add* had a son named Mefiboshet. He was \add five years old\add* when the report about Sha’ul and Yonatan’s \add death\add* came from Yizre’el \add (Jezreel)\add*. \add Mefiboshet’s\add* \add nanny\add* picked him up \add to run to safety, but in her hurry\add* he fell and \add became crippled in his legs\add*.)\x + \xo 4:4: \xt 2Sam 9:3.\x*
+\v 4 (Sha’ul’s son Yonatan \add (Jonathan)\add* had a son named Mefiboshet. He was \add five years old\add* when the report about Sha’ul and Yonatan’s \add death\add* came from Yizre’el. \add Mefiboshet’s\add* \add nanny\add* picked him up \add to run to safety, but in her hurry\add* he fell and \add became crippled in his legs\add*.)\x + \xo 4:4: \xt 2Sam 9:3.\x*
 \p
 \v 5 \add One day,\add* Ba’anah and Rekav (the sons of Rimon from Be’erot) walked to Ish-Boshet’s house, \add arriving in the middle of the day when he was taking a nap\add*.
 \v 6-7 They entered the middle of the house \add as if getting wheat\add*, then \add entered\add* the inner room where @Ish-Boshet was on the bed. They struck him in the \add body\add*, killing him, then they cut off his head. Then Rekav and Ba’anah took the head and escaped, and walked all night through the Aravah.
@@ -261,7 +261,7 @@
 \v 12 David knew that Yahweh had established him as king over \add all\add* Yisrael \add (Israel)\add* and that he \add was prospering\add* the kingdom for the sake of his people the Israelis.
 \p
 \v 13 \add After David moved from Hevron to\add* Yerushalem \add (Jerusalem)\add*, he \add married more wives and took more slave-wives, all of whom produced more sons and daughters for him\add*.
-\v 14 The names of his sons who were born in Yerushalem were Shamua, Shovav, Natan \add (Nathan)\add*, Shelomoh \add (Solomon)\add*,
+\v 14 The names of his sons who were born in Yerushalem were Shamua, Shovav, Natan, Shelomoh \add (Solomon)\add*,
 \v 15 Yavehar, Elishua, Nefeg, Yafia,
 \v 16 Elishama, Elyada, and Elifelet.
 \s1 Defeated by David the Pelishtim
@@ -374,7 +374,7 @@
 \v 8 \add He\add* also brought a large amount of bronze out of Hadadezer’s cities of Betah and Berotah.
 \p
 \v 9 \add When\add* Hamat’s King Toeu heard that David had \add defeated\add* Hadadezer’s entire army,
-\v 10 \add he\add* sent his son Yoram \add (Joram)\add* to ask for peace \add for Hamat\add* and to \add congratulate\add* him for fighting Hadadezer and \add defeating\add* him because Hadadezer \add often battled against\add* Toeu. \add Yoram\add* \add brought containers with him, made\add* of gold, silver, and bronze.
+\v 10 \add he\add* sent his son Yoram to ask for peace \add for Hamat\add* and to \add congratulate\add* him for fighting Hadadezer and \add defeating\add* him because Hadadezer \add often battled against\add* Toeu. \add Yoram\add* \add brought containers with him, made\add* of gold, silver, and bronze.
 \v 11 King David \add dedicated\add* them to Yahweh, \add along\add* with the silver and gold \add that he’d taken\add* from all the nations that \add they’d conquered\add*:
 \v 12 from Aram and Moav \add (Moab)\add*, from the \add Amonim\add* and the Pelishtim, and from Amalek and from the plunder of Tsovah’s King Hadadezer (son of Rehov).
 \p
@@ -382,7 +382,7 @@
 \v 14 He \add stationed\add* garrisons \add throughout\add* Edom and \add made the people\add* his servants, and Yahweh \add protected\add* David wherever \add they fought\add*.
 \p
 \v 15 \add So\add* David \add reigned\add* over all Yisrael \add (Israel)\add* and \add led all his people with\add* justice and \add integrity\add*.
-\v 16 Tseruyah’s son Yoav \add (Joab)\add* was the army \add commander\add* and Ahilud’s son Yehoshafat \add (Jehoshaphat)\add* was the secretary.
+\v 16 Tseruyah’s son Yoav \add (Joab)\add* was the army \add commander\add* and Ahilud’s son Yehoshafat was the secretary.
 \v 17 The priests were Ahituv’s son Tsadok and Evyatar’s son Ahimelek, and Serayah was secretary.
 \v 18 Yehoyada’s son Benayah \add supervised\add* the Keretim and the Peletim \add (David’s bodyguard)\add*, and David’s sons were \add his\add* \add administrators\add*.
 \c 9
@@ -577,7 +577,7 @@
 \s1 Avshalom kills Amnon
 \s4 Full kingdom
 \p
-\v 23 Two years passed, then Avshalom’s \add (Absalom’s)\add* shearers were in Ba’al-Hatsor (near Efrayim \add (Ephraim)\add*) and Avshalom \add invited\add* all the king’s sons.
+\v 23 Two years passed, then Avshalom’s \add (Absalom’s)\add* shearers were in Ba’al-Hatsor (near Efrayim) and Avshalom \add invited\add* all the king’s sons.
 \v 24 Avshalom went to the king and \add asked\add* him, “Listen, please, \add the shearers are working for\add* your servant. Please, let the king and his servants come with your servant.”
 \p
 \v 25 “No, my son,” the king \add replied\add*. “\add There’s too many of us—it would be too expensive\add* for you.” \add Avshalom\add* he urged him, but he wouldn’t go, \add however\add* he did bless him.
@@ -703,7 +703,7 @@
 \v 24 \add What a sight!\add* Even Tsadok and all the Levites with him were carrying the box with God’s agreement \add in it\add*, and when they put it down \add again\add*, \add the priest\add* Evyatar caught up \add to them and waited\add* until all the people had finished \add exiting\add* the city.
 \v 25 \add But\add* the king told Tsadok, “\add Take the sacred chest back into\add* the city. If Yahweh favours me, then he’ll \add help\add* me return, and he’ll \add let\add* me see it and his \add place of residence\add* \add again\add*.
 \v 26 \add But\add* if \add Yahweh\add* says that he isn’t pleased with me, then he’ll do to me \add whatever he thinks best\add*.
-\v 27 \add Aren’t\add* \add you a prophet\add*? Return to the city in peace, along with your son Ahima’ats and Evyatar’s son Yonatan \add (Jonathan)\add*.
+\v 27 \add Aren’t\add* \add you a prophet\add*? Return to the city in peace, along with your son Ahima’ats and Evyatar’s son Yonatan.
 \v 28 Listen, I’ll wait at the fords in the wilderness until \add I get your message\add*.”
 \v 29 \add So\add* Tsadok and Evyatar \add carried the sacred chest\add* back to Yerushalem \add (Jerusalem)\add*, then they remained there.
 \p
@@ -714,7 +714,7 @@
 \v 33 David told him, “If you \add come\add* with me, you’ll be a burden to me,
 \v 34 \add but\add* if you return to the city and tell Avshalom, ‘I’m your servant, \add my\add* king. I was your father’s servant \add in the past, but\add* now I’ll be your servant,’ then you’ll \add be able to oppose\add* Ahitofel’s counsel for me.
 \v 35 The priests Tsadok and Evyatar \add are already\add* there, \add so tell\add* \add them\add* \add everything you hear in the palace\add*.
-\v 36 \add Also\add* Tsadok’s son Ahima’ats and Evyatar’s son Yonatan \add (Jonathan)\add* are there. \add Tell them everything\add* you hear, then send \add them to report it to me\add*.
+\v 36 \add Also\add* Tsadok’s son Ahima’ats and Evyatar’s son Yonatan are there. \add Tell them everything\add* you hear, then send \add them to report it to me\add*.
 \p
 \v 37 \add So\add* David’s friend Hushay \add slipped back into\add* Yerushalem \add (Jerusalem)\add* \add just as\add* Avshalom was entering the city.
 \c 16
@@ -789,7 +789,7 @@
 \v 15 Then Hushay told the \add two\add* priests Tsadok and Evyatar what Ahitofel had suggested to Avshalom \add (Absalom)\add* and the Israeli elders and \add what he’d countered it with\add*.
 \v 16 Then \add he told them\add*, “\add Get that message to\add* David quickly. \add Tell him\add* not to \add overnight\add* at the fords in the wilderness, but to cross over otherwise he’ll be killed \add along with everyone else\add* with him.”
 \p
-\v 17 \add Their sons\add* Yonatan \add (Jonathan)\add* and Ahima’ats were waiting at Eyn-Rogel \add where\add* a female servant would come and \add pass the message onto\add* them, because it \add wouldn’t be safe for them\add* to be seen entering the city. Then they themselves would go and inform King David.
+\v 17 \add Their sons\add* Yonatan and Ahima’ats were waiting at Eyn-Rogel \add where\add* a female servant would come and \add pass the message onto\add* them, because it \add wouldn’t be safe for them\add* to be seen entering the city. Then they themselves would go and inform King David.
 \v 18 \add But\add* a young man saw them and informed Avshalom, \add but\add* \add meanwhile\add* the two of them went quickly and got to the house of a man in Bahurim \add where\add* they went down into the well in his courtyard.
 \v 19 The woman \add there\add* stretched a covering over the top of the well, and then spread grain over it \add to dry\add*, so \add it wasn’t obvious\add*.
 \v 20 \add Some of\add* Avshalom’s servants \add arrived at the house and asked\add* the woman, “Where’s Ahima’ats and Yonatan?”
@@ -995,7 +995,7 @@
 \s4 Full kingdom
 \p
 \v 23 \add Now\add* Yoav \add (Joab)\add* was over the entire Israeli army, and Benayah (Yehoyada’s son) was over the \add kings bodyguards\add*.
-\v 24 Adoniram\f + \fr 20:24 \ft ‘Adoram’ is a shortened form of his name.\f* was over the forced labour, and Ahilud’s son Yehoshafat \add (Jehoshaphat)\add* was the secretary and
+\v 24 Adoniram\f + \fr 20:24 \ft ‘Adoram’ is a shortened form of his name.\f* was over the forced labour, and Ahilud’s son Yehoshafat was the secretary and
 \v 25 Sheva was the scribe. Tsadok and Evyatar were the priests,
 \v 26 and Ira (the Yairi) was David’s priest.
 \c 21
@@ -1306,7 +1306,7 @@
 \li1
 \v 32 Elyahba the Sha’alvoni,
 \li1 Yashen’s sons,
-\li1 Yonatan \add (Jonathan)\add*,
+\li1 Yonatan,
 \li1
 \v 33 Shamah the Harari,
 \li1 Sharar’s son Ahiam the Harari,
@@ -1317,7 +1317,7 @@
 \v 35 Hetsro the Karmeli,
 \li1 Pa’aray the Arbi,
 \li1
-\v 36 Natan’s \add (Nathan’s)\add* son Yigal from Tsovah,
+\v 36 Natan’s son Yigal from Tsovah,
 \li1 Bani the Gadi,
 \li1
 \v 37 Tselek the Amoni,

@@ -1,4 +1,4 @@
-\id 1MA - Open English Translation—Readers’ Version (OET-RV) v0.4.20
+\id 1MA - Open English Translation—Readers’ Version (OET-RV) v0.4.21
 \usfm 3.0
 \ide UTF-8
 \rem ESFM v0.6 MA1
@@ -28,7 +28,7 @@
 \c 1
 \s1 Alexandros’ conquests and divided kingdom
 \p
-\v 1 After Alexandros \add (Alexander)\add* the person from Makedonia, the son of Filippos \add (Philip)\add*, who came out of Kitim, and struck Dareyavesh \add (Darius)\add* king of the Persians and Madim \add (Medes)\add*, it happened, after he’d struck him, that he reigned in his place, in former time, over\f + \fr 1:1 \ft That is, the Greek Empire. Compare 1 Maccabees 1:10 and 1 Maccabees 6:2.\f* Yavan \add (Greece)\add*.
+\v 1 After Alexandros \add (Alexander)\add* the person from Makedonia, the son of Filippos \add (Philip)\add*, who came out of Kitim, and struck Dareyavesh king of the Persians and Madim \add (Medes)\add*, it happened, after he’d struck him, that he reigned in his place, in former time, over\f + \fr 1:1 \ft That is, the Greek Empire. Compare 1 Maccabees 1:10 and 1 Maccabees 6:2.\f* Yavan \add (Greece)\add*.
 \v 2 He fought many battles, won many fortresses, killed the kings of the earth,
 \v 3 went through to the ends of the earth, and took spoils of a multitude of nations. The earth was quiet before him. He \add grew very powerful\add*. His heart was lifted up.
 \v 4 He gathered together an extremely strong army and ruled over countries, nations, and principalities, and they paid him tribute.
@@ -106,11 +106,11 @@
 \c 2
 \s1 Matityah mourns for his people
 \p
-\v 1 In those days Matityah \add (Mattathias)\add* the son of Yohan \add (John)\add*, the son of Shim’on \add (Simeon)\add*, a priest of the sons of Yoyariv, from Yerushalem \add (Jerusalem)\add* rose up; and he lived at Modi’in.
+\v 1 In those days Matityah \add (Mattathias)\add* the son of Yohan, the son of Shim’on \add (Simeon)\add*, a priest of the sons of Yoyariv, from Yerushalem \add (Jerusalem)\add* rose up; and he lived at Modi’in.
 \v 2 And he had five sons:\f + \fr 2:2 \ft Grk. \fqa Joannes.\f* Yohan, who was surnamed Gadi;
 \v 3 Shim’on, who was called Thasi;
 \v 4 Yehudah, who was called Makabi \add (Maccabaeus)\add*;
-\v 5 Eleazar, who was called Avaran; and Yonatan \add (Jonathan)\add*, who was called Apfus.
+\v 5 Eleazar, who was called Avaran; and Yonatan, who was called Apfus.
 \p
 \v 6 He saw the blasphemies that were committed in Yehudah \add (Judah)\add* and in Yerushalem,
 \v 7 and he said, “Woe is me! Why was I born to see the destruction of my people and the destruction of the holy city, and to live there when it was given into the hand of the enemy, the sanctuary into the hand of foreigners?
@@ -177,7 +177,7 @@
 \v 52 Wasn’t Avraham found faithful in temptation,\x + \xo 2:52: \xt Gen 22:1-12.\x* and it was reckoned to him for righteousness?\x + \xo 2:52: \xt Gen 15:6.\x*
 \v 53 Yosef \add (Joseph)\add* in the time of his distress kept the commandment,\x + \xo 2:53: \xt Gen 39:7-9.\x* and became lord of Mitsrayim \add (Egypt)\add*.\x + \xo 2:53: \xt Gen 41:39-43.\x*
 \v 54 Pinhas our father, because he was extremely zealous, obtained the covenant of an eternal priesthood.\x + \xo 2:54: \xt Num 25:10-13.\x*
-\v 55 Yeshua \add (Jesus)\add* became a judge in Yisrael \add (Israel)\add*\x + \xo 2:55: \xt Num 27:18-23.\x* for fulfilling the word.
+\v 55 Yehoshua \add (Joshua)\add* became a judge in Yisrael \add (Israel)\add*\x + \xo 2:55: \xt Num 27:18-23.\x* for fulfilling the word.
 \v 56 Kalev \add (Caleb)\add* obtained a heritage in the land for testifying in the congregation.\x + \xo 2:56: \xt Josh 14:6-14.\x*
 \v 57 David inherited the throne of a kingdom forever and ever\x + \xo 2:57: \xt 2Sam 7:12-16.\x* for being merciful.
 \v 58 Eliyah \add (Elijah)\add* was taken up into heaven\x + \xo 2:58: \xt 2Ki 2:11.\x* because he was extremely zealous for the law.
@@ -188,7 +188,7 @@
 \v 62 Don’t be afraid of the words of a sinful man; for his glory will be dung and worms.
 \v 63 Today he’ll be lifted up, and tomorrow he’ll in no way be found, because he’s returned to dust, and his thought has perished.
 \v 64 You, my children, be strong, and show yourselves men on behalf of the law; for in it you’ll obtain glory.
-\v 65 Listen, Shim’on \add (Simon)\add* your brother, whom I know to be a man of counsel. Always listen to him. He’ll be a father to you.
+\v 65 Listen, Shim’on your brother, whom I know to be a man of counsel. Always listen to him. He’ll be a father to you.
 \v 66 Yehudah \add (Judas)\add* Makabi \add (Maccabaeus)\add* has been strong and mighty from his youth. He’ll be your captain and will fight\f + \fr 2:66 \ft Some ancient authorities read \fqa you must fight.\f* the battle of the people.
 \v 67 Rally around all the doers of the law, and avenge the wrong done to your people.
 \v 68 Repay the Gentiles, and obey the commandments of the law.”
@@ -245,7 +245,7 @@
 \v 36 and that he should make foreigners live in all their territory, and should divide their land to them by lot.
 \v 37 The king took the half that remained of the forces, and left Antiokeia, his royal city, in the one hundred and forty seventh year;\f + \fr 3:37 \ft circa B.C. 166.\f* and he passed over the river Perat, and went through the upper countries.
 \p
-\v 38 Lusias chose Ptolemaios \add (Ptolemy)\add* the son of Dorumenes, Nikanor, and Gorgias, mighty men of the king’s friends;\f + \fr 3:38 \ft See 1 Maccabees 2:18.\f*
+\v 38 Lusias chose Ptolemaios the son of Dorumenes, Nikanor, and Gorgias, mighty men of the king’s friends;\f + \fr 3:38 \ft See 1 Maccabees 2:18.\f*
 \v 39 and with them, he sent forty thousand infantry and seven thousand cavalry to go into Yehudah and to destroy it, according to the king’s word.
 \v 40 They set out with all their army, and came and encamped near Emmaous in the plain country.
 \v 41 The merchants of the country heard of their fame, and took silver and gold in large quantities, and fetters,\f + \fr 3:41 \ft Most of the authorities read \fqa servants.\f* and came into the camp to take the \add Israeli people\add* for slaves. Forces of Aram \add (Syria)\add* and of the land of the Pelishtim\f + \fr 3:41 \ft Grk. \fqa foreigners.\f* joined with them.
@@ -308,7 +308,7 @@
 \p
 \v 28 In the next year, he gathered together sixty thousand chosen infantry and five thousand cavalry, that he might subdue them.
 \v 29 They came into Edom and encamped at Beyt-Tsur. Yehudah met them with ten thousand men.
-\v 30 He saw that the army was strong, and he prayed and said, “Blessed are you, Oh Saviour of Yisrael, who defeated the attack of the mighty warrior by the hand of your servant David, and delivered the army of the\f + \fr 4:30 \ft Grk. \fqa foreigners.\f* Pelishtim into the hands of Yonatan \add (Jonathan)\add* the son of Sha’ul \add (Saul)\add*, and of his armour bearer.
+\v 30 He saw that the army was strong, and he prayed and said, “Blessed are you, Oh Saviour of Yisrael, who defeated the attack of the mighty warrior by the hand of your servant David, and delivered the army of the\f + \fr 4:30 \ft Grk. \fqa foreigners.\f* Pelishtim into the hands of Yonatan the son of Sha’ul \add (Saul)\add*, and of his armour bearer.
 \v 31 Hem in this army in the hand of your people Yisrael, and let them be ashamed for their army and their cavalry.
 \v 32 Give them faintness of heart. Cause the boldness of their strength to melt away, and let them quake at their destruction.
 \v 33 Strike them down with the sword of those who love you, and let all who know your name praise you with thanksgiving.”
@@ -364,19 +364,19 @@
 \v 10 and sent letters to Yehudah and his kindred, saying, “The Gentiles who are around us are gathered together against us to destroy us.
 \v 11 They’re preparing to come and get possession of the fortress where we fled for refuge, and Timotheos is the leader of their army.
 \v 12 Now therefore come and deliver us from their hand, for many of us have fallen.
-\v 13 All our kindred who were in the land of Toviyah \add (Tobias)\add*\f + \fr 5:13 \ft Compare 2 Maccabees 12:17.\f* have been put to death. They’ve carried their wives, their children, and their stuff into captivity. They destroyed about a thousand men there.”
+\v 13 All our kindred who were in the land of Toviyah\f + \fr 5:13 \ft Compare 2 Maccabees 12:17.\f* have been put to death. They’ve carried their wives, their children, and their stuff into captivity. They destroyed about a thousand men there.”
 \p
 \v 14 While the letters were still being read, look, other messengers came from Galil with their clothes torn, bringing a similar report,
 \v 15 saying, “People of Ptolemais, of Tsor \add (Tyre)\add*, of Tsidon \add (Sidon)\add*, and all Galil of the\f + \fr 5:15 \ft Grk. \fqa foreigners.\f* Gentiles have gathered together to destroy us.”
 \p
 \v 16 Now when Yehudah and the people heard those words, a great congregation assembled together to determine what they should do for their kindred who were in distress and under attack.
-\v 17 Yehudah said to Shim’on his brother, “Choose men and go deliver your kindred who are in Galil, but Yonatan \add (Jonathan)\add* my brother and I’ll go into Gilead.”
-\v 18 He left Yosef \add (Joseph)\add* the son of Zekaryah \add (Zechariah)\add*, and Azaryah, as leaders of the people, with the remnant of the army, in Yehudah, to guard it.
+\v 17 Yehudah said to Shim’on his brother, “Choose men and go deliver your kindred who are in Galil, but Yonatan my brother and I’ll go into Gilead.”
+\v 18 He left Yosef the son of Zekaryah, and Azaryah, as leaders of the people, with the remnant of the army, in Yehudah, to guard it.
 \v 19 He commanded them, saying, “Take charge of this people, and fight no battle with the Gentiles until we return.”
 \v 20 Then three thousand men were assigned to go into Galil with Shim’on, but eight thousand men were assigned to Yehudah to go into Gilead.
 \s1 Shim’on rescues the people in Galil
 \p
-\v 21 Shim’on \add (Simon)\add* went into Galil and fought many battles with the Gentiles, and the Gentiles were defeated before him.
+\v 21 Shim’on went into Galil and fought many battles with the Gentiles, and the Gentiles were defeated before him.
 \v 22 He pursued them to Ptolemais’ gate. About three thousand men of the Gentiles fell, and he took their spoils.
 \v 23 They took to them those who were in Galil and in Arbatta, with their wives, their children, and all that they had, and brought them into Yehudah with great gladness.
 \s1 Yehudah rescues the people in Gilead
@@ -420,8 +420,8 @@
 \v 54 They went up to Mt. Tsiyon \add (Zion)\add* with gladness and joy, and offered whole burnt offerings, because not so much as one of them was slain until they returned in peace.
 \s1 Yosef and Azaryah’s failed attack
 \p
-\v 55 In the days when Yehudah and Yonatan \add (Jonathan)\add* were in Gilead, and Shim’on \add (Simon)\add* his brother in Galil before Ptolemais,
-\v 56 Yosef \add (Joseph)\add* the son of Zekaryah \add (Zechariah)\add*, and Azaryah, rulers of the army, heard of their exploits and of the war, and what things they’d done.
+\v 55 In the days when Yehudah and Yonatan were in Gilead, and Shim’on his brother in Galil before Ptolemais,
+\v 56 Yosef the son of Zekaryah, and Azaryah, rulers of the army, heard of their exploits and of the war, and what things they’d done.
 \v 57 They said, “Let’s also get us a name, and let’s go fight against the Gentiles who are around us.”
 \v 58 So they gave orders to the men of the army that was with them, and went towards Yavneh.
 \v 59 Gorgias and his men came out of the city to meet them in battle.
@@ -456,8 +456,8 @@
 \v 12 But now I remember the evils which I did at Yerushalem, and that I took all the vessels of silver and gold that were in it, and sent out to destroy the inhabitants of Yehudah without a cause.
 \v 13 I perceive that it’s because of this that these evils have come on me. Listen, I’m perishing through great grief in a strange land.”
 \p
-\v 14 Then he called for Filippos \add (Philip)\add*, one of his\f + \fr 6:14 \ft See 1 Maccabees 2:18.\f* friends, and set him over all his kingdom.
-\v 15 He gave him his crown, his robe, and his signet ring, so that he could guide Antiokos \add (Antiochus)\add* his son, and nourish him up that he might be king.
+\v 14 Then he called for Filippos, one of his\f + \fr 6:14 \ft See 1 Maccabees 2:18.\f* friends, and set him over all his kingdom.
+\v 15 He gave him his crown, his robe, and his signet ring, so that he could guide Antiokos his son, and nourish him up that he might be king.
 \v 16 Then King Antiokos died there in the one hundred and forty-ninth year.\f + \fr 6:16 \ft Circa B.C. 164.\f*
 \v 17 When Lusias learnt that the king was dead, he set up Antiokos his son to reign, whom he’d nourished up being young, and he called his name Eupator.
 \s1 The siege of the citadel brings another invasion
@@ -507,7 +507,7 @@
 \v 54 There were only a few people left in the sanctuary, because the famine prevailed against them, and they were scattered, each man to his own place.
 \s1 The king agrees to peace
 \p
-\v 55 Lusias heard that Filippos \add (Philip)\add*, whom Antiokos \add (Antiochus)\add* the king, while he was yet alive, appointed to raise his son Antiokos to be king,
+\v 55 Lusias heard that Filippos, whom Antiokos the king, while he was yet alive, appointed to raise his son Antiokos to be king,
 \v 56 had returned from Paras \add (Persia)\add* and Maday \add (Media)\add*, and with him the forces that went with the king, and that he was seeking to take control of the government.
 \v 57 He hurried, and gave orders to depart. He said to the king and the leaders of the army and to the men, “We get weaker daily, our food is scant, the place where we encamp is strong, and the affairs of the kingdom lie on us.
 \v 58 Now therefore let’s negotiate with these men, and make peace with them and with all their nation,
@@ -521,7 +521,7 @@
 \s1 Demetrios sends Bakides and Alkimos
 \p
 \v 1 In the one hundred and fifty first year,\f + \fr 7:1 \ft circa B.C. 162.\f* Demetrios the son of Seleukos \add (Seleucus)\add* came out of Romai \add (Rome)\add*, and went up with a few men to a city by the sea, and reigned there.
-\v 2 When he’d go into the house of the kingdom of his fathers, that the army laid hands on Antiokos \add (Antiochus)\add* and Lusias, to bring them to him.
+\v 2 When he’d go into the house of the kingdom of his fathers, that the army laid hands on Antiokos and Lusias, to bring them to him.
 \v 3 The thing became known to him, and he said, “Don’t show me their faces!”
 \v 4 So the army killed them. Then Demetrios sat on the throne of his kingdom.
 \p
@@ -590,8 +590,8 @@
 \v 2 and that they’re valiant men. They told him of their wars and exploits which they do among the Gauls, and how they conquered them, and forced them to pay tribute;
 \v 3 and what things they did in Spania, that they might take control of the silver and gold mines which were there;
 \v 4 and how by their policy and persistence they conquered all the place (and the place was extremely far from them), and the kings who came against them from the uttermost part of the earth, until they’d defeated them, and struck them severely; and how the rest give them tribute year by year.
-\v 5 Filippos \add (Philip)\add*, and Perseus, king of Kitim, and those who lifted up themselves against them, they defeated in battle, and conquered them.
-\v 6 Antiokos \add (Antiochus)\add* also, the great king of Asia, came against them to battle, having one hundred and twenty elephants, with cavalry, chariots, and a very great army, and he was defeated by them.
+\v 5 Filippos, and Perseus, king of Kitim, and those who lifted up themselves against them, they defeated in battle, and conquered them.
+\v 6 Antiokos also, the great king of Asia, came against them to battle, having one hundred and twenty elephants, with cavalry, chariots, and a very great army, and he was defeated by them.
 \v 7 They took him alive, and decreed that both he and those who reigned after him should give them a great tribute, and should give hostages, and a parcel of land from the best of their provinces:
 \v 8 the countries of Hodu, Maday \add (Media)\add*, and Ludia. They took them from him, and gave them to King Eumenes.
 \v 9 Yehudah heard how the Hellains \add (Greeks)\add* planned to come and destroy them,
@@ -604,7 +604,7 @@
 \v 16 and how they commit their government to one man year by year, that he should rule over them, and control all their country, and all are obedient to that one, and there’s neither envy nor emulation among them.
 \s1 An alliance with Romai
 \p
-\v 17 So Yehudah chose Eupolemos the son of Yohan \add (John)\add*, the son of Hakots, and Yason the son of Eleazar, and sent them to Romai \add (Rome)\add*, to establish friendship and alliance with them,
+\v 17 So Yehudah chose Eupolemos the son of Yohan, the son of Hakots, and Yason the son of Eleazar, and sent them to Romai \add (Rome)\add*, to establish friendship and alliance with them,
 \v 18 and that they should free the yoke from themselves; for they saw that the kingdom of the Hellains \add (Greeks)\add* kept Yisrael \add (Israel)\add* in bondage.
 \v 19 Then they went to Romai, a very long journey, and they entered into the senate house, and said,
 \v 20 “Yehudah, who’s also called Makabi \add (Maccabaeus)\add*, and his kindred, and the people of the Yehudim \add (Jews)\add*, have sent us to you, to make an alliance and peace with you, and that we might be registered as your allies and friends.”
@@ -650,7 +650,7 @@
 \v 17 The battle became desperate, and many on both sides fell wounded to death.
 \v 18 Yehudah fell, and the rest fled.
 \p
-\v 19 Yonatan \add (Jonathan)\add* and Shim’on \add (Simon)\add* took Yehudah their brother, and buried him in the tomb of his ancestors at Modi’in.
+\v 19 Yonatan and Shim’on took Yehudah their brother, and buried him in the tomb of his ancestors at Modi’in.
 \v 20 They wept for him. All Yisrael made great lamentation for him, and mourned many days, and said,
 \v 21 “How is the mighty fallen, the saviour of Yisrael!”
 \v 22 The rest of the acts of Yehudah, and his wars, and the valiant actions which he did, and his greatness, aren’t written; for they were very many.
@@ -662,18 +662,18 @@
 \v 26 They enquired and searched for Yehudah’s friends, and brought them to Bakides, and he took vengeance on them and used them despitefully.
 \v 27 There was great suffering in Yisrael, such as wasn’t since the time prophets stopped appearing to them.
 \p
-\v 28 All Yehudah’s friends were gathered together, and they said to Yonatan \add (Jonathan)\add*,
+\v 28 All Yehudah’s friends were gathered together, and they said to Yonatan,
 \v 29 “Since your brother Yehudah has died, we have no man like him to go out against our enemies and Bakides, and among those of our nation who hate us.
 \v 30 Now therefore we’ve chosen you this day to be our prince and leader in his place, that you may fight our battles.”
 \v 31 So Yonatan took the governance on him at that time, and rose up in the place of his brother Yehudah.
 \p
 \v 32 When Bakides found out, he tried to kill him.
-\v 33 Yonatan, and Shim’on \add (Simon)\add* his brother, and all who were with him, knew it; and they fled into the Tekoa wilderness, and encamped by the water of the Asphar pool.
+\v 33 Yonatan, and Shim’on his brother, and all who were with him, knew it; and they fled into the Tekoa wilderness, and encamped by the water of the Asphar pool.
 \v 34 Bakides found that out on the Sabbath day, and came—he and all his army—over the Yarden \add (Jordan)\add*.
 \s1 Yonatan and Shim’on avenge their brother
 \p
 \v 35 Yonatan sent his brother, a leader of the multitude, and implored his friends the Nabataeans, that they might store their baggage, which was much, with them.
-\v 36 The children of Jambri came out of Meydeva, and seized Yohan \add (John)\add* and all that he had, and went their way with it.
+\v 36 The children of Jambri came out of Meydeva, and seized Yohan and all that he had, and went their way with it.
 \p
 \v 37 But after those things, they brought word to Yonatan and Shim’on his brother that the children of Jambri were celebrating a great wedding, and were bringing the bride, a daughter of one of the important \add leading citizens\add* of Kena’an \add (Canaan)\add*, from Nadabath with a large escort.
 \v 38 They remembered Yohan their brother, and went up, and hid themselves under the cover of the mountain.
@@ -702,7 +702,7 @@
 \v 57 Bakides saw that Alkimos was dead, and he returned to the king. Then Yehudah had rest for two years.
 \s1 Yonatan defeats Bakides and makes peace
 \p
-\v 58 Then all the lawless men took counsel, saying, “Listen, Yonatan \add (Jonathan)\add* and his men are living at ease and in security. Now therefore we’ll bring Bakides, and he’ll capture them all in one night.
+\v 58 Then all the lawless men took counsel, saying, “Listen, Yonatan and his men are living at ease and in security. Now therefore we’ll bring Bakides, and he’ll capture them all in one night.
 \v 59 They went and consulted with him.
 \v 60 He marched out and came with a great army, and sent letters secretly to all his allies who were in Yehudah, that they should seize Yonatan and those who were with him; but they couldn’t, because their plan was known to them.
 \v 61 Yonatan’s men seized about fifty of the men of the country who were authors of the wickedness, and he killed them.
@@ -710,7 +710,7 @@
 \v 63 Bakides found out about it, and he gathered together all his multitude, and sent orders to those who were of Yehudah.
 \v 64 He went and encamped against Beyt-Basi and fought against it many days, and made engines of war.
 \p
-\v 65 Yonatan left his brother Shim’on \add (Simon)\add* in the city, and went out into the country, and he went with a few men.
+\v 65 Yonatan left his brother Shim’on in the city, and went out into the country, and he went with a few men.
 \v 66 He struck Odomera and his kindred, and the children of Phasiron in their tents.
 \v 67 They began to strike them, and to go up with their forces. Then Shim’on and those who were with him went out of the city, and set the engines of war on fire,
 \v 68 and fought against Bakides, and he was defeated by them. They afflicted him severely; for his counsel and expedition was in vain.
@@ -723,7 +723,7 @@
 \c 10
 \s1 Rival kings seek Yonatan’s support
 \p
-\v 1 In the one hundred sixtieth year,\f + \fr 10:1 \ft circa B.C. 153.\f* Alexandros \add (Alexander)\add* Epifanes \add (Epiphanes)\add*, the son of Antiokos \add (Antiochus)\add*, went up and took possession of Ptolemais. They received him, and he reigned there.
+\v 1 In the one hundred sixtieth year,\f + \fr 10:1 \ft circa B.C. 153.\f* Alexandros Epifanes \add (Epiphanes)\add*, the son of Antiokos \add (Antiochus)\add*, went up and took possession of Ptolemais. They received him, and he reigned there.
 \v 2 King Demetrios heard about that, and he gathered together very great forces, and went out to meet him in battle.
 \p
 \v 3 Demetrios sent a letter to Yonatan with words of peace, so as to honour him.
@@ -742,7 +742,7 @@
 \v 14 Only at Beyt-Tsur, there were left some of those who’d forsaken the law and the commandments, for it was a place of refuge to them.
 \s1 Alexandros appoints Yonatan as high priest
 \p
-\v 15 King Alexandros \add (Alexander)\add* heard all the promises which Demetrios had sent to Yonatan. They told him of the battles and the valiant actions which he and his kindred had done, and of the troubles which they’d endured.
+\v 15 King Alexandros heard all the promises which Demetrios had sent to Yonatan. They told him of the battles and the valiant actions which he and his kindred had done, and of the troubles which they’d endured.
 \v 16 So he said, “Could we find another man like him? Now we’ll make him our\f + \fr 10:16 \ft See 1 Maccabees 2:18. Compare 1 Maccabees 10:65.\f* friend and ally.”
 \v 17 He wrote a letter and sent it to him, in these words, saying,
 \v 18 “King Alexandros to his brother Yonatan, greetings.
@@ -782,11 +782,11 @@
 \v 44 Because the building and renewing of the structures of the sanctuary, the expense will also be given out of the king’s revenue.
 \v 45 Because the building of the walls of Yerushalem and fortifying it all around, the expense will also be given out of the king’s revenue, also for the building of the walls in Yehudah.”
 \p
-\v 46 Now when Yonatan \add (Jonathan)\add* and the people heard those words, they gave no credence to them, and didn’t accept them, because they remembered the great evil which he’d done in Yisrael \add (Israel)\add*, and that he’d afflicted them very severely.
+\v 46 Now when Yonatan and the people heard those words, they gave no credence to them, and didn’t accept them, because they remembered the great evil which he’d done in Yisrael \add (Israel)\add*, and that he’d afflicted them very severely.
 \v 47 They were well pleased with Alexandros, because he was the first who spoke words of peace to them, and they were allies with him always.
 \s1 Alexandros becomes king and honours Yonatan
 \p
-\v 48 King Alexandros \add (Alexander)\add* gathered together great forces and encamped near Demetrios.
+\v 48 King Alexandros gathered together great forces and encamped near Demetrios.
 \v 49 The two kings joined battle, and Alexandros’ army fled; and Demetrios followed after him, and prevailed against them.
 \v 50 He strengthened the battle greatly until the sun went down; and Demetrios fell that day.
 \p
@@ -800,7 +800,7 @@
 \v 57 So Ptolemaios went out of Mitsrayim, himself and Kleopatra \add (Cleopatra)\add* his daughter, and came to Ptolemais in the one hundred and sixty-second year.\f + \fr 10:57 \ft circa B.C. 151.\f*
 \v 58 King Alexandros met him, and he gave him his daughter Kleopatra, and celebrated her wedding at Ptolemais with great pomp, as kings do.
 \p
-\v 59 King Alexandros wrote to Yonatan \add (Jonathan)\add*, that he should come to meet him.
+\v 59 King Alexandros wrote to Yonatan, that he should come to meet him.
 \v 60 He went with pomp to Ptolemais, and met the two kings. He gave them and their friends\f + \fr 10:60 \ft See 1 Maccabees 2:18. Compare 1 Maccabees 10:65.\f* silver and gold, and many gifts, and found favour in their sight.
 \v 61 Some malcontents out of Yisrael \add (Israel)\add*, men who were transgressors of the law, gathered together against him to complain against him, but the king didn’t pay any attention to them.
 \v 62 The king commanded that they take off Yonatan’s clothes and clothe him in purple, and they did so.
@@ -811,7 +811,7 @@
 \s1 Yonatan defeats Apolonios
 \p
 \v 67 In the one hundred and sixty-fifth year,\f + \fr 10:67 \ft circa B.C. 148.\f* Demetrios, son of Demetrios, came out of Kraitai \add (Crete)\add* into the land of his ancestors.
-\v 68 When King Alexandros \add (Alexander)\add* heard of it, he grieved greatly and returned to Antiokeia.
+\v 68 When King Alexandros heard of it, he grieved greatly and returned to Antiokeia.
 \v 69 Demetrios appointed Apolonios, who was over Coele-Syria, and he gathered together a great army, and encamped against Yavneh, and sent to Yonatan the high priest, saying,
 \p
 \v 70 “You alone lift up yourself against us, but I’m ridiculed and in reproach because of you. Why do you assume authority against us in the mountains?
@@ -819,7 +819,7 @@
 \v 72 Ask and learn who I am, and the rest who help us. They say, ‘Your foot can’t stand before our face; for your ancestors have been put to flight twice in their own land.’
 \v 73 Now you won’t be able to withstand the cavalry and such an army as this in the plain, where is there’s no stone or pebble, or place to flee.”
 \p
-\v 74 Now when Yonatan heard Apolonios’ words, he was moved in his mind, and he chose ten thousand men, and went out from Yerushalem \add (Jerusalem)\add*; and Shim’on \add (Simon)\add* his brother met him to help him.
+\v 74 Now when Yonatan heard Apolonios’ words, he was moved in his mind, and he chose ten thousand men, and went out from Yerushalem \add (Jerusalem)\add*; and Shim’on his brother met him to help him.
 \v 75 Then he encamped against Yafo \add (Joppa)\add*. The people of the city shut him out, because Apolonios had a garrison in Yafo.
 \v 76 So they fought against it. The people of the city were afraid, and opened to him; and Yonatan became master of Yafo.
 \p
@@ -829,7 +829,7 @@
 \v 80 Yonatan learnt that there was an ambush behind him. They surrounded his army, and shot their arrows at the people, from morning until evening;
 \v 81 but the people stood fast, as Yonatan commanded them; and the enemy’s horses grew tired.
 \p
-\v 82 Then Shim’on \add (Simon)\add* brought forward his army and joined battle with the phalanx (for the cavalry were exhausted), and they were defeated by him and fled.
+\v 82 Then Shim’on brought forward his army and joined battle with the phalanx (for the cavalry were exhausted), and they were defeated by him and fled.
 \v 83 The cavalry were scattered in the plain. They fled to Azotos and entered into Beyt-Dagon, their idol’s temple, to save themselves.
 \v 84 Yonatan burnt Azotos and the cities around it and took their spoils. He burnt the temple of Dagon and those who fled into it with fire.
 \v 85 Those who’d fallen by the sword plus those who were burnt were about eight thousand men.
@@ -841,7 +841,7 @@
 \c 11
 \s1 Ptolemaios turns against Alexandros
 \p
-\v 1 Then the king of Mitsrayim \add (Egypt)\add* gathered together great forces, as the sand which is by the sea shore, and many ships, and tried to make himself master of Alexandros’s \add (Alexander’s)\add* kingdom by deceit, and to add it to his own kingdom.
+\v 1 Then the king of Mitsrayim \add (Egypt)\add* gathered together great forces, as the sand which is by the sea shore, and many ships, and tried to make himself master of Alexandros’s kingdom by deceit, and to add it to his own kingdom.
 \v 2 He went out into Aram \add (Syria)\add* with words of peace, and the people of the cities opened their gates to him and met him; for King Alexandros’s command was that they should meet him, because he was his father-in-law.
 \v 3 Now as he entered into the cities of Ptolemais, he set his forces for a garrison in each city.
 \p
@@ -865,7 +865,7 @@
 \v 19 Demetrios became king in the one hundred and sixty-seventh year.\f + \fr 11:19 \ft circa B.C. 146.\f*
 \s1 Yonatan negotiates with Demetrios
 \p
-\v 20 In those days Yonatan \add (Jonathan)\add* gathered together the Yehudim \add (Jews)\add* to take the citadel that was at Yerushalem \add (Jerusalem)\add*. He made many engines of war to use against it.
+\v 20 In those days Yonatan gathered together the Yehudim \add (Jews)\add* to take the citadel that was at Yerushalem \add (Jerusalem)\add*. He made many engines of war to use against it.
 \v 21 Some lawless men who hated their own nation went to the king and reported to him that Yonatan was besieging the citadel.
 \v 22 He heard, and was angry, but when he heard it, he set out immediately, and came to Ptolemais, and wrote to Yonatan, that he shouldn’t besiege it, and that he should meet him and speak with him at Ptolemais with all speed.
 \p
@@ -888,7 +888,7 @@
 \s1 Yonatan’s troops rescue Demetrios
 \p
 \v 38 When King Demetrios saw that the land was quiet before him, and that no resistance was made to him, he sent away all his troops, each man to his own place, except the foreign troops, which he’d raised from the islands of the Gentiles. So all the troops of his fathers hated him.
-\v 39 Now Trufon was one of those who previously had been on Alexandros’s \add (Alexander’s)\add* side, and he saw that all the forces murmured against Demetrios. So he went to Imalcue the Aravi, who was raising up Antiokos \add (Antiochus)\add* the young child of Alexandros,
+\v 39 Now Trufon was one of those who previously had been on Alexandros’s side, and he saw that all the forces murmured against Demetrios. So he went to Imalcue the Aravi, who was raising up Antiokos the young child of Alexandros,
 \v 40 and urgently insisted to him that he should deliver him to him, that he might reign in his father’s place. He told him all that Demetrios had done, and the hatred with which his forces hated him; and he stayed there many days.
 \p
 \v 41 Now Yonatan sent to King Demetrios, that he should remove the troops of the citadel from Yerushalem, and the troops who were in the fortresses; for they fought against Yisrael \add (Israel)\add* continually.
@@ -904,15 +904,15 @@
 \v 50 “Give us your right hand, and let the Yehudim cease from fighting against us and the city.”
 \v 51 They threw away their weapons and made peace. The Yehudim were glorified in the sight of the king, and before all who were in his kingdom. Then they returned to Yerushalem \add (Jerusalem)\add*, having much plunder.
 \v 52 So King Demetrios sat on the throne of his kingdom, and the land was quiet before him.
-\v 53 He lied in all that he spoke, and estranged himself from Yonatan \add (Jonathan)\add*, and didn’t repay him according to the benefits with which he had repaid him, and treated him very harshly.
+\v 53 He lied in all that he spoke, and estranged himself from Yonatan, and didn’t repay him according to the benefits with which he had repaid him, and treated him very harshly.
 \s1 Yonatan supports the young Antiokos
 \p
-\v 54 Now after that, Trufon returned, and with him the young child Antiokos \add (Antiochus)\add*, who reigned and put on a crown.
+\v 54 Now after that, Trufon returned, and with him the young child Antiokos, who reigned and put on a crown.
 \v 55 All the forces which Demetrios had sent away with disgrace were gathered to him, and they fought against him, and he fled and was routed.
 \v 56 Trufon took the elephants, and took control of Antiokeia.
 \v 57 The young Antiokos wrote to Yonatan, saying, “I confirm to you the high priesthood, and appoint you over the four districts, and to be one of the king’s\f + \fr 11:57 \ft See 1 Maccabees 2:18.\f* friends.”
 \v 58 He sent to him golden vessels and furniture for the table, and gave him permission to drink in golden vessels, and to be clothed in purple, and to have a golden buckle.
-\v 59 He made his brother Shim’on \add (Simon)\add* governor from the Ladder of Tsor \add (Tyre)\add* to the borders of Mitsrayim \add (Egypt)\add*.
+\v 59 He made his brother Shim’on governor from the Ladder of Tsor \add (Tyre)\add* to the borders of Mitsrayim \add (Egypt)\add*.
 \p
 \v 60 Yonatan went out and took his journey beyond the river and through the cities. All the forces of Aram \add (Syria)\add* gathered themselves to him to be his allies. He came to Ashkelon, and the people of the city met him honourably.
 \v 61 He departed from there to Azah \add (Gaza)\add*, and Azah’s people shut him out. So he besieged it and burnt its pasture lands with fire, and plundered them.
@@ -927,7 +927,7 @@
 \v 67 Yonatan and his army encamped at the water of Gennaisaret, and early in the morning they marched to the Hatsor plain.
 \v 68 Listen, an army of foreigners met him in the plain. They laid an ambush for him in the mountains, but they themselves met him face to face.
 \v 69 But those who lay in ambush rose out of their places and joined battle. All those who were on Yonatan’s side fled.
-\v 70 Not one of them was left, except Matityah \add (Mattathias)\add* the son of Avshalom \add (Absalom)\add*, and Yehudah \add (Judas)\add* the son of Chalphi, captains of the forces.
+\v 70 Not one of them was left, except Matityah the son of Avshalom, and Yehudah the son of Chalphi, captains of the forces.
 \v 71 Yonatan tore his clothes, put dirt on his head, and prayed.
 \v 72 He turned again to them in battle, and routed them, and they fled.
 \v 73 When the men on his side who’d fled saw that, they returned to him and pursued with him to Kedesh to their camp, and they encamped there.
@@ -942,7 +942,7 @@
 \v 5 This is the copy of the letters which Yonatan wrote to the Spartans:
 \p
 \v 6 “Yonatan the high priest, and the senate of the nation, and the priests, and the rest of the people of the Yehudim \add (Jews)\add*, to their kindred the Spartans, greetings.
-\v 7 Even before this time letters were sent to Honyo \add (Onias)\add* the high priest from Arius,\f + \fr 12:7 \ft So the old Latin versions and Josephus: compare also ver. 20. All the other authorities read \fqa Darius \ft in this place.\f* who was reigning among you, to signify that you’re our kindred, as the copy written below shows.
+\v 7 Even before this time letters were sent to Honyo the high priest from Arius,\f + \fr 12:7 \ft So the old Latin versions and Josephus: compare also ver. 20. All the other authorities read \fqa Darius \ft in this place.\f* who was reigning among you, to signify that you’re our kindred, as the copy written below shows.
 \v 8 Honyo welcomed honourably the man who was sent and received the letters, wherein declaration was made of alliance and friendship.
 \v 9 Therefore we also, even though we need none of these things, having for our encouragement the holy books which are in our hands,
 \v 10 have undertaken to send that we might renew our brotherhood and friendship with you, to the end that we shouldn’t become estranged from you altogether; for a long time has passed since you sent your letter to us.
@@ -951,11 +951,11 @@
 \v 13 But as for ourselves, many afflictions and many wars have encompassed us, and the kings who are around us have fought against us.
 \v 14 We were unwilling to be troublesome to you, and to the rest of our allies and friends, in these wars;
 \v 15 for we have the help which is from heaven to help us, and we’ve been delivered from our enemies, and our enemies have been humbled.
-\v 16 We chose therefore Numenios the son of Antiokos \add (Antiochus)\add* and Antipater the son of Yason, and have sent them to the Romans, to renew the friendship that we had with them, and the former alliance.
+\v 16 We chose therefore Numenios the son of Antiokos and Antipater the son of Yason, and have sent them to the Romans, to renew the friendship that we had with them, and the former alliance.
 \v 17 We commanded them therefore to go also to you, and to salute you, and to deliver you our letters about the renewing of friendship and our brotherhood.
 \v 18 And now you’ll do well if you give us a reply.”
 \p
-\v 19 And this is the copy of the letters which they sent to Honyo \add (Onias)\add*:
+\v 19 And this is the copy of the letters which they sent to Honyo:
 \p
 \v 20 “Arius king of the Spartans to Honyo the chief priest, greetings.
 \v 21 It’s been found in writing, about the Spartans and the Yehudim \add (Jews)\add*, that they’re kindred, and that they’re of the descendants of Avraham.
@@ -963,7 +963,7 @@
 \v 23 We what’s more write on our part to you, that your livestock and goods are ours, and ours are yours. We do command therefore that they make report to you accordingly.”
 \s1 Yonatan and Shim’on strengthen the country
 \p
-\v 24 Now Yonatan \add (Jonathan)\add* heard that Demetrios’ princes had returned to fight against him with a greater army than before,
+\v 24 Now Yonatan heard that Demetrios’ princes had returned to fight against him with a greater army than before,
 \v 25 so he marched away from Yerushalem \add (Jerusalem)\add*, and met them in Hamat; for he gave them no opportunity to set foot in his country.
 \v 26 He sent spies into his camp, and they came again, and reported to him that they were preparing to attack them at night.
 \v 27 But as soon as the sun was down, Yonatan commanded his men to watch, and to be armed, that all the night long they might be ready for battle. He stationed sentinels around the camp.
@@ -973,7 +973,7 @@
 \v 31 Then Yonatan turned towards the Aravim, who are called Zabadaeans, and struck them, and took their spoils.
 \v 32 He came out from there, and came to Damesek \add (Damascus)\add*, and took his journey through all the country.
 \p
-\v 33 Shim’on \add (Simon)\add* went out, and took his journey as far as Ashkelon, and the fortresses that were near it. Then he turned towards Yafo \add (Joppa)\add* and took possession of it;
+\v 33 Shim’on went out, and took his journey as far as Ashkelon, and the fortresses that were near it. Then he turned towards Yafo \add (Joppa)\add* and took possession of it;
 \v 34 for he’d heard that they were planning to hand over the fortress to Demetrios’ men. He set a garrison there to guard it.
 \p
 \v 35 Then Yonatan returned and called the people’s elders together. He planned with them to build fortresses in Yehudah \add (Judea)\add*,
@@ -982,7 +982,7 @@
 \v 38 Shim’on also built Hadid in the\f + \fr 12:38 \ft Grk. \fqa Sephela.\f* plain country, made it strong, and set up gates and bars.
 \s1 Trufon captures Yonatan by deceit
 \p
-\v 39 And Trufon strived to reign over Asia and to crown himself, and to stretch out his hand against Antiokos \add (Antiochus)\add* the king.
+\v 39 And Trufon strived to reign over Asia and to crown himself, and to stretch out his hand against Antiokos the king.
 \v 40 He was afraid that Yonatan wouldn’t allow him, and that he’d fight against him; and he looked for a way to seize him, that he might destroy him. So he marched out and came to Beyt-Shean.
 \v 41 Yonatan came out to meet him with forty thousand men chosen for battle, and came to Beyt-Shean.
 \v 42 Trufon saw that he came with a great army, and he was afraid to stretch out his hand against him.
@@ -1002,7 +1002,7 @@
 \c 13
 \s1 Shim’on takes over the leadership
 \p
-\v 1 Shim’on \add (Simon)\add* heard that Trufon had gathered together a mighty army to come into Yehudah and destroy it utterly.
+\v 1 Shim’on heard that Trufon had gathered together a mighty army to come into Yehudah and destroy it utterly.
 \v 2 He saw that the people were trembling in great fear. So he went up to Yerushalem \add (Jerusalem)\add* and gathered the people together.
 \v 3 He encouraged them, and said to them, “You yourselves know all the things that I, my kindred, and my father’s house have done for the laws and the sanctuary, and the battles and the distresses which we’ve seen.
 \v 4 Because of that, all my brothers have perished for Yisrael’s sake, and I’m left alone.
@@ -1010,11 +1010,11 @@
 \v 6 However, I’ll take vengeance for my nation, for the sanctuary, and for our wives and children, because all the Gentiles have gathered out of hatred to destroy us.”
 \p
 \v 7 The people’s spirit revived as soon as they heard those words.
-\v 8 They answered with a loud voice, saying, “You’re our leader in the place of Yehudah and Yonatan \add (Jonathan)\add* your brothers.
+\v 8 They answered with a loud voice, saying, “You’re our leader in the place of Yehudah and Yonatan your brothers.
 \v 9 Fight our battles, and we’ll do all that you tell us to do.”
 \p
 \v 10 He gathered together all the men of war, and hurried to finish Yerushalem’s \add (Jerusalem’s)\add* walls. He fortified it all around.
-\v 11 He sent Yonatan the son of Avshalom \add (Absalom)\add*, and with him a great army, to Yafo \add (Joppa)\add*. He threw out those who were in it, and lived there.
+\v 11 He sent Yonatan the son of Avshalom, and with him a great army, to Yafo \add (Joppa)\add*. He threw out those who were in it, and lived there.
 \s1 Trufon demands a ransom for Yonatan
 \p
 \v 12 Trufon left Ptolemais with a mighty army to enter into Yehudah, and Yonatan was with him under guard.
@@ -1023,7 +1023,7 @@
 \v 15 “It’s for money which Yonatan your brother owed to the king’s treasury, because of the offices which he had, that we’re detaining him.
 \v 16 Now send one hundred talents of silver and two of his sons for hostages, so that when he’s released he may not revolt against us, and we’ll release him.”
 \p
-\v 17 Shim’on \add (Simon)\add* knew that they spoke to him deceitfully, but he sent to get the money and the children, to avoid arousing great hostility among the people,
+\v 17 Shim’on knew that they spoke to him deceitfully, but he sent to get the money and the children, to avoid arousing great hostility among the people,
 \v 18 who might say, “Because I didn’t send him the money and the children, he perished.”
 \v 19 So he sent the children and the hundred talents, but Trufon lied, and didn’t release Yonatan.
 \p
@@ -1042,7 +1042,7 @@
 \v 30 This is the tomb which he made at Modi’in. It remains to this day.
 \s1 Yisrael gains independence
 \p
-\v 31 Now Trufon deceived the young King Antiokos \add (Antiochus)\add* and killed him,
+\v 31 Now Trufon deceived the young King Antiokos and killed him,
 \v 32 and reigned in his place. He put on himself the crown of Asia and brought a great calamity on the land.
 \v 33 Shim’on built up the fortresses of Yehudah \add (Judea)\add*, and walled them all around with high towers, great walls, gates, and bars; and he stored food in the fortresses.
 \v 34 Shim’on chose men, and sent to King Demetrios with a request that he grant the country an immunity, because all that Trufon did was to plunder.
@@ -1070,7 +1070,7 @@
 \v 50 Then they cried out to Shim’on, that he should give them his right hand; and he gave it to them; but he expelled them from there, and he cleansed the citadel from its pollutions.
 \v 51 He entered into it on the twenty-third day of the second month, in the one hundred and seventy-first year,\f + \fr 13:51 \ft circa B.C. 142.\f* with praise and palm branches, with harps, with cymbals, and with stringed instruments, with hymns, and with songs, because a great enemy had been destroyed out of Yisrael \add (Israel)\add*.
 \v 52 Shim’on ordained that they should keep that day every year with gladness. He made the hill of the temple that was by the citadel stronger than before, and he lived there with his men.
-\v 53 Shim’on saw that his son Yohan \add (John)\add* was a man, so he made him leader of all his forces; and he lived in Gezer.
+\v 53 Shim’on saw that his son Yohan was a man, so he made him leader of all his forces; and he lived in Gezer.
 \c 14
 \s1 Demetrios is captured
 \p
@@ -1093,15 +1093,15 @@
 \v 15 He glorified the sanctuary, and added to the vessels of the temple.
 \s1 Romai and Sparta renew their friendship
 \p
-\v 16 It was heard at Romai \add (Rome)\add* that Yonatan \add (Jonathan)\add* was dead, and even in Sparta, and they were extremely grieved.
-\v 17 But as soon as they heard that his brother Shim’on \add (Simon)\add* was made high priest in his place, and ruled the country and the cities in it,
+\v 16 It was heard at Romai \add (Rome)\add* that Yonatan was dead, and even in Sparta, and they were extremely grieved.
+\v 17 But as soon as they heard that his brother Shim’on was made high priest in his place, and ruled the country and the cities in it,
 \v 18 they wrote to him on brass tablets to renew with him the friendship and the alliance which they’d confirmed with his brothers Yehudah \add (Judas)\add* and Yonatan.
 \v 19 Those were read before the congregation at Yerushalem \add (Jerusalem)\add*.
 \p
 \v 20 This is the copy of the letters which the Spartans sent:
 \p “The rulers and the city of the Spartans, to Shim’on the high priest, to the elders, the priests, and the rest of the people of the Yehudim \add (Jews)\add*, our kindred, greetings.
 \v 21 The ambassadors who were sent to our people reported to us about your glory and honour. We were glad for their coming,
-\v 22 and we registered the things that were spoken by them in the public records\f + \fr 14:22 \ft Grk. \fqa counsels of the people.\f* as follows: ‘Numenios son of Antiokos \add (Antiochus)\add*, and Antipater son of Yason, the Yehudim’ ambassadors, came to us to renew the friendship they had with us.
+\v 22 and we registered the things that were spoken by them in the public records\f + \fr 14:22 \ft Grk. \fqa counsels of the people.\f* as follows: ‘Numenios son of Antiokos, and Antipater son of Yason, the Yehudim’ ambassadors, came to us to renew the friendship they had with us.
 \v 23 It pleased the people to entertain the men honourably, and to put the copy of their words in the public records,\f + \fr 14:23 \ft Grk. \fqa books that are appointed for the people.\f* to the end that the people of the Spartans might have a record of them. What’s more they wrote a copy of these things to Shim’on the high priest.’ ”
 \p
 \v 24 After that, Shim’on sent Numenios to Romai with a great shield of gold of weighing \add $half a tonne\add*, in order to confirm the alliance with them.
@@ -1113,7 +1113,7 @@
 \p “On the eighteenth day of Elul, in the one hundred and seventy-second year,\f + \fr 14:27 \ft circa B.C. 141.\f* which is the third year of Shim’on the high priest,
 \v 28 in Asaramel, in a great congregation of priests and people and princes of the nation, and of the elders of the country, it was declared to us:\f + \fr 14:28 \ft Grk. \fqa he made known.\f*
 \v 29 ‘Since wars often occurred in the country, Shim’on the son of Matityah \add (Mattathias)\add*, the son of the sons of Yoyariv, and his brothers, put themselves in jeopardy and withstood the enemies of their nation, that their sanctuary and the law might be established, and glorified their nation with great glory.
-\v 30 Yonatan \add (Jonathan)\add* rallied the nation, became their high priest, and was gathered to his people.
+\v 30 Yonatan rallied the nation, became their high priest, and was gathered to his people.
 \v 31 Their enemies planned to invade their country, that they might destroy their country utterly, and stretch out their hands against their sanctuary.
 \v 32 Then Shim’on rose up and fought for his nation. He spent much of his own money to arm the valiant men of his nation and give them wages.
 \v 33 He fortified the cities of Yehudah \add (Judea)\add* and Beyt-Tsur that lies on the borders of Yehudah, where the weapons of the enemies were had been stored, and there he placed a garrison of Yehudim \add (Jews)\add*.
@@ -1137,7 +1137,7 @@
 \c 15
 \s1 Antiokos seeks Shim’on’s support
 \p
-\v 1 Antiokos \add (Antiochus)\add* son of Demetrios the king sent a letter from the islands of the sea to Shim’on the priest and\f + \fr 15:1 \ft Grk. \fqa ethnarch.\f* governor of the Yehudim, and to all the nation.
+\v 1 Antiokos son of Demetrios the king sent a letter from the islands of the sea to Shim’on the priest and\f + \fr 15:1 \ft Grk. \fqa ethnarch.\f* governor of the Yehudim, and to all the nation.
 \v 2 Its contents follow:
 \p “King Antiokos to Shim’on the chief priest and\f + \fr 15:2 \ft Grk. \fqa ethnarch.\f* governor, and to the nation of the Yehudim, greetings.
 \v 3 Whereas certain troublemakers have made themselves masters of the kingdom of our fathers, but my purpose is to claim the kingdom, that I may restore it as it was before; and what’s more I’ve raised a multitude of foreign soldiers, and have prepared warships;
@@ -1158,7 +1158,7 @@
 \v 15 Numenios and his company came from Romai \add (Rome)\add*, having letters to the kings and to the countries, in which were written these things:
 \p
 \v 16 “Lukios, consul of the Romans, to King Ptolemaios \add (Ptolemy)\add*, greetings.
-\v 17 The Yehudim’ \add (Jews’)\add* ambassadors came to us as our friends and allies, to renew the old friendship and alliance, being sent from Shim’on \add (Simon)\add* the high priest, and from the people of the Yehudim.
+\v 17 The Yehudim’ \add (Jews’)\add* ambassadors came to us as our friends and allies, to renew the old friendship and alliance, being sent from Shim’on the high priest, and from the people of the Yehudim.
 \v 18 What’s more they brought a shield of gold weighing \add $half a tonne\add*.
 \v 19 It pleased us therefore to write to the kings and to the countries, that they shouldn’t seek their harm or fight against them, their cities, and their country, or be allies with those who fight against them.
 \v 20 What’s more, it seemed good to us to receive the shield from them.
@@ -1169,7 +1169,7 @@
 \v 24 They also wrote this copy to Shim’on the high priest.
 \s1 Antiokos turns against Shim’on
 \p
-\v 25 But King Antiokos \add (Antiochus)\add* encamped against Dor the second day, bringing his forces up to it continually, and making engines of war; and he shut up Trufon from going in or out.
+\v 25 But King Antiokos encamped against Dor the second day, bringing his forces up to it continually, and making engines of war; and he shut up Trufon from going in or out.
 \v 26 Shim’on sent him two thousand chosen men to fight on his side, with silver, gold, and instruments of war in abundance.
 \v 27 He wouldn’t receive them, but nullified all the covenants which he’d made with him before, and was estranged from him.
 \v 28 He sent to him Athenobios, one of his friends,\f + \fr 15:28 \ft See 1 Maccabees 2:18.\f* to confer with him, saying, “You hold possession of Yafo \add (Joppa)\add*, Gezer, and the citadel that’s in Yerushalem, cities of my kingdom.
@@ -1193,7 +1193,7 @@
 \c 16
 \s1 Shim’on’s sons defeat Kendebaios
 \p
-\v 1 Yohan \add (John)\add* went up from Gezer and told Shim’on his father what Kendebaios was doing.
+\v 1 Yohan went up from Gezer and told Shim’on his father what Kendebaios was doing.
 \v 2 Shim’on called his two oldest sons, Yehudah and Yohan, and said to them, “I and my brothers and my father’s house have fought the battles of Yisrael \add (Israel)\add* from our youth, even to this day; and things have prospered in our hands, that we’ve often delivered Yisrael.
 \v 3 But now I’m old, and you what’s more, by his mercy, are of a sufficient age. Take the place of me and my brother, and go out and fight for our nation; and let the help which is from heaven be with you.
 \p
@@ -1206,10 +1206,10 @@
 \v 10 They fled to the towers that are in Azotos’ fields; and he burnt it with fire. About two thousand men of them fell. Then he returned into Yehudah in peace.
 \s1 Shim’on and two of his sons are murdered
 \p
-\v 11 Ptolemaios \add (Ptolemy)\add* the son of Abubus had been appointed governor over the Yeriho \add (Jericho)\add* plain, and he had much silver and gold;
+\v 11 Ptolemaios the son of Abubus had been appointed governor over the Yeriho \add (Jericho)\add* plain, and he had much silver and gold;
 \v 12 for he was the high priest’s son-in-law.
-\v 13 His heart was lifted up, and he planned to make himself master of the country, and he made deceitful plans against Shim’on \add (Simon)\add* and his sons, to do away with them.
-\v 14 Now Shim’on was visiting the cities that were in the country, and attending to their needs. He went down to Yeriho—himself with Matityah \add (Mattathias)\add* and Yehudah his sons—in the one hundred and seventy-seventh year,\f + \fr 16:14 \ft circa B.C. 136.\f* in the eleventh month, which is the month Shevat.
+\v 13 His heart was lifted up, and he planned to make himself master of the country, and he made deceitful plans against Shim’on and his sons, to do away with them.
+\v 14 Now Shim’on was visiting the cities that were in the country, and attending to their needs. He went down to Yeriho—himself with Matityah and Yehudah his sons—in the one hundred and seventy-seventh year,\f + \fr 16:14 \ft circa B.C. 136.\f* in the eleventh month, which is the month Shevat.
 \v 15 The son of Abubus received them deceitfully into the little fortress that’s called Dok, which he’d built, and made them a great banquet, and hid men there.
 \v 16 When Shim’on and his sons had drunk freely, Ptolemaios and his men rose up, took their weapons, rushed in against Shim’on in the banqueting place, and killed him, his two sons, and some of his servants.
 \v 17 He committed a great iniquity, and repaid evil for good.
@@ -1220,5 +1220,5 @@
 \v 21 One ran before to Gezer, and told Yohan that his father and kindred had perished, and he’s sent to kill you also.
 \v 22 When he heard, he was greatly shocked. He seized the men who came to destroy him and killed them; for he perceived that they were seeking to destroy him.
 \p
-\v 23 And the rest of the acts of Yohan \add (John)\add* and of his wars and of his valiant actions, and of the walls which he built, and of his achievements,
+\v 23 And the rest of the acts of Yohan and of his wars and of his valiant actions, and of the walls which he built, and of his achievements,
 \v 24 look, they’re written in the records\f + \fr 16:24 \ft Grk. \fqa book of days.\f* of his high priesthood, from the time that he was made high priest after his father.

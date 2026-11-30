@@ -5,7 +5,7 @@
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \rem The parsed Hebrew text used to create this file is Copyright © 2019 by https://hb.openscriptures.org
 \rem Our English glosses are released CC0 by https://Freely-Given.org
-\rem ESFM file created 2026-11-27 10:30 by extract_glossed_OSHB_OT_to_ESFM v1.0.10
+\rem ESFM file created 2026-11-30 16:19 by extract_glossed_OSHB_OT_to_ESFM v1.0.11
 \rem ESFM file edited by ScriptedBibleEditor v0.8.3 using ScriptedOTUpdates
 \h Proverbs
 \toc1 Proverbs
@@ -23,7 +23,7 @@
 \v 7 The_fear_of \nd YHWH\nd* \add is\add*_\add the\add*_beginning_of knowledge wisdom and÷discipline fools they_despise.
 \v 8 Listen_to my_son_of÷my the_correction_of your_father_of÷your and÷do_not reject the_instruction_of your_mother_of÷your.
 \v 9 If/because \add will_be\add*_a_wreath_of grace they for÷head_of÷your and÷necklaces for÷neck(s)_of÷your.
-\v 10 My_son_of÷my if they÷will_entice_you sinners do_not be_willing.
+\v 10 My_son_of÷my if sinners they÷will_entice_you do_not be_willing.
 \v 11 If they_will_say come with÷us let_us_lie_in_wait for÷blood let_us_lie_hidden for÷an_innocent_\add one\add* without_cause.
 \v 12 Let÷us_engulf_them like÷Shəʼōl alive and÷complete like÷\add those_who\add*_go_down_of \add the\add*_pit.
 \v 13 All_of wealth prized we_will_find we_will_fill houses_of÷our plunder.
@@ -40,7 +40,7 @@
 \v 24 Because I_called and÷you(pl)_refused I_stretched_out hand_of÷my and÷there_\add was\add*_not \add one_who\add*_paid_attention.
 \v 25 And÷you(pl)_ignored all_of advice_of÷my and÷rebuke_of÷my not you(pl)_yielded_to.
 \v 26 Also I at÷calamity_of÷your(pl) I_will_laugh I_will_mock when= dread_of÷your(pl) =comes.
-\v 27 When÷comes mmm\f + \fr 1:27 \ft OSHB variant note: כ/שאוה: (x-qere) 'כְ/שׁוֹאָ֨ה': lemma=k/7722 b n=1.1.0 morph=HR/Ncfsa id=20iee כְ/שׁוֹאָ֨ה\f* dread_of÷your(pl) and÷calamity_of÷your(pl) like÷a_storm-wind it_will_arrive when÷comes on÷you(pl) trouble and÷distress.
+\v 27 When÷comes mmm\f + \fr 1:27 \ft OSHB variant note: כ/שאוה: (x-qere) 'כְ/שׁוֹאָ֨ה': lemma=k/7722 b n=1.1.0 morph=HR/Ncfsa id=20iee כְ/שׁוֹאָ֨ה\f* dread_of÷your(pl) and÷calamity_of÷your(pl) like÷a_storm-wind it_will_arrive when= trouble and÷distress =comes on÷you(pl).
 \v 28 Then they÷will_call_to_me and=not I_will_answer they÷will_seek_me_earnestly and=not they÷will_find_me.
 \v 29 Because if/because they_hated knowledge and÷the_fear_of \nd YHWH\nd* not they_chose.
 \v 30 Not they_yielded to÷advice_of÷my they_spurned all_of rebuke_of÷my.
@@ -56,7 +56,7 @@
 \v 5 Then you_will_discern the_fear_of \nd YHWH\nd* and÷the_knowledge_of god you_will_find.
 \v 6 If/because \nd YHWH\nd* he_gives wisdom \add are\add*_from÷mouth_of÷his knowledge and÷understanding.
 \v 7 And\f + \fr 2:7 \ft OSHB variant note: ו/צפן: (x-qere) 'יִצְפֹּ֣ן': lemma=6845 morph=HVqi3ms id=20GpK יִצְפֹּ֣ן\f* for_(the)÷\add people\add* success a_shield for÷\add those_who\add*_walk_of integrity.
-\v 8 To÷guard \add the\add*_paths_of justice and÷the_way_of his_faithful_\add people\add*\f + \fr 2:8 \ft OSHB variant note: חסיד/ו: (x-qere) 'חֲסִידָ֣י/ו': lemma=2623 morph=HAampc/Sp3ms id=20Unh חֲסִידָ֣י/ו\f* he_will_preserve.
+\v 8 To÷guard \add the\add*_paths_of justice and÷the_way_of mmm\f + \fr 2:8 \ft OSHB variant note: חסיד/ו: (x-qere) 'חֲסִידָ֣י/ו': lemma=2623 morph=HAampc/Sp3ms id=20Unh חֲסִידָ֣י/ו\f* he_will_preserve.
 \v 9 Then you_will_understand righteousness and÷justice and÷uprightness(es) every_of track_of good.
 \v 10 If/because wisdom it_will_come in÷heart_of÷your and÷knowledge to÷self_of÷your it_will_be_pleasant.
 \v 11 Discretion it_will_watch over÷you understanding it÷will_preserve_you.
@@ -66,7 +66,7 @@
 \v 15 Who paths_of÷their \add are\add*_twisted and÷\add they\add*_\add are\add*_crooked in÷tracks_of÷their.
 \v 16 To÷deliver÷you from÷a_woman strange from÷a_foreign_\add woman\add* words/messages_of÷\add who\add*_her she_makes_smooth.
 \v 17 \add Who\add*÷leaves the_close_friend_of her_youth(s)_of÷her and=DOM the_covenant_of her_god_of÷her she_forgets.
-\v 18 If/because she_sank_down to death house_of÷her and=near/to \add the\add*_shades tracks_of÷her.
+\v 18 If/because house_of÷her she_sank_down to death and=near/to \add the\add*_shades tracks_of÷her.
 \v 19 All_of \add those_of÷who\add*_go_to_her not they÷return and=not they_reach \add the\add*_paths_of life.
 \v 20 So_that you_may_walk in_\add the\add*÷way_of good_\add people\add* and_\add the\add*÷paths_of righteous_\add people\add* you_will_keep.
 \v 21 If/because upright_\add people\add* they_will_dwell\f + \fr 2:21 \ft OSHB note: Marks a place where we agree with BHQ against BHS in reading L.\f*\f + \fr 2:21 \ft OSHB note: Marks an anomalous form.\f*\f + \fr 2:21 \ft OSHB note: We read punctuation in L differently from BHS.\f* \add the\add*_land and÷blameless_\add people\add* they_will_remain in÷it.
@@ -87,7 +87,7 @@
 \v 12 If/because DOM \add the\add*_\add one\add*_whom he_loves \nd YHWH\nd* he_reproves and÷like÷a_father DOM a_son \add whom\add*_he_is_pleased_with.
 \v 13 How_blessed \add is\add*_a_person \add who\add*_he_finds wisdom and=human/ʼĀdām \add who\add*_he_obtains understanding.
 \v 14 If/because \add is\add*_good profit_of÷her_trading more÷than_\add the\add*_trading_profit_of silver and÷more÷than_gold gain_of÷her.
-\v 15 \add Is\add*_precious she mmm\f + \fr 3:15 \ft OSHB variant note: מ/פניים: (x-qere) 'מִ/פְּנִינִ֑ים': lemma=m/6443 n=1 morph=HR/Ncbpa id=20w1U מִ/פְּנִינִ֑ים\f* and=all pleasures_of÷your not they_compare with÷her.
+\v 15 \add Is\add*_precious she more÷than_corals\f + \fr 3:15 \ft OSHB variant note: מ/פניים: (x-qere) 'מִ/פְּנִינִ֑ים': lemma=m/6443 n=1 morph=HR/Ncbpa id=20w1U מִ/פְּנִינִ֑ים\f* and=all pleasures_of÷your not they_compare with÷her.
 \v 16 Length_of days \add is\add*_in÷her_right_of÷hand \add are\add*_in÷her_left_of÷hand wealth and÷honour.
 \v 17 ways_of÷her \add are\add*_ways_of kindness and=all pathways_of÷her \add are\add*_well-being.
 \v 18 \add Is\add*_a_tree_of life she to÷\add who\add*_take_hold on÷her and÷\add those_of÷who\add*_hold_fast_to_her \add is\add*_called_blessed.
@@ -119,9 +119,9 @@
 \v 7 \add The\add*_beginning_of wisdom acquire wisdom and=on/over=all acquisition_of÷your acquire understanding.
 \v 8 Esteem÷her and÷she÷will_exalt_you she÷will_honour_you if/because you÷will_embrace_her.
 \v 9 She_will_put to÷head_of÷your a_wreath_of grace a_crown_of beauty she÷will_give_you.
-\v 10 Listen my_son_of÷my and÷receive words/messages_of÷my so÷that_they_may_increase to/for=yourself(m) years_of life.
+\v 10 Listen my_son_of÷my and÷receive words/messages_of÷my so= years_of life =that_they_may_increase to/for=yourself(m).
 \v 11 (In)_\add the\add*÷way_of wisdom I÷taught_you I÷led_you in÷tracks_of uprightness.
-\v 12 When÷walk÷you not step_of÷your it_will_be_restricted and=if you_will_run not you_will_stumble.
+\v 12 When÷you÷walk not step_of÷your it_will_be_restricted and=if you_will_run not you_will_stumble.
 \v 13 Take_hold on÷discipline do_not let_go keep÷her if/because she your(ms)=life.
 \v 14 In_\add the\add*÷path_of wicked_\add people\add* do_not go and÷do_not advance in_\add the\add*÷way_of evil_\add people\add*.
 \v 15 Avoid÷it do_not pass_along in/on/over=him/it turn_aside from÷on÷it and÷pass_on.
@@ -174,7 +174,7 @@
 \v 8 It_prepares in÷summer food_of÷its it_gathers at÷harvest food_of÷its.
 \v 9 Until when Oh_sluggard will_you_lie_down when will_you_rise from÷sleep_of÷your.
 \v 10 A_little_of sleep(s) a_little_of slumber(s) a_little_of folding_of hands to÷rest.
-\v 11 And÷it_will_come like÷a_traveller poverty_of÷your and÷lack_of÷your like÷a_man shield.
+\v 11 And= poverty_of÷your =it_will_come like÷a_traveller and÷lack_of÷your like÷a_man shield.
 \v 12 A_person_of worthlessness a_person_of wickedness \add is\add*_walking crookedness_of mouth.
 \v 13 \add He\add*_\add is\add*_winking with÷eyes_of÷his\f + \fr 6:13 \ft OSHB note: Marks a place where we agree with BHQ against BHS in reading L.\f*\f + \fr 6:13 \ft OSHB note: We have abandoned or added a ketib/qere relative to BHS. In doing this we agree with L against BHS.\f* \add he\add*_\add is\add*_scraping with÷foot_of÷his\f + \fr 6:13 \ft OSHB note: Marks a place where we agree with BHQ against BHS in reading L.\f*\f + \fr 6:13 \ft OSHB note: We have abandoned or added a ketib/qere relative to BHS. In doing this we agree with L against BHS.\f* \add he\add*_\add is\add*_pointing with÷fingers_of÷his.
 \v 14 Perverse_things \add are\add*_in÷heart_of÷his \add he\add*_\add is\add*_devising evil in=all time contentions\f + \fr 6:14 \ft OSHB variant note: מדנים: (x-qere) 'מִדְיָנִ֥ים': lemma=4066 morph=HNcmpa id=20EG9 מִדְיָנִ֥ים\f* he_sends_out.
@@ -225,7 +225,7 @@
 \v 22 \add He\add*_\add is\add*_walking behind÷her suddenly like÷an_ox \add which\add*_to \add the\add*_slaughter\f + \fr 7:22 \ft OSHB note: We agree with both BHS 1997 and BHQ on an unexpected reading.\f* it_goes and÷like÷an_anklet to \add the\add*_chastening_of a_fool.
 \v 23 Until an_arrow it_will_pierce liver_of÷his as= a_bird =hurries into a_trap and=not he_knows if/because_that \add is\add*_for÷life_of÷his it.
 \v 24 And=now Oh_children listen to=me and÷be_attentive to÷the_words/messages_of my_mouth_of÷my.
-\v 25 Not let_it_turn_aside to ways_of÷her heart_of÷your not let_it_go_astray in÷pathways_of÷her.
+\v 25 Not heart_of÷your let_it_turn_aside to ways_of÷her not let_it_go_astray in÷pathways_of÷her.
 \v 26 If/because many slain_\add ones\add* she_has_made_fall and_\add are\add*÷numerous all_of her_killed_of÷\add men\add*.
 \v 27 \add Is\add*_the_ways_of Shəʼōl house_of÷her \add they\add*_\add are\add*_going_down to \add the\add*_chambers_of death.
 \c 8
@@ -256,9 +256,9 @@
 \v 24 When÷there_\add were\add*_not the_deeps I_was_brought_forth when÷there_\add were\add*_not springs abounding_of water.
 \v 25 Before÷before mountains they_were_planted to=(the)_face_of/in_front_of/before \add the\add*_hills I_was_brought_forth.
 \v 26 Until not he_had_made \add the\add*_earth and_\add the\add*÷open_places and_\add the\add*÷beginning_of the_dusts_of\f + \fr 8:26 \ft OSHB note: We read one or more vowels in L differently from BHQ.\f* \add the\add*_world.
-\v 27 When÷established÷he \add the\add*_heavens \add was\add*_there I when÷he÷marked_out a_circle on the_surface_of the_deep.
+\v 27 When÷he÷established \add the\add*_heavens \add was\add*_there I when÷he÷marked_out a_circle on the_surface_of the_deep.
 \v 28 When÷he÷made_firm \add the\add*_clouds (from)÷above when÷became_strong the_springs_of the_deep.\f + \fr 8:28 \ft OSHB note: We agree with both BHS 1997 and BHQ on an unexpected reading.\f*
-\v 29 When÷set÷he for÷sea limit_of÷its and=water not they_will_transgress mouth_of÷his when÷he÷marked_out \add the\add*_foundations_of \add the\add*_earth.
+\v 29 When÷he÷set for÷sea limit_of÷its and=water not they_will_transgress mouth_of÷his when÷he÷marked_out \add the\add*_foundations_of \add the\add*_earth.
 \v 30 And÷I_was beside÷him a_craftsman and÷I_was delight(s) day day playing before÷him in=all time.
 \v 31 Playing in÷the_world_of his_earth_of÷his and÷delight(s)_of÷my \add were\add*_with \add the\add*_children_of humankind.
 \v 32 And=now Oh_children listen to=me and÷how_blessed \add those_who\add*_my_ways_of÷\add are\add* they_observe.
@@ -324,7 +324,7 @@
 \nb
 \v 1 Balances_of deceit \add are\add*_(the)_abomination_of \nd YHWH\nd* and=stone_of perfect pleasure_of÷\add is\add*_his.
 \v 2 Presumption it_comes and= shame =it_came and=DOM modest_\add people\add* wisdom.
-\v 3 \add The\add*_integrity_of upright_\add people\add* it and_\add the\add*÷perverseness_of \add those_who\add*_act_treacherously and\f + \fr 11:3 \ft OSHB variant note: ו/שד/ם: (x-qere) 'יְשָׁדֵּֽ/ם': lemma=7703 n=0 morph=HVqi3ms/Sp3mp id=20DUx יְשָׁדֵּֽ/ם\f*.
+\v 3 \add The\add*_integrity_of upright_\add people\add* it÷guides_them and_\add the\add*÷perverseness_of \add those_who\add*_act_treacherously and\f + \fr 11:3 \ft OSHB variant note: ו/שד/ם: (x-qere) 'יְשָׁדֵּֽ/ם': lemma=7703 n=0 morph=HVqi3ms/Sp3mp id=20DUx יְשָׁדֵּֽ/ם\f*.
 \v 4 Not wealth it_profits in/on=day fury and÷righteousness it_delivers from÷death.
 \v 5 \add The\add*_righteousness_of a_blameless_\add person\add* it_makes_straight its=road/course and÷by÷wickedness_of÷his a_wicked_\add person\add* he_falls.
 \v 6 \add The\add*_righteousness_of upright_\add people\add* it÷delivers_them and÷by_\add the\add*÷desire_of \add those_who\add*_act_treacherously they_are_caught.
@@ -347,7 +347,7 @@
 \v 23 \add The\add*_desire_of righteous_\add people\add* only \add is\add*_good \add the\add*_hope_of wicked_\add people\add* \add is\add*_fury.
 \v 24 There_\add is\add* \add one_who\add*_scatters and÷\add he\add*_\add is\add*_increased still and÷\add one_who\add*_withholds from÷uprightness only to÷lack.
 \v 25 A_person_of blessing he_will_be_made_fat and÷\add one_who\add*_gives_water also he he_will_be_watered.
-\v 26 \add one_who\add*_withholds grain they÷curse_him a_people and÷a_blessing \add belongs\add*_to_\add the\add*÷head_of \add one_who\add*_sells_grain.
+\v 26 \add one_who\add*_withholds grain a_people they÷curse_him and÷a_blessing \add belongs\add*_to_\add the\add*÷head_of \add one_who\add*_sells_grain.
 \v 27 \add one_who\add*_seeks_diligently good he_seeks favour and÷\add one_who\add*_seeks_carefully evil it÷will_come_to_him.
 \v 28 \add one_who\add*_trusts in÷wealth_of÷his he he_will_fall and÷like÷leaf righteous_\add people\add* they_will_bud.
 \v 29 \add one_who\add*_troubles household_of÷his he_will_inherit wind and÷\add will_be\add*_a_servant a_fool to_\add the\add*÷wise_of heart.
@@ -367,7 +367,7 @@
 \v 10 A_righteous_\add person\add* \add is\add*_knowing the_life_of his_animals_of÷his and_\add the\add*÷compassion(s)_of wicked_\add people\add* \add are\add*_cruel.
 \v 11 \add one_who\add*_tills land_of÷his he_will_be_satisfied food and÷\add one_who\add*_pursues worthless_\add things\add* \add is\add*_lacking_of heart.
 \v 12 A_wicked_\add person\add* he_covets a_net_of evil_\add things\add* and_\add the\add*÷root_of righteous_\add people\add* it_yields_produce.
-\v 13 \add Is\add*_in_\add the\add*÷transgression_of lips a_snare evil and=he/it_went_out from÷trouble a_righteous_\add person\add*.
+\v 13 \add Is\add*_in_\add the\add*÷transgression_of lips a_snare evil and= a_righteous_\add person\add* =he/it_went_out from÷trouble.
 \v 14 From_the=fruit of_\add the\add*_mouth_of a_person he_will_be_satisfied good_thing[s] and_\add the\add*÷dealing_of \add the\add*_hands_of a_person he_will_repay\f + \fr 12:14 \ft OSHB variant note: ישוב: (x-qere) 'יָשִׁ֥יב': lemma=7725 morph=HVhi3ms id=20VcL יָשִׁ֥יב\f* to=him/it.
 \v 15 \add The\add*_way_of a_fool \add is\add*_right in÷his_own_of÷eyes and÷\add one_who\add*_listens to÷advice \add is\add*_wise.
 \v 16 A_fool in_the=day anger_of÷his it_is_known and= \add is\add*_sensible =\add one_who\add*_conceals shame.
@@ -375,12 +375,12 @@
 \v 18 There_\add is\add* \add one_who\add*_speaks_rashly\f + \fr 12:18 \ft OSHB note: We read one or more accents in L differently from BHQ.\f*\f + \fr 12:18 \ft OSHB note: We read one or more accents in L differently than BHS. Often this notation indicates a typographical error in BHS.\f* like÷thrusts_of a_sword and=(the)_tongue wise_\add people\add* \add is\add*_healing.
 \v 19 A_lip_of reliability it_will_be_established forever÷ever and=unto I_will_give_rest a_tongue_of falsehood.
 \v 20 Deceit \add is\add*_in_\add the\add*÷heart_of \add those_who\add*_devise_of (of)_evil and_\add belongs\add*÷to÷counsellors_of peace joy.
-\v 21 Not it_happens to÷righteous any_of trouble and÷wicked_\add people\add* they_are_full distress.
+\v 21 Not any_of trouble it_happens to÷righteous and÷wicked_\add people\add* they_are_full distress.
 \v 22 \add Are\add*_(the)_abomination_of \nd YHWH\nd* lips_of falsehood and÷\add those_who\add*_do_of (of)_faithfulness delight_of÷\add are\add*_his.
 \v 23 A_person sensible \add is\add*_concealing knowledge and_\add the\add*÷heart_of fools it_proclaims foolishness.
 \v 24 \add The\add*_hand_of diligent_\add people\add* it_will_rule and÷slackness\f + \fr 12:24 \ft OSHB note: Marks a place where we agree with BHQ against BHS in reading L.\f*\f + \fr 12:24 \ft OSHB note: Marks an anomalous form.\f*\f + \fr 12:24 \ft OSHB note: We read punctuation in L differently from BHS.\f* it_will_become (into)_forced÷labour.
 \v 25 Anxiety in_\add the\add*÷heart_of a_person it÷bows_it_down and÷a_message good it÷makes_it_glad.
-\v 26 He_makes_a_search from÷friend_of÷his a_righteous_\add person\add* and_\add the\add*÷way_of wicked_\add people\add* it÷misleads_them.
+\v 26 A_righteous_\add person\add* he_makes_a_search from÷friend_of÷his and_\add the\add*÷way_of wicked_\add people\add* it÷misleads_them.
 \v 27 Not slackness he_roasts game_of÷his_hunted and_\add the\add*÷wealth a_person precious a_diligent_\add person\add*.
 \v 28 \add Is\add*_in_\add the\add*÷path_of righteousness life and_\add the\add*÷direction_of a_pathway not death.
 \c 13
@@ -406,7 +406,7 @@
 \v 19 A_desire realised it_is_pleasing to÷a_person and_\add is\add*÷an_abomination_of fools to_turn_aside from÷evil.
 \v 20 \add one_who\add*_walks\f + \fr 13:20 \ft OSHB variant note: הלוך: (x-qere) 'הוֹלֵ֣ךְ': lemma=1980 morph=HVqrmsa id=20Mem הוֹלֵ֣ךְ\f*\f + \fr 13:20 \ft OSHB note: Marks a place where we agree with BHQ against BHS in reading L.\f*\f + \fr 13:20 \ft OSHB note: We read one or more consonants in L differently from BHS.\f* with wise_\add people\add* and\f + \fr 13:20 \ft OSHB variant note: ו/חכם: (x-qere) 'יֶחְכָּ֑ם': lemma=2449 n=1 morph=HVqi3ms id=20yr6 יֶחְכָּ֑ם\f* and÷\add one_who\add*_associates_with fools he_will_be_harmed.
 \v 21 Sinners calamity it_pursues and=DOM righteous_\add people\add* good it_rewards.
-\v 22 A_good_\add person\add* he_leaves_an_inheritance_to children_of children and_\add is\add*÷stored_up for÷righteous \add the\add*_wealth_of a_sinner.
+\v 22 A_good_\add person\add* he_leaves_an_inheritance_to children_of children and_\add is\add*= \add the\add*_wealth_of a_sinner =stored_up for÷righteous.
 \v 23 Abundance_of food \add the\add*_unplowed_ground_of \add those_who_are\add*_poor and÷there_\add is\add* \add that_which\add*_is_swept_away in÷not justice.
 \v 24 \add one_who\add*_restrains rod_of÷his \add is\add*_hating son_of÷his and÷\add one_of÷who\add*_loves_him he÷seeks_him_diligently discipline.
 \v 25 A_righteous_\add person\add* \add is\add*_eating to÷the_satiety_of his_appetite_of÷his and_\add the\add*÷belly_of wicked_\add people\add* it_is_lacking.
@@ -443,7 +443,7 @@
 \v 29 A_\add person\add*_long_of anger(s) \add is\add*_great_of understanding and÷\add a_person\add*_short_of spirit \add is\add*_exalting foolishness.
 \v 30 \add Is\add*_the_life_of bodies a_heart_of health and_\add is\add*÷rottenness_of bones jealousy.
 \v 31 \add one_who\add*_oppresses\f + \fr 14:31 \ft OSHB note: We read the punctuation in L differently from BHQ.\f*\f + \fr 14:31 \ft OSHB note: We read punctuation in L differently from BHS.\f* \add the\add*_poor he_reproaches maker_of÷his and_\add is\add*÷honouring_of÷him \add one_who\add*_shows_favour_to \add the\add*_needy.
-\v 32 By÷wickedness_of÷his a_wicked_\add person\add* he_is_pushed_down and_\add is\add*÷seeking_refuge in÷death_of÷his a_righteous_\add person\add*.
+\v 32 By÷wickedness_of÷his a_wicked_\add person\add* he_is_pushed_down and_\add is\add*= a_righteous_\add person\add* =seeking_refuge in÷death_of÷his.
 \v 33 In÷a_heart discerning wisdom it_rests and÷in÷the_inward_part[s]_of fools it_is_made_known.
 \v 34 righteousness it_exalts a_nation and_\add is\add*÷a_shame_of to_a_people sin.
 \v 35 \add The\add*_favour_of a_king \add belongs\add*_to÷a_servant \add who\add*_acts_prudently and÷fury_of÷his it_belongs \add one_who\add*_acts_shamefully.
@@ -509,7 +509,7 @@
 \v 23 \add The\add*_heart a_wise_\add person\add* it_gives_insight_to mouth_of÷his and÷to lips_of÷his it_adds persuasiveness.
 \v 24 \add Are\add*_a_honeycomb_of honey words/messages_of kindness a_sweet_\add thing\add* to÷soul and÷healing to÷bone[s].
 \v 25 There_\add is\add* a_way right to=(the)_face_of/in_front_of/before a_person and÷end_of÷its \add is\add*_the_ways_of death.
-\v 26 \add The\add*_appetite_of a_labourer it_toils for=him/it if/because it_presses on/upon/above=him/it mouth_of÷his.
+\v 26 \add The\add*_appetite_of a_labourer it_toils for=him/it if/because mouth_of÷his it_presses on/upon/above=him/it.
 \v 27 A_person_of worthlessness \add is\add*_digging_up evil and_\add is\add*÷on mmm\f + \fr 16:27 \ft OSHB variant note: שפתי/ו: (x-qere) 'שְׂ֝פָת֗/וֹ': lemma=8193 n=0.0 morph=HNcfsc/Sp3ms id=20LMG שְׂ֝פָת֗/וֹ\f* like÷a_fire scorching.
 \v 28 A_person_of perversiti(es) he_sends_out strife and\f + \fr 16:28 \ft OSHB note: Small letter(s). Shown as small letters without a superscript note number.\f* \add is\add*_separating a_close_friend.
 \v 29 A_person_of violence he_deceives his/its=neighbour and÷he÷leads_him in÷a_way not good.
@@ -603,7 +603,7 @@
 \v 26 \add one_who\add*_assaults_of a_father \add who\add*_he_drives_away a_mother \add is\add*_a_son \add who\add*_brings_shame and_\add who\add*÷causes_shame.
 \v 27 Cease my_son_of÷my\f + \fr 19:27 \ft OSHB note: We agree with both BHS 1997 and BHQ on an unexpected reading.\f* to÷listen_to correction to÷stray from÷words/messages_of knowledge.
 \v 28 A_witness_of worthlessness he_mocks justice and_\add the\add*÷mouth_of wicked_\add people\add* it_swallows_up wickedness.
-\v 29 They_are_prepared for÷mockers judgements and÷beatings for_\add the\add*÷back_of fools.
+\v 29 Judgements they_are_prepared for÷mockers and÷beatings for_\add the\add*÷back_of fools.
 \c 20
 \nb
 \v 1 \add Is\add*_a_mocker (the)÷wine\f + \fr 20:1 \ft OSHB note: We agree with both BHS 1997 and BHQ on an unexpected reading.\f* \add is\add*_noisy strong_drink and=all \add one_who\add*_staggers in/on/over=him/it not he_is_wise.
@@ -612,7 +612,7 @@
 \v 4 From÷winter a_sluggard not he_plows and÷he_asks\f + \fr 20:4 \ft OSHB variant note: ישאל: (x-qere) 'וְ/שָׁאַ֖ל': lemma=c/7592 morph=HC/Vqq3ms id=2096q וְ/שָׁאַ֖ל\f* at÷harvest and÷there_\add is\add*_not.
 \v 5 \add Is\add*_water deep a_plan in_\add the\add*÷heart_of a_person and÷a_person_of understanding he÷draws_it_out.
 \v 6 A_multitude_of person[s] he_proclaims each_one loyalty_of÷his and÷a_person_of faithfulness(es) who will_he_find.
-\v 7 \add Is\add*_going_about in÷integrity_of÷his a_righteous_\add person\add* how_blessed sons_of÷\add are\add*_his after÷him.
+\v 7 A_righteous_\add person\add* \add is\add*_going_about in÷integrity_of÷his how_blessed sons_of÷\add are\add*_his after÷him.
 \v 8 A_king \add who\add*_sits on a_throne_of judgement \add is\add*_winnowing with÷eyes_of÷his all_of evil.
 \v 9 Who will_he_say I_have_kept_pure heart_of÷my I_am_pure from÷sin_of÷my.
 \v 10 A_weight and÷a_weight a_measure and÷a_measure \add are\add*_(the)_abomination_of \nd YHWH\nd* also both_of÷of_them.
@@ -625,7 +625,7 @@
 \v 17 \add Is\add*_sweet to÷person food_of falsehood and=after mouth_of÷his it_will_be_filled gravel.
 \v 18 Plans by÷counsel it_is_established and÷by÷guidance(s) make war.
 \v 19 \add one_who\add*_goes_about_of slander \add is\add*_uncovering secret_counsel and÷to÷\add one_who\add*_opens lips_of÷his not you_will_get_involved.
-\v 20 \add one_who\add*_curses his/its=father and÷mother_of÷his lamp_of÷his it_will_be_extinguished in/on/at/with\f + \fr 20:20 \ft OSHB variant note: ב/אישון: (x-qere) 'בֶּ/אֱשׁ֥וּן': lemma=b/380 morph=HR/Ncmsc id=20hMA בֶּ/אֱשׁ֥וּן\f* darkness.
+\v 20 \add one_who\add*_curses his/its=father and÷mother_of÷his lamp_of÷his it_will_be_extinguished in÷a_time_of\f + \fr 20:20 \ft OSHB variant note: ב/אישון: (x-qere) 'בֶּ/אֱשׁ֥וּן': lemma=b/380 morph=HR/Ncmsc id=20hMA בֶּ/אֱשׁ֥וּן\f* darkness.
 \v 21 An_inheritance hastily_gained\f + \fr 20:21 \ft OSHB variant note: מבחלת: (x-qere) 'מְבֹהֶ֣לֶת': lemma=926 morph=HVPsfsa id=20JoU מְבֹהֶ֣לֶת\f* at÷first and÷end_of÷its not it_will_be_blessed.
 \v 22 Do_not say I_will_repay evil wait to/for=\nd YHWH\nd* so÷that_he_may_deliver to/for=you(fs).
 \v 23 \add Are\add*_(the)_abomination_of \nd YHWH\nd* a_weight and÷a_weight and÷balances_of deceit not \add are\add*_good.
@@ -633,7 +633,7 @@
 \v 25 \add Is\add*_a_snare_of a_person \add one_who\add*_he_will_say_rashly holiness and=after \add the\add*_vows to÷consider.
 \v 26 A_king wise \add is\add*_winnowing wicked_\add people\add* and÷he_brought_back over÷them a_wheel.
 \v 27 The_lamp_of \nd YHWH\nd* \add is\add*_\add the\add*_breath_of a_human \add it\add*_\add is\add*_searching all_of \add the\add*_chambers_of \add the\add*_belly.
-\v 28 Loyalty and÷faithfulness they_preserve a_king and÷he_supports by÷loyalty throne_of÷his.
+\v 28 Loyalty and÷faithfulness they_preserve a_king and= throne_of÷his =he_supports by÷loyalty.
 \v 29 \add The\add*_glory_of young_men strength_of÷\add is\add*_their and_\add the\add*÷splendour_of old_\add people\add* \add is\add*_grey_hair.
 \v 30 Wounds_of bruise[s] \add are\add*_a_cleansing\f + \fr 20:30 \ft OSHB variant note: תמריק: (x-qere) 'תַּמְר֣וּק': lemma=8562 morph=HNcmsa id=20fDj תַּמְר֣וּק\f* (in)÷evil and÷blows_of \add the\add*_chambers_of \add the\add*_belly.
 \c 21
@@ -647,7 +647,7 @@
 \v 7 \add The\add*_violence_of wicked_\add people\add* it÷will_drag_them_away if/because they_refuse for=doing justice.
 \v 8 \add Is\add*_crooked \add the\add*_way_of a_person guilty and÷a_pure_\add person\add* \add is\add*_upright work_of÷his.
 \v 9 \add Is\add*_good to÷dwell on a_corner_of a_roof more÷than_a_woman_of contentions and÷a_house_of association.
-\v 10 \add The\add*_appetite_of a_wicked_\add person\add* it_craves evil not he_is_shown_favour in÷eyes_of÷his his/its=neighbour.
+\v 10 \add The\add*_appetite_of a_wicked_\add person\add* it_craves evil not his/its=neighbour he_is_shown_favour in÷eyes_of÷his.
 \v 11 When÷impose_a_fine_on a_mocker\f + \fr 21:11 \ft OSHB note: We agree with both BHS 1997 and BHQ on an unexpected reading.\f* a_naive_person he_becomes_wise and÷when÷instruct (to)_a÷wise_\add person\add* he_receives knowledge.
 \v 12 \add The\add*_righteous_\add one\add* \add is\add*_giving_attention to_\add the\add*÷house_of a_wicked_\add person\add* \add he\add*_\add is\add*_subverting wicked_\add people\add* to÷calamity.
 \v 13 \add one_who\add*_shuts ear_of÷his from_\add the\add*÷cry_of \add the\add*_poor also he he_will_call_out and=not he_will_be_answered.
@@ -673,7 +673,7 @@
 \nb
 \v 1 A_name \add is\add*_to_be_chosen more÷than_wealth great more÷than_silver and÷more÷than_gold favour good.
 \v 2 \add The\add*_rich and_\add the\add*÷poor they_meet_one_another \add is\add*_\add the\add*_maker_of all_of_them_of÷their \nd YHWH\nd*.
-\v 3 A_sensible_\add person\add* he_sees trouble and\f + \fr 22:3 \ft OSHB variant note: ו/יסתר: (x-qere) 'וְ/נִסְתָּ֑ר': lemma=c/5641 n=1 morph=HC/VNp3ms id=20wq8 וְ/נִסְתָּ֑ר\f* and÷naive_people they_pass_on they_are_punished.
+\v 3 A_sensible_\add person\add* he_sees trouble and\f + \fr 22:3 \ft OSHB variant note: ו/יסתר: (x-qere) 'וְ/נִסְתָּ֑ר': lemma=c/5641 n=1 morph=HC/VNp3ms id=20wq8 וְ/נִסְתָּ֑ר\f* and÷naive_people they_pass_on and÷they_are_punished.
 \v 4 \add The\add*_consequence_of humility the_fear_of \nd YHWH\nd* \add is\add*_wealth and÷honour and÷life.
 \v 5 Thorns snares \add are\add*_in_\add the\add*÷path_of a_perverse_\add person\add* \add one_who\add*_guards_of self_of÷his he_will_be_far from÷them.
 \v 6 Train (to)÷youth on the_mouth_of his_way_of÷his also if/because he_will_be_old not he_will_turn_aside from÷it.
@@ -695,7 +695,7 @@
 \v 22 Do_not rob a_poor_\add person\add* if/because \add is\add*_poor he and÷do_not crush a_poor_\add person\add* at÷gate.
 \v 23 If/because \nd YHWH\nd* he_will_conduct case_of÷their and÷he_will_rob DOM \add those_of÷who\add*_rob_them life.
 \v 24 Do_not associate with a_master_of anger and=DOM a_person_of rage(s) not you_must_go.
-\v 25 Lest you_should_learn his\f + \fr 22:25 \ft OSHB variant note: ארחת/ו: (x-qere) 'אֹֽרְחֹתָ֑י/ו': lemma=734 n=1 morph=HNcbpc/Sp3ms id=202eu אֹֽרְחֹתָ֑י/ו\f* and÷you_will_take a_snare for÷self_of÷your.
+\v 25 Lest you_should_learn mmm\f + \fr 22:25 \ft OSHB variant note: ארחת/ו: (x-qere) 'אֹֽרְחֹתָ֑י/ו': lemma=734 n=1 morph=HNcbpc/Sp3ms id=202eu אֹֽרְחֹתָ֑י/ו\f* and÷you_will_take a_snare for÷self_of÷your.
 \v 26 Do_not be among÷\add those_who\add*_strike_of (of)_a_palm among÷who]_stand_surety_for debts.
 \v 27 If there_\add is\add*_not to/for=yourself(m) to÷pay to/for=what will_anyone_take bed_of÷your from÷under÷you.
 \v 28 Do_not displace a_boundary_of antiquity which ancestors_of÷your they_made.
@@ -745,7 +745,7 @@
 \v 4 And÷by÷knowledge rooms they_are_filled all_of wealth precious and÷pleasant.
 \v 5 A_man wise \add is\add*÷strength and÷a_person_of knowledge \add is\add*_making_firm strength.
 \v 6 If/because by÷guidance(s) you_will_make for÷yourself war and÷victory \add is\add*_in÷a_multitude counsellor[s].
-\v 7 \add Are\add*_high for÷a_fool wisdom(s) in÷gate not he_opens mouth_of÷his.
+\v 7 Wisdom(s) \add are\add*_high for÷a_fool in÷gate not he_opens mouth_of÷his.
 \v 8 \add one_who\add*_plans to÷do_evil to=him/it master_of plots people_will_call.
 \v 9 A_plan_of foolishness \add is\add*_sin and_\add is\add*÷an_abomination_of to/for=ʼĀdām/humankind a_mocker.
 \v 10 You_have_shown_yourself_without_courage in/on=day trouble \add is\add*_narrow strength_of÷your.
@@ -755,14 +755,14 @@
 \v 14 Thus know wisdom for÷self_of÷your if you_find_\add it\add* and÷there_\add is\add* a_future and÷hope_of÷your not it_will_be_cut_off.
 \v 15 Do_not lie_in_wait wicked_\add person\add* to_\add the\add*÷habitation_of a_righteous_\add person\add* do_not devastate place_of÷his_resting.\f + \fr 24:15 \ft OSHB note: Marks a place where we agree with BHQ against BHS in reading L.\f*\f + \fr 24:15 \ft OSHB note: We read one or more accents in L differently than BHS. Often this notation indicates a typographical error in BHS.\f*\f + \fr 24:15 \ft OSHB note: Marks an anomalous form.\f*
 \v 16 If/because seven_\add times\add* a_righteous_\add person\add* he_will_fall and÷he_will_rise and÷wicked_\add people\add* they_will_stumble in÷trouble.
-\v 17 When÷falls mmm\f + \fr 24:17 \ft OSHB variant note: אויבי/ך: (x-qere) 'אֽ֭וֹיִבְ/ךָ': lemma=341 n=1.0 morph=HVqrmsc/Sp2ms id=20UXx אֽ֭וֹיִבְ/ךָ\f*\f + \fr 24:17 \ft OSHB note: Yathir readings in L which we have designated as Qeres when both Dothan and BHS list a Qere.\f* do_not rejoice and÷when÷stumbles÷he not let_it_rejoice heart_of.
+\v 17 When÷falls mmm\f + \fr 24:17 \ft OSHB variant note: אויבי/ך: (x-qere) 'אֽ֭וֹיִבְ/ךָ': lemma=341 n=1.0 morph=HVqrmsc/Sp2ms id=20UXx אֽ֭וֹיִבְ/ךָ\f*\f + \fr 24:17 \ft OSHB note: Yathir readings in L which we have designated as Qeres when both Dothan and BHS list a Qere.\f* do_not rejoice and÷when÷he÷stumbles not heart_of÷your let_it_rejoice.
 \v 18 Lest \nd YHWH\nd* he_should_see and÷it_will_be_displeasing in÷eyes_of÷his and÷he_will_turn_back from÷towards÷him anger_of÷his.
 \v 19 Do_not fret_yourself by÷evil-doers do_not be_jealous of_(the)÷\add people\add*.
 \v 20 If/because not a_future it_will_belong to÷\add person\add* \add the\add*_lamp_of wicked_\add people\add* it_will_be_extinguished.
 \v 21 Fear DOM \nd YHWH\nd* my_son_of÷my and_\add the\add*÷king with \add those_who\add*_change do_not get_involved.
 \v 22 If/because suddenly calamity_of÷their it_will_arise and_\add the\add*÷disaster_of both_of=them who \add is\add*_knowing.
 \v 23 Also these \add belong\add*_to÷wise_\add people\add* to_pay_regard_to faces in÷judgement not \add is\add*_good.
-\v 24 \add one_who\add*_says to÷a_wicked_\add person\add* \add are\add*_righteous you they÷will_curse_him peoples they÷will_denounce_him nations.
+\v 24 \add one_who\add*_says to÷a_wicked_\add person\add* \add are\add*_righteous you peoples they÷will_curse_him nations they÷will_denounce_him.
 \v 25 And÷to÷\add who\add*_rebuke_\add him\add* it_will_be_pleasant and÷on÷them blessing_of good_thing[s] it_will_come.
 \v 26 Lips \add one_who\add*_brings_back words/messages straightforward he_kisses.
 \v 27 Establish on÷outside work_of÷your and÷make÷it_ready in_the=field to/for=you(fs) after and÷you_will_build house_of÷your.
@@ -772,19 +772,19 @@
 \v 31 And=BEHOLD/LO/SEE of_it_of÷all it_had_grown_up nettles surface_of÷its they_were_covered weeds and÷the_wall_of its_stones_of÷his it_was_broken_down.
 \v 32 And= I =I_saw I_set heart_of÷my I_saw I_received instruction.
 \v 33 A_little_of sleep(s) a_little_of slumber(s) a_little_of folding_of hands to÷rest.
-\v 34 And÷it_will_come going_about poverty_of÷your and÷lack(s)_of÷your like÷a_man shield.
+\v 34 And= poverty_of÷your =it_will_come going_about and÷lack(s)_of÷your like÷a_man shield.
 \c 25
 \nb
 \v 1 Also these \add are\add*_the_proverbs_of Shəlomoh/(Solomon) which they_copied the_men_of Ḩizqiy\sup yāh\sup* the_king_of Yəhūdāh/(Judah).
 \v 2 \add Is\add*_the_glory_of god to_conceal a_matter and÷\add is\add*_\add the\add*_glory_of kings to_search_out a_matter.
 \v 3 heaven for÷height and÷earth for÷depth and_\add the\add*÷heart_of kings there_\add is\add*_not searching.
-\v 4 Remove dross(es) from÷silver and=he/it_went_out for÷metalsmith a_vessel.
-\v 5 Remove \add the\add*_wicked to=(the)_face_of/in_front_of/before a_king and÷it_will_be_established in÷righteousness throne_of÷his.
+\v 4 Remove dross(es) from÷silver and= a_vessel =he/it_went_out for÷metalsmith.
+\v 5 Remove \add the\add*_wicked to=(the)_face_of/in_front_of/before a_king and= throne_of÷his =it_will_be_established in÷righteousness.
 \v 6 Do_not claim_honour to=(the)_face_of/in_front_of/before a_king and÷in_\add the\add*÷place_of great_\add people\add* do_not stand.
 \v 7 If/because \add is\add*_good to_say to/for=yourself(m) come_up here more÷than÷setting_you_low to=(the)_face_of/in_front_of/before a_noble_\add person\add* \add that\add*_which eyes_of÷your they_have_seen.
 \v 8 Do_not go_forth to÷contest_a_lawsuit quickly lest what will_you_do at÷end_of÷its when= neighbour_of÷your =puts_to_shame you.
 \v 9 Case_of÷your_own conduct with neighbour_of÷your and_\add the\add*÷secret another_\add person\add* do_not reveal.
-\v 10 Lest he÷should_bring_you_shame \add one_who\add*_hears and÷your_bad_of÷report not it_will_turn_back.
+\v 10 Lest \add one_who\add*_hears he÷should_bring_you_shame and÷your_bad_of÷report not it_will_turn_back.
 \v 11 Apples_of gold in÷carvings_of silver a_message spoken on times_of÷its_proper.
 \v 12 An_earring_of gold and÷an_ornament_of gold \add one_who\add*_reproves wise on an_ear listening.
 \v 13 \add Is\add*_like_\add the\add*÷cold_of snow in/on=day harvest an_envoy faithful to÷\add those_of÷who\add*_sent_him and÷the_life_of his_masters_of÷his he_will_restore.
@@ -808,7 +808,7 @@
 \v 1 Like÷snow in÷summer and÷like÷rain at÷harvest so not \add is\add*_suitable for÷a_fool honour.
 \v 2 Like÷bird for÷fluttering like÷swallow for÷flying so a_curse_of without_cause to÷him\f + \fr 26:2 \ft OSHB variant note: לא: (x-qere) 'ל֣/וֹ': lemma=l morph=HR/Sp3ms id=209wB ל֣/וֹ\f* it_will_come.
 \v 3 A_whip \add is\add*_for÷horse a_bridle \add is\add*_for÷donkey and÷a_rod \add is\add*_for_\add the\add*÷back_of fools.
-\v 4 Do_not answer a_fool according÷to_of÷his_foolishness lest you_should_become_like for=him/it also you.
+\v 4 Do_not answer a_fool according÷to_of÷his_foolishness lest also you you_should_become_like for=him/it.
 \v 5 Answer a_fool according÷to_of÷his_foolishness lest he_should_be wise in÷his_own_of÷eyes.
 \v 6 \add one_who\add*_cuts_off feet violence \add one_who\add*_drinks \add one_who\add*_sends words/messages by_\add the\add*÷hand_of a_fool.
 \v 7 Legs they_hang_down from÷a_lame_\add person\add* and÷a_proverb in_\add the\add*÷mouth_of fools.
@@ -828,7 +828,7 @@
 \v 21 Charcoal to÷burning_coals and÷wood(s) to÷fire and÷a_person_of contentions\f + \fr 26:21 \ft OSHB variant note: מדונים: (x-qere) 'מִ֝דְיָנִ֗ים': lemma=4079 n=0.0 morph=HNcmpa id=20NA8 מִ֝דְיָנִ֗ים\f* to÷kindling strife.
 \v 22 \add The\add*_words/messages_of a_slanderer \add are\add*_like÷delicacies and÷they they_go_down \add the\add*_chambers_of \add the\add*_belly.
 \v 23 Silver_of dross(es) overlaid on earthenware lips burning and÷a_heart_of evil.
-\v 24 His\f + \fr 26:24 \ft OSHB variant note: ב/שפת/ו: (x-qere) 'בִּ֭/שְׂפָתָי/ו': lemma=b/8193 n=1.0 morph=HR/Ncfdc/Sp3ms id=20RP4 בִּ֭/שְׂפָתָי/ו\f* \add one_who\add*_hates he_disguises_himself and÷in÷his_inner_of÷being he_puts deceit.
+\v 24 In/on/at/with\f + \fr 26:24 \ft OSHB variant note: ב/שפת/ו: (x-qere) 'בִּ֭/שְׂפָתָי/ו': lemma=b/8193 n=1.0 morph=HR/Ncfdc/Sp3ms id=20RP4 בִּ֭/שְׂפָתָי/ו\f* \add one_who\add*_hates he_disguises_himself and÷in÷his_inner_of÷being he_puts deceit.
 \v 25 If/because voice_of÷his he_will_make_favourable do_not trust in/on/over=him/it if/because seven abominations \add are\add*_in÷heart_of÷his.
 \v 26 Hatred it_covers_itself with÷deception wickedness_of÷his it_will_be_revealed in_\add the\add*÷assembly.
 \v 27 \add one_who\add*_digs a_pit in÷it he_will_fall and÷\add one_who\add*_rolls a_stone to=him/it it_will_return.
@@ -836,7 +836,7 @@
 \c 27
 \nb
 \v 1 Do_not boast in/on=day tomorrow if/because not you_know what a_day will_it_bring_forth.
-\v 2 Let÷him_praise_you a_stranger and=not mouth_of÷your_own a_foreigner and÷not lips_of÷your_own.
+\v 2 A_stranger let÷him_praise_you and=not mouth_of÷your_own a_foreigner and÷not lips_of÷your_own.
 \v 3 \add The\add*_weight_of a_stone and÷the_burden_of (the)÷sand and_\add the\add*÷provocation_of a_fool \add is\add*_heavy more÷than_of÷both_of_them.
 \v 4 \add The\add*_cruelty_of rage and_\add the\add*÷flood_of anger and÷who will_he_stand to=(the)_face_of/in_front_of/before jealousy.
 \v 5 \add Is\add*_good\f + \fr 27:5 \ft OSHB note: Marks a place where we agree with BHQ against BHS in reading L.\f*\f + \fr 27:5 \ft OSHB note: We read one or more accents in L differently than BHS. Often this notation indicates a typographical error in BHS.\f* rebuke uncovered more÷than_love hidden.
@@ -854,11 +854,11 @@
 \v 17 Iron by÷iron it_grows_sharp and÷anyone he_sharpens the_face_of his/its=neighbour.
 \v 18 \add one_who\add*_keeps_of a_fig_tree he_will_eat fruit_of÷its and÷\add one_who\add*_protects master(s)_of÷his he_will_be_honoured.
 \v 19 Like÷water the÷face to÷face so the_heart_of the=humankind to÷person.
-\v 20 Shəʼōl and\f + \fr 27:20 \ft OSHB variant note: ו/אבדה: (x-qere) 'וַ֭/אֲבַדּוֹ': lemma=c/10 n=1.0 morph=HC/Ncmsc id=20mvX וַ֭/אֲבַדּוֹ\f* not they_are_satisfied and÷the_eyes_of the=humankind not they_are_satisfied.
+\v 20 Shəʼōl and÷ʼAⱱaddōn_of\f + \fr 27:20 \ft OSHB variant note: ו/אבדה: (x-qere) 'וַ֭/אֲבַדּוֹ': lemma=c/10 n=1.0 morph=HC/Ncmsc id=20mvX וַ֭/אֲבַדּוֹ\f* not they_are_satisfied and÷the_eyes_of the=humankind not they_are_satisfied.
 \v 21 A_crucible \add is\add*_for÷silver and÷a_furnace \add is\add*_for÷gold and÷a_person \add is\add*_to÷the_mouth_of his_praise_of÷his.
-\v 22 If you_will_pound DOM the÷fool in÷mortar in_the=middle the÷grain(s) with÷pestle not it_will_depart from÷with÷him foolishness_of÷his.
+\v 22 If you_will_pound DOM the÷fool in÷mortar in_the=middle the÷grain(s) with÷pestle not foolishness_of÷his it_will_depart from÷with÷him.
 \v 23 Well_(know) you_will_know the_face_of your_flock_of÷your set heart_of÷your to_\add the\add*÷herds.
-\v 24 If/because not \add is\add*÷forever wealth and=if a_crown \add is\add*_to and÷a_generation\f + \fr 27:24 \ft OSHB variant note: דור: (x-qere) 'וָ/דֽוֹר': lemma=c/1755 n=0 morph=HC/Ncmsa id=20U84 וָ/דֽוֹר\f*.
+\v 24 If/because not \add is\add*÷forever wealth and=if a_crown \add is\add*_to÷a_generation and÷a_generation\f + \fr 27:24 \ft OSHB variant note: דור: (x-qere) 'וָ/דֽוֹר': lemma=c/1755 n=0 morph=HC/Ncmsa id=20U84 וָ/דֽוֹר\f*.
 \v 25 Grass it_disappears and= fresh_grass =it_appears and= \add the\add*_vegetation(s)_of \add the\add*_mountains =they_are_gathered.
 \v 26 lambs \add are\add*_for÷clothing_of÷your and÷\add are\add*_\add the\add*_price_of a_field goats.
 \v 27 And÷a_sufficiency_of \add the\add*_milk_of goats \add is\add*_for÷food_of÷your for÷the_food_of your_household_of÷your and÷life of÷maids_of÷your.
@@ -885,13 +885,13 @@
 \v 19 \add one_who\add*_tills_of land_of÷his he_will_be_satisfied food and÷\add one_who\add*_pursues worthless_\add things\add* he_will_be_satisfied poverty.
 \v 20 A_person_of faithfulness(es) \add will_be\add*_great_of blessings and÷\add one_who\add*_hastens to÷gain_riches not he_will_go_unpunished.
 \v 21 To_pay_regard_to faces not \add is\add*_good and÷on a_piece_of bread a_man he_will_transgress.
-\v 22 \add Is\add*_hastening to÷wealth a_person_of evil_of eye and=not he_knows if/because_that poverty it÷will_come_to_him.
+\v 22 A_person_of evil_of eye \add is\add*_hastening to÷wealth and=not he_knows if/because_that poverty it÷will_come_to_him.
 \v 23 \add one_who\add*_reproves a_person after favour he_will_find more÷than_\add one_who\add*_makes_smooth \add the\add*_tongue.
 \v 24 \add one_who\add*_robs his/its=father and÷mother_of÷his and÷\add one_who\add*_says there_\add is\add*_not a_transgression \add is\add*_a_companion he of÷a_person destruction.
 \v 25 A_\add person\add*_arrogant_of self he_stirs_up strife and÷\add one_who\add*_relies on \nd YHWH\nd* he_will_be_made_fat.
 \v 26 \add one_who\add*_trusts in÷his_own_of÷heart he \add is\add*_a_fool and÷\add one_who\add*_walks in÷wisdom he he_will_be_delivered.
 \v 27 \add one_who\add*_gives to÷poor there_\add is\add*_not lack and÷\add one_who\add*_hides eyes_of÷his \add is\add*_great_of curses.
-\v 28 When= wicked_\add people\add* =arise everyone he_hides_himself and÷when÷perish÷they righteous_\add people\add* they_increase.
+\v 28 When= wicked_\add people\add* =arise everyone he_hides_himself and÷when÷they÷perish righteous_\add people\add* they_increase.
 \c 29
 \nb
 \v 1 A_person_of rebukes \add who\add*_stiffens a_neck suddenness he_will_be_broken and÷there_\add will\add*_not_\add be\add* healing.
@@ -932,14 +932,14 @@
 \v 7 Two_\add things\add* I_ask from÷with÷you do_not withhold_\add them\add* from÷me before÷before I_will_die.
 \v 8 Deceitfulness and÷a_message_of falsehood put_far_away from÷me poverty and÷wealth do_not give to=me let÷me_devour the_food_of my_allotment_of÷my.
 \v 9 Lest I_should_be_satisfied and÷I_will_deny and÷I_will_say who \add is\add*_\nd YHWH\nd* and÷lest I_should_become_impoverished and÷I_will_steal and÷I_will_seize the_name_of my_god_of÷my.
-\v 10 Do_not slander a_slave to his\f + \fr 30:10 \ft OSHB variant note: אדנ/ו: (x-qere) 'אֲדֹנָ֑י/ו': lemma=113 n=1 morph=HNcmpc/Sp3ms id=206WH אֲדֹנָ֑י/ו\f* lest he÷should_curse_you and÷you_will_be_held_guilty.
+\v 10 Do_not slander a_slave to master(s)_of÷his\f + \fr 30:10 \ft OSHB variant note: אדנ/ו: (x-qere) 'אֲדֹנָ֑י/ו': lemma=113 n=1 morph=HNcmpc/Sp3ms id=206WH אֲדֹנָ֑י/ו\f* lest he÷should_curse_you and÷you_will_be_held_guilty.
 \v 11 A_generation his/its=father it_curses and=DOM his/its=mother not it_blesses.
 \v 12 A_generation \add is\add*_pure in÷its_own_of÷eyes and÷from÷excrement_of÷its not it_has_been_washed.
 \v 13 A_generation how eyes_of÷its they_are_raised and÷eyelids_of÷its they_are_lifted_up.
 \v 14 A_generation \add are\add*_swords teeth_of÷its and_\add are\add*÷knives fangs_of÷its\f + \fr 30:14 \ft OSHB note: We read one or more accents in L differently from BHQ.\f* to÷devour afflicted_\add people\add* from_\add the\add*÷earth and÷needy_\add people\add* from=humankind.
 \v 15 \add Belong\add*_to÷a_leech two_of daughters give give three_\add things\add* they not they_are_satisfied four_\add things\add* not they_say enough.
 \v 16 Shəʼōl and÷barrenness_of a_womb land \add which\add*_not it_is_satisfied water and÷fire \add which\add*_not it_says enough.
-\v 17 An_eye \add which\add*_it_mocks (to)_a÷father and_\add which\add*÷it_despises (to)÷obedience_of a_mother they÷will_peck_it_out \add the\add*_ravens_of \add the\add*_wadi and÷they÷will_eat_it \add the\add*_young_of an_eagle.
+\v 17 An_eye \add which\add*_it_mocks (to)_a÷father and_\add which\add*÷it_despises (to)÷obedience_of a_mother \add the\add*_ravens_of \add the\add*_wadi they÷will_peck_it_out and= \add the\add*_young_of an_eagle =they÷will_eat_it.
 \v 18 Three_\add things\add* they they_are_\add too\add*_wonderful for÷me and\f + \fr 30:18 \ft OSHB variant note: ו/ארבע: (x-qere) 'וְ֝/אַרְבָּעָ֗ה': lemma=c/702 n=0.0 morph=HC/Acmsa id=20XRp וְ֝/אַרְבָּעָ֗ה\f* not I÷know_them.
 \v 19 The_way_of the_eagle in÷heavens \add the\add*_way_of a_snake on a_rock \add the\add*_way_of a_ship in_\add the\add*÷heart_of \add the\add*_sea and_\add the\add*÷way_of a_man with÷a_young_woman.
 \v 20 \add Is\add*_thus \add the\add*_way_of a_woman adulterous she_eats and÷she_wipes_clean mouth_of÷her and÷she_says not I_have_done wickedness.
@@ -949,7 +949,7 @@
 \v 24 Four_\add things\add* they \add are\add*_small_\add things\add*_of \add the\add*_earth and÷they \add are\add*_wise_\add things\add* made_wise.
 \v 25 The÷ants \add are\add*_a_people not strong and÷they_prepared in÷summer food_of÷their.
 \v 26 Rock_badgers \add are\add*_a_people not mighty and÷they_made in÷rock[s] home_of÷their.
-\v 27 A_king there_\add is\add*_not for÷locust and=he/it_went_out dividing of_it_of÷all.
+\v 27 A_king there_\add is\add*_not for÷locust and= of_it_of÷all =he/it_went_out dividing.
 \v 28 A_lizard in÷two_hands you_will_grasp and=she \add is\add*_in_\add the\add*÷palaces_of a_king.
 \v 29 Three_\add things\add* they \add are\add*_doing_well_of step and÷four_\add things\add* \add are\add*_doing_well_of (of)_to_walk.
 \v 30 A_lion \add is\add*_mighty among÷animal[s] and=not it_turns_back from=face/in_front_of anything.
@@ -958,7 +958,7 @@
 \v 33 If/because squeezing_of milk it_brings_forth curd[s] and÷squeezing_of a_nose it_brings_forth blood and÷squeezing anger(s) it_brings_forth strife.
 \c 31
 \nb
-\v 1 The_words/messages_of Ləmū\sup ʼēl\sup* \add the\add*_king an_oracle which she÷instructed_him his/its=mother.
+\v 1 The_words/messages_of Ləmū\sup ʼēl\sup* \add the\add*_king an_oracle which his/its=mother she÷instructed_him.
 \v 2 What my_son_of÷my and÷what Oh_son_of my_womb_of÷my and÷what Oh_son_of my_vows_of÷my.
 \v 3 Do_not give to÷women strength_of÷your and÷ways_of÷your to÷wiping_out kings.
 \v 4 Not \add is\add*_for÷kings Oh_Ləmū\sup ʼēl\sup* not for÷kings to_drink wine and÷for÷rulers where\f + \fr 31:4 \ft OSHB variant note: או: (x-qere) 'אֵ֣י': lemma=335 morph=HTi id=20nHM אֵ֣י\f* strong_drink.
@@ -968,19 +968,19 @@
 \v 8 Open mouth_of÷your for_\add the\add*÷dumb to \add the\add*_cause_of all_of \add the\add*_sons_of passing_away.
 \v 9 Open mouth_of÷your judge righteousness and÷plead_the_cause_of \add the\add*_poor and_\add the\add*÷needy.
 \v 10 A_wife_of ability who will_he_find and_\add is\add*÷far more÷than_corals price_of÷her.
-\v 11 It_trusts in÷her the_heart_of her_husband_of÷her and÷gain not he_lacks.
+\v 11 The_heart_of her_husband_of÷her it_trusts in÷her and÷gain not he_lacks.
 \v 12 She÷does_to_him good and=not evil all_of the_days_of her_life_of÷her.\f + \fr 31:12 \ft OSHB note: We agree with both BHS 1997 and BHQ on an unexpected reading.\f*
 \v 13 She_seeks wool and÷flax(es) and÷she_worked in÷the_delight_of her_hands_of÷her.
 \v 14 She_is like_\add the\add*÷ships_of a_trader from÷a_distance she_brings food_of÷her.
 \v 15 And=she/it_arose when÷still night and=she/it_gave food to÷household_of÷her and÷an_allotted_portion to÷her_female_of÷servants.
 \v 16 She_considers a_field and÷she÷took_it from_the=fruit her_hands_of÷her she_plants\f + \fr 31:16 \ft OSHB variant note: נטע: (x-qere) 'נָ֣טְעָה': lemma=5193 morph=HVqp3fs id=20ATh נָ֣טְעָה\f* a_vineyard.
 \v 17 She_girds with÷strength loins_of÷her and÷she_strengthened arms_of÷her.
-\v 18 She_tastes if/because_that \add is\add*_good profit_of÷her_trading not it_is_extinguished in/on/at/with\f + \fr 31:18 \ft OSHB variant note: ב/ליל: (x-qere) 'בַ/לַּ֣יְלָה': lemma=b/3915 morph=HRd/Ncmsa id=20UMb בַ/לַּ֣יְלָה\f* lamp_of÷her.
+\v 18 She_tastes if/because_that \add is\add*_good profit_of÷her_trading not it_is_extinguished in÷night\f + \fr 31:18 \ft OSHB variant note: ב/ליל: (x-qere) 'בַ/לַּ֣יְלָה': lemma=b/3915 morph=HRd/Ncmsa id=20UMb בַ/לַּ֣יְלָה\f* lamp_of÷her.
 \v 19 Hands_of÷her she_stretches_out on÷distaff and÷palms_of÷her they_grasp \add the\add*_spindle.
 \v 20 Palm_of÷her she_spreads_out to_(the)÷\add person\add* and÷hands_of÷her she_stretches_out to÷\add person\add*.
 \v 21 Not she_is_afraid for÷household_of÷her from÷snow if/because all_of household_of÷her \add is\add*_clothed scarlet(s).
 \v 22 Coverings she_makes for÷herself \add is\add*_fine_linen and÷purple clothing_of÷her.
-\v 23 \add Is\add*_known in÷gates husband_of÷her when÷sits÷he with \add the\add*_elders_of \add the\add*_land.
+\v 23 Husband_of÷her \add is\add*_known in÷gates when÷he÷sits with \add the\add*_elders_of \add the\add*_land.
 \v 24 Linen_garment[s] she_makes and÷she_sold and÷a_belt she_supplies to÷merchants.
 \v 25 \add Is\add*_strength and÷honour clothing_of÷her and÷she_laughed to÷a_day future.
 \v 26 Her/its=mouth she_opens with÷wisdom and÷instruction_of loyalty \add is\add*_on tongue_of÷her.
@@ -988,4 +988,4 @@
 \v 28 Sons_of÷her they_rise_up and÷they÷called_her_blessed husband_of÷her and÷he÷praised_her.\f + \fr 31:28 \ft OSHB note: Marks a place where we agree with BHQ against BHS in reading L.\f*\f + \fr 31:28 \ft OSHB note: We read one or more accents in L differently than BHS. Often this notation indicates a typographical error in BHS.\f*\f + \fr 31:28 \ft OSHB note: Marks an anomalous form.\f*
 \v 29 Many daughters they_have_done ability and÷you you_have_gone_up above of_them_of÷all.
 \v 30 \add Is\add*_deception (the)÷grace and=Abel (the)÷beauty a_woman fearing_of (of)_\nd YHWH\nd* she she_will_be_praised.
-\v 31 Give to/for=her/it from_the=fruit her_hands_of÷her and÷let÷them_praise_her in÷gates works_of÷her.
+\v 31 Give to/for=her/it from_the=fruit her_hands_of÷her and= works_of÷her =let÷them_praise_her in÷gates.

@@ -5,7 +5,7 @@
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \rem The parsed Hebrew text used to create this file is Copyright © 2019 by https://hb.openscriptures.org
 \rem Our English glosses are released CC0 by https://Freely-Given.org
-\rem ESFM file created 2026-11-27 10:30 by extract_glossed_OSHB_OT_to_ESFM v1.0.10
+\rem ESFM file created 2026-11-30 15:48 by extract_glossed_OSHB_OT_to_ESFM v1.0.11
 \rem ESFM file edited by ScriptedBibleEditor v0.8.3 using ScriptedOTUpdates
 \h Song of Shəlomoh/(Solomon)
 \toc1 Song of Shəlomoh
@@ -17,9 +17,9 @@
 \v 1 The_song_of the_songs which \add is\add*_of÷Shəlomoh.
 \v 2 Let÷him_kiss_me from÷the_kisses_of his_mouth_of÷his if/because \add are\add*_good love(s)_of÷your more÷than_wine.
 \v 3 To÷odour oils_of÷your \add are\add*_good \add is\add*_oil \add which\add*_it_is_poured_out your(ms)=name therefore yes/correct/thus/so young_women they÷love_you.
-\v 4 Draw÷me after÷you let_us_run he÷has_brought_me the=king chambers_of÷his let_us_be_glad and÷let_us_rejoice on/over=you(fs) let_us_bring_to_remembrance love(s)_of÷your more÷than_wine uprightness(es) they÷love_you.
+\v 4 Draw÷me after÷you let_us_run the=king he÷has_brought_me chambers_of÷his let_us_be_glad and÷let_us_rejoice on/over=you(fs) let_us_bring_to_remembrance love(s)_of÷your more÷than_wine uprightness(es) they÷love_you.
 \v 5 \add Am\add*_black I and÷lovely Oh_daughters_of Yərūshālaim/(Jerusalem) like÷the_tents_of Qēdār like÷the_tent_curtains_of Shəlomoh.
-\v 6 Do_not look÷at_me who÷I \add am\add*_blackish whom÷it÷has_looked_on_me the÷sun the_sons_of my_mother_of÷my they_were_angry with÷me they÷made_me \add one_who\add*_keeps DOM the÷vineyards vineyard_of÷my_own which_\add belongs\add*÷to÷me not I_have_kept.
+\v 6 Do_not look÷at_me who÷I \add am\add*_blackish whom= the÷sun =it÷has_looked_on_me the_sons_of my_mother_of÷my they_were_angry with÷me they÷made_me \add one_who\add*_keeps DOM the÷vineyards vineyard_of÷my_own which_\add belongs\add*÷to÷me not I_have_kept.
 \v 7 Tell to/for=me Oh= self_of÷my =\add the\add*_\add one\add*_whom_it_loves where will_you_graze where will_you_make_\add them\add*_lie_down at÷noon(s) which÷why will_I_be like÷a_veiled_\add woman\add* with the_flocks_of your(pl)_companions_of÷your.
 \v 8 If not you_know to/for=you(fs) Oh÷beautiful_\add one\add* among÷women go_out to/for=you(fs) in÷the_footprints_of the_flock and÷pasture DOM goats_of÷your_young at the_dwelling_places_of the_shepherds.
 \v 9 To÷mare_of÷my among÷the_chariots_of Parˊoh I÷liken_you my_friend_of÷my.
@@ -30,7 +30,7 @@
 \v 14 \add Is\add*_(the)_cluster_of (the)÷henna_blossom lover_of÷my to=me in÷the_vineyards_of ˊĒyn.
 \v 15 Here÷you \add are\add*_beautiful my_friend_of÷my here÷you \add are\add*_beautiful eyes_of÷your \add are\add*_doves.
 \v 16 Here÷you\f + \fr 1:16 \ft OSHB note: We read one or more accents in L differently from BHQ.\f*\f + \fr 1:16 \ft OSHB note: We read one or more accents in L differently than BHS. Often this notation indicates a typographical error in BHS.\f* \add are\add*_beautiful my_lover_of÷my also pleasant also couch_of÷our \add is\add*_luxuriant.
-\v 17 The_beams_of our_houses_of \add are\add*_cedar(s) mmm\f + \fr 1:17 \ft OSHB variant note: רחיט/נו: (x-qere) 'רַהִיטֵ֖/נוּ': lemma=7351 n=0.0 morph=HNcmsc/Sp1cp id=222Kt רַהִיטֵ֖/נוּ\f* \add are\add*_cypress(es).
+\v 17 The_beams_of our_houses_of÷our \add are\add*_cedar(s) rafters_of÷our\f + \fr 1:17 \ft OSHB variant note: רחיט/נו: (x-qere) 'רַהִיטֵ֖/נוּ': lemma=7351 n=0.0 morph=HNcmsc/Sp1cp id=222Kt רַהִיטֵ֖/נוּ\f* \add are\add*_cypress(es).
 \c 2
 \nb
 \v 1 I \add am\add*_the_crocus_of (the)÷Shārōn (the)_lily_of the_valleys.
@@ -43,7 +43,7 @@
 \v 8 The_sound_of my_lover_of÷my THERE this \add he\add*_\add is\add*_coming \add he\add*_\add is\add*_leaping over the÷mountains \add he\add*_\add is\add*_bounding over the÷hills.
 \v 9 Lover_of÷my \add is\add*_like (to)_a÷gazelle or (to)÷\add the\add*_fawn_of the_deer(s) THERE this \add he\add*_\add is\add*_standing behind wall_of÷our \add he\add*_\add is\add*_gazing from the÷windows \add he\add*_\add is\add*_peering from the÷lattices.
 \v 10 Lover_of÷my he_answered and=saying(ms) to=me arise to/for=you(fs) my_friend_of÷my my_beautiful_of÷\add one\add* and÷come to/for=you(fs).
-\v 11 If/because THERE the\f + \fr 2:11 \ft OSHB variant note: ה/סתו: (x-qere) 'הַ/סְּתָ֖יו': lemma=d/5638 n=1.0 morph=HTd/Ncmsa id=22ibe הַ/סְּתָ֖יו\f* it_has_passed rain it_has_passed_away it_has_gone to=him/it.
+\v 11 If/because THERE the÷winter\f + \fr 2:11 \ft OSHB variant note: ה/סתו: (x-qere) 'הַ/סְּתָ֖יו': lemma=d/5638 n=1.0 morph=HTd/Ncmsa id=22ibe הַ/סְּתָ֖יו\f* it_has_passed the÷rain it_has_passed_away it_has_gone to=him/it.
 \v 12 The÷blossoms they_have_appeared in/on_the=earth the_time_of (the)÷pruning it_has_arrived and÷the_sound_of the_turtle-dove it_has_been_heard in÷land_of÷our.
 \v 13 The_fig÷tree it_has_ripened figs_of÷its_early and÷the÷vines blossom they_have_given_forth odour arise wwww\f + \fr 2:13 \ft OSHB variant note: לכי: (x-qere) 'לָ֛/ךְ': lemma=l n=0.0.0 morph=HR/Sp2fs id=22GpK לָ֛/ךְ\f* my_friend_of÷my my_beautiful_of÷\add one\add* and÷come to/for=you(fs).
 \v 14 My_dove_of÷my in÷the_clefts_of the_rock in÷the_hiding_place_of the_steep_place let÷me_see DOM form_of÷your\f + \fr 2:14 \ft OSHB note: Marks a place where we agree with BHQ against BHS in reading L.\f*\f + \fr 2:14 \ft OSHB note: Marks an anomalous form.\f*\f + \fr 2:14 \ft OSHB note: We read punctuation in L differently from BHS.\f* cause÷me_to_hear DOM voice_of÷your if/because voice_of÷your \add is\add*_sweet and÷form_of÷your \add is\add*_lovely.
@@ -54,15 +54,15 @@
 \nb
 \v 1 On bed_of÷my in÷nights I_sought DOM \add the= self_of÷my =one\add*_whom_it_loves I÷sought_him and=not I÷found_him.
 \v 2 I_will_arise please and÷I_will_go_around in÷city in÷streets and÷in÷places I_will_seek DOM \add the= self_of÷my =one\add*_whom_it_loves I÷sought_him and=not I÷found_him.
-\v 3 They÷found_me the÷watchmen \add who\add*_go÷around in÷city DOM \add the= self_of÷my =one\add*_whom_it_loves have_you(pl)_seen.
+\v 3 The÷watchmen \add who\add*_go÷around in÷city they÷found_me DOM \add the= self_of÷my =one\add*_whom_it_loves have_you(pl)_seen.
 \v 4 Like÷a_little that÷I_had_passed_away from=them until that÷I_found DOM \add the= self_of÷my =one\add*_whom_it_loves I÷grasped_him and=not I÷let_him_go until that÷I÷had_brought_him to the_house_of my_mother_of÷my and=near/to the_room_of \add the_one_who\add*_conceived_me.
 \v 5 I_adjure you(pl) Oh_daughters_of Yərūshālaim/(Jerusalem) by÷gazelles or by÷the_does_of the=field if you(pl)_will_awaken and=if you(pl)_will_arouse DOM (the)÷love until that÷it_will_please.
 \v 6 Who this \add is\add*_coming_up from the÷wilderness like÷columns_of smoke \add she_is\add*_perfumed_of myrrh and÷frankincense from=all \add the\add*_scent-powder_of a_trader.
 \v 7 THERE bed_of÷his which_\add belongs\add*÷to÷Shəlomoh/(Solomon) sixty warriors \add are\add*_around to/for=her/it some÷of_the_warriors_of Yisrā\sup ʼēl\sup*/(Israel).
 \v 8 Of_them_of÷all\f + \fr 3:8 \ft OSHB note: We read the punctuation in L differently from BHQ.\f* \add are\add*_grasped_of a_sword trained_of warfare each_one sword_of÷his \add is\add*_on thigh_of÷his from÷dread in÷nights.\f + \fr 3:8 \ft OSHB note: Marks a place where we agree with BHQ against BHS in reading L.\f*\f + \fr 3:8 \ft OSHB note: Marks an anomalous form.\f*\f + \fr 3:8 \ft OSHB note: We read punctuation in L differently from BHS.\f*
-\v 9 A_litter he_has_made to=him/it the=king Shəlomoh from_(the)÷wood(s)_of (the)÷Ləⱱānōn.
+\v 9 A_litter the=king Shəlomoh he_has_made to=him/it from_(the)÷wood(s)_of (the)÷Ləⱱānōn.
 \v 10 Posts_of÷its he_made silver back_of÷its gold seat_of÷its purple_wool middle_of÷its \add was\add*_fitted_out leather from÷the_daughters_of Yərūshālaim/(Jerusalem).
-\v 11 Come_out and÷look Oh_daughters_of Tsiyyōn/(Zion) on÷king Shəlomoh on÷crown which÷she_crowned for=him/it his/its=mother in/on=day his_wedding_of÷his and÷on÷the_day_of the_rejoicing_of his/its=heart.
+\v 11 Come_out and÷look Oh_daughters_of Tsiyyōn/(Zion) on÷king Shəlomoh on÷crown which= his/its=mother =she_crowned for=him/it in/on=day his_wedding_of÷his and÷on÷the_day_of the_rejoicing_of his/its=heart.
 \c 4
 \nb
 \v 1 Here÷you \add are\add*_beautiful my_friend_of÷my here÷you \add are\add*_beautiful eyes_of÷your \add are\add*_doves from÷behind to÷veil_of÷your hair_of÷your \add is\add*_like_(the)÷flock_of (the)÷she-goats which÷they_have_descended from=hill of_Gilˊād.
@@ -73,7 +73,7 @@
 \v 6 Until that= the=day =it_will_breathe and= the÷shadows =they_will_flee I_will_go to=me to the_mountain_of (the)÷myrrh and=near/to the_hill_of (the)÷frankincense.
 \v 7 Of_you_of÷all \add is\add*_beautiful my_friend_of÷my and÷blemish there_\add is\add*_not on/over=you(fs).
 \v 8 With÷me from÷Ləⱱānōn Oh_bride with÷me from÷Ləⱱānōn you_will_come you_will_come_down from÷the_top_of ʼAmānāh from÷the_top_of Sənīr and÷Ḩermōn from_\add the\add*÷dens_of lions from_\add the\add*÷mountains_of leopards.
-\v 9 You÷have_stolen_my_heart my_sister_of÷my bride you÷have_stolen_my_heart in/on/at/with\f + \fr 4:9 \ft OSHB variant note: ב/אחד: (x-qere) 'בְּ/אַחַ֣ת': lemma=b/259 morph=HR/Acfsa id=22zCS בְּ/אַחַ֣ת\f* of÷eyes_of÷your one_of necklace of÷necklaces_of÷your.
+\v 9 You÷have_stolen_my_heart my_sister_of÷my bride you÷have_stolen_my_heart in/on/at/with\f + \fr 4:9 \ft OSHB variant note: ב/אחד: (x-qere) 'בְּ/אַחַ֣ת': lemma=b/259 morph=HR/Acfsa id=22zCS בְּ/אַחַ֣ת\f* of÷eyes_of÷your with÷one_of necklace of÷necklaces_of÷your.
 \v 10 How love(s)_of÷your they_are_beautiful my_sister_of÷my bride how love(s)_of÷your they_are_good more÷than_wine and÷the_odour_of your(pl)_oils_of÷your from=all spices.
 \v 11 Honey lips_of÷your they_drip Oh_bride honey and÷milk \add are\add*_under tongue_of÷your and÷the_odour_of your(pl)_garments_of÷your \add is\add*_like÷the_odour_of Ləⱱānōn.
 \v 12 \add Is\add*_a_garden locked sister_of÷my bride a_spring locked a_spring sealed_up.
@@ -89,7 +89,7 @@
 \v 4 Lover_of÷my he_sent his/its=hand from the÷hole and÷inward_parts_of÷my they_were_turbulent on/upon/above=him/it.
 \v 5 I I_arose to÷open to÷lover_of÷my and÷hands_of÷my they_dripped myrrh and÷fingers_of÷my myrrh flowing on the_handles_of the_bolt.
 \v 6 I I_opened to÷lover_of÷my and÷lover_of÷my he_had_turned_away he_had_passed_away being_of÷my it_went_out when÷he÷turned_aside I÷sought_him and=not I÷found_him I÷called_him and=not he÷answered_me.
-\v 7 They÷found_me the÷watchmen \add who\add*_go÷around in÷city they÷struck_me they÷wounded_me they_lifted DOM shawl_of÷my from÷on÷me the_watchmen_of the_walls.
+\v 7 The÷watchmen \add who\add*_go÷around in÷city they÷found_me they÷struck_me they÷wounded_me the_watchmen_of the_walls they_lifted DOM shawl_of÷my from÷on÷me.
 \v 8 I_adjure you(pl) Oh_daughters_of Yərūshālaim/(Jerusalem) if you(pl)_will_find DOM lover_of÷my what will_you(pl)_tell to=him/it that÷weak_of love I.
 \v 9 How_\add is\add* lover_of÷your more÷than_a_lover Oh÷beautiful_\add one\add* among÷women how lover_of÷\add is\add*_your more÷than_a_lover that÷thus you÷have_adjured_us.
 \v 10 Lover_of÷my \add is\add*_dazzling and÷ruddy \add he\add*_\add is\add*_conspicuous more÷than_ten_thousand.
@@ -109,7 +109,7 @@
 \v 6 Teeth_of÷your \add are\add*_like_(the)÷flock_of (the)÷ewes which÷they_have_come_up from the÷washing which÷all_of÷of_them \add are\add*_bearing_twins and_\add one\add*÷deprived_of_offspring there_\add is\add*_not among÷them.
 \v 7 \add Is\add*_like_(the)÷slice_of (the)÷pomegranate temple_of÷your from÷behind to÷veil_of÷your.
 \v 8 \add Are\add*_sixty they queens and=eighty concubines and÷young_women there_\add is\add*_not number.
-\v 9 \add Is\add*_one she dove_of÷my my_perfect_of÷\add one\add* \add is\add*_one_\add daughter\add* she of÷mother_of÷her \add is\add*_a_pure_\add daughter\add* she of÷the_\add one_of÷who\add*_bore_her they÷saw_her daughters and÷they÷called_her_blessed queens and÷concubines and÷they÷praised_her.
+\v 9 \add Is\add*_one she dove_of÷my my_perfect_of÷\add one\add* \add is\add*_one_\add daughter\add* she of÷mother_of÷her \add is\add*_a_pure_\add daughter\add* she of÷the_\add one_of÷who\add*_bore_her daughters they÷saw_her and÷they÷called_her_blessed queens and÷concubines and÷they÷praised_her.
 \v 10 Who this \add is\add*_the÷\add one_who\add*_looks_down like \add the\add*_dawn beautiful like÷moon pure like÷sun majestic like_(the)_\add soldiers/messengers\add*÷banners.
 \v 11 To a_garden_of nut[s] I_went_down to=see on÷the_green_shoots_of the_wadi to=see had= the÷vine =it_budded the÷pomegranates had_they_bloomed.
 \v 12 Not I_knew desire_of÷my it÷set_me the_chariots_of Ammi-÷-\f + \fr 6:12 \ft OSHB exegesis note: WLC has this word divided as עַמִּי\f* of_Ammi-.
@@ -135,7 +135,7 @@
 \v 2 I÷will_lead_you I÷will_bring_you to the_house_of my_mother_of÷my \add who\add*_she÷taught_me I÷will_give_you_to_drink some÷(the)_wine of_(the)÷spice some÷of_the_juice_of my_pomegranate_of÷my.
 \v 3 Hand_of÷his_left \add is\add*_under my=head and÷his_right_of÷hand it÷embraces_me.
 \v 4 I_adjure you(pl) Oh_daughters_of Yərūshālaim/(Jerusalem) why will_you(pl)_awaken and÷why will_you(pl)_arouse DOM (the)÷love until that÷it_will_please.
-\v 5 Who this \add is\add*_coming_up from the÷wilderness leaning_herself on lover_of÷her under the_apple÷tree I÷aroused_you there÷(to) she÷was_in_labour_with_you mother_of÷your there÷(to) she_was_in_labour she÷bore_you.
+\v 5 Who this \add is\add*_coming_up from the÷wilderness leaning_herself on lover_of÷her under the_apple÷tree I÷aroused_you there÷(to) mother_of÷your she÷was_in_labour_with_you there÷(to) she_was_in_labour she÷bore_you.
 \v 6 Put÷me like÷seal on heart_of÷your like÷seal on arm_of÷your if/because \add is\add*_strong like÷death love \add is\add*_severe like÷Shəʼōl jealousy flames_of÷its \add are\add*_flames_of fire a powerful_flame.\f + \fr 8:6 \ft OSHB exegesis note: A single word in the text has been divided for exegesis.\f*
 \v 7 Waters many not they_are_able to÷extinguish DOM (the)÷love and÷rivers not they÷will_overflow_it if anyone he_will_give DOM all_of the_wealth_of his_house_of÷his for÷love utterly_(despise) people_will_despise to=him/it.
 \v 8 A_sister to/for=us small and÷breasts there_\add are\add*_not to/for=her/it what will_we_do for÷sister_of÷our in_the=day when÷it_will_be_spoken for÷her.

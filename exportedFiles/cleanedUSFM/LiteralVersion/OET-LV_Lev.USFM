@@ -5,7 +5,7 @@
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \rem The parsed Hebrew text used to create this file is Copyright © 2019 by https://hb.openscriptures.org
 \rem Our English glosses are released CC0 by https://Freely-Given.org
-\rem ESFM file created 2026-11-27 10:30 by extract_glossed_OSHB_OT_to_ESFM v1.0.10
+\rem ESFM file created 2026-11-30 16:19 by extract_glossed_OSHB_OT_to_ESFM v1.0.11
 \rem ESFM file edited by ScriptedBibleEditor v0.8.3 using ScriptedOTUpdates
 \h Leviticus
 \toc1 Leviticus
@@ -28,7 +28,7 @@
 \v 12 And÷he_will_cut_in_pieces DOM=him/it into÷pieces_of÷its and=DOM his/its=head and=DOM suet_of÷its and= the=priest/officer =he_will_arrange DOM=them on the÷wood(s) which \add are\add*_on the÷fire which \add is\add*_on the÷altar.
 \v 13 And÷the÷entrails and÷the÷legs he_will_wash with÷water and= the=priest/officer =he_will_present DOM (the)÷everything and÷he_will_make_\add it\add*_smoke to÷the÷altar \add is\add*_a_burnt_offering it a_fire_offering_of an_odour_of soothing to/for=\nd YHWH\nd*.
 \v 14 And=if from the÷bird[s] \add is\add*_a_burnt_offering present_of÷his to/for=\nd YHWH\nd* and÷he_will_present from the÷turtle-doves or from the_young_ones_of the_dove DOM present_of÷his.
-\v 15 And÷he÷will_present_it the=priest/officer to the÷altar and÷he_will_nip_off DOM his/its=head and÷he_will_make_\add it\add*_smoke to÷the÷altar and= blood_of÷its =it_will_be_drained_out on the_side_of the_altar.
+\v 15 And= the=priest/officer =he÷will_present_it to the÷altar and÷he_will_nip_off DOM his/its=head and÷he_will_make_\add it\add*_smoke to÷the÷altar and= blood_of÷its =it_will_be_drained_out on the_side_of the_altar.
 \v 16 And÷he_will_remove DOM craw_of÷its with÷feather[s]_of÷its and÷he_will_throw DOM=her/it beside the÷altar eastward÷to to the_place_of the_fatty_ash.
 \v 17 And÷he_will_tear_apart DOM=him/it by÷wings_of÷its not he_will_separate_\add it\add* and= the=priest/officer =he_will_make_smoke DOM=him/it to÷the÷altar on the÷wood(s) which \add are\add*_on the÷fire \add is\add*_a_burnt_offering it a_fire_offering_of an_odour_of soothing to/for=\nd YHWH\nd*.
 \c 2
@@ -61,12 +61,12 @@
 \v 8 And÷he_will_lean DOM his/its=hand on the_head_of his_present_of÷his and÷he_will_cut_the_throat_of DOM=him/it to=(the)_face_of/in_front_of/before the_tent_of meeting and= the_sons_of ʼAhₐron =they_will_sprinkle DOM blood_of÷its on the÷altar all_around.
 \v 9 And÷he_will_present from÷the_sacrifice_of the_peace_offering(s) a_fire_offering to/for=\nd YHWH\nd* fat_of÷its the_fat÷tail complete close÷to_of the÷backbone he÷will_remove_it and=DOM the÷fat \add which\add*_covers DOM the÷entrails and=DOM all_of the÷fat which \add is\add*_on the÷entrails.
 \v 10 And=DOM the_two_of the÷kidneys and=DOM the÷fat which \add is\add*_on÷them which \add is\add*_on the÷loins and=DOM the÷lobe on the÷liver with the÷kidneys he÷will_remove_it.
-\v 11 And÷he÷will_make_it_smoke the=priest/officer to÷the÷altar food_of a_fire_offering to/for=\nd YHWH\nd*.
+\v 11 And= the=priest/officer =he÷will_make_it_smoke to÷the÷altar food_of a_fire_offering to/for=\nd YHWH\nd*.
 \v 12 And=if \add is\add*_a_goat present_of÷his and÷he÷will_present_it to=(the)_face_of/in_front_of/before \nd YHWH\nd*.
 \v 13 And÷he_will_lean DOM his/its=hand on his/its=head and÷he_will_cut_the_throat_of DOM=him/it to=(the)_face_of/in_front_of/before the_tent_of meeting and= the_sons_of ʼAhₐron =they_will_sprinkle DOM blood_of÷its on the÷altar all_around.
 \v 14 And÷he_will_present from=him/it present_of÷his a_fire_offering to/for=\nd YHWH\nd* DOM the÷fat \add which\add*_covers DOM the÷entrails and=DOM all_of the÷fat which \add is\add*_on the÷entrails.
 \v 15 And=DOM the_two_of the÷kidneys and=DOM the÷fat which \add is\add*_on÷them which \add is\add*_on the÷loins and=DOM the÷lobe on the÷liver with the÷kidneys he÷will_remove_it.
-\v 16 And÷he÷will_make_them_smoke the=priest/officer to÷the÷altar food_of a_fire_offering to÷an_odour_of soothing all_of fat to/for=\nd YHWH\nd*.
+\v 16 And= the=priest/officer =he÷will_make_them_smoke to÷the÷altar food_of a_fire_offering to÷an_odour_of soothing all_of fat to/for=\nd YHWH\nd*.
 \v 17 A_regulation_of perpetuity to÷generations_of÷your(pl) in÷all_of places_of÷your(pl)_dwelling any_of fat and=all blood not you(pl)_must_eat.
 \c 4
 \nb
@@ -79,7 +79,7 @@
 \v 7 And= the=priest/officer =he/it_gave some_of the÷blood on the_horns_of the_altar_of the_incense_of the_perfume(s) to=(the)_face_of/in_front_of/before \nd YHWH\nd* which \add is\add*_in÷the_tent_of meeting and=DOM all_of the_blood_of the_bull he_will_pour_out to the_base_of the_altar_of (the)÷burnt_offering which \add is\add*_the_entrance_of the_tent_of meeting.
 \v 8 And=DOM all_of the_fat_of the_bull_of the_sin_offering he_will_lift_up from=him/it DOM the÷fat \add which\add*_covers over the÷entrails and=DOM all_of the÷fat which \add is\add*_on the÷entrails.
 \v 9 And=DOM the_two_of the÷kidneys and=DOM the÷fat which \add is\add*_on÷them which \add is\add*_on the÷loins and=DOM the÷lobe on the÷liver with the÷kidneys he÷will_remove_it.
-\v 10 Just=as it_is_lifted_up from÷the_ox_of the_sacrifice_of the_peace_offering(s) and÷he÷will_make_them_smoke the=priest/officer on the_altar_of (the)÷burnt_offering.
+\v 10 Just=as it_is_lifted_up from÷the_ox_of the_sacrifice_of the_peace_offering(s) and= the=priest/officer =he÷will_make_them_smoke on the_altar_of (the)÷burnt_offering.
 \v 11 And=DOM the_hide_of the_bull and=DOM all_of flesh_of÷its with his/its=head and÷with legs_of÷its and÷entrails_of÷its and÷dung_of÷its.
 \v 12 And÷he_will_bring_out DOM all_of the÷bull to from_\add the\add*÷outside of÷camp to a_place pure to the_pouring_out_of the_fatty_ash and÷he_will_burn DOM=him/it on wood(s) with÷fire at the_pouring_out_of the_fatty_ash it_will_be_burnt.
 \v 13 And=if all_of the_congregation_of Yisrā\sup ʼēl\sup*/(Israel) they_will_go_astray and= \add the\add*_matter =it_will_be_hidden from÷the_eyes_of the_assembly and÷they_will_do one from=all the_commands_of \nd YHWH\nd* which not they_will_be_done and÷they_will_be_guilty.
@@ -89,22 +89,22 @@
 \v 17 And= the=priest/officer =he_will_dip finger_of÷his some_of the÷blood and÷he_will_spatter_\add it\add* seven times to=(the)_face_of/in_front_of/before \nd YHWH\nd* with the_face_of the_curtain.
 \v 18 And=from the÷blood he_will_put on the_horns_of the_altar which to=(the)_face_of/in_front_of/before \nd YHWH\nd* which \add is\add*_in÷the_tent_of meeting and=DOM all_of the÷blood he_will_pour_out to the_base_of the_altar_of (the)÷burnt_offering which \add is\add*_the_entrance_of the_tent_of meeting.
 \v 19 And=DOM all_of fat_of÷its he_will_lift_up from=him/it and÷he_will_make_\add it\add*_smoke to÷the÷altar.
-\v 20 And÷he_will_do to÷bull just=as he_did to÷the_bull_of the_sin_offering so he_will_do for=him/it and÷he_will_make_atonement on÷them the=priest/officer and÷it_will_be_forgiven to/for=them.
+\v 20 And÷he_will_do to÷bull just=as he_did to÷the_bull_of the_sin_offering so he_will_do for=him/it and= the=priest/officer =he_will_make_atonement on÷them and÷it_will_be_forgiven to/for=them.
 \v 21 And÷he_will_bring_out DOM the÷bull to from_\add the\add*÷outside of÷camp and÷he_will_burn DOM=him/it just=as he_burnt DOM the÷bull (the)÷first \add is\add*_the_sin_offering_of the_assembly it.
 \v 22 That a_leader he_will_sin and÷he_will_do one from=all the_commands_of \nd YHWH\nd* his/its=god which not they_will_be_done by÷inadvertence and÷he_will_be_guilty.
-\v 23 Or it_has_been_made_known to=him/it sin_of÷his which he_has_sinned by÷it and÷he_will_bring DOM present_of÷his a_male_goat_of goats a_male unblemished.
+\v 23 Or sin_of÷his which he_has_sinned by÷it it_has_been_made_known to=him/it and÷he_will_bring DOM present_of÷his a_male_goat_of goats a_male unblemished.
 \v 24 And÷he_will_lean his/its=hand on the_head_of the_male_goat and÷he_will_cut_the_throat_of DOM=him/it in÷the_place_of (of)_where someone_cuts_the_throat_of DOM the_burnt÷offering to=(the)_face_of/in_front_of/before \nd YHWH\nd* \add is\add*_a_sin_offering it.
 \v 25 And= the=priest/officer =he/it_will_take some÷of_the_blood_of the_sin_offering on÷finger_of÷his and=he/it_gave on the_horns_of the_altar_of (the)÷burnt_offering and=DOM blood_of÷its he_will_pour_out to the_base_of the_altar_of (the)÷burnt_offering.
-\v 26 And=DOM all_of fat_of÷its he_will_make_smoke to÷the÷altar like÷the_fat_of the_sacrifice_of the_peace_offering(s) and÷he_will_make_atonement on/upon/above=him/it the=priest/officer from÷sin_of÷his and÷it_will_be_forgiven to=him/it.
+\v 26 And=DOM all_of fat_of÷its he_will_make_smoke to÷the÷altar like÷the_fat_of the_sacrifice_of the_peace_offering(s) and= the=priest/officer =he_will_make_atonement on/upon/above=him/it from÷sin_of÷his and÷it_will_be_forgiven to=him/it.
 \v 27 And=if a_person_of one it_will_sin by÷inadvertence one÷of_the_people_of the=earth/land when÷does÷it one of÷the_commands_of of_\nd YHWH\nd* which not they_will_be_done and÷he_will_be_guilty.
-\v 28 Or it_has_been_made_known to=him/it sin_of÷his which he_has_sinned and÷he_will_bring present_of÷his a_female_goat_of goats unblemished a_female on sin_of÷his which he_has_sinned.
+\v 28 Or sin_of÷his which he_has_sinned it_has_been_made_known to=him/it and÷he_will_bring present_of÷his a_female_goat_of goats unblemished a_female on sin_of÷his which he_has_sinned.
 \v 29 And÷he_will_lean DOM his/its=hand on the_head_of the_sin_offering and÷he_will_cut_the_throat_of DOM the_sin÷offering in÷the_place_of the_burnt_offering.
 \v 30 And= the=priest/officer =he/it_will_take some÷of÷its_blood on÷finger_of÷his and=he/it_gave on the_horns_of the_altar_of (the)÷burnt_offering and=DOM all_of blood_of÷its he_will_pour_out to the_base_of the_altar.
-\v 31 And=DOM all_of fat_of÷its he_will_remove just=as \add the\add*_fat it_was_removed from=under the_sacrifice_of the_peace_offering(s) and= the=priest/officer =he_will_make_\add it\add*_smoke to÷the÷altar to÷an_odour_of soothing to/for=\nd YHWH\nd* and÷he_will_make_atonement on/upon/above=him/it the=priest/officer and÷it_will_be_forgiven to=him/it.
+\v 31 And=DOM all_of fat_of÷its he_will_remove just=as \add the\add*_fat it_was_removed from=under the_sacrifice_of the_peace_offering(s) and= the=priest/officer =he_will_make_\add it\add*_smoke to÷the÷altar to÷an_odour_of soothing to/for=\nd YHWH\nd* and= the=priest/officer =he_will_make_atonement on/upon/above=him/it and÷it_will_be_forgiven to=him/it.
 \v 32 And=if a_male_lamb he_will_bring present_of÷his to÷a_sin_offering a_female unblemished he÷will_bring_it.
 \v 33 And÷he_will_lean DOM his/its=hand on the_head_of the_sin_offering and÷he_will_cut_the_throat_of DOM=her/it to÷a_sin_offering in÷the_place_of (of)_where someone_cuts_the_throat_of DOM the_burnt÷offering.
 \v 34 And= the=priest/officer =he/it_will_take some÷of_the_blood_of the_sin_offering on÷finger_of÷his and=he/it_gave on the_horns_of the_altar_of (the)÷burnt_offering and=DOM all_of blood_of÷its he_will_pour_out to the_base_of the_altar.
-\v 35 And=DOM all_of fat_of÷its he_will_remove just=as the_fat_of the_young_ram it_is_removed from÷the_sacrifice_of the_peace_offering(s) and= the=priest/officer =he_will_make_smoke DOM=them to÷the÷altar on the_fire_offerings_of \nd YHWH\nd* and÷he_will_make_atonement on/upon/above=him/it the=priest/officer on sin_of÷his which he_has_sinned and÷it_will_be_forgiven to=him/it.
+\v 35 And=DOM all_of fat_of÷its he_will_remove just=as the_fat_of the_young_ram it_is_removed from÷the_sacrifice_of the_peace_offering(s) and= the=priest/officer =he_will_make_smoke DOM=them to÷the÷altar on the_fire_offerings_of \nd YHWH\nd* and= the=priest/officer =he_will_make_atonement on/upon/above=him/it on sin_of÷his which he_has_sinned and÷it_will_be_forgiven to=him/it.
 \c 5
 \nb
 \v 1 And÷anyone if/because it_will_sin and÷it_will_hear \add the\add*_sound_of an_oath and=he \add was\add*_a_witness or he_saw or he_knew if not he_will_tell and÷he_will_bear iniquity_of÷his.
@@ -112,19 +112,19 @@
 \v 3 Or if/because he_will_touch (in)_\add the\add*÷uncleanness_of a_human to=all/each/any/every uncleanness_of÷his which he_will_be_unclean by÷it and÷it_will_be_hidden from=him/it and=he he_knew and÷he_will_be_guilty.
 \v 4 Or anyone if/because it_will_swear_an_oath by÷speaking_rashly with÷lips to÷do_evil or to÷do_good to=all/each/any/every that the=humankind he_will_speak_rashly in÷an_oath and÷it_will_be_hidden from=him/it and=he he_knew and÷he_will_be_guilty to÷one from=these.
 \v 5 And=it_was if/because he_will_be_guilty to÷one from=these and÷he_will_confess which/who he_had_sinned on÷it.
-\v 6 And÷he_will_bring DOM offering_of÷his_guilt to/for=\nd YHWH\nd* on sin_of÷his which he_has_sinned a_female from the÷flock a_ewe_lamb or a_female_goat_of goats to÷a_sin_offering and÷he_will_make_atonement on/upon/above=him/it the=priest/officer from÷sin_of÷his.
+\v 6 And÷he_will_bring DOM offering_of÷his_guilt to/for=\nd YHWH\nd* on sin_of÷his which he_has_sinned a_female from the÷flock a_ewe_lamb or a_female_goat_of goats to÷a_sin_offering and= the=priest/officer =he_will_make_atonement on/upon/above=him/it from÷sin_of÷his.
 \v 7 And=if not it_will_reach\f + \fr 5:7 \ft OSHB note: BHS has been faithful to the Leningrad Codex where there might be a question of the validity of the form and we keep the same form as BHS.\f* his/its=hand sufficiency_of a_sheep and÷he_will_bring DOM offering_of÷his_guilt which he_has_sinned two_of turtle-doves or two_of young_ones_of a_dove to/for=\nd YHWH\nd* one to÷a_sin_offering and÷one to÷a_burnt_offering.
 \v 8 And÷he_will_bring DOM=them to the=priest/officer and÷he_will_present DOM \add the\add*_\add one\add*_which \add is\add*_for÷offering first and÷he_will_nip_off DOM his/its=head from÷in_front_of neck_of÷its and=not he_will_separate_\add it\add*.
 \v 9 And÷he_will_spatter some÷of_the_blood_of the_sin_offering on the_side_of the_altar and÷the÷remainder in÷blood it_will_be_drained_out to the_base_of the_altar \add is\add*_a_sin_offering it.
-\v 10 And=DOM the=second he_will_offer a_burnt_offering according÷the_ordinance and÷he_will_make_atonement on/upon/above=him/it the=priest/officer from÷sin_of÷his which he_has_sinned and÷it_will_be_forgiven to=him/it.
+\v 10 And=DOM the=second he_will_offer a_burnt_offering according÷the_ordinance and= the=priest/officer =he_will_make_atonement on/upon/above=him/it from÷sin_of÷his which he_has_sinned and÷it_will_be_forgiven to=him/it.
 \v 11 And=if not his/its=hand it_will_reach to÷two_of turtle-doves or to÷two_of young_ones_of a_dove and÷he_will_bring DOM present_of÷his which he_has_sinned (the)_tenth_of (the)÷ʼēyfāh fine_flour to÷a_sin_offering not he_will_place on/upon=it(f) oil and=not he_will_put on/upon=it(f) frankincense if/because \add is\add*_a_sin_offering it.
 \v 12 And÷he÷will_bring_it to the=priest/officer and= the=priest/officer =he_will_take_a_handful from=her/it the_fullness_of his_handful_of÷his DOM offering_of÷its_memorial and÷he_will_make_\add it\add*_smoke to÷the÷altar on the_fire_offerings_of \nd YHWH\nd* \add is\add*_a_sin_offering it.
-\v 13 And÷he_will_make_atonement on/upon/above=him/it the=priest/officer on sin_of÷his which he_has_sinned any÷one from=these and÷it_will_be_forgiven to=him/it and÷it_will_belong to÷priest like÷offering.
+\v 13 And= the=priest/officer =he_will_make_atonement on/upon/above=him/it on sin_of÷his which he_has_sinned any÷one from=these and÷it_will_be_forgiven to=him/it and÷it_will_belong to÷priest like÷offering.
 \v 14 And= \nd YHWH\nd* =he/it_spoke to Mosheh to÷saying.
 \v 15 Anyone if/because it_will_act_unfaithfully unfaithfulness and÷it_will_sin by÷inadvertence from÷the_holy_things_of \nd YHWH\nd* and÷he_will_bring DOM offering_of÷his_guilt to/for=\nd YHWH\nd* a_ram unblemished from the÷flock by÷valuation_of÷your silver_of shekels by÷the_shekel_of the_holy_place to÷a_guilt_offering.
 \v 16 And=DOM \add that\add*_which he_sinned from the_holy÷thing he_will_repay and=DOM its_of÷fifth let_him_add on/upon/above=him/it and=he/it_gave DOM=him/it to÷priest and÷the÷priest he_will_make_atonement on/upon/above=him/it by÷the_ram_of the_guilt_offering and÷it_will_be_forgiven to=him/it.
 \v 17 And=if anyone if/because it_will_sin and÷it_will_do one from=all the_commands_of \nd YHWH\nd* which not they_will_be_done and=not he_knew and÷he_will_be_guilty and÷he_will_bear iniquity_of÷his.
-\v 18 And÷he_will_bring a_ram unblemished from the÷flock by÷valuation_of÷your to÷a_guilt_offering to the=priest/officer and÷he_will_make_atonement on/upon/above=him/it the=priest/officer on inadvertence_of÷his which he_has_sinned_inadvertently and=he not he_knew and÷it_will_be_forgiven to=him/it.
+\v 18 And÷he_will_bring a_ram unblemished from the÷flock by÷valuation_of÷your to÷a_guilt_offering to the=priest/officer and= the=priest/officer =he_will_make_atonement on/upon/above=him/it on inadvertence_of÷his which he_has_sinned_inadvertently and=he not he_knew and÷it_will_be_forgiven to=him/it.
 \v 19 \add Is\add*_a_guilt_offering it indeed_(be_guilty) he_was_guilty to/for=\nd YHWH\nd*.
 \v 20 \f + \fr 5:20 \ft Note: KJB: Lev.6.1\f* And= \nd YHWH\nd* =he/it_spoke to Mosheh to÷saying.
 \v 21 \f + \fr 5:21 \ft Note: KJB: Lev.6.2\f* Anyone if/because it_will_sin and÷it_will_act_unfaithfully unfaithfulness against÷\nd YHWH\nd* and÷he_will_deny (in)_his÷fellow_of÷citizen (in)_a÷deposit or (in)_deposited÷property_of a_hand or (in)_a÷robbery or he_has_oppressed DOM citizen_of÷his_fellow.
@@ -132,14 +132,14 @@
 \v 23 \f + \fr 5:23 \ft Note: KJB: Lev.6.4\f* And=it_was if/because he_will_sin and÷he_will_be_guilty and÷he_will_restore DOM the÷robbery which he_robbed or DOM the÷extortion which he_extorted or DOM the÷deposit which it_was_entrusted with=him/it or DOM the_thing÷lost which he_found.
 \v 24 \f + \fr 5:24 \ft Note: KJB: Lev.6.5\f* Or from=all that he_will_swear_an_oath on/upon/above=him/it to÷falsehood and÷he_will_repay DOM=him/it in÷head_of÷its and÷its_of÷fifth(s) let_him_add on/upon/above=him/it to÷\add the\add*_\add one\add*_whom it to=him/it he÷will_give_it in/on=day his_guilt_of÷his.
 \v 25 \f + \fr 5:25 \ft Note: KJB: Lev.6.6\f* And=DOM offering_of÷his_guilt he_will_bring to/for=\nd YHWH\nd* a_ram unblemished from the÷flock by÷valuation_of÷your to÷a_guilt_offering to the=priest/officer.
-\v 26 \f + \fr 5:26 \ft Note: KJB: Lev.6.7\f* And÷he_will_make_atonement on/upon/above=him/it the=priest/officer to=(the)_face_of/in_front_of/before \nd YHWH\nd* and÷it_will_be_forgiven to=him/it on one from=all that someone_will_do to÷guilt by÷it.
+\v 26 \f + \fr 5:26 \ft Note: KJB: Lev.6.7\f* And= the=priest/officer =he_will_make_atonement on/upon/above=him/it to=(the)_face_of/in_front_of/before \nd YHWH\nd* and÷it_will_be_forgiven to=him/it on one from=all that someone_will_do to÷guilt by÷it.
 \c 6
 \nb
 \v 1 \f + \fr 6:1 \ft Note: KJB: Lev.6.8\f* And= \nd YHWH\nd* =he/it_spoke to Mosheh to÷saying.
 \v 2 \f + \fr 6:2 \ft Note: KJB: Lev.6.9\f* Command DOM ʼAhₐron and=DOM sons_of÷his to=say this \add is\add*_the_legal_\add procedure\add*_of the_burnt_offering it the_burnt÷offering \add will_be\add*_on \add the\add*_hearth on the÷altar all_of the=night until the÷morning and÷the_fire_of the_altar it_will_burn in/on/over=him/it.
 \v 3 \f + \fr 6:3 \ft Note: KJB: Lev.6.10\f* And= the=priest/officer =he_will_put_on garment_of÷his linen and÷undergarments_of linen he_will_put_on on body_of÷his and÷he_will_lift_up DOM the_fatty÷ash which the÷fire it_will_consume DOM the_burnt÷offering on the÷altar and÷he÷will_place_it beside the÷altar.
 \v 4 \f + \fr 6:4 \ft Note: KJB: Lev.6.11\f* And÷he_will_strip_off DOM garments_of÷his and÷he_will_put_on garments other and÷he_will_take_out DOM the_fatty÷ash to from_\add the\add*÷outside of÷camp to a_place pure.
-\v 5 \f + \fr 6:5 \ft Note: KJB: Lev.6.12\f* And÷the÷fire on the÷altar it_will_burn in/on/over=him/it not it_will_be_extinguished and÷he_will_kindle on/upon=it(f) the=priest/officer wood(s) in÷morning in÷morning and÷he_will_arrange on/upon=it(f) the_burnt÷offering and÷he_will_make_smoke on/upon=it(f) the_fat(s)_of the_peace_offerings.
+\v 5 \f + \fr 6:5 \ft Note: KJB: Lev.6.12\f* And÷the÷fire on the÷altar it_will_burn in/on/over=him/it not it_will_be_extinguished and= the=priest/officer =he_will_kindle on/upon=it(f) wood(s) in÷morning in÷morning and÷he_will_arrange on/upon=it(f) the_burnt÷offering and÷he_will_make_smoke on/upon=it(f) the_fat(s)_of the_peace_offerings.
 \v 6 \f + \fr 6:6 \ft Note: KJB: Lev.6.13\f* A_fire continually it_will_burn on the÷altar not it_will_be_extinguished.\f + \fr 6:6 \ft OSHB note: BHS has been faithful to the Leningrad Codex where there might be a question of the validity of the form and we keep the same form as BHS.\f*
 \v 7 \f + \fr 6:7 \ft Note: KJB: Lev.6.14\f* And÷this \add is\add*_the_legal_\add procedure\add*_of the_grain_offering the_sons_of ʼAhₐron they_will_present DOM=her/it to=(the)_face_of/in_front_of/before \nd YHWH\nd* to the_face_of the_altar.
 \v 8 \f + \fr 6:8 \ft Note: KJB: Lev.6.15\f* And÷he_will_lift_up from=him/it in÷handful_of÷his some÷of_the_fine_flour_of the_grain_offering and÷some÷of÷its_oil and=DOM all_of the÷frankincense which \add is\add*_on the_grain÷offering and÷he_will_make_smoke the÷altar an_odour_of soothing offering_of÷its_memorial to/for=\nd YHWH\nd*.
@@ -175,7 +175,7 @@
 \v 13 With cakes_of bread_of leaven he_will_present present_of÷his with the_sacrifice of_the_thanksgiving_of his_peace_offering(s)_of÷his.
 \v 14 And÷he_will_present from=him/it one_\add loaf\add* from=all present a_contribution to/for=\nd YHWH\nd* to÷priest \add who\add*÷sprinkles DOM the_blood_of the_peace_offerings to=him/it it_will_belong.
 \v 15 And÷the_meat_of the_sacrifice_of the_thanksgiving_of his_peace_offering(s)_of÷his in/on=day his_present_of÷his it_will_be_eaten not he_will_leave from=him/it until morning.
-\v 16 And=if \add is\add*_a_vow or a_freewill_offering the_sacrifice_of his_present_of÷his in/on=day presents÷he DOM sacrifice_of÷his it_will_be_eaten and÷from_\add the\add*÷next_day and÷the÷remainder from=him/it it_will_be_eaten.
+\v 16 And=if \add is\add*_a_vow or a_freewill_offering the_sacrifice_of his_present_of÷his in/on=day he÷presents DOM sacrifice_of÷his it_will_be_eaten and÷from_\add the\add*÷next_day and÷the÷remainder from=him/it it_will_be_eaten.
 \v 17 And÷the÷remainder of÷the_meat_of of÷the_sacrifice in_the=day the=third with÷fire it_will_be_burnt.
 \v 18 And=if ever_(eaten) any÷of_the_meat_of the_sacrifice_of his_peace_offering(s)_of÷his it_will_be_eaten in_the=day the=third not he_will_be_accepted the_\add one÷who\add*_presented DOM=him/it not it_will_be_reckoned to=him/it unclean_meat it_will_be and÷the÷person \add who\add*÷eats from=him/it iniquity_of÷its it_will_bear.
 \v 19 And÷the÷meat which it_will_touch in=all unclean_\add thing\add* not it_will_be_eaten with÷fire it_will_be_burnt and÷the÷meat every_of pure_\add person\add* he_will_eat meat.
@@ -195,9 +195,9 @@
 \v 33 The_\add one÷who\add*_presents DOM the_blood_of the_peace_offerings and=DOM the÷fat from=(the)_sons of_ʼAhₐron to=him/it the_thigh_of the_right it_will_belong to÷a_portion.
 \v 34 If/because DOM the_breast_of the_wave-offering and=DOM the_thigh_of the_contribution I_have_taken from÷with the_people_of Yisrā\sup ʼēl\sup*/(Israel) from÷the_sacrifices_of their_peace_offerings_of÷their and÷I_have_given DOM=them to÷ʼAhₐron the=priest/officer and÷to÷sons_of÷his to÷a_prescribed_portion_of perpetuity from÷with the_people_of Yisrā\sup ʼēl\sup*/(Israel).
 \v 35 This \add is\add*_the_share_of ʼAhₐron and÷the_share_of his_sons_of÷his from÷the_fire_offerings_of \nd YHWH\nd* in/on=day \add when\add*_he_presented DOM=them to÷serve_as_priests to/for=\nd YHWH\nd*.
-\v 36 Which \nd YHWH\nd* he_commanded to÷give to/for=them in/on=day anointed÷he DOM=them from÷with the_people_of Yisrā\sup ʼēl\sup*/(Israel) a_prescribed_portion_of perpetuity to÷generations_of÷their.
+\v 36 Which \nd YHWH\nd* he_commanded to÷give to/for=them in/on=day he÷anointed DOM=them from÷with the_people_of Yisrā\sup ʼēl\sup*/(Israel) a_prescribed_portion_of perpetuity to÷generations_of÷their.
 \v 37 This \add is\add*_the÷legal_\add procedure\add* to÷offering to÷offering and÷to÷offering and÷to÷offering and÷to÷offering(s) and÷to÷the_sacrifice_of the_peace_offering(s).
-\v 38 Which \nd YHWH\nd* he_commanded DOM Mosheh on÷the_mountain_of Şīnay in/on=day commanded÷he DOM the_people_of Yisrā\sup ʼēl\sup*/(Israel) to÷present DOM presents_of÷their to/for=\nd YHWH\nd* in÷the_wilderness_of Şīnay.
+\v 38 Which \nd YHWH\nd* he_commanded DOM Mosheh on÷the_mountain_of Şīnay in/on=day he÷commanded DOM the_people_of Yisrā\sup ʼēl\sup*/(Israel) to÷present DOM presents_of÷their to/for=\nd YHWH\nd* in÷the_wilderness_of Şīnay.
 \c 8
 \nb
 \v 1 And= \nd YHWH\nd* =he/it_spoke to Mosheh to÷saying.
@@ -243,7 +243,7 @@
 \v 3 And=near/to the_people_of Yisrā\sup ʼēl\sup*/(Israel) you_will_speak to=say take a_male_goat_of goats to÷a_sin_offering and÷a_male_calf and÷a_male_lamb sons_of a_year unblemished to÷a_burnt_offering.
 \v 4 And÷an_ox and÷a_ram to÷peace_offerings to÷sacrifice to=(the)_face_of/in_front_of/before \nd YHWH\nd* and÷a_grain_offering mixed with÷oil if/because the=day \nd YHWH\nd* he_will_appear to÷you(pl).
 \v 5 And=they_took DOM \add that\add*_which Mosheh he_had_commanded to the_face_of the_tent_of meeting and= all_of the÷congregation =they_drew_near and=they_stood to=(the)_face_of/in_front_of/before \nd YHWH\nd*.
-\v 6 And= Mosheh =he/it_said this \add is\add*_the÷thing which \nd YHWH\nd* he_has_commanded you(pl)_will_do and÷it_will_appear to÷you(pl) the_glory_of \nd YHWH\nd*.
+\v 6 And= Mosheh =he/it_said this \add is\add*_the÷thing which \nd YHWH\nd* he_has_commanded you(pl)_will_do and= the_glory_of \nd YHWH\nd* =it_will_appear to÷you(pl).
 \v 7 And= Mosheh =he/it_said to ʼAhₐron draw_near to the÷altar and÷offer DOM offering_of÷your_sin and=DOM offering_of÷your_burnt and÷make_atonement for÷yourself and÷for the÷people and÷offer DOM the_present_of the_people and÷make_atonement for÷them just=as \nd YHWH\nd* he_has_commanded.
 \v 8 And= ʼAhₐron =he_drew_near to the÷altar and÷he_cut_the_throat_of DOM the_male_calf_of the_sin_offering which to=him/it.
 \v 9 And= the_sons_of ʼAhₐron =they_presented DOM the÷blood to=him/it and÷he_dipped finger_of÷his in÷blood and=he/it_gave on the_horns_of the_altar and=DOM the÷blood he_poured to the_base_of the_altar.
@@ -259,7 +259,7 @@
 \v 19 And=DOM the÷fat(s) from the÷ox and=from the÷ram the_fat÷tail and÷the÷covering and÷the÷kidneys and÷the_lobe_of the_liver.
 \v 20 And÷they_placed DOM the÷fat(s) on the÷breasts and÷he_made_smoke the÷fat(s) to÷the÷altar.
 \v 21 And=DOM the÷breasts and=DOM the_thigh_of the_right ʼAhₐron he_waved a_wave-offering to=(the)_face_of/in_front_of/before \nd YHWH\nd* just=as Mosheh he_had_commanded.
-\v 22 And= ʼAhₐron =he_lifted_up DOM his\f + \fr 9:22 \ft OSHB variant note: יד/ו: (x-qere) 'יָדָ֛י/ו': lemma=3027 n=1.0.0 morph=HNcbdc/Sp3ms id=03KEV יָדָ֛י/ו\f* to the÷people and÷he÷blessed_them and=he/it_descended from÷when_offered the_sin÷offering and÷the_burnt÷offering and÷the_peace÷offerings.
+\v 22 And= ʼAhₐron =he_lifted_up DOM mmm\f + \fr 9:22 \ft OSHB variant note: יד/ו: (x-qere) 'יָדָ֛י/ו': lemma=3027 n=1.0.0 morph=HNcbdc/Sp3ms id=03KEV יָדָ֛י/ו\f* to the÷people and÷he÷blessed_them and=he/it_descended from÷when_offered the_sin÷offering and÷the_burnt÷offering and÷the_peace÷offerings.
 \v 23 And= Mosheh and÷ʼAhₐron =he_went into the_tent_of meeting and=they_went_out and÷they_blessed DOM the÷people and= the_glory_of \nd YHWH\nd* =it_appeared to all_of the÷people.
 \v 24 And= fire =it_went_out from=to/for=face/front/presence \nd YHWH\nd* and=she/it_ate on the÷altar DOM the_burnt÷offering and=DOM the÷fat(s) and= all_of the÷people =he/it_saw and÷they_shouted and=they_fell on faces_of÷their.
 \c 10
@@ -272,12 +272,12 @@
 \v 6 And= Mosheh =he/it_said to ʼAhₐron and÷to÷ʼElˊāzār and÷to÷ʼĪtāmār sons_of÷his heads_of÷your(pl) do_not let_untie/release and÷garments_of÷your(pl) not you(pl)_must_tear and=not you(pl)_will_die and÷towards all_of the÷congregation he_will_be_angry and÷relatives_of÷your(pl) all_of the_house_of Yisrā\sup ʼēl\sup*/(Israel) they_will_weep_for DOM the÷burning which \nd YHWH\nd* he_has_burnt.
 \v 7 And÷from÷the_entrance_of the_tent_of meeting not you(pl)_must_go_out lest you(pl)_should_die if/because the_oil_of the_anointing_of \nd YHWH\nd* \add is\add*_on÷you(pl) and÷they_did according÷to_the_message_of Mosheh.
 \v 8 And= \nd YHWH\nd* =he/it_spoke to ʼAhₐron to=say.
-\v 9 Wine and÷strong_drink do_not drink you and÷sons_of÷your with÷you when÷go÷you(pl) into the_tent_of meeting and=not you(pl)_will_die a_regulation_of perpetuity to÷generations_of÷your(pl).
+\v 9 Wine and÷strong_drink do_not drink you and÷sons_of÷your with÷you when÷you(pl)÷go into the_tent_of meeting and=not you(pl)_will_die a_regulation_of perpetuity to÷generations_of÷your(pl).
 \v 10 And=to=separate between the_holy÷thing and=between the_profane÷thing and=between the_unclean÷\add thing\add* and=between the_clean÷\add thing\add*.
 \v 11 And÷to÷teach DOM the_people_of Yisrā\sup ʼēl\sup*/(Israel) DOM all_of the÷regulations which \nd YHWH\nd* he_has_spoken to÷them by÷the_hand_of Mosheh.
 \v 12 And= Mosheh =he/it_spoke to ʼAhₐron and=near/to ʼElˊāzār and=near/to ʼĪtāmār sons_of÷his (the)÷remaining take DOM the_grain÷offering \add which\add*÷remains of÷the_fire_offerings_of of_\nd YHWH\nd* and÷eat÷it unleavened_bread(s) beside the÷altar if/because \add is\add*_a_holy_thing_of holy_things it.
 \v 13 And÷you(pl)_will_eat DOM=her/it in÷a_place holy if/because prescribed_portion_of÷\add is\add*_your and÷the_prescribed_portion_of your(pl)_sons_of÷your it from÷the_fire_offerings_of \nd YHWH\nd* if/because thus I_have_been_commanded.
-\v 14 And=DOM the_breast_of the_wave-offering and=DOM the_thigh_of the_contribution you(pl)_will_eat in÷a_place pure you and÷sons_of÷your and÷daughters_of÷your with÷you if/because portion_of÷your_prescribed and÷the_prescribed_portion_of your(pl)_children_of÷your they_have_been_given from÷the_sacrifices_of the_peace_offerings_of the_people_of Yisrā\sup ʼēl\sup*/(Israel).
+\v 14 And=DOM the_breast_of the_wave-offering and=DOM the_thigh_of the_contribution you and÷sons_of÷your and÷daughters_of÷your with÷you you(pl)_will_eat in÷a_place pure if/because portion_of÷your_prescribed and÷the_prescribed_portion_of your(pl)_children_of÷your they_have_been_given from÷the_sacrifices_of the_peace_offerings_of the_people_of Yisrā\sup ʼēl\sup*/(Israel).
 \v 15 The_thigh_of the_contribution and÷the_breast_of the_wave-offering on the_fire_offerings_of (the)÷fat(s) they_will_bring to÷wave a_wave-offering to=(the)_face_of/in_front_of/before \nd YHWH\nd* and=it_was to/for=yourself(m) and÷to÷sons_of÷your with÷you to÷a_prescribed_portion_of perpetuity just=as \nd YHWH\nd* he_has_commanded.
 \v 16 And=DOM the_male_goat_of the_sin_offering diligently_(seek) Mosheh he_sought and=BEHOLD/LO/SEE it_had_been_burnt and÷he_was_angry towards ʼElˊāzār and÷towards ʼĪtāmār the_sons_of ʼAhₐron (the)÷remaining to=say.
 \v 17 Why not did_you(pl)_eat DOM the_sin÷offering in÷the_place_of (the)÷holiness if/because \add is\add*_a_holy_thing_of holy_things it and÷it he_gave to/for=you(pl) to÷bear DOM the_iniquity_of the_congregation to÷make_atonement on÷them to=(the)_face_of/in_front_of/before \nd YHWH\nd*.
@@ -317,9 +317,9 @@
 \v 29 And=this to/for=you(pl) \add is\add*_the÷unclean among÷thing[s] \add which\add*÷swarms on the=earth/land the÷weasel and÷the÷mouse and÷the_great÷lizard to=his/its=kind.
 \v 30 And÷the÷gecko and÷the_monitor÷lizard and÷the_wall÷lizard and÷the÷skink and÷the÷chameleon.
 \v 31 These \add are\add*_the÷unclean to/for=you(pl) in=all (the)_swarming÷thing every_of (the)_\add one÷who\add*_touches (is)_in=them in÷death_of÷their he_will_be_unclean until the÷evening.
-\v 32 And=all/each/any/every that it_will_fall on/upon/above=him/it from=them in÷death_of÷their it_will_be_unclean from=all vessel_of wood or a_garment or a_hide or sackcloth every_of vessel which a_work it_will_be_done (is)_in=them in÷water it_will_be_put and÷it_will_be_unclean until the÷evening and÷it_will_be_pure.
+\v 32 And=all/each/any/every that from=them it_will_fall on/upon/above=him/it in÷death_of÷their it_will_be_unclean from=all vessel_of wood or a_garment or a_hide or sackcloth every_of vessel which a_work it_will_be_done (is)_in=them in÷water it_will_be_put and÷it_will_be_unclean until the÷evening and÷it_will_be_pure.
 \v 33 And=all vessel_of earthenware which from=them it_will_fall into of_it_of÷the_middle all that \add is\add*_in÷the_midst_of÷of_it it_will_be_unclean and÷it you(pl)_will_break.
-\v 34 From=all the÷food which it_will_be_eaten which it_will_come on/upon/above=him/it water it_will_be_unclean and=all drink which it_is_drunk in=all vessel it_will_be_unclean.
+\v 34 From=all the÷food which it_will_be_eaten which water it_will_come on/upon/above=him/it it_will_be_unclean and=all drink which it_is_drunk in=all vessel it_will_be_unclean.
 \v 35 And=all/each/any/every that any÷of÷their_carcass it_will_fall on/upon/above=him/it it_will_be_unclean an_oven and÷a_stove it_will_be_broken_up \add are\add*_unclean they and÷unclean they_will_be to÷you(pl).
 \v 36 Nevertheless a_spring and÷a_cistern a_collecting_place_of water it_will_be pure and÷\add one_who\add*_touches (in)÷carcass_of÷their he_will_be_unclean.
 \v 37 And=because/when any÷of÷their_carcass it_will_fall on every_of seed sowing which it_will_be_sown \add is\add*_pure it.
@@ -342,67 +342,67 @@
 \v 5 And=if a_female she_will_bear and÷she_will_be_unclean two_weeks like÷her_menstruous_of÷impurity and=sixty day[s] and÷six_of days she_will_remain on \add the\add*_blood(s)_of purification.
 \v 6 And÷when÷are_completed the_days_of her_purification_of÷her for÷a_son or for÷a_daughter she_will_bring a_male_lamb a_son_of its_year_of÷his to÷a_burnt_offering and÷a_young_one_of a_dove or a_turtle-dove to÷a_sin_offering to the_entrance_of the_tent_of meeting to the=priest/officer.
 \v 7 And÷he÷will_present_it to=(the)_face_of/in_front_of/before \nd YHWH\nd* and÷he_will_make_atonement on/upon=it(f) and÷she_will_be_pure from÷the_spring_of her_blood(s)_of÷her this \add is\add*_the_legal_\add procedure\add*_of the_\add one_who\add*_gives_birth for÷male or for÷female.
-\v 8 And=if not hand_of÷her it_will_find sufficiency_of a_sheep and÷she_will_take two_of turtle-doves or two_of young_ones_of a_dove one to÷a_burnt_offering and÷one to÷a_sin_offering and÷he_will_make_atonement on/upon=it(f) the=priest/officer and÷she_will_be_pure.
+\v 8 And=if not hand_of÷her it_will_find sufficiency_of a_sheep and÷she_will_take two_of turtle-doves or two_of young_ones_of a_dove one to÷a_burnt_offering and÷one to÷a_sin_offering and= the=priest/officer =he_will_make_atonement on/upon=it(f) and÷she_will_be_pure.
 \c 13
 \nb
 \v 1 And= \nd YHWH\nd* =he/it_spoke to Mosheh and÷to ʼAhₐron to=say.
-\v 2 Anyone if/because it_will_be on÷the_skin_of his_flesh_of÷his a_swelling or flaking_skin or a_bright_spot and=it_was on÷the_skin_of his_flesh_of÷his (into)_a÷plague_of a_serious_skin_disease and÷he_will_be_brought to ʼAhₐron the=priest/officer or to one of÷sons_of÷his the÷priests.
-\v 3 And= the=priest/officer =he_will_see DOM the÷plague on÷the_skin_of the_flesh and_\add the\add*÷hair in÷plague it_has_turned white and=appearance of÷the_plague \add is\add*_deep more÷than_the_skin_of his_flesh_of÷his \add is\add*_a_plague_of a_serious_skin_disease it and÷he÷will_see_it the=priest/officer and÷he_will_declare_unclean DOM=him/it.
+\v 2 Anyone if/because a_swelling or flaking_skin or a_bright_spot it_will_be on÷the_skin_of his_flesh_of÷his and=it_was on÷the_skin_of his_flesh_of÷his (into)_a÷plague_of a_serious_skin_disease and÷he_will_be_brought to ʼAhₐron the=priest/officer or to one of÷sons_of÷his the÷priests.
+\v 3 And= the=priest/officer =he_will_see DOM the÷plague on÷the_skin_of the_flesh and_\add the\add*÷hair in÷plague it_has_turned white and=appearance of÷the_plague \add is\add*_deep more÷than_the_skin_of his_flesh_of÷his \add is\add*_a_plague_of a_serious_skin_disease it and= the=priest/officer =he÷will_see_it and÷he_will_declare_unclean DOM=him/it.
 \v 4 And=if \add is\add*_a_bright_spot white it on÷the_skin_of his_flesh_of÷his and_\add is\add*÷deep not appearance_of÷its more_than the÷skin and÷hair_of÷its not it_has_turned white and= the=priest/officer =he_will_shut_up DOM the_plagued÷\add person\add* seven_of days.
-\v 5 And÷he÷will_see_it the=priest/officer in_the=day the=seventh and=BEHOLD/LO/SEE the÷plague it_has_stayed in÷eyes_of÷his not the÷plague it_has_spread in÷skin and÷he÷will_shut_him_up the=priest/officer seven_of days a_second.
-\v 6 And= the=priest/officer =he_will_see DOM=him/it in_the=day the=seventh a_second_\add time\add* and=BEHOLD/LO/SEE the÷plague it_has_become_dull and=not the÷plague it_has_spread in÷skin and÷he÷will_declare_him_pure the=priest/officer \add is\add*_a_skin_rash it and÷he_will_wash garments_of÷his and÷he_will_be_pure.
+\v 5 And= the=priest/officer =he÷will_see_it in_the=day the=seventh and=BEHOLD/LO/SEE the÷plague it_has_stayed in÷eyes_of÷his not the÷plague it_has_spread in÷skin and= the=priest/officer =he÷will_shut_him_up seven_of days a_second.
+\v 6 And= the=priest/officer =he_will_see DOM=him/it in_the=day the=seventh a_second_\add time\add* and=BEHOLD/LO/SEE the÷plague it_has_become_dull and=not the÷plague it_has_spread in÷skin and= the=priest/officer =he÷will_declare_him_pure \add is\add*_a_skin_rash it and÷he_will_wash garments_of÷his and÷he_will_be_pure.
 \v 7 And=if truly_(spread) the_skin÷rash it_will_spread in÷skin after he÷has_presented_himself to the=priest/officer for÷purification_of÷his and÷he_will_present_himself a_second_\add time\add* to the=priest/officer.
-\v 8 And= the=priest/officer =he_will_see and=BEHOLD/LO/SEE the_skin÷rash it_has_spread in÷skin and÷he÷will_declare_him_unclean the=priest/officer \add is\add*_a_serious_skin_disease it.
+\v 8 And= the=priest/officer =he_will_see and=BEHOLD/LO/SEE the_skin÷rash it_has_spread in÷skin and= the=priest/officer =he÷will_declare_him_unclean \add is\add*_a_serious_skin_disease it.
 \v 9 A_plague_of a_serious_skin_disease if/because it_will_be on÷anyone and÷he_will_be_brought to the=priest/officer.
 \v 10 And= the=priest/officer =he_will_see and=BEHOLD/LO/SEE a_swelling_of white \add is\add*_in÷skin and=she it_has_turned \add the\add*_hair white and÷a_raw_spot_of flesh living \add is\add*_in÷swelling.
-\v 11 \add Is\add*_a_serious_skin_disease grown_old it in÷the_skin_of his_flesh_of÷his and÷he÷will_declare_him_unclean the=priest/officer not he÷will_shut_him_up if/because \add is\add*_unclean he.
+\v 11 \add Is\add*_a_serious_skin_disease grown_old it in÷the_skin_of his_flesh_of÷his and= the=priest/officer =he÷will_declare_him_unclean not he÷will_shut_him_up if/because \add is\add*_unclean he.
 \v 12 And=if suddenly_(break_out) the_serious÷skin_disease it_will_break_out on÷skin and= the_serious÷skin_disease =it_will_cover DOM all_of the_skin_of the_plagued_\add person\add* from÷head_of÷his and=unto feet_of÷his to/from=all/each/any/every the_appearance_of the_eyes_of the=priest/officer.
 \v 13 And= the=priest/officer =he_will_see and=BEHOLD/LO/SEE the_serious÷skin_disease it_has_covered DOM all_of flesh_of÷his and÷he_will_declare_pure DOM the_plagued÷\add person\add* of_it_of÷all it_has_turned white \add is\add*_pure he.
-\v 14 And÷on÷the_day_of appears in/on/over=him/it flesh living he_will_be_unclean.
+\v 14 And÷on÷the_day_of flesh living appears in/on/over=him/it he_will_be_unclean.
 \v 15 And= the=priest/officer =he_will_see DOM the÷flesh (the)÷living and÷he÷will_declare_him_unclean the÷flesh (the)÷living \add is\add*_unclean it \add is\add*_a_serious_skin_disease it.
 \v 16 Or if/because the÷flesh (the)÷living it_will_return and÷it_will_be_turned to÷white and÷he_will_go to the=priest/officer.
-\v 17 And÷he÷will_see_it the=priest/officer and=BEHOLD/LO/SEE the÷plague it_has_been_turned to÷white and= the=priest/officer =he_will_declare_pure DOM the_plagued÷\add person\add* \add is\add*_pure he.
-\v 18 And=flesh/body if/because it_will_be in=him/it on÷skin_of÷its a_boil and÷it_will_be_healed.
-\v 19 And=it_was in÷the_place_of the_boil a_swelling white or a_bright_spot white reddish and÷he_will_present_himself to the=priest/officer.
-\v 20 And= the=priest/officer =he_will_see and=BEHOLD/LO/SEE appearance_of÷its \add is\add*_deep more_than the÷skin and÷hair_of÷its it_has_turned white and÷he÷will_declare_him_unclean the=priest/officer \add is\add*_a_plague_of a_serious_skin_disease it in÷boil it_has_broken_out.
-\v 21 And=if he÷will_see_it the=priest/officer and=BEHOLD/LO/SEE there_\add is\add*_not in÷it hair white and_\add is\add*÷deep not÷it more_than the÷skin and=she \add is\add*_dull and÷he÷will_shut_him_up the=priest/officer seven_of days.
+\v 17 And= the=priest/officer =he÷will_see_it and=BEHOLD/LO/SEE the÷plague it_has_been_turned to÷white and= the=priest/officer =he_will_declare_pure DOM the_plagued÷\add person\add* \add is\add*_pure he.
+\v 18 And=flesh/body if/because a_boil it_will_be in=him/it on÷skin_of÷its and÷it_will_be_healed.
+\v 19 And= a_swelling white or a_bright_spot white reddish =it_was in÷the_place_of the_boil and÷he_will_present_himself to the=priest/officer.
+\v 20 And= the=priest/officer =he_will_see and=BEHOLD/LO/SEE appearance_of÷its \add is\add*_deep more_than the÷skin and÷hair_of÷its it_has_turned white and= the=priest/officer =he÷will_declare_him_unclean \add is\add*_a_plague_of a_serious_skin_disease it in÷boil it_has_broken_out.
+\v 21 And=if the=priest/officer he÷will_see_it and=BEHOLD/LO/SEE there_\add is\add*_not in÷it hair white and_\add is\add*÷deep not÷it more_than the÷skin and=she \add is\add*_dull and= the=priest/officer =he÷will_shut_him_up seven_of days.
 \v 22 And=if truly_(spread) it_will_spread in÷skin and= the=priest/officer =he_will_declare_unclean DOM=him/it \add is\add*_a_plague it.
-\v 23 And=if in÷its_place the_bright÷spot it_will_stay not it_has_spread \add is\add*_the_scar_of the_boil it and÷he÷will_declare_him_pure the=priest/officer.
-\v 24 Or flesh if/because it_will_be on÷skin_of÷its a_burn_of fire and= the_raw_spot_of the_burn =it_will_be a_bright_spot white reddish or white.
+\v 23 And=if in÷its_place the_bright÷spot it_will_stay not it_has_spread \add is\add*_the_scar_of the_boil it and= the=priest/officer =he÷will_declare_him_pure.
+\v 24 Or flesh if/because a_burn_of fire it_will_be on÷skin_of÷its and= the_raw_spot_of the_burn =it_will_be a_bright_spot white reddish or white.
 \v 25 And= the=priest/officer =he_will_see DOM=her/it and=BEHOLD/LO/SEE \add the\add*_hair it_has_been_turned white in÷spot and÷appearance_of÷its \add is\add*_deep more_than the÷skin \add is\add*_a_serious_skin_disease it in÷burn it_has_broken_out and= the=priest/officer =he_will_declare_unclean DOM=him/it \add is\add*_a_plague_of a_serious_skin_disease it.
-\v 26 And=if he÷will_see_it the=priest/officer and=BEHOLD/LO/SEE there_\add is\add*_not in÷spot hair white and_\add is\add*÷deep not÷it more_than the÷skin and÷it \add is\add*_dull and÷he÷will_shut_him_up the=priest/officer seven_of days.
-\v 27 And÷he÷will_see_it the=priest/officer in_the=day the=seventh if truly_(spread) it_will_spread in÷skin and= the=priest/officer =he_will_declare_unclean DOM=him/it \add is\add*_a_plague_of a_serious_skin_disease it.
-\v 28 And=if in÷its_place the_bright÷spot it_will_stay not it_has_spread in÷skin and÷it \add is\add*_dull \add is\add*_the_swelling_of the_burn it and÷he÷will_declare_him_pure the=priest/officer if/because \add is\add*_the_scar_of the_burn it.
-\v 29 And÷man or a_woman if/because it_will_be in=him/it a_plague on_\add the\add*÷head or in_\add the\add*÷beard.
+\v 26 And=if the=priest/officer he÷will_see_it and=BEHOLD/LO/SEE there_\add is\add*_not in÷spot hair white and_\add is\add*÷deep not÷it more_than the÷skin and÷it \add is\add*_dull and= the=priest/officer =he÷will_shut_him_up seven_of days.
+\v 27 And= the=priest/officer =he÷will_see_it in_the=day the=seventh if truly_(spread) it_will_spread in÷skin and= the=priest/officer =he_will_declare_unclean DOM=him/it \add is\add*_a_plague_of a_serious_skin_disease it.
+\v 28 And=if in÷its_place the_bright÷spot it_will_stay not it_has_spread in÷skin and÷it \add is\add*_dull \add is\add*_the_swelling_of the_burn it and= the=priest/officer =he÷will_declare_him_pure if/because \add is\add*_the_scar_of the_burn it.
+\v 29 And÷man or a_woman if/because a_plague it_will_be in=him/it on_\add the\add*÷head or in_\add the\add*÷beard.
 \v 30 And= the=priest/officer =he_will_see DOM the÷plague and=BEHOLD/LO/SEE appearance_of÷its \add is\add*_deep more_than the÷skin and_\add is\add*÷in÷it hair yellow thin and= the=priest/officer =he_will_declare_unclean DOM=him/it \add is\add*_a_scall it \add is\add*_a_serious_skin_disease_of the_head or of÷the_beard it.
 \v 31 And=because/when the=priest/officer he_will_see DOM the_plague_of the_scall and=BEHOLD/LO/SEE not appearance_of÷its \add is\add*_deep more_than the÷skin and÷hair black there_\add is\add*_not in/on/over=him/it and= the=priest/officer =he_will_shut_up DOM the_plagued_\add person\add*_of the_scall seven_of days.
-\v 32 And= the=priest/officer =he_will_see DOM the÷plague in_the=day the=seventh and=BEHOLD/LO/SEE not the÷scall it_has_spread and=not it_was in=him/it hair yellow and=appearance of÷the_scall not \add is\add*_deep more_than the÷skin.
+\v 32 And= the=priest/officer =he_will_see DOM the÷plague in_the=day the=seventh and=BEHOLD/LO/SEE not the÷scall it_has_spread and=not hair yellow it_was in=him/it and=appearance of÷the_scall not \add is\add*_deep more_than the÷skin.
 \v 33 And÷he_will_shave_himself and=DOM the÷scall not he_will_shave and= the=priest/officer =he_will_shut_up DOM the÷scall seven_of days a_second.
 \v 34 And= the=priest/officer =he_will_see DOM the÷scall in_the=day the=seventh and=BEHOLD/LO/SEE not the÷scall it_has_spread in÷skin and÷appearance_of÷its not÷it \add is\add*_deep more_than the÷skin and= the=priest/officer =he_will_declare_pure DOM=him/it and÷he_will_wash garments_of÷his and÷he_will_be_pure.
 \v 35 And=if truly_(spread) the÷scall it_will_spread in÷skin after purification_of÷his.
-\v 36 And÷he÷will_see_it the=priest/officer and=BEHOLD/LO/SEE the÷scall it_has_spread in÷skin not the=priest/officer he_will_seek for÷hair (the)÷yellow \add is\add*_unclean he.
-\v 37 And=if in÷eyes_of÷his the÷scall it_has_stayed and÷hair black it_has_sprouted in/on/over=him/it the÷scall it_has_been_healed \add is\add*_pure he and÷he÷will_declare_him_pure the=priest/officer.
-\v 38 And÷a_man or a_woman if/because it_will_be on÷the_skin_of their_flesh_of÷their bright_spots bright_spots white.
+\v 36 And= the=priest/officer =he÷will_see_it and=BEHOLD/LO/SEE the÷scall it_has_spread in÷skin not the=priest/officer he_will_seek for÷hair (the)÷yellow \add is\add*_unclean he.
+\v 37 And=if in÷eyes_of÷his the÷scall it_has_stayed and÷hair black it_has_sprouted in/on/over=him/it the÷scall it_has_been_healed \add is\add*_pure he and= the=priest/officer =he÷will_declare_him_pure.
+\v 38 And÷a_man or a_woman if/because bright_spots bright_spots white it_will_be on÷the_skin_of their_flesh_of÷their.
 \v 39 And= the=priest/officer =he_will_see and=BEHOLD/LO/SEE \add are\add*_on÷the_skin_of their_flesh_of÷their bright_spots dull white \add is\add*_a_skin_rash it it_has_broken_out on÷skin \add is\add*_pure he.
 \v 40 And÷anyone if/because his/its=head it_will_become_bare \add is\add*_bald he \add is\add*_pure he.
 \v 41 And=if from÷the_side_of his/its=faces/face his/its=head it_will_become_bare \add is\add*_bald he \add is\add*_pure he.
-\v 42 And=because/when it_will_be on÷spot or on÷forehead a_plague white reddish \add is\add*_a_serious_skin_disease \add which\add*_\add is\add*_breaking_out it on÷his_bald_of÷spot or on÷his_bald_of÷forehead.
+\v 42 And=because/when a_plague white reddish it_will_be on÷spot or on÷forehead \add is\add*_a_serious_skin_disease \add which\add*_\add is\add*_breaking_out it on÷his_bald_of÷spot or on÷his_bald_of÷forehead.
 \v 43 And= the=priest/officer =he_will_see DOM=him/it and=BEHOLD/LO/SEE the_swelling_of the_plague \add is\add*_white reddish on÷his_bald_of÷spot or on÷his_bald_of÷forehead like_\add the\add*÷appearance_of a_serious_skin_disease_of skin_of flesh.
-\v 44 \add Is\add*_a_person_of \add who\add*_has_a_serious_skin_disease he \add is\add*_unclean he surely_(declare_unclean) he÷will_declare_him_unclean the=priest/officer \add is\add*_on÷head_of÷his plague_of÷his.
+\v 44 \add Is\add*_a_person_of \add who\add*_has_a_serious_skin_disease he \add is\add*_unclean he surely_(declare_unclean) the=priest/officer he÷will_declare_him_unclean \add is\add*_on÷head_of÷his plague_of÷his.
 \v 45 The_\add one÷who\add*÷has_a_serious_skin_disease whom in/on/over=him/it the÷plague garments_of÷his they_will_be torn and=his/its=head/top it_will_be let_untie/release and÷over a_moustache he_will_cover and÷UNCLEAN UNCLEAN he_will_call_out.
 \v 46 All_of the_days_of (of)_which the÷plague in/on/over=him/it he_will_be_unclean \add is\add*_unclean he alone he_will_dwell \add will÷be\add*_from_\add the\add*_outside of÷camp dwelling_of÷his.
-\v 47 And÷the÷clothing if/because it_will_be in=him/it a_plague_of a_serious_disease in÷clothing_of wool or in÷clothing_of linen(s).
+\v 47 And÷the÷clothing if/because a_plague_of a_serious_disease it_will_be in=him/it in÷clothing_of wool or in÷clothing_of linen(s).
 \v 48 Or in÷warp or in÷woof of÷linen(s) and÷of÷wool or in÷a_hide or in=all work_of hide.
 \v 49 And= the÷plague =it_was greenish or reddish in÷clothing or in÷hide or in÷warp or in÷woof or in÷every_of article_of hide \add is\add*_a_plague_of a_serious_disease it and÷it_will_be_shown_to DOM the=priest/officer.
 \v 50 And= the=priest/officer =he_will_see DOM the÷plague and÷he_will_shut_up DOM the÷plague seven_of days.
 \v 51 And÷he_will_see DOM the÷plague in_the=day the=seventh if/because the÷plague it_has_spread in÷clothing or in÷warp or in÷woof or in÷hide to=all/each/any/every that the÷hide it_will_be_made into÷a_product \add is\add*_a_serious_disease malignant the÷plague \add is\add*_unclean it.
-\v 52 And÷he_will_burn DOM the÷garment or DOM the÷warp or DOM the÷woof in÷wool or in÷linen(s) or DOM every_of (the)_article_of (the)÷hide which it_will_be in=him/it the÷plague if/because \add is\add*_a_serious_disease malignant it with÷fire it_will_be_burnt.
+\v 52 And÷he_will_burn DOM the÷garment or DOM the÷warp or DOM the÷woof in÷wool or in÷linen(s) or DOM every_of (the)_article_of (the)÷hide which the÷plague it_will_be in=him/it if/because \add is\add*_a_serious_disease malignant it with÷fire it_will_be_burnt.
 \v 53 And=if the=priest/officer he_will_see and=BEHOLD/LO/SEE not the÷plague it_has_spread in÷garment or in÷warp or in÷woof or in=all article_of hide.
 \v 54 And= the=priest/officer =he_will_command and÷they_will_wash DOM \add that\add*_which in/on/over=him/it the÷plague and÷he÷will_shut_it_up seven_of days a_second.
 \v 55 And= the=priest/officer =he_will_see after DOM the÷plague was_washed_out and=BEHOLD/LO/SEE not the÷plague it_has_turned DOM eye_of÷its and÷the÷plague not it_has_spread \add is\add*_unclean it with÷fire you÷will_burn_it \add is\add*_a_mildew it on÷its_bald_of÷spot or on÷its_bald_of÷front.
 \v 56 And=if the=priest/officer he_has_seen and=BEHOLD/LO/SEE the÷plague it_has_become_dull after DOM=him/it was_washed_out and÷he_will_tear DOM=him/it from the÷clothing or from the÷hide or from the÷warp or from the÷woof.
 \v 57 And=if it_will_appear again in÷garment or in÷warp or in÷woof or in÷every_of article_of hide it \add is\add*_breaking_out with÷fire you÷will_burn_it DOM \add that\add*_which in/on/over=him/it the÷plague.
-\v 58 And÷the÷garment or the÷warp or the÷woof or every_of (the)_article_of (the)÷hide which you_will_wash and÷it_will_depart from=them the÷plague and÷it_will_be_washed a_second_\add time\add* and÷it_will_be_pure.
+\v 58 And÷the÷garment or the÷warp or the÷woof or every_of (the)_article_of (the)÷hide which you_will_wash and= the÷plague =it_will_depart from=them and÷it_will_be_washed a_second_\add time\add* and÷it_will_be_pure.
 \v 59 This \add is\add*_the_legal_\add procedure\add*_of the_plague_of the_serious_disease_of the_clothing_of (the)÷wool or of_(the)÷linen(s) or the÷warp or the÷woof or every_of article_of hide to÷declare÷it_pure or to÷declare÷it_unclean.
 \c 14
 \nb
@@ -423,9 +423,9 @@
 \v 15 And= the=priest/officer =he/it_will_take some÷of_the_log_of (the)÷oil and÷he_will_pour_\add it\add* on the_palm_of the=priest/officer (the)÷left.
 \v 16 And= the=priest/officer =he_will_dip DOM finger_of÷his (the)÷right some_of the÷oil which \add is\add*_on palm_of÷his (the)÷left and÷he_will_spatter some_of the÷oil with÷finger_of÷his seven times to=(the)_face_of/in_front_of/before \nd YHWH\nd*.
 \v 17 And÷some÷of_the_remainder_of the_oil which \add is\add*_on palm_of÷his the=priest/officer he_will_put on the_lobe_of the_ear_of the_\add one\add*_purifying_himself (the)÷right and÷on the_thumb_of his/its=hand (the)÷right and÷on the_big_toe_of his_foot_of÷his (the)÷right on the_blood_of the_guilt_offering.
-\v 18 And÷the÷remainder in÷oil which \add is\add*_on the_palm_of the=priest/officer he_will_put on the_head_of the_\add one\add*_purifying_himself and÷he_will_make_atonement on/upon/above=him/it the=priest/officer to=(the)_face_of/in_front_of/before \nd YHWH\nd*.
+\v 18 And÷the÷remainder in÷oil which \add is\add*_on the_palm_of the=priest/officer he_will_put on the_head_of the_\add one\add*_purifying_himself and= the=priest/officer =he_will_make_atonement on/upon/above=him/it to=(the)_face_of/in_front_of/before \nd YHWH\nd*.
 \v 19 And= the=priest/officer =he_will_offer DOM the_sin÷offering and÷he_will_make_atonement on the_\add one\add*÷purifying_himself from÷uncleanness_of÷his and=after he_will_cut_the_throat_of DOM the_burnt÷offering.
-\v 20 And= the=priest/officer =he_will_offer_up DOM the_burnt÷offering and=DOM the_grain÷offering to÷the÷altar and÷he_will_make_atonement on/upon/above=him/it the=priest/officer and÷he_will_be_clean.
+\v 20 And= the=priest/officer =he_will_offer_up DOM the_burnt÷offering and=DOM the_grain÷offering to÷the÷altar and= the=priest/officer =he_will_make_atonement on/upon/above=him/it and÷he_will_be_clean.
 \v 21 And=if \add is\add*_poor he and÷not his/its=hand \add is\add*_reaching and=he/it_will_take a_male_lamb one a_guilt_offering to÷a_wave-offering to÷make_atonement on/upon/above=him/it and÷a_tenth fine_flour one mixed with÷oil to÷a_grain_offering and÷a_log_of oil.
 \v 22 And÷two_of turtle-doves or two_of young_ones_of a_dove which his/its=hand it_will_reach and=it_was one_\add bird\add* a_sin_offering and÷the÷one a_burnt_offering.
 \v 23 And÷he_will_bring DOM=them in_the=day (the)÷eighth for÷purification_of÷his to the=priest/officer to the_entrance_of the_tent_of meeting to=(the)_face_of/in_front_of/before \nd YHWH\nd*.
@@ -468,35 +468,35 @@
 \v 1 And= \nd YHWH\nd* =he/it_spoke to Mosheh and÷to ʼAhₐron to=say.
 \v 2 Speak to the_people_of Yisrā\sup ʼēl\sup*/(Israel) and÷you(pl)_will_say to÷them a_man a_man if/because he_will_be discharging from÷flesh_of÷his discharge_of÷his \add is\add*_unclean it.
 \v 3 And÷this it_will_be uncleanness_of÷his by÷discharge_of÷his flesh_of÷his it_has_secreted DOM discharge_of÷his or flesh_of÷his it_has_been_obstructed from÷discharge_of÷his uncleanness_of÷\add is\add*_his it.
-\v 4 Every_of (the)÷bed which he_will_lie_down on/upon/above=him/it the_\add one\add*÷discharging it_will_be_unclean and=all (the)÷article which he_will_sit on/upon/above=him/it it_will_be_unclean.
+\v 4 Every_of (the)÷bed which the_\add one\add*÷discharging he_will_lie_down on/upon/above=him/it it_will_be_unclean and=all (the)÷article which he_will_sit on/upon/above=him/it it_will_be_unclean.
 \v 5 And÷anyone who he_will_touch (in)÷bed_of÷his he_will_wash garments_of÷his and÷he_will_wash with÷water and÷he_will_be_unclean until the÷evening.
-\v 6 And÷the_\add one÷who\add*_sits on the÷article which he_will_sit on/upon/above=him/it the_\add one\add*÷discharging he_will_wash garments_of÷his and÷he_will_wash with÷water and÷he_will_be_unclean until the÷evening.
+\v 6 And÷the_\add one÷who\add*_sits on the÷article which the_\add one\add*÷discharging he_will_sit on/upon/above=him/it he_will_wash garments_of÷his and÷he_will_wash with÷water and÷he_will_be_unclean until the÷evening.
 \v 7 And÷the_\add one÷who\add*_touches (in)_the÷flesh_of the_\add one\add*_discharging he_will_wash garments_of÷his and÷he_will_wash with÷water and÷he_will_be_unclean until the÷evening.
 \v 8 And=because/when the_\add one\add*÷discharging he_will_spit on_(the)÷\add person\add* and÷he_will_wash garments_of÷his and÷he_will_wash with÷water and÷he_will_be_unclean until the÷evening.
-\v 9 And=all (the)÷saddle which he_will_ride on/upon/above=him/it the_\add one\add*÷discharging it_will_be_unclean.
+\v 9 And=all (the)÷saddle which the_\add one\add*÷discharging he_will_ride on/upon/above=him/it it_will_be_unclean.
 \v 10 And=all (the)_\add one÷who\add*_touches (in)÷all that it_will_be under÷him he_will_be_unclean until the÷evening and÷the_\add one÷who\add*_carries them he_will_wash garments_of÷his and÷he_will_wash with÷water and÷he_will_be_unclean until the÷evening.
-\v 11 And=all/each/any/every \add one\add*_whom he_will_touch in/on/over=him/it the_\add one\add*÷discharging and÷hands_of÷his not he_has_rinsed with÷water and÷he_will_wash garments_of÷his and÷he_will_wash with÷water and÷he_will_be_unclean until the÷evening.
-\v 12 And÷a_vessel_of earthenware which he_will_touch in/on/over=him/it the_\add one\add*÷discharging it_will_be_broken and=all vessel_of wood it_will_be_rinsed with÷water.
+\v 11 And=all/each/any/every \add one\add*_whom the_\add one\add*÷discharging he_will_touch in/on/over=him/it and÷hands_of÷his not he_has_rinsed with÷water and÷he_will_wash garments_of÷his and÷he_will_wash with÷water and÷he_will_be_unclean until the÷evening.
+\v 12 And÷a_vessel_of earthenware which the_\add one\add*÷discharging he_will_touch in/on/over=him/it it_will_be_broken and=all vessel_of wood it_will_be_rinsed with÷water.
 \v 13 And=because/when the_\add one\add*÷discharging from÷discharge_of÷his he_will_be_pure and÷he_will_count to=him/it seven_of days for÷purification_of÷his and÷he_will_wash garments_of÷his and÷he_will_wash body_of÷his with÷water living and÷he_will_be_pure.
 \v 14 And÷on÷day (the)÷eighth he_will_take to=him/it two_of turtle-doves or two_of young_ones_of a_dove and÷he_will_come to=(the)_face_of/in_front_of/before \nd YHWH\nd* to the_entrance_of the_tent_of meeting and÷he÷will_give_them to the=priest/officer.
-\v 15 And= the=priest/officer =he_will_offer DOM=them one_\add bird\add* a_sin_offering and÷the÷one a_burnt_offering and÷he_will_make_atonement on/upon/above=him/it the=priest/officer to=(the)_face_of/in_front_of/before \nd YHWH\nd* from÷discharge_of÷his.
-\v 16 And÷a_man if/because it_will_go_out from=him/it a_laying_of seed and÷he_will_wash with÷water DOM all_of body_of÷his and÷he_will_be_unclean until the÷evening.
-\v 17 And=all garment and=all hide which it_will_be on/upon/above=him/it a_laying_of seed and÷it_will_be_washed with÷water and÷it_will_be_unclean until the÷evening.
+\v 15 And= the=priest/officer =he_will_offer DOM=them one_\add bird\add* a_sin_offering and÷the÷one a_burnt_offering and= the=priest/officer =he_will_make_atonement on/upon/above=him/it to=(the)_face_of/in_front_of/before \nd YHWH\nd* from÷discharge_of÷his.
+\v 16 And÷a_man if/because a_laying_of seed it_will_go_out from=him/it and÷he_will_wash with÷water DOM all_of body_of÷his and÷he_will_be_unclean until the÷evening.
+\v 17 And=all garment and=all hide which a_laying_of seed it_will_be on/upon/above=him/it and÷it_will_be_washed with÷water and÷it_will_be_unclean until the÷evening.
 \v 18 And÷a_woman whom a_man he_will_lie DOM=her/it a_laying_of seed and÷they_will_wash with÷water and÷they_will_be_unclean until the÷evening.
 \v 19 And÷a_woman if/because she_will_be discharging blood discharge_of÷her in÷flesh_of÷her it_will_be seven_of days she_will_be in÷her_menstruous_of÷impurity and=all (the)_\add one÷who\add*_touches (in)÷her he_will_be_unclean until the÷evening.
 \v 20 And=all/each/any/every that she_will_lie_down on/upon/above=him/it in÷her_menstruous_of÷impurity it_will_be_unclean and=all/each/any/every that she_will_sit on/upon/above=him/it it_will_be_unclean.
 \v 21 And=all (the)_\add one÷who\add*_touches (in)÷bed_of÷her he_will_wash garments_of÷his and÷he_will_wash with÷water and÷he_will_be_unclean until the÷evening.
 \v 22 And=all (the)_\add one÷who\add*_touches in=all article which she_will_sit on/upon/above=him/it he_will_wash garments_of÷his and÷he_will_wash with÷water and÷he_will_be_unclean until the÷evening.
-\v 23 And=if \add is\add*_on the÷bed it or on the÷article which she \add was\add*_sitting on/upon/above=him/it when÷touches÷he in=him/it he_will_be_unclean until the÷evening.
+\v 23 And=if \add is\add*_on the÷bed it or on the÷article which she \add was\add*_sitting on/upon/above=him/it when÷he÷touches in=him/it he_will_be_unclean until the÷evening.
 \v 24 And=if indeed_(lie) a_man he_will_lie DOM=her/it and= impurity_of÷her_menstruous =it_will_be on/upon/above=him/it and÷he_will_be_unclean seven_of days and=all (the)÷bed which he_will_lie on/upon/above=him/it it_will_be_unclean.
 \v 25 And÷a_woman if/because the_discharge_of her_blood_of÷her it_will_discharge days many at÷not the_time_of her_menstruous_impurity_of÷her or if/because she_will_discharge on impurity_of÷her_menstruous all_of the_days_of the_discharge_of her_uncleanness_of÷her like÷the_days_of her_menstruous_impurity_of÷her she_will_be \add is\add*_unclean she.
 \v 26 Every_of (the)÷bed which she_will_lie on/upon/above=him/it all_of the_days_of her_discharge_of÷her like÷the_bed_of her_menstruous_impurity_of÷her it_will_be to÷her and=all (the)÷article which she_will_sit on/upon/above=him/it unclean it_will_be like÷the_uncleanness_of her_menstruous_impurity_of÷her.
 \v 27 And=all (the)_\add one÷who\add*_touches (in)÷them he_will_be_unclean and÷he_will_wash garments_of÷his and÷he_will_wash with÷water and÷he_will_be_unclean until the÷evening.
 \v 28 And=if she_has_become_pure from÷discharge_of÷her and÷she_will_count for÷herself seven_of days and=after she_will_be_pure.
 \v 29 And÷on÷day (the)÷eighth she_will_take to/for=her/it two_of turtle-doves or two_of young_ones_of a_dove and÷she_will_bring them to the=priest/officer to the_entrance_of the_tent_of meeting.
-\v 30 And= the=priest/officer =he_will_offer DOM the=one a_sin_offering and=DOM the=one a_burnt_offering and÷he_will_make_atonement on/upon=it(f) the=priest/officer to=(the)_face_of/in_front_of/before \nd YHWH\nd* from÷the_discharge_of her_uncleanness_of÷her.
+\v 30 And= the=priest/officer =he_will_offer DOM the=one a_sin_offering and=DOM the=one a_burnt_offering and= the=priest/officer =he_will_make_atonement on/upon=it(f) to=(the)_face_of/in_front_of/before \nd YHWH\nd* from÷the_discharge_of her_uncleanness_of÷her.
 \v 31 And÷you(pl)_will_keep_separate DOM the_people_of Yisrā\sup ʼēl\sup*/(Israel) from÷uncleanness_of÷their and=not they_will_die in÷uncleanness_of÷their because÷they÷made_unclean DOM place_of÷my_dwelling which \add is\add*÷among_of÷them.
-\v 32 This \add is\add*_the_legal_\add procedure\add*_of the_\add one\add*_discharging and=which it_will_go_out from=him/it a_laying_of seed to÷be_unclean by÷it.
+\v 32 This \add is\add*_the_legal_\add procedure\add*_of the_\add one\add*_discharging and=which a_laying_of seed it_will_go_out from=him/it to÷be_unclean by÷it.
 \v 33 And÷the_menstruating÷\add woman\add* in÷her_menstruous_of÷impurity and÷the_\add one\add*÷discharging DOM discharge_of÷his for÷male and÷for÷female and÷for÷a_man who he_will_lie with an_unclean_\add woman\add*.
 \c 16
 \nb
@@ -508,21 +508,21 @@
 \v 6 And= ʼAhₐron =he_will_present DOM the_bull_of the_sin_offering which to=him/it and÷he_will_make_atonement for÷himself and÷for household_of÷his.
 \v 7 And=he/it_will_take DOM the_two_of the_male÷goats and÷he_will_station DOM=them to=(the)_face_of/in_front_of/before \nd YHWH\nd* the_entrance_of the_tent_of meeting.
 \v 8 And= ʼAhₐron =he/it_gave on the_two_of the_male÷goats lots a_lot one to/for=\nd YHWH\nd* and÷a_lot one for_\add the\add*÷escape_goat.
-\v 9 And= ʼAhₐron =he_will_present DOM the_male÷goat which it_came_up on/upon/above=him/it the÷lot to/for=\nd YHWH\nd* and÷he÷will_offer_it a_sin_offering.
-\v 10 And÷the_male÷goat which it_came_up on/upon/above=him/it the÷lot for_\add the\add*÷escape_goat it_will_be_stationed alive to=(the)_face_of/in_front_of/before \nd YHWH\nd* to÷make_atonement on/upon/above=him/it by÷sending_away DOM=him/it to_\add the\add*÷escape_goat to÷the÷wilderness.
+\v 9 And= ʼAhₐron =he_will_present DOM the_male÷goat which the÷lot to/for=\nd YHWH\nd* it_came_up on/upon/above=him/it and÷he÷will_offer_it a_sin_offering.
+\v 10 And÷the_male÷goat which the÷lot for_\add the\add*÷escape_goat it_came_up on/upon/above=him/it it_will_be_stationed alive to=(the)_face_of/in_front_of/before \nd YHWH\nd* to÷make_atonement on/upon/above=him/it by÷sending_away DOM=him/it to_\add the\add*÷escape_goat to÷the÷wilderness.
 \v 11 And= ʼAhₐron =he_will_present DOM the_bull_of the_sin_offering which to=him/it and÷he_will_make_atonement for÷himself and÷for household_of÷his and÷he_will_cut_the_throat_of DOM the_bull_of the_sin_offering which to=him/it.
 \v 12 And=he/it_will_take (the)_fullness_of (the)÷censer coals_of fire from=under the÷altar from=to/for=face/front/presence \nd YHWH\nd* and÷the_fullness_of the_hollow_of_his_hands_of÷his incense_of perfume(s) fine and÷he_will_bring_\add them\add* from÷inside_of to÷curtain.
 \v 13 And=he/it_gave DOM the÷incense on the÷fire to=(the)_face_of/in_front_of/before \nd YHWH\nd* and÷it_will_cover the_cloud_of the_incense DOM the_atonement÷cover which \add is\add*_on the÷transcript and=not he_will_die.
 \v 14 And=he/it_will_take some÷of_the_blood_of the_bull and÷he_will_spatter_\add it\add* with÷finger_of÷his on the_face_of the_atonement_cover eastward÷on and÷before_of the_atonement÷cover he_will_spatter seven times some_of the÷blood with÷finger_of÷his.
 \v 15 And÷he_will_cut_the_throat_of DOM the_male_goat_of the_sin_offering which \add is\add*_for÷people and÷he_will_bring DOM blood_of÷its to from÷inside_of to÷curtain and÷he_will_do with blood_of÷its just=as he_did to÷the_blood_of the_bull and÷he_will_spatter DOM=him/it on the_atonement÷cover and÷before_of the_atonement÷cover.
 \v 16 And÷he_will_make_atonement on the_holy÷place from÷the_uncleanness(es)_of the_people_of Yisrā\sup ʼēl\sup*/(Israel) and÷from÷transgressions_of÷their to/from=all/each/any/every sins_of÷their and=thus/so/as_follows he_will_do to÷the_tent_of meeting \add which\add*÷dwells with=them in_the=middle uncleanness(es)_of÷their.
-\v 17 And=all person not he_will_be in÷the_tent_of meeting when÷goes÷he to÷make_atonement in÷place until he÷comes_out and÷he_will_make_atonement for÷himself and÷for household_of÷his and÷for all_of the_assembly_of Yisrā\sup ʼēl\sup*/(Israel).
+\v 17 And=all person not he_will_be in÷the_tent_of meeting when÷he÷goes to÷make_atonement in÷place until he÷comes_out and÷he_will_make_atonement for÷himself and÷for household_of÷his and÷for all_of the_assembly_of Yisrā\sup ʼēl\sup*/(Israel).
 \v 18 And÷he_will_go_out to the÷altar which to=(the)_face_of/in_front_of/before \nd YHWH\nd* and÷he_will_make_atonement on/upon/above=him/it and=he/it_will_take some÷of_the_blood_of the_bull and÷some÷of_the_blood_of the_male_goat and=he/it_gave on the_horns_of the_altar all_around.
 \v 19 And÷he_will_spatter on/upon/above=him/it some_of the÷blood with÷finger_of÷his seven times and÷he÷will_purify_it and÷he÷will_set_it_apart_as_holy from÷the_uncleanness(es)_of the_people_of Yisrā\sup ʼēl\sup*/(Israel).
 \v 20 And÷he_will_finish from÷making_atonement_for DOM the_holy÷place and=DOM the_tent_of meeting and=DOM the÷altar and÷he_will_present DOM the_male÷goat (the)÷living.
-\v 21 And= ʼAhₐron =he_will_lean DOM the_two_of mmm\f + \fr 16:21 \ft OSHB variant note: יד/ו: (x-qere) 'יָדָ֗י/ו': lemma=3027 n=1.2.1 morph=HNcbdc/Sp3ms id=03MQc יָדָ֗י/ו\f* on the_head_of the_male_goat (the)÷living and÷he_will_confess on/upon/above=him/it DOM all_of the_iniquities_of the_people_of Yisrā\sup ʼēl\sup*/(Israel) and=DOM all_of transgressions_of÷their to/from=all/each/any/every sins_of÷their and=he/it_gave DOM=them on the_head_of the_male_goat and÷he_will_send_\add it\add*_away by_\add the\add*÷hand_of a_man ready to÷the÷wilderness.
+\v 21 And= ʼAhₐron =he_will_lean DOM the_two_of hands_of÷his\f + \fr 16:21 \ft OSHB variant note: יד/ו: (x-qere) 'יָדָ֗י/ו': lemma=3027 n=1.2.1 morph=HNcbdc/Sp3ms id=03MQc יָדָ֗י/ו\f* on the_head_of the_male_goat (the)÷living and÷he_will_confess on/upon/above=him/it DOM all_of the_iniquities_of the_people_of Yisrā\sup ʼēl\sup*/(Israel) and=DOM all_of transgressions_of÷their to/from=all/each/any/every sins_of÷their and=he/it_gave DOM=them on the_head_of the_male_goat and÷he_will_send_\add it\add*_away by_\add the\add*÷hand_of a_man ready to÷the÷wilderness.
 \v 22 And= the_male÷goat =it_will_bear on/upon/above=him/it DOM all_of iniquities_of÷their into a_land infertile and÷he_will_let_go DOM the_male÷goat in÷wilderness.
-\v 23 And= ʼAhₐron =he_will_go into the_tent_of meeting and÷he_will_strip_off DOM the_garments_of (the)÷linen which he_wore when÷went÷he into the_holy÷place and÷he÷will_leave_them there.
+\v 23 And= ʼAhₐron =he_will_go into the_tent_of meeting and÷he_will_strip_off DOM the_garments_of (the)÷linen which he_wore when÷he÷went into the_holy÷place and÷he÷will_leave_them there.
 \v 24 And÷he_will_wash DOM body_of÷his with÷water in÷a_place holy and÷he_will_put_on DOM garments_of÷his and÷he_will_come_out and÷he_will_offer DOM offering_of÷his_burnt and=DOM the_burnt_offering_of the_people and÷he_will_make_atonement for÷himself and÷for the÷people.
 \v 25 And=DOM the_fat_of the_sin_offering he_will_make_smoke to÷the÷altar.
 \v 26 And÷the_\add one÷who\add*_lets_go DOM the_male÷goat to_\add the\add*÷escape_goat he_will_wash garments_of÷his and÷he_will_wash DOM body_of÷his with÷water and=after thus he_will_come into the÷camp.
@@ -594,7 +594,7 @@
 \v 6 In/on=day your_sacrifice_of÷your(pl) it_will_be_eaten and÷from_\add the\add*÷next_day and÷the÷remainder until \add the\add*_day the=third with÷fire it_will_be_burnt.
 \v 7 And=if indeed_(eaten) it_will_be_eaten in_the=day the=third \add is\add*_unclean_meat it not it_will_be_accepted.
 \v 8 And÷\add those_of÷who\add*_eat_it iniquity_of÷his he_will_bear if/because DOM the_holy_thing_of \nd YHWH\nd* he_has_profaned and= the=living_creatures the=that =it_will_be_cut_off from÷kinspeople(s)_of÷its.
-\v 9 And÷when÷harvest÷you(pl) DOM the_harvest_of your_land_of÷your(pl) not you_will_finish the_side_of your_field_of÷your to÷harvest and÷the_remnant_of your_harvest_of÷your not you_will_gather.
+\v 9 And÷when÷you(pl)÷harvest DOM the_harvest_of your_land_of÷your(pl) not you_will_finish the_side_of your_field_of÷your to÷harvest and÷the_remnant_of your_harvest_of÷your not you_will_gather.
 \v 10 And÷vineyard_of÷your not you_will_glean and÷the_fallen_grape[s]_of your_vineyard_of÷your not you_will_gather for÷\add person\add* and÷for÷sojourner you_will_leave DOM=them I \add am\add*_\nd YHWH\nd* god_of÷your(pl).
 \v 11 Not you(pl)_will_steal and=not you(pl)_will_deceive and=not you(pl)_will_deal_falsely anyone with÷his_fellow_of÷citizen.
 \v 12 And=not you(pl)_will_swear_an_oath by÷name_of÷my to÷falsehood and÷you_will_profane DOM the_name_of your(pl)_god_of÷your I \add am\add*_\nd YHWH\nd*.
@@ -607,7 +607,7 @@
 \v 19 DOM regulations_of÷my you(pl)_will_keep livestock_of÷your not you_will_make_lie two_kinds field_of÷your not you_will_sow two_kinds and÷clothing_of two_kinds mixed_stuff not it_will_go_up on÷you.
 \v 20 And÷a_man if/because he_will_lie with a_woman a_laying_of seed and÷she \add is\add*_a_female_slave intended for÷a_man and÷indeed_(be_released) not she_had_been_released or freedom not it_had_been_given to/for=her/it compensation it_will_be not they_will_be_put_to_death if/because not she_had_been_given_freedom.
 \v 21 And÷he_will_bring DOM offering_of÷his_guilt to/for=\nd YHWH\nd* to the_entrance_of the_tent_of meeting a_ram_of a_guilt_offering.
-\v 22 And÷he_will_make_atonement on/upon/above=him/it the=priest/officer by÷the_ram_of the_guilt_offering to=(the)_face_of/in_front_of/before \nd YHWH\nd* on sin_of÷his which he_has_sinned and÷it_will_be_forgiven to=him/it from÷sin_of÷his which he_has_sinned.
+\v 22 And= the=priest/officer =he_will_make_atonement on/upon/above=him/it by÷the_ram_of the_guilt_offering to=(the)_face_of/in_front_of/before \nd YHWH\nd* on sin_of÷his which he_has_sinned and÷it_will_be_forgiven to=him/it from÷sin_of÷his which he_has_sinned.
 \v 23 And=because/when you(pl)_will_go into the=earth/land and÷you(pl)_will_plant every_of tree_of food and÷you(pl)_will_count_as_foreskin foreskin_of÷its DOM fruit_of÷its three years it_will_be to/for=you(pl) uncircumcised not it_will_be_eaten.
 \v 24 And÷in÷year (the)÷fourth it_will_be all_of fruit_of÷its a_holy_thing praise_offerings to/for=\nd YHWH\nd*.
 \v 25 And÷in÷year (the)÷fifth you(pl)_will_eat DOM fruit_of÷its to÷add to/for=you(pl) produce_of÷its I \add am\add*_\nd YHWH\nd* god_of÷your(pl).
@@ -618,7 +618,7 @@
 \v 30 DOM sabbaths_of÷my you(pl)_will_keep and÷sanctuary_of÷my you(pl)_will_fear I \add am\add*_\nd YHWH\nd*.
 \v 31 Do_not turn to the÷necromancers and=near/to the÷soothsayers do_not seek_\add them\add* to÷become_unclean in/among=them I \add am\add*_\nd YHWH\nd* god_of÷your(pl).
 \v 32 From=face/in_front_of grey_hair you_will_arise and÷you_will_honour \add the\add*_face_of an_old_\add person\add* and÷you_will_fear from÷god_of÷your I \add am\add*_\nd YHWH\nd*.
-\v 33 And=because/when he_will_sojourn with÷you a_sojourner in÷land_of÷your(pl) not you(pl)_will_maltreat DOM=him/it.
+\v 33 And=because/when a_sojourner he_will_sojourn with÷you in÷land_of÷your(pl) not you(pl)_will_maltreat DOM=him/it.
 \v 34 Like_\add the\add*÷native-born of÷you(pl) he_will_be to/for=you(pl) the÷sojourner \add who\add*÷sojourns with÷you(pl) and÷you_will_love to=him/it like÷yourself if/because sojourners you(pl)_were in=land of_Miʦrayim/(Egypt) I \add am\add*_\nd YHWH\nd* god_of÷your(pl).
 \v 35 Not you(pl)_will_do injustice in÷judgement in÷measurement in÷weight and÷in÷measure.
 \v 36 Balances_of righteousness weights_of righteousness an_ʼēyfāh_of righteousness and÷a_hin_of righteousness it_will_belong to/for=you(pl) I \add am\add*_\nd YHWH\nd* god_of÷your(pl) who I_brought_out you(pl) from÷the_land_of Miʦrayim.
@@ -628,7 +628,7 @@
 \v 1 And= \nd YHWH\nd* =he/it_spoke to Mosheh to÷saying.
 \v 2 And=near/to the_people_of Yisrā\sup ʼēl\sup*/(Israel)\f + \fr 20:2 \ft OSHB note: BHS has been faithful to the Leningrad Codex where there might be a question of the validity of the form and we keep the same form as BHS.\f* you_will_say a_person a_person from=(the)_sons of_Yisrā\sup ʼēl\sup*/(Israel) and=from the÷sojourner[s] \add who\add*÷sojourns in÷Yisrā\sup ʼēl\sup*/(Israel) who he_will_give any÷of÷his_offspring to÷Molek surely_(die) he_will_be_put_to_death the_people_of the=earth/land they÷will_stone_him with÷stone[s].
 \v 3 And÷I I_will_set DOM face_of÷my on÷person (the)=that and÷I_will_cut_off DOM=him/it from÷the_midst_of his_people_of÷his if/because one÷of÷his_offspring he_has_given to÷Molek so_as to_make_unclean DOM sanctuary_of÷my and÷to÷profane DOM the_name_of my_holiness_of÷my.
-\v 4 And=if indeed_(hide) the_people_of the=earth/land they_will_hide DOM eyes_of÷their from the=man (the)=that when÷gives÷he one÷of÷his_offspring to÷Molek to=not to_put_to_death DOM=him/it.
+\v 4 And=if indeed_(hide) the_people_of the=earth/land they_will_hide DOM eyes_of÷their from the=man (the)=that when÷he÷gives one÷of÷his_offspring to÷Molek to=not to_put_to_death DOM=him/it.
 \v 5 And= I =I_will_set DOM face_of÷my on÷person (the)=that and÷on÷clan_of÷his and÷I_will_cut_off DOM=him/it and=DOM all_of \add those÷who\add*_act_as_prostitutes after÷him by÷acting_as_prostitutes after (the)÷Molek from÷the_midst_of their_people_of÷their.
 \v 6 And÷the÷person who it_will_turn to the÷necromancers and=near/to the÷soothsayers to÷act_as_a_prostitute after÷them and÷I_will_set DOM face_of÷my on÷person the=that and÷I_will_cut_off DOM=him/it from÷the_midst_of his_people_of÷his.
 \v 7 And÷you_will_keep_yourselves_holy and=you(pl)_will_be holy if/because I \add am\add*_\nd YHWH\nd* god_of÷your(pl).
@@ -651,7 +651,7 @@
 \v 24 And÷I_have_said to/for=you(pl) you(pl) you(pl)_will_take_possession_of DOM ground_of÷their and÷I I÷will_give_it to/for=you(pl) to÷take_possession_of DOM=her/it a_land flowing_of milk and÷honey I \add am\add*_\nd YHWH\nd* god_of÷your(pl) who I_have_separated you(pl) from the÷peoples.
 \v 25 And÷you(pl)_will_separate between the=cattle/livestock (the)÷pure and÷unclean and=between the÷bird[s] (the)÷unclean and÷pure and=not you(pl)_will_make_detestable DOM selves_of÷your(pl) by÷animal[s] and÷by÷bird[s] and÷by÷all that it_creeps the=soil which I_have_separated to/for=you(pl) to÷declare_unclean.
 \v 26 And=you(pl)_will_be to=me holy if/because \add am\add*_holy I \nd YHWH\nd* and÷I_have_separated you(pl) from the÷peoples to=be to=me.
-\v 27 And÷a_man or a_woman if/because he_will_be in/among=them a_necromancer or a_soothsayer surely_(die) they_will_be_put_to_death with÷stone[s] people_will_stone DOM=them blood(s)_of÷their \add are\add*_on÷them.
+\v 27 And÷a_man or a_woman if/because a_necromancer or a_soothsayer he_will_be in/among=them surely_(die) they_will_be_put_to_death with÷stone[s] people_will_stone DOM=them blood(s)_of÷their \add are\add*_on÷them.
 \c 21
 \nb
 \v 1 And= \nd YHWH\nd* =he/it_said to Mosheh say to the÷priests the_sons_of ʼAhₐron and÷you_will_say to÷them to=living_creature not he_will_make_himself_unclean among÷kinspeople(s)_of÷his.
@@ -670,9 +670,9 @@
 \v 14 A_widow and÷a_divorced_\add woman\add* and÷a_\add woman\add*_profaned a_prostitute DOM these not he_will_take if/because (if) a_virgin from÷kinspeople(s)_of÷his he_will_take a_wife.
 \v 15 And=not he_will_profane his/its=seed among÷kinspeople(s)_of÷his if/because I \add am\add*_\nd YHWH\nd* \add who\add*_sets_of÷him_apart_as_holy.
 \v 16 And= \nd YHWH\nd* =he/it_spoke to Mosheh to÷saying.
-\v 17 Speak to ʼAhₐron to=say a_man from÷offspring_of÷your to÷generations_of÷their whom it_will_be in=him/it a_blemish not he_will_draw_near to÷present the_food_of his/its=god.
+\v 17 Speak to ʼAhₐron to=say a_man from÷offspring_of÷your to÷generations_of÷their whom a_blemish it_will_be in=him/it not he_will_draw_near to÷present the_food_of his/its=god.
 \v 18 If/because any_of man whom in/on/over=him/it a_blemish not he_will_draw_near a_man blind or lame or having_a_slit_nose or having_something_enlarged.
-\v 19 Or a_man whom it_will_be in=him/it a_fracture_of a_foot or a_fracture_of a_hand.
+\v 19 Or a_man whom a_fracture_of a_foot or a_fracture_of a_hand it_will_be in=him/it.
 \v 20 Or a_\add man\add*_hunchbacked or a_\add man\add*_thin or a_defect in÷eye_of÷his or a_festering_rash or scab[s] or a_\add man\add*_crushed_of testicle.
 \v 21 Any_of man whom in/on/over=him/it a_blemish from÷the_offspring_of ʼAhₐron the=priest/officer not he_will_draw_near to÷present DOM the_fire_offerings_of \nd YHWH\nd* a_blemish in/on/over=him/it DOM the_food_of his/its=god not he_will_draw_near to÷present.
 \v 22 The_food_of his/its=god from÷the_holy_things_of the_holy_things and=from the_holy÷things he_will_eat.
@@ -683,7 +683,7 @@
 \v 1 And= \nd YHWH\nd* =he/it_spoke to Mosheh to÷saying.
 \v 2 Speak to ʼAhₐron and=near/to sons_of÷his so÷that_they_may_separate_themselves from÷the_holy_things_of the_people_of Yisrā\sup ʼēl\sup*/(Israel) and=not they_will_profane DOM the_name_of my_holiness_of÷my which they \add are\add*_setting_apart_as_holy to=me I \add am\add*_\nd YHWH\nd*.
 \v 3 Say to÷them to÷generations_of÷your(pl) every_of man who he_will_draw_near from=all offspring_of÷your(pl) to the_holy÷things which the_people_of Yisrā\sup ʼēl\sup*/(Israel) they_will_set_apart_as_holy to/for=\nd YHWH\nd* and÷uncleanness_of÷his on/upon/above=him/it and= the=living_creatures the=that =it_will_be_cut_off from÷before÷face_of÷me I \add am\add*_\nd YHWH\nd*.
-\v 4 A_man a_man of÷the_offspring_of of_ʼAhₐron and=he \add is\add*_having_a_serious_skin_disease or \add is\add*_discharging in÷things not he_will_eat until that he_will_be_pure and÷the_\add one÷who\add*_touches in=all \add thing\add*_unclean_of a_corpse or anyone whom it_will_go_out from=him/it a_laying_of seed.
+\v 4 A_man a_man of÷the_offspring_of of_ʼAhₐron and=he \add is\add*_having_a_serious_skin_disease or \add is\add*_discharging in÷things not he_will_eat until that he_will_be_pure and÷the_\add one÷who\add*_touches in=all \add thing\add*_unclean_of a_corpse or anyone whom a_laying_of seed it_will_go_out from=him/it.
 \v 5 Or anyone who he_will_touch in=all swarming_thing which it_is_unclean to=him/it or (in)÷anyone who he_is_unclean to=him/it to=all/each/any/every uncleanness_of÷his.
 \v 6 Anyone who it_will_touch in/on/over=him/it and÷it_will_be_unclean until the÷evening and=not he_will_eat any_of the_holy÷things if/because (if) he_has_washed body_of÷his with÷water.
 \v 7 And= the÷sun =it_will_go and÷he_will_be_clean and=after he_will_eat any_of the_holy÷things if/because food_of÷\add is\add*_his it.
@@ -695,7 +695,7 @@
 \v 13 And÷a_daughter_of a_priest if/because she_will_be a_widow and÷a_divorced_\add woman\add* and÷offspring there_\add belongs\add*_not to/for=her/it and÷she_will_return to the_house_of her_father_of÷her like÷youth(s)_of÷her any÷of_the_food_of her_father_of÷her she_will_eat and=all stranger not he_will_eat in/on/over=him/it.
 \v 14 And÷anyone if/because he_will_eat a_holy_thing by÷inadvertence and÷he_will_add its_of÷fifth on/upon/above=him/it and=he/it_gave to÷priest DOM the_holy÷thing.
 \v 15 And=not they_will_profane DOM the_holy_things_of the_people_of Yisrā\sup ʼēl\sup*/(Israel) DOM which they_will_lift_up to/for=\nd YHWH\nd*.
-\v 16 And÷they_will_cause_to_bear them iniquity_of guilt when÷eat÷they DOM things_of÷their_holy if/because I \add am\add*_\nd YHWH\nd* \add who\add*_sets_of÷them_apart_as_holy.
+\v 16 And÷they_will_cause_to_bear them iniquity_of guilt when÷they÷eat DOM things_of÷their_holy if/because I \add am\add*_\nd YHWH\nd* \add who\add*_sets_of÷them_apart_as_holy.
 \v 17 And= \nd YHWH\nd* =he/it_spoke to Mosheh to÷saying.
 \v 18 Speak to ʼAhₐron and=near/to sons_of÷his and=near/to all_of the_people_of Yisrā\sup ʼēl\sup*/(Israel) and÷you_will_say to÷them a_person a_person of÷the_house_of of_Yisrā\sup ʼēl\sup*/(Israel) and=from the÷sojourner[s] in÷Yisrā\sup ʼēl\sup*/(Israel) who he_will_present present_of÷his to/from=all/each/any/every vows_of÷their and=to/for=all offerings_of÷their_freewill which they_will_present to/for=\nd YHWH\nd* to÷a_burnt_offering.
 \v 19 For÷acceptance_of÷your(pl) \add will_be\add*_unblemished a_male among÷cattle among÷rams and÷among÷goats.
@@ -725,20 +725,20 @@
 \v 8 And÷you(pl)_will_present a_fire_offering to/for=\nd YHWH\nd* seven_of days in_the=day the=seventh a_convocation_of holiness any_of work_of servitude not you(pl)_will_do.
 \v 9 And= \nd YHWH\nd* =he/it_spoke to Mosheh to÷saying.
 \v 10 Speak to the_people_of Yisrā\sup ʼēl\sup*/(Israel) and÷you_will_say to÷them if/because you(pl)_will_go into the=earth/land which I \add am\add*_about_to_give to/for=you(pl) and÷you(pl)_will_harvest DOM harvest_of÷its and÷you(pl)_will_bring DOM (the)_sheaf_of (the)_first_\add fruit\add*_of your_harvest_of÷your(pl) to the=priest/officer.
-\v 11 And÷he_will_wave DOM the÷sheaf to=(the)_face_of/in_front_of/before \nd YHWH\nd* for÷acceptance_of÷your(pl) from÷the_next_day_of the_sabbath he÷will_wave_it the=priest/officer.
-\v 12 And÷you(pl)_will_offer in/on=day wave÷you(pl) DOM the÷sheaf a_male_lamb unblemished a_son_of its_year_of÷his to÷a_burnt_offering to/for=\nd YHWH\nd*.
+\v 11 And÷he_will_wave DOM the÷sheaf to=(the)_face_of/in_front_of/before \nd YHWH\nd* for÷acceptance_of÷your(pl) from÷the_next_day_of the_sabbath the=priest/officer he÷will_wave_it.
+\v 12 And÷you(pl)_will_offer in/on=day you(pl)÷wave DOM the÷sheaf a_male_lamb unblemished a_son_of its_year_of÷his to÷a_burnt_offering to/for=\nd YHWH\nd*.
 \v 13 And÷its_grain_of÷offering \add will_be\add*_two_of tenths fine_flour mixed with÷oil a_fire_offering to/for=\nd YHWH\nd* an_odour_of soothing and÷its_drink_of÷offering\f + \fr 23:13 \ft OSHB note: We have abandoned or added a ketib/qere relative to BHS. In doing this we agree with L against BHS.\f* \add will_be\add*_wine (the)_fourth_of (the)÷hin.
-\v 14 And÷bread and÷roasted_grain and÷new_corn not you(pl)_will_eat until the_substance_of the=day the=this until bring÷you(pl) DOM the_present_of your(pl)_god_of÷your(pl) a_regulation_of perpetuity to÷generations_of÷your(pl) in÷all_of places_of÷your(pl)_dwelling.
-\v 15 And÷you(pl)_will_count to/for=you(pl) from÷the_next_day_of the_sabbath from÷the_day_of brought÷you(pl) DOM the_sheaf_of the_wave-offering seven sabbaths complete they_will_be.
+\v 14 And÷bread and÷roasted_grain and÷new_corn not you(pl)_will_eat until the_substance_of the=day the=this until you(pl)÷bring DOM the_present_of your(pl)_god_of÷your(pl) a_regulation_of perpetuity to÷generations_of÷your(pl) in÷all_of places_of÷your(pl)_dwelling.
+\v 15 And÷you(pl)_will_count to/for=you(pl) from÷the_next_day_of the_sabbath from÷the_day_of you(pl)÷brought DOM the_sheaf_of the_wave-offering seven sabbaths complete they_will_be.
 \v 16 Until from÷the_next_day_of the_sabbath (the)÷seventh you(pl)_will_count fifty day[s] and÷you(pl)_will_present a_grain_offering new to/for=\nd YHWH\nd*.
 \v 17 From÷your(pl)_dwelling_of÷places you(pl)_will_bring bread_of a_wave-offering two two_of tenths fine_flour they_will_be leaven they_will_be_baked first-fruits to/for=\nd YHWH\nd*.
 \v 18 And÷you(pl)_will_present with the÷bread seven_of male_lambs unblemished sons_of a_year and÷a_bull a_young_one_of \add the\add*_herd one and÷rams two they_will_be a_burnt_offering to/for=\nd YHWH\nd* and÷their_grain_of÷offering and÷their_drink_of÷offerings a_fire_offering_of an_odour_of soothing to/for=\nd YHWH\nd*.
 \v 19 And÷you(pl)_will_offer a_male_goat_of goats one to÷a_sin_offering and÷two_of male_lambs sons_of a_year to÷a_sacrifice_of peace_offering(s).
 \v 20 And= the=priest/officer =he_will_wave DOM=them with the_bread_of the_first-fruits a_wave-offering to=(the)_face_of/in_front_of/before \nd YHWH\nd* with two_of male_lambs a_holy_thing they_will_be to/for=\nd YHWH\nd* for÷priest.
 \v 21 And÷you(pl)_will_proclaim on÷the_substance_of the=day the=this a_convocation_of holiness it_will_be to/for=you(pl) any_of work_of servitude not you(pl)_will_do a_regulation_of perpetuity in=all places_of÷your(pl)_dwelling to÷generations_of÷your(pl).
-\v 22 And÷when÷harvest÷you(pl) DOM the_harvest_of your_land_of÷your(pl) not you_will_finish the_side_of your_field_of÷your when÷harvest÷you and÷the_remnant_of your_harvest_of÷your not you_will_gather for÷\add person\add* and÷for÷sojourner you_will_leave DOM=them I \add am\add*_\nd YHWH\nd* god_of÷your(pl).
+\v 22 And÷when÷you(pl)÷harvest DOM the_harvest_of your_land_of÷your(pl) not you_will_finish the_side_of your_field_of÷your when÷you÷harvest and÷the_remnant_of your_harvest_of÷your not you_will_gather for÷\add person\add* and÷for÷sojourner you_will_leave DOM=them I \add am\add*_\nd YHWH\nd* god_of÷your(pl).
 \v 23 And= \nd YHWH\nd* =he/it_spoke to Mosheh to÷saying.
-\v 24 Speak to the_people_of Yisrā\sup ʼēl\sup*/(Israel) to=say in÷month the=seventh on_\add day\add*÷one of÷month it_will_be to/for=you(pl) a_sabbath_observance a_memorial_of a_sound_of_a_loud_blast a_convocation_of holiness.
+\v 24 Speak to the_people_of Yisrā\sup ʼēl\sup*/(Israel) to=say in÷month the=seventh on_\add day\add*÷one of÷month a_sabbath_observance a_memorial_of a_sound_of_a_loud_blast a_convocation_of holiness it_will_be to/for=you(pl).
 \v 25 Any_of work_of servitude not you(pl)_will_do and÷you(pl)_will_present a_fire_offering to/for=\nd YHWH\nd*.
 \v 26 And= \nd YHWH\nd* =he/it_spoke to Mosheh to÷saying.
 \v 27 Surely on÷ten of÷month the=seventh the=this \add is\add*_the_day_of (the)÷atonement(s) it a_convocation_of holiness it_will_be to/for=you(pl) and÷you(pl)_will_afflict DOM selves_of÷your(pl) and÷you(pl)_will_present a_fire_offering to/for=\nd YHWH\nd*.
@@ -770,13 +770,13 @@
 \v 7 And÷you_will_put on the÷row frankincense pure and÷it_will_belong to÷bread to÷a_memorial_offering a_fire_offering to/for=\nd YHWH\nd*.
 \v 8 In/on=day of÷the_sabbath in/on=day of÷the_sabbath he÷will_arrange_it to=(the)_face_of/in_front_of/before \nd YHWH\nd* continually from÷with the_people_of Yisrā\sup ʼēl\sup*/(Israel) a_covenant_of perpetuity.
 \v 9 And÷it_will_belong to÷ʼAhₐron and÷to÷sons_of÷his and÷they÷will_eat_it in÷a_place holy if/because \add is\add*_a_holy_thing_of holy_things it to=him/it from÷the_fire_offerings_of \nd YHWH\nd* a_prescribed_portion_of perpetuity.
-\v 10 And= a_son_of a_woman Israelite =he/it_went_out and=he \add was\add*_a_son_of a_man from_Miʦrayim/(Miʦrayim/(Egypt)) in_the=middle the_people_of Yisrā\sup ʼēl\sup*/(Israel) and÷they_struggled_together in÷camp the_son_of the_Israelite_\add woman\add* and÷the_man_of the_Yisrə\sup ʼēl\sup*ī.
+\v 10 And= a_son_of a_woman Israelite =he/it_went_out and=he \add was\add*_a_son_of a_man from_Miʦrayim/(Miʦrayim/(Egypt)) in_the=middle the_people_of Yisrā\sup ʼēl\sup*/(Israel) and= the_son_of the_Israelite_\add woman\add* and÷the_man_of the_Yisrə\sup ʼēl\sup*ī =they_struggled_together in÷camp.
 \v 11 And= the_son_of the=woman (the)÷Israelite =he_slandered DOM the=name and÷he_cursed and÷people_brought DOM=him/it to Mosheh and=name_of his/its=mother \add was\add*_Shəlomīt the_daughter_of Diⱱrī of÷the_tribe_of of_Dān.
 \v 12 And÷they÷placed_him in÷custody to÷decide to/for=them on the_mouth_of \nd YHWH\nd*.
 \v 13 And= \nd YHWH\nd* =he/it_spoke to Mosheh to÷saying.
 \v 14 Bring_out DOM the_\add one÷who\add*_cursed to from_\add the\add*÷outside of÷camp and= all_of \add those÷who\add*_heard =they_will_lean DOM hands_of÷their on his/its=head and= all_of the÷congregation =they_will_stone DOM=him/it.
 \v 15 And=near/to the_people_of Yisrā\sup ʼēl\sup*/(Israel) you_will_speak to=say a_person a_person if/because he_will_curse his/its=god and÷he_will_bear sin_of÷his.
-\v 16 And÷\add one_who\add*_slanders the_name_of \nd YHWH\nd* surely_(die) he_will_be_put_to_death surely_(stone) they_will_stone in=him/it all_of the÷congregation as÷sojourner as÷native-born when÷slanders÷he \add the\add*_name he_will_be_put_to_death.
+\v 16 And÷\add one_who\add*_slanders the_name_of \nd YHWH\nd* surely_(die) he_will_be_put_to_death surely_(stone) all_of the÷congregation they_will_stone in=him/it as÷sojourner as÷native-born when÷he÷slanders \add the\add*_name he_will_be_put_to_death.
 \v 17 And÷anyone if/because he_will_strike_down any_of life_of humankind surely_(die) he_will_be_put_to_death.
 \v 18 And÷\add one_who\add*_strikes_down_of (of)_the_life_of an_animal he÷will_repay_it a_life in_place_of a_life.
 \v 19 And÷anyone if/because he_will_make a_blemish on÷his_fellow_of÷citizen just=as he_has_done so it_will_be_done for=him/it.
@@ -811,11 +811,11 @@
 \v 23 And=the=earth not it_will_be_sold to÷perpetuity if/because to=me the=earth/land if/because \add are\add*_sojourners and÷resident_aliens you(pl) with=me.
 \v 24 And÷in÷all_of the_land_of your_possession_of÷your(pl) the_right_of_redemption you(pl)_will_give for÷land.
 \v 25 If/because your(ms)=brother/kindred he_will_become_impoverished and÷he_will_sell some÷of÷his_possession and= kinsman-redeemer_of÷his (the)÷near to=him/it =he_will_come and÷he_will_redeem DOM the_thing_sold_of his/its=brother.
-\v 26 And÷anyone if/because not he_will_belong for=him/it a_kinsman-redeemer and= his/its=hand =it_will_reach and÷he_will_find according÷to_the_sufficiency_of its_redemption_of÷his.
+\v 26 And÷anyone if/because not a_kinsman-redeemer he_will_belong for=him/it and= his/its=hand =it_will_reach and÷he_will_find according÷to_the_sufficiency_of its_redemption_of÷his.
 \v 27 And÷he_will_calculate DOM the_years_of its_sale_of÷his and÷he_will_repay DOM the÷surplus to÷person whom he_sold_\add it\add* to=him/it and÷he_will_return to÷possession_of÷his.
 \v 28 And=if not his/its=hand it_has_found sufficiency_of (of)_to_repay to=him/it and= sold_of÷his_thing =it_was in÷the_hand_of the_\add one_who\add*_bought DOM=him/it until the_year_of the_jubilee and÷it_will_go_out in÷jubilee and÷he_will_return to÷possession_of÷his.
 \v 29 And÷anyone if/because he_will_sell a_house_of dwelling_of a_city a_wall and÷it_will_be of_redemption_of÷its_right until the_year_of its_sale_of÷his is_finished days of_redemption_of÷its_right it_will_be.
-\v 30 And=if not it_will_be_redeemed until is_completed to=him/it a_year complete and÷it_will_stand the÷house which \add is\add*_in÷city which wwww\f + \fr 25:30 \ft OSHB variant note: לא: (x-qere) 'ל֣/וֹ': lemma=l morph=HR/Sp3ms id=03mN4 ל֣/וֹ\f* a_wall to÷perpetuity to÷\add who\add*_bought DOM=him/it to÷generations_of÷his not it_will_go_out in÷jubilee.
+\v 30 And=if not it_will_be_redeemed until a_year complete is_completed to=him/it and÷it_will_stand the÷house which \add is\add*_in÷city which wwww\f + \fr 25:30 \ft OSHB variant note: לא: (x-qere) 'ל֣/וֹ': lemma=l morph=HR/Sp3ms id=03mN4 ל֣/וֹ\f* a_wall to÷perpetuity to÷\add who\add*_bought DOM=him/it to÷generations_of÷his not it_will_go_out in÷jubilee.
 \v 31 And÷the_houses_of the_villages which there_\add belongs\add*_not to/for=them a_wall round_about to the_field_of the=earth/land it_will_be_reckoned a_right_of_redemption it_will_belong for=him/it and÷in÷jubilee it_will_go_out.
 \v 32 And÷the_cities_of the_Lēviyyiy the_houses_of the_cities_of their_possession_of÷their a_right_of_redemption_of perpetuity it_will_belong to÷Lēviyyiy.
 \v 33 And=which one_of the÷Lēviyyiy he_will_redeem and= \add the\add*_sale_of \add the\add*_house and÷the_city_of his_possession_of÷his =it_will_go_out in÷jubilee if/because the_houses_of the_cities_of the_Lēviyyiy it possession_of÷\add is\add*_their in_the=middle the_people_of Yisrā\sup ʼēl\sup*/(Israel).
@@ -826,7 +826,7 @@
 \v 38 I \add am\add*_\nd YHWH\nd* god_of÷your(pl) who I_brought_out you(pl) from÷the_land_of Miʦrayim/(Egypt) to÷give to/for=you(pl) DOM the_land_of Kənaˊan/(Canaan) to=be to/for=you(pl) (into)÷god.
 \v 39 And=because/when your(ms)=brother/kindred he_will_become_impoverished with÷you and÷he_will_sell_himself to/for=you(fs) not you_will_labour in/on/over=him/it \add the\add*_labour_of a_slave.
 \v 40 Like÷a_hired_labourer like÷a_resident_alien he_will_be with÷you until the_year_of the_jubilee he_will_serve with÷you.
-\v 41 And÷he_will_go_out from÷with÷you he and÷sons_of÷his with=him/it and÷he_will_return to clan_of÷his and=near/to the_possession_of his_ancestors_of÷his he_will_return.
+\v 41 And= he and÷sons_of÷his with=him/it =he_will_go_out from÷with÷you and÷he_will_return to clan_of÷his and=near/to the_possession_of his_ancestors_of÷his he_will_return.
 \v 42 If/because servants_of÷\add are\add*_my they whom I_brought_out DOM=them from÷the_land_of Miʦrayim not they_will_be_sold a_sale_of a_slave.
 \v 43 Not you_will_rule in=him/it with÷harshness and÷you_will_fear from÷god_of÷your.
 \v 44 And÷your_\add male\add*_of÷slave and÷your_female_of÷slave who they_will_belong to/for=you(fs) from÷with the=nations which \add are\add*_around_of÷you(pl) from=them you(pl)_will_buy a_\add male\add*_slave and÷a_female_slave.
@@ -839,7 +839,7 @@
 \v 51 If still many in÷years to÷mouth_of÷their he_will_repay redemption_of÷his some÷of_the_silver_of his_purchase_of÷his.
 \v 52 And=if few it_remains in÷years until the_year_of the_jubilee and÷he_will_calculate to=him/it according÷to_the_mouth_of his_years_of÷his he_will_repay DOM redemption_of÷his.
 \v 53 Like÷a_hired_labourer_of a_year in÷a_year he_will_be with=him/it not he÷will_rule_over_him with÷harshness to÷eyes_of÷your.
-\v 54 And=if not he_will_be_redeemed in÷these_\add ways\add* and÷he_will_go_out in=year of÷the_jubilee he and÷sons_of÷his with=him/it.
+\v 54 And=if not he_will_be_redeemed in÷these_\add ways\add* and= he and÷sons_of÷his with=him/it =he_will_go_out in=year of÷the_jubilee.
 \v 55 If/because to=me the_people_of Yisrā\sup ʼēl\sup*/(Israel) \add are\add*_servants servants_of÷\add are\add*_my they whom I_brought_out them from÷the_land_of Miʦrayim/(Egypt) I \add am\add*_\nd YHWH\nd* god_of÷your(pl).
 \c 26
 \nb
@@ -847,7 +847,7 @@
 \v 2 DOM sabbaths_of÷my you(pl)_will_keep and÷sanctuary_of÷my you(pl)_will_fear I \add am\add*_\nd YHWH\nd*.
 \v 3 If in÷regulations_of÷my you(pl)_will_walk and=DOM commands_of÷my you(pl)_will_keep and÷you(pl)_will_do DOM=them.
 \v 4 And÷I_will_give rains_of÷your(pl) at÷time_of÷their and= the=earth/land =it_will_give produce_of÷its and=tree the=field it_will_give fruit_of÷its.
-\v 5 And÷it_will_reach to/for=you(pl) threshing DOM grape_harvest and÷grape_harvest it_will_reach DOM seed and÷you(pl)_will_eat bread_of÷your(pl) to÷abundance and÷you(pl)_will_dwell to÷security in÷land_of÷your(pl).
+\v 5 And= threshing =it_will_reach to/for=you(pl) DOM grape_harvest and÷grape_harvest it_will_reach DOM seed and÷you(pl)_will_eat bread_of÷your(pl) to÷abundance and÷you(pl)_will_dwell to÷security in÷land_of÷your(pl).
 \v 6 And÷I_will_give peace on_the=earth and÷you(pl)_will_lie_down and÷there_\add will\add*_not_\add be\add* \add one_who\add*_terrifies and÷I_will_cause_to_cease animal[s] wild from the=earth/land and÷a_sword not it_will_pass in÷land_of÷your(pl).
 \v 7 And÷you(pl)_will_pursue DOM enemies_of÷your(pl) and÷they_will_fall before÷you(pl) to÷sword\f + \fr 26:7 \ft OSHB note: BHS has been faithful to the Leningrad Codex where there might be a question of the validity of the form and we keep the same form as BHS.\f*
 \v 8 and÷they_will_pursue\f + \fr 26:8 \ft OSHB note: We read one or more accents in L differently than BHS. Often this notation indicates a typographical error in BHS.\f* of÷you(pl) five one_hundred and÷one_hundred of÷you(pl) ten_thousand they_will_pursue and= enemies_of÷your(pl) =they_will_fall before÷you(pl) to÷sword.
@@ -858,26 +858,26 @@
 \v 13 I \add am\add*_\nd YHWH\nd* god_of÷your(pl) who I_brought_out you(pl) from÷the_land_of Miʦrayim/(Egypt) from÷being to/for=them slaves and÷I_broke the_bars_of your_yoke_of÷your(pl) and÷I_made_walk you(pl) upright.
 \v 14 And=if not you(pl)_will_listen to=me and=not you(pl)_will_do DOM all_of the÷commands the=these.
 \v 15 And=if (in)÷regulations_of÷my you(pl)_will_reject and=if DOM judgements_of÷my self_of÷your(pl) it_will_abhor to=not to_do DOM all_of commands_of÷my you÷to÷break DOM covenant_of÷my.
-\v 16 Also I I_will_do this to/for=you(pl) and÷I_will_appoint on÷you(pl) sudden_terror DOM (the)÷consumption and=DOM (the)÷fever \add which\add*_cause_to_fail \add the\add*_eyes and_\add which\add*÷make_pine_away \add the\add*_life and÷you(pl)_will_sow to÷emptiness seed_of÷your(pl) and÷they÷will_eat_it enemies_of÷your(pl).
-\v 17 And÷I_will_set face_of÷my on÷you(pl) and÷you(pl)_will_be_defeated to=(the)_face_of/in_front_of/before enemies_of÷your(pl) and÷they_will_rule over÷you(pl) \add those_of÷who\add*_hate_you(pl) and÷you(pl)_will_flee and÷there_\add will\add*_not_\add be\add* \add one_who\add*_pursues you(pl).
+\v 16 Also I I_will_do this to/for=you(pl) and÷I_will_appoint on÷you(pl) sudden_terror DOM (the)÷consumption and=DOM (the)÷fever \add which\add*_cause_to_fail \add the\add*_eyes and_\add which\add*÷make_pine_away \add the\add*_life and÷you(pl)_will_sow to÷emptiness seed_of÷your(pl) and= enemies_of÷your(pl) =they÷will_eat_it.
+\v 17 And÷I_will_set face_of÷my on÷you(pl) and÷you(pl)_will_be_defeated to=(the)_face_of/in_front_of/before enemies_of÷your(pl) and= \add those_of÷who\add*_hate_you(pl) =they_will_rule over÷you(pl) and÷you(pl)_will_flee and÷there_\add will\add*_not_\add be\add* \add one_who\add*_pursues you(pl).
 \v 18 And=if up_to these_\add things\add* not you(pl)_will_listen to=me and÷I_will_repeat to÷discipline you(pl) sevenfold on sins_of÷your(pl).
 \v 19 And÷I_will_break DOM the_pride_of your_strength_of÷your(pl) and÷I_will_make DOM heavens_of÷your(pl) like÷iron and÷DOM land_of÷your(pl) like÷bronze.
-\v 20 And÷it_will_be_consumed to÷emptiness strength_of÷your(pl) and=not land_of÷your(pl) it_will_give DOM produce_of÷its and=tree the=earth/land not it_will_give fruit_of÷its.
+\v 20 And= strength_of÷your(pl) =it_will_be_consumed to÷emptiness and=not land_of÷your(pl) it_will_give DOM produce_of÷its and=tree the=earth/land not it_will_give fruit_of÷its.
 \v 21 And=if you(pl)_will_walk with÷me contrariness and=not you(pl)_will_be_willing to÷listen to=me and÷I_will_add to÷you(pl) a_plague sevenfold according÷to_of÷your(pl)_sins.
 \v 22 And÷I_will_send among÷you(pl) DOM the_animal[s]_of the=field and÷it_will_make_childless you(pl) and÷it_will_cut_off DOM livestock_of÷your(pl) and÷it_will_diminish you(pl) and= roads_of÷your(pl) =they_will_be_desolate.
 \v 23 And=if by÷these_\add things\add* not you_will_let_yourselves_be_disciplined(pl) to=me and÷you(pl)_will_walk with÷me contrariness.
 \v 24 And= also I =I_will_walk with÷you(pl) in÷contrariness and= also I =I_will_strike you(pl) sevenfold on sins_of÷your(pl).
 \v 25 And÷I_will_bring on÷you(pl) a_sword \add which_will\add*_avenge vengeance_of a_covenant and÷you(pl)_will_gather to cities_of÷your(pl) and÷I_will_send a_pestilence among÷you(pl) and÷you(pl)_will_be_given in_\add the\add*÷hand_of an_enemy.
-\v 26 When÷break÷I to/for=you(pl) staff_of bread and= ten women =they_will_bake bread_of÷your(pl) in÷an_oven one and÷they_will_bring_back bread_of÷your(pl) by÷weight and÷you(pl)_will_eat and=not you(pl)_will_be_satisfied.
+\v 26 When÷I÷break to/for=you(pl) staff_of bread and= ten women =they_will_bake bread_of÷your(pl) in÷an_oven one and÷they_will_bring_back bread_of÷your(pl) by÷weight and÷you(pl)_will_eat and=not you(pl)_will_be_satisfied.
 \v 27 And=if in÷this not you(pl)_will_listen to=me and÷you(pl)_will_walk with÷me in÷contrariness.
 \v 28 And÷I_will_walk with÷you(pl) in÷anger_of contrariness and= also I =I_will_discipline you(pl) sevenfold on sins_of÷your(pl).\f + \fr 26:28 \ft OSHB note: BHS has been faithful to the Leningrad Codex where there might be a question of the validity of the form and we keep the same form as BHS.\f*
 \v 29 And÷you(pl)_will_eat the_flesh_of your(pl)_sons_of÷your(pl) and÷the_flesh_of your(pl)_daughters_of÷your(pl) you(pl)_will_eat.
 \v 30 And÷I_will_destroy DOM places_of÷your(pl)_high and÷I_will_cut_down DOM altars_of÷your(pl)_incense and÷I_will_put DOM corpses_of÷your(pl) on the_corpses_of your(pl)_idols_of÷your(pl) and= self_of÷my =it_will_abhor you(pl).
 \v 31 And÷I_will_make DOM cities_of÷your(pl) a_waste_place and÷I_will_devastate DOM sanctuaries_of÷your(pl) and=not I_will_smell (in)_the÷odour_of your_soothing_of÷your(pl).
-\v 32 And= I =I_will_devastate DOM the=earth/land and÷they_will_be_appalled on/upon=it(f) enemies_of÷your(pl) \add who\add*÷dwell in÷it.
+\v 32 And= I =I_will_devastate DOM the=earth/land and= enemies_of÷your(pl) \add who\add*÷dwell in÷it =they_will_be_appalled on/upon=it(f).
 \v 33 And÷you(pl) I_will_scatter among÷nations and÷I_will_draw after÷you(pl) a_sword and÷it_will_be land_of÷your(pl) a_desolation and÷cities_of÷your(pl) they_will_be a_waste_place.
 \v 34 Then the=earth/land it_will_accept DOM sabbaths_of÷its all_of the_days_of its_being_made_desolate and÷you(pl) in=land your(pl)_enemies_of÷your(pl) then the=earth/land it_will_cease and÷it_will_accept DOM sabbaths_of÷its.
-\v 35 All_of the_days_of its_being_made_desolate it_will_cease DOM which not it_ceased in÷sabbaths_of÷your(pl) when÷dwelt÷you(pl) on÷it.
+\v 35 All_of the_days_of its_being_made_desolate it_will_cease DOM which not it_ceased in÷sabbaths_of÷your(pl) when÷you(pl)÷dwelt on÷it.
 \v 36 And÷\add those÷who\add*_remain among÷you(pl) and÷I_will_bring despair in÷heart_of÷their in÷the_land_of their_enemies_of÷their and= the_sound_of a_leaf driven_about =it_will_pursue DOM=them and÷they_will_flee a_flight_of a_sword and÷they_will_fall and÷there_\add will\add*_not_\add be\add* \add one_who\add*_pursues.
 \v 37 And÷they_will_stumble each over÷brother_of÷his as÷from÷before_of a_sword and÷\add one_who\add*_pursues there_\add will\add*_not_\add be\add* and=not it_will_belong to/for=you(pl) power_to_stand to=(the)_face_of/in_front_of/before enemies_of÷your(pl).
 \v 38 And÷you(pl)_will_perish among÷nations and= the_land_of your(pl)_enemies_of÷your(pl) =it_will_consume you(pl).
@@ -898,22 +898,22 @@
 \v 5 And=if from÷a_son_of five years and=unto a_son_of twenty year[s] and=it_was valuation_of÷your of÷the_male twenty shekels and÷of÷female ten_of shekels.
 \v 6 And=if from÷a_son_of a_month and=unto a_son_of five years and= valuation_of÷your =it_was of÷the_male five shekels silver and÷of÷female valuation_of÷your three_of shekels silver.
 \v 7 And=if from÷a_son_of sixty year[s] and÷upward÷upwards if male and=it_was valuation_of÷your fif- teen shekel[s] and÷of÷female ten shekels.
-\v 8 And=if he \add is_too\add*_impoverished for÷valuation_of÷your and÷he÷will_station_him to=(the)_face_of/in_front_of/before the=priest/officer and= the=priest/officer =he_will_evaluate DOM=him/it on the_mouth_of \add that\add*_which the_hand_of the_\add one_who\add*_vows it_will_reach he÷will_evaluate_him the=priest/officer.
+\v 8 And=if he \add is_too\add*_impoverished for÷valuation_of÷your and÷he÷will_station_him to=(the)_face_of/in_front_of/before the=priest/officer and= the=priest/officer =he_will_evaluate DOM=him/it on the_mouth_of \add that\add*_which the_hand_of the_\add one_who\add*_vows it_will_reach the=priest/officer he÷will_evaluate_him.
 \v 9 And=if an_animal which people_will_present from=her/it a_present to/for=\nd YHWH\nd* all that someone_will_give from=him/it to/for=\nd YHWH\nd* it_will_be a_holy_thing.
 \v 10 Not he÷will_substitute_it and=not he_will_exchange DOM=him/it good for÷bad or bad for÷good and=if actually_(exchange) he_will_exchange an_animal for÷an_animal and=it_was it and÷substitute_of÷its it_will_be a_holy_thing.
 \v 11 And=if any_of animal unclean which not people_will_present from=her/it a_present to/for=\nd YHWH\nd* and÷he_will_station DOM the=cattle/livestock to=(the)_face_of/in_front_of/before the=priest/officer.
 \v 12 And= the=priest/officer =he_will_evaluate DOM=her/it between good and=between bad according÷to_of÷your_valuation the=priest/officer so it_will_be.
 \v 13 And=if indeed_(redeem) he÷will_redeem_it and÷he_will_add its_of÷fifth to valuation_of÷your.
-\v 14 And÷anyone if/because he_will_set_apart_as_holy DOM house_of÷his a_holy_thing to/for=\nd YHWH\nd* and÷he÷will_evaluate_it the=priest/officer between good and=between bad just=as the=priest/officer he_will_evaluate DOM=him/it so it_will_stand.
+\v 14 And÷anyone if/because he_will_set_apart_as_holy DOM house_of÷his a_holy_thing to/for=\nd YHWH\nd* and= the=priest/officer =he÷will_evaluate_it between good and=between bad just=as the=priest/officer he_will_evaluate DOM=him/it so it_will_stand.
 \v 15 And=if the_\add one÷who\add*_sets_apart_as_holy he_will_redeem DOM house_of÷his and÷he_will_add the_fifth_part_of the_silver_of your_valuation_of÷your on/upon/above=him/it and=it_was to=him/it.
 \v 16 And=if some÷of_the_field_of his_possession_of÷his anyone he_will_set_apart_as_holy to/for=\nd YHWH\nd* and=it_was valuation_of÷your to÷the_mouth_of his/its=seed seed_of a_homer_of barley(s) for÷fifty shekel[s]_of silver.
 \v 17 If from÷the_year_of the_jubilee he_will_set_apart_as_holy field_of÷his according÷to_of÷your_valuation it_will_stand.
-\v 18 And=if after the÷jubilee he_will_set_apart_as_holy field_of÷his and÷he_will_calculate to=him/it the=priest/officer DOM the÷money on the_mouth_of the_years \add which\add*÷remain until the_year_of the_jubilee and÷it_will_be_deducted from÷valuation_of÷your.
+\v 18 And=if after the÷jubilee he_will_set_apart_as_holy field_of÷his and= the=priest/officer =he_will_calculate to=him/it DOM the÷money on the_mouth_of the_years \add which\add*÷remain until the_year_of the_jubilee and÷it_will_be_deducted from÷valuation_of÷your.
 \v 19 And=if indeed_(redeem) the_\add one÷who\add*_set_apart_as_holy DOM=him/it he_will_redeem DOM the=field and÷he_will_add the_fifth_part_of the_silver_of your_valuation_of÷your on/upon/above=him/it and÷it_will_stand to=him/it.
 \v 20 And=if not he_will_redeem DOM the=field and=if he_has_sold DOM the=field to÷a_man another not it_will_be_redeemed again.
 \v 21 And=it_was the=field in=his/its=coming_out in÷jubilee a_holy_thing to/for=\nd YHWH\nd* like_(the)÷field_of (the)÷total_destruction to÷priest it_will_belong possession_of÷his.
 \v 22 And=if DOM (the)_field_of his_purchase_of÷his which not \add is\add*_from÷the_field_of his_possession_of÷his he_will_set_apart_as_holy to/for=\nd YHWH\nd*.
-\v 23 And÷he_will_calculate to=him/it the=priest/officer DOM the_amount_of (the)÷valuation_of÷your until the_year_of the_jubilee and=he/it_gave DOM (the)÷valuation_of÷your in_the=day (the)=that a_holy_thing to/for=\nd YHWH\nd*.
+\v 23 And= the=priest/officer =he_will_calculate to=him/it DOM the_amount_of (the)÷valuation_of÷your until the_year_of the_jubilee and=he/it_gave DOM (the)÷valuation_of÷your in_the=day (the)=that a_holy_thing to/for=\nd YHWH\nd*.
 \v 24 In=year of÷the_jubilee the=field it_will_return to÷\add the\add*_\add one\add*_whom he÷bought_it from÷with÷him to÷\add the\add*_\add one\add*_whom to=him/it the_possession_of the=earth/land.
 \v 25 And=all valuation_of÷your it_will_be by÷the_shekel_of the_holy_place twenty gerah[s] it_will_be the÷shekel.
 \v 26 Nevertheless a_firstborn which it_will_be_belong_as_a_firstling to/for=\nd YHWH\nd* among÷livestock not anyone he_will_set_apart_as_holy DOM=him/it whether an_ox or a_sheep to/for=\nd YHWH\nd* it.

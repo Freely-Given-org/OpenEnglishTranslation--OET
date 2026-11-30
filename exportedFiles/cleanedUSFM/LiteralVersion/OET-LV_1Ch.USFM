@@ -5,7 +5,7 @@
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \rem The parsed Hebrew text used to create this file is Copyright © 2019 by https://hb.openscriptures.org
 \rem Our English glosses are released CC0 by https://Freely-Given.org
-\rem ESFM file created 2026-11-27 10:30 by extract_glossed_OSHB_OT_to_ESFM v1.0.10
+\rem ESFM file created 2026-11-30 16:19 by extract_glossed_OSHB_OT_to_ESFM v1.0.11
 \rem ESFM file edited by ScriptedBibleEditor v0.8.3 using ScriptedOTUpdates
 \h 1 Chronicles
 \toc1 1 Chronicles
@@ -25,7 +25,7 @@
 \v 9 And=the_sons of_Kūsh/(Cush) \add were\add*_Şəⱱāʼ and=Ḩₐvīlāh and÷Şaⱱtāʼ and÷Raˊmāh and=Şaⱱtəkāʼ and=the_sons of_Raˊmāh \add were\add*_Shəⱱāʼ and=Dədān.
 \v 10 And=Kūsh he_fathered DOM Nimrōd he he_began to=be a_mighty_\add man\add* on_the=earth.
 \v 11 And=Miʦrayim he_fathered DOM \add the\add*_Lūdī\f + \fr 1:11 \ft OSHB variant note: לודיים: (x-qere) 'לוּדִ֧ים': lemma=3866 morph=HNp id=13bmv לוּדִ֧ים\f* and=DOM \add the\add*_ˊAnāmīm and=DOM \add the\add*_Lehāⱱīm and=DOM \add the\add*_Naftuḩīm.
-\v 12 And=DOM \add the\add*_Patruşī and=DOM \add the\add*_Kaşluḩīm/(Casluhites) where they_came_forth from=there \add the\add*_Pəlishtiy and=DOM \add the\add*_Kaftorī/(Caphtorites).
+\v 12 And=DOM \add the\add*_Patruşī and=DOM \add the\add*_Kaşluḩīm/(Casluhites) where \add the\add*_Pəlishtiy they_came_forth from=there and=DOM \add the\add*_Kaftorī/(Caphtorites).
 \v 13 And=Kənaˊan he_fathered DOM Tsīdōn/(Sidon) his/its=firstborn and=DOM Ḩēt.
 \v 14 And=DOM the=Yəⱱūşī and=DOM the=ʼAmorī and=DOM the=Girgāshiy.
 \v 15 And=DOM the=Ḩiūī and=DOM the=ˊArqī and=DOM the=Şīnī.
@@ -57,13 +57,13 @@
 \v 41 The_sons_of ˊAnāh \add were\add*_Diyshōn and=the_sons of_Diyshōn \add were\add*_Ḩamrān and÷ʼEshbān and÷Yitrān/(Ithran) and÷Kərān/(Cheran).
 \v 42 The_sons_of ʼEʦer \add were\add*_Bilhān and÷Zaˊₐvān Yaˊₐqān/(Jaakan) the_sons_of Diyshōn \add were\add*_ˊŪʦ and÷ʼArān.
 \v 43 And=these \add were\add*_the÷kings who they_reigned in=land of_ʼEdōm to=(the)_face_of/in_front_of/before a_king reigned of÷the_people_of of_Yisrā\sup ʼēl\sup*/(Israel) Belaˊ the_son_of Bəˊōr and=name_of his_city_of÷his \add was\add*_Dinhāⱱāh.
-\v 44 And= Belaˊ =he/it_died and÷he_reigned in÷place_of_him Yōⱱāⱱ/(Jobab) the_son_of Zeraḩ from÷Boʦrāh.
-\v 45 And= Yōⱱāⱱ =he/it_died and÷he_reigned in÷place_of_him Ḩūshām from÷the_land_of the_Tēymānī.
-\v 46 And= Ḩūshām =he/it_died and÷he_reigned in÷place_of_him Hₐdad the_son_of Bədad \add who\add*÷defeated DOM Midyān in÷the_region_of Mōʼāⱱ and=name_of his_city_of÷his \add was\add*_ˊAvīt\f + \fr 1:46 \ft OSHB variant note: עיות: (x-qere) 'עֲוִֽית': lemma=5762 n=0 morph=HNp id=13V8b עֲוִֽית\f*.
-\v 47 And= Hₐdad =he/it_died and÷he_reigned in÷place_of_him Samlāh from÷Masrēqāh.
-\v 48 And= Samlāh =he/it_died and÷he_reigned in÷place_of_him Shāʼūl/(Saul) from÷Rəḩoⱱōt the=river.
-\v 49 And= Shāʼūl =he/it_died and÷he_reigned in÷place_of_him Baˊal- Ḩānān the_son_of ˊAkbōr.
-\v 50 And= Baˊal- Ḩānān =he/it_died and÷he_reigned in÷place_of_him Hₐdad and=name_of his_city_of÷his \add was\add*_Pāˊū and=name_of his/its=wife/woman \add was\add*_Məhēyţaⱱ\sup ʼēl\sup* the_daughter_of Maţrēd the_daughter_of Mēy- Zāhāⱱ.
+\v 44 And= Belaˊ =he/it_died and= Yōⱱāⱱ/(Jobab) the_son_of Zeraḩ from÷Boʦrāh =he_reigned in÷place_of_him.
+\v 45 And= Yōⱱāⱱ =he/it_died and= Ḩūshām from÷the_land_of the_Tēymānī =he_reigned in÷place_of_him.
+\v 46 And= Ḩūshām =he/it_died and= Hₐdad the_son_of Bədad \add who\add*÷defeated DOM Midyān in÷the_region_of Mōʼāⱱ =he_reigned in÷place_of_him and=name_of his_city_of÷his \add was\add*_ˊAvīt\f + \fr 1:46 \ft OSHB variant note: עיות: (x-qere) 'עֲוִֽית': lemma=5762 n=0 morph=HNp id=13V8b עֲוִֽית\f*.
+\v 47 And= Hₐdad =he/it_died and= Samlāh from÷Masrēqāh =he_reigned in÷place_of_him.
+\v 48 And= Samlāh =he/it_died and= Shāʼūl/(Saul) from÷Rəḩoⱱōt the=river =he_reigned in÷place_of_him.
+\v 49 And= Shāʼūl =he/it_died and= Baˊal- Ḩānān the_son_of ˊAkbōr =he_reigned in÷place_of_him.
+\v 50 And= Baˊal- Ḩānān =he/it_died and= Hₐdad =he_reigned in÷place_of_him and=name_of his_city_of÷his \add was\add*_Pāˊū and=name_of his/its=wife/woman \add was\add*_Məhēyţaⱱ\sup ʼēl\sup* the_daughter_of Maţrēd the_daughter_of Mēy- Zāhāⱱ.
 \v 51 And= Hₐdad =he/it_died and= the_chiefs_of ʼEdōm =they_were chief Timnāˊ chief ˊAlvāh\f + \fr 1:51 \ft OSHB variant note: עליה: (x-qere) 'עַֽלְוָ֖ה': lemma=5933 n=0.0 morph=HNp id=13mGU עַֽלְוָ֖ה\f* chief Yətēt/(Jetheth).
 \v 52 Chief ʼĀhₑlīⱱāmāh chief ʼĒlāh chief Pinon.
 \v 53 Chief Qənaz chief Tēymān chief Miⱱʦār.
@@ -85,13 +85,13 @@
 \v 13 And÷Yishay he_fathered DOM his/its=firstborn DOM ʼElīʼāⱱ and÷ʼAⱱīnādāⱱ the=second and÷Shimˊāʼ the=third.
 \v 14 Nətan\sup ʼēl\sup* the=fourth Radday \add was\add*_the÷fifth.
 \v 15 ʼOʦem the=sixth Dāvid \add was\add*_the÷seventh.
-\v 16 And\f + \fr 2:16 \ft OSHB variant note: ו/אחיתי/הם: (x-qere) 'וְ/אַחְיוֹתֵי/הֶ֖ם': lemma=c/269 n=1.0 morph=HC/Ncfpc/Sp3mp id=13yP1 וְ/אַחְיוֹתֵי/הֶ֖ם\f* \add were\add*_Tsərū\sup yāh\sup*/(Zeruiah) and÷ʼAⱱīgayil and=the_sons of_Tsərū\sup yāh\sup* \add were\add*_ʼAⱱshay Yōʼāⱱ/(Joab) and÷ˊAsāh- \sup ʼēl\sup* three.
+\v 16 And÷sisters_of÷their\f + \fr 2:16 \ft OSHB variant note: ו/אחיתי/הם: (x-qere) 'וְ/אַחְיוֹתֵי/הֶ֖ם': lemma=c/269 n=1.0 morph=HC/Ncfpc/Sp3mp id=13yP1 וְ/אַחְיוֹתֵי/הֶ֖ם\f* \add were\add*_Tsərū\sup yāh\sup*/(Zeruiah) and÷ʼAⱱīgayil and=the_sons of_Tsərū\sup yāh\sup* \add were\add*_ʼAⱱshay and÷Yōʼāⱱ/(Joab) and÷ˊAsāh- \sup ʼēl\sup* three.
 \v 17 And÷ʼAⱱīgayil she_bore DOM ˊAmāsāʼ and=father_of ˊAmāsāʼ \add was\add*_Yeter/(Jether) the÷Yishmāˊ\sup ʼēl\sup*ī.
 \v 18 And÷Kālēⱱ/(Caleb) the_son_of Ḩeʦrōn he_fathered with ˊAzūⱱāh a_wife and=DOM Yərīˊōt/(Jerioth) and=these sons_of÷\add were\add*_her Yēsher/(Jesher) and÷Shōⱱāⱱ and÷ʼArdōn.
-\v 19 And= ˊAzūⱱāh =she_died and=he/it_took to=him/it Kālēⱱ DOM ʼEfrāt and=she/it_gave_birth to=him/it DOM Ḩūr.
+\v 19 And= ˊAzūⱱāh =she_died and= Kālēⱱ =he/it_took to=him/it DOM ʼEfrāt and=she/it_gave_birth to=him/it DOM Ḩūr.
 \v 20 And÷Ḩūr he_fathered DOM ʼŪrī and÷ʼŪrī he_fathered DOM Bəʦal\sup ʼēl\sup*.
 \v 21 And=after Ḩeʦrōn he_went into the_daughter_of Mākīr the_father_of Gilˊād and=he he÷had_taken_her and=he \add was\add*_a_son_of sixty year[s] and=she/it_gave_birth to=him/it DOM Səgūⱱ.
-\v 22 And÷Səgūⱱ he_fathered DOM Yāʼīr/(Jair) and=he/it_was to=him/it twenty and÷three cities in=land of_(the)÷Gilˊād.
+\v 22 And÷Səgūⱱ he_fathered DOM Yāʼīr/(Jair) and= twenty and÷three cities in=land of_(the)÷Gilˊād =he/it_was to=him/it.
 \v 23 And= Gəshūr and÷ʼArām =he/it_took DOM the_villages_of Yāʼīr from÷with÷them DOM Qənāt and=DOM daughters_of÷its sixty citi[es] all_of these \add were\add*_the_sons_of Mākīr the_father_of Gilˊād.
 \v 24 And=after the_death_of Ḩeʦrōn in÷Kālēⱱ- ʼefrātāh and÷the_wife_of Ḩeʦrōn \add was\add*_ʼAⱱiy\sup yāh\sup* and=she/it_gave_birth to=him/it DOM ʼAshḩūr the_father_of Təqōˊī.
 \v 25 And= the_sons_of Yəraḩmə\sup ʼēl\sup*/(Jerahmeel) the_firstborn_of Ḩeʦrōn =they_were the÷firstborn Rām and÷Būnāh and÷ʼOren and÷ʼOʦem ʼAḩiy\sup yāh\sup*.
@@ -103,7 +103,7 @@
 \v 31 And=the_sons of_ʼAppayim \add were\add*_Yishˊī/(Ishi) and=the_sons of_Yishˊī \add were\add*_Shēshān and=the_sons of_Shēshān \add were\add*_ʼAḩlay.
 \v 32 And=the_sons of_Yādāˊ/(Jada) the_brother_of Shammay \add were\add*_Yeter/(Jether) and÷Yōnātān/(Yəhōnātān/(Jonathan)) and= Yeter not sons =he/it_died.
 \v 33 And=the_sons of_Yōnātān \add were\add*_Pelet and÷Zāzāʼ these they_were the_sons_of Yəraḩmə\sup ʼēl\sup*.
-\v 34 And=not it_belonged to÷Shēshān sons if/because (if) daughters and_\add belonged\add*÷to÷Shēshān a_slave from_Miʦrayim/(Miʦrayim/(Egypt)) and=his/its=name \add was\add*_Yarḩāˊ/(Jarha).
+\v 34 And=not sons it_belonged to÷Shēshān if/because (if) daughters and_\add belonged\add*÷to÷Shēshān a_slave from_Miʦrayim/(Miʦrayim/(Egypt)) and=his/its=name \add was\add*_Yarḩāˊ/(Jarha).
 \v 35 And= Shēshān =he/it_gave DOM daughter_of÷his to÷Yarḩāˊ/(Jarha) slave_of÷his to/for=(a)_woman and=she/it_gave_birth to=him/it DOM ˊAttay.
 \v 36 And÷ˊAttay he_fathered DOM Nātān and÷Nātān he_fathered DOM Zāⱱād.
 \v 37 And÷Zāⱱād he_fathered DOM ʼEflāl and÷ʼEflāl he_fathered DOM ˊŌⱱēd.
@@ -158,8 +158,8 @@
 \v 3 And=these \add were\add*_the_father_of ˊĒyţām Yizrəˊ\sup ʼēl\sup*/(Jezreel) and÷Yishmāʼ/(Ishma) and÷Yidbās/(Idbash) and=name_of their_sister_of÷their \add was\add*_Hazelelponi.
 \v 4 And÷Pənū\sup ʼēl\sup* \add was\add*_the_father_of Gədor and÷ˊĒzer \add was\add*_the_father_of Ḩūshāh these \add were\add*_the_descendants_of Ḩūr the_firstborn_of ʼEfrāt the_father_of Bēyt- lehem.
 \v 5 And÷to÷ʼAshḩūr the_father_of Təqōˊī two_of wives Ḩelʼāh and÷Naˊₐrāh they_belonged.
-\v 6 And=she/it_gave_birth to=him/it Naˊₐrāh DOM ʼAḩuzzām and=DOM Ḩēfer and=DOM Tēymənī and=DOM Hāʼₐḩashtārī these \add were\add*_the_sons_of Naˊₐrāh.
-\v 7 And=the_sons of_Ḩelʼāh \add were\add*_Tseret/(Zereth) and÷Zohar\f + \fr 4:7 \ft OSHB variant note: יצחר: (x-qere) 'וְ/צֹ֖חַר': lemma=c/6714 n=0.0 morph=HC/Np id=13aWe וְ/צֹ֖חַר\f* ʼEtnan.
+\v 6 And= Naˊₐrāh =she/it_gave_birth to=him/it DOM ʼAḩuzzām and=DOM Ḩēfer and=DOM Tēymənī and=DOM Hāʼₐḩashtārī these \add were\add*_the_sons_of Naˊₐrāh.
+\v 7 And=the_sons of_Ḩelʼāh \add were\add*_Tseret/(Zereth) and÷Zohar\f + \fr 4:7 \ft OSHB variant note: יצחר: (x-qere) 'וְ/צֹ֖חַר': lemma=c/6714 n=0.0 morph=HC/Np id=13aWe וְ/צֹ֖חַר\f* and÷ʼEtnan.
 \v 8 And=thorn he_fathered DOM ˊĀnūⱱ and=DOM Tsoⱱēⱱāh/(Hazzobebah) and÷the_clans_of ʼAḩarḩēl the_son_of Hārum.
 \v 9 And=he/it_was Yaˊbēʦ/(Jabez) honoured more÷than_of÷his_brothers and÷mother_of÷his she_had_called his/its=name Yaˊbēʦ to=say if/because I_gave_birth in÷pain.
 \v 10 And= Yaˊbēʦ =he/it_called to÷the_god_of Yisrā\sup ʼēl\sup*/(Israel) to=say if really_(bless) you÷will_bless_me and÷you_will_increase DOM territory_of÷my and÷it_will_be hand_of÷your with÷me and÷you_will_act from÷harm to=not to÷hurt_me and= god =he/it_brought DOM \add that\add*_which he_had_asked_for.
@@ -172,7 +172,7 @@
 \v 17 And÷the_son_of ˊEzrāh \add was\add*_Yeter/(Jether) and÷Mered and÷ˊĒfer and÷Yālōn/(Jalon) and=she/it_conceived/became_pregnant DOM Miryām and=DOM Shammay and=DOM Yishbaḩ/(Ishbah) the_father_of ʼEshtəmoˊa.
 \v 18 And=his/its=woman/wife (the)÷Yəhūdī/(Judean) she_bore DOM Yered/(Jared) the_father_of Gədor and=DOM Ḩeⱱer the_father_of Sōkoh and=DOM Yəqūtī\sup ʼēl\sup*/(Jekuthiel) the_father_of Zānōaḩ and=these \add were\add*_the_sons_of Bit\sup yāh\sup* the_daughter_of Parˊoh whom Mered he_had_taken.
 \v 19 And=the_sons of_the_wife_of of_Hōdiy\sup yāh\sup* the_sister_of Naḩam \add were\add*_the_father_of Qəˊīlāh (the)÷Garmī and÷ʼEshtəmoˊa the÷Maˊₐkāhite.
-\v 20 And=the_sons of_Shimōn \add were\add*_ʼAmnōn Rinnāh Ben- Ḩānān and\f + \fr 4:20 \ft OSHB variant note: ו/תולון: (x-qere) 'וְ/תִיל֑וֹן': lemma=c/8436 n=1 morph=HC/Np id=134i9 וְ/תִיל֑וֹן\f* and=the_sons of_Yishˊī/(Ishi) \add were\add*_Zōḩēt and÷Ben- zōḩēt.
+\v 20 And=the_sons of_Shimōn \add were\add*_ʼAmnōn and÷Rinnāh Ben- Ḩānān and÷Tūlōn\f + \fr 4:20 \ft OSHB variant note: ו/תולון: (x-qere) 'וְ/תִיל֑וֹן': lemma=c/8436 n=1 morph=HC/Np id=134i9 וְ/תִיל֑וֹן\f* and=the_sons of_Yishˊī/(Ishi) \add were\add*_Zōḩēt and÷Ben- zōḩēt.
 \v 21 The_sons_of Shēlāh the_son_of Yəhūdāh/(Judah) \add were\add*_ˊĒr the_father_of Lēkāh and÷Laˊdāh the_father_of Marʼēshāh and÷the_clans_of the_house_of the_work_of (the)÷fine_linen of÷the_house_of of_ʼEshbēˊa.
 \v 22 And÷Yōqīm/(Jokim) and÷the_men_of Kozāⱱāʼ/(Cozeba) and÷Yōʼāsh/(Joash) and÷Sārāf who they_ruled to÷Mōʼāⱱ and÷returned_to_Leḩem returned_to_Leḩem and÷the÷words/messages \add are\add*_ancient.
 \v 23 They \add were\add*_the÷potters and÷the_inhabitants_of Nəţāˊīm and÷Gədērāh with the=king in÷service_of÷his they_dwelt there.
@@ -193,12 +193,12 @@
 \v 38 These the=(ones_who)_went by÷names \add were\add*_leaders in÷clans_of÷their and÷the_house_of their_ancestors_of÷their they_spread_out to÷abundance.
 \v 39 And÷they_went to÷the_entrance_of Gədor to to÷the_east_of the_valley to÷seek pasture for÷flock[s]_of÷their.
 \v 40 And÷they_found pasture fertile and÷good and=the=earth \add was\add*_broad_of both_sides and÷at_peace and÷at_ease if/because \add were\add*_from Ḩām the÷inhabitants there formerly÷formerly.
-\v 41 And= these \add who÷were\add*_written by÷names =they_came in÷the_days_of Ḩizqiy\sup yāh\sup* the_king_of Yəhūdāh/(Judah) and÷they_attacked DOM tents_of÷their and=DOM the\f + \fr 4:41 \ft OSHB variant note: ה/מעינים: (x-qere) 'הַ/מְּעוּנִ֨ים': lemma=d/4586 morph=HTd/Ngmpa id=13ojQ הַ/מְּעוּנִ֨ים\f* who they_were_found there÷(to) and÷they÷totally_destroyed_them until the=day the=this and=they_lived in÷place_of_them if/because pasture for÷flock[s]_of÷their \add was\add*_there.
-\v 42 And÷some÷of_them of the_descendants_of Shimˊōn they_went to÷the_mountain_of Sēˊīr men five hundred(s) and÷Pəlaţ\sup yāh\sup* and÷Nəˊar\sup yāh\sup* and÷Rəfā\sup yāh\sup* and÷ˊUzziy\sup ʼēl\sup* the_sons_of Yishˊī/(Ishi) \add were\add*_at÷head_of÷their.
+\v 41 And= these \add who÷were\add*_written by÷names =they_came in÷the_days_of Ḩizqiy\sup yāh\sup* the_king_of Yəhūdāh/(Judah) and÷they_attacked DOM tents_of÷their and=DOM the÷Məˊūnāy\f + \fr 4:41 \ft OSHB variant note: ה/מעינים: (x-qere) 'הַ/מְּעוּנִ֨ים': lemma=d/4586 morph=HTd/Ngmpa id=13ojQ הַ/מְּעוּנִ֨ים\f* who they_were_found there÷(to) and÷they÷totally_destroyed_them until the=day the=this and=they_lived in÷place_of_them if/because pasture for÷flock[s]_of÷their \add was\add*_there.
+\v 42 And÷some÷of_them of the_descendants_of Shimˊōn men five hundred(s) they_went to÷the_mountain_of Sēˊīr and÷Pəlaţ\sup yāh\sup* and÷Nəˊar\sup yāh\sup* and÷Rəfā\sup yāh\sup* and÷ˊUzziy\sup ʼēl\sup* the_sons_of Yishˊī/(Ishi) \add were\add*_at÷head_of÷their.
 \v 43 And÷they_defeated DOM the_remnant_of the_escaped_remnant of÷ˊAmālēq and=they_lived there until the=day (the)÷this.
 \c 5
 \nb
-\v 1 And=the_sons of_Rəʼūⱱēn the_firstborn_of Yisrā\sup ʼēl\sup*/(Israel) if/because he \add was\add*_the÷firstborn and÷when÷profaned÷he the_beds_of his/its=father birthright_of÷his it_was_given to÷the_sons_of Yōşēf/(Joseph) the_son_of Yisrā\sup ʼēl\sup*/(Israel) and=not to÷have_himself_enrolled to÷birthright.
+\v 1 And=the_sons of_Rəʼūⱱēn the_firstborn_of Yisrā\sup ʼēl\sup*/(Israel) if/because he \add was\add*_the÷firstborn and÷when÷he÷profaned the_beds_of his/its=father birthright_of÷his it_was_given to÷the_sons_of Yōşēf/(Joseph) the_son_of Yisrā\sup ʼēl\sup*/(Israel) and=not to÷have_himself_enrolled to÷birthright.
 \v 2 If/because Yəhūdāh he_was_strong among÷brothers_of÷his and÷to÷a_leader from=him/it and÷the÷birthright \add belonged\add*_to÷Yōşēf.
 \v 3 The_sons_of Rəʼūⱱēn the_firstborn_of Yisrā\sup ʼēl\sup*/(Israel) \add were\add*_Ḩₐnōk/(Enoch) and÷Pallūʼ Ḩeʦrōn and÷Karmī/(Carmi).
 \v 4 The_descendants_of Yō\sup ʼēl\sup*/(Joel) \add was\add*_Shəmaˊ\sup yāh\sup* son_of÷his \add was\add*_Gōg his/its=son \add was\add*_Shimˊī son_of÷his.
@@ -217,7 +217,7 @@
 \v 17 Of_them_of÷all they_had_themselves_enrolled in÷the_days_of Yōtām/(Jotham) the_king_of Yəhūdāh/(Judah) and÷in÷the_days_of Yāroⱱˊām/(Jeroboam) the_king_of Yisrā\sup ʼēl\sup*/(Israel).
 \v 18 The_descendants_of Rəʼūⱱēn and_\add the\add*÷Gādī and÷the_half_of the_tribe_of Mənashsheh from \add the\add*_sons_of strength men \add who\add*_carried_of (of)_shield and÷sword and_\add who\add*÷bent_of (of)_a_bow and÷\add who_were\add*_trained_of warfare forty and÷four thousand and=seven hundred(s) and=sixty \add were\add*_going_forth_of war.
 \v 19 And=they_made war with the÷Hagrī and÷Yəţūr/(Jetur) and÷Nāfīsh and÷Nōdāⱱ.
-\v 20 And÷they_were_helped on÷them and÷they_were_given in÷hand_of÷their the÷Hagrī and=all/each/any/every \add those\add*_who_\add were\add*÷with÷them if/because to÷god they_had_cried_out in÷battle and÷he_was_entreated to/for=them if/because they_trusted in=him/it.
+\v 20 And÷they_were_helped on÷them and= the÷Hagrī and=all/each/any/every \add those\add*_who_\add were\add*÷with÷them =they_were_given in÷hand_of÷their if/because to÷god they_had_cried_out in÷battle and÷he_was_entreated to/for=them if/because they_trusted in=him/it.
 \v 21 And÷they_took_captive livestock_of÷their camels_of÷their fifty thousand and÷sheep two_hundred and÷fifty thousand and÷donkeys two_thousand and÷person[s]_of humankind one_hundred thousand.
 \v 22 If/because slain_\add ones\add* many they_fell if/because \add was\add*_from÷(the)÷god the÷battle and=they_lived in÷place_of_them until the÷exile.
 \v 23 And=the_sons of_the_half_of of_the_tribe_of of_Mənashsheh they_dwelt on_the=earth from÷Bāshān to Baˊal Ḩermōn and÷Sənīr and÷the_mountain_of Ḩermōn they they_multiplied.
@@ -323,13 +323,13 @@
 \v 12 And÷Shuppim and÷Ḩuppim \add were\add*_the_sons_of ˊĪr Ḩushim \add were\add*_the_sons_of ʼAḩēr.
 \v 13 The_sons_of Naftālī \add were\add*_Yaḩʦī\sup ʼēl\sup*/(Jahziel) and÷Gūnī and÷Yēʦer/(Jezer) and÷Shallūm the_sons_of Bilhāh.
 \v 14 The_sons_of Mənashsheh \add were\add*_ʼAsrī\sup ʼēl\sup* whom concubine_of÷his (the)÷ʼArammiy she_bore she_bore DOM Mākīr the_father_of Gilˊād.
-\v 15 And÷Mākīr he_took a_wife for÷Ḩuppim and÷for÷Shuppim and=name_of his_sister_of÷his \add was\add*_Maˊₐkāh and=name_of the=second \add was\add*_Tsəlofḩād/(Zelophehad) and÷they_belonged to÷Tsəlofḩād daughters.
+\v 15 And÷Mākīr he_took a_wife for÷Ḩuppim and÷for÷Shuppim and=name_of his_sister_of÷his \add was\add*_Maˊₐkāh and=name_of the=second \add was\add*_Tsəlofḩād/(Zelophehad) and= daughters =they_belonged to÷Tsəlofḩād.
 \v 16 And= Maˊₐkāh the_wife_of Mākīr =she/it_gave_birth a_son and=she/it_called/named his/its=name Peresh and=name_of his/its=brother \add was\add*_Shāresh and÷sons_of÷his \add were\add*_ʼŪlām and÷Reqem.
 \v 17 And=the_sons of_ʼŪlām \add were\add*_Bədān these \add were\add*_the_descendants_of Gilˊād the_son_of Mākīr the_son_of Mənashsheh.
 \v 18 And÷sister_of÷his Hammoleket she_bore DOM ʼĪshəhōd and=DOM ʼAⱱīˊezer and=DOM Maḩlāh.
 \v 19 And= the_sons_of Shəmīdāˊ =they_were ʼAḩyān and÷Shəkem and÷Liqḩī and÷ʼAnīˊām.
 \v 20 And=the_sons of_ʼEfrayim \add were\add*_Shūtelaḩ and÷Bered his/its=son and÷Taḩat his/its=son and÷ʼElˊādāh son_of÷his and÷Taḩat his/its=son.
-\v 21 And÷Zāⱱād his/its=son and÷Shūtelaḩ his/its=son and÷ˊEzer and÷ʼElˊād and÷they÷killed_them the_men_of Gat \add who÷were\add*_born on_the=earth if/because they_went_down to=take/accept/receive DOM livestock_of÷their.
+\v 21 And÷Zāⱱād his/its=son and÷Shūtelaḩ his/its=son and÷ˊEzer and÷ʼElˊād and= the_men_of Gat \add who÷were\add*_born on_the=earth =they÷killed_them if/because they_went_down to=take/accept/receive DOM livestock_of÷their.
 \v 22 And= ʼEfrayim father_of÷their =he_mourned days many and= brothers_of÷his =they_came to÷comfort÷him.
 \v 23 And÷he_went into his/its=wife/woman and=she/it_conceived/became_pregnant and=she/it_gave_birth a_son and=he/it_called DOM his/its=name Bərīˊāh if/because in÷distress it_was in÷house_of÷his.
 \v 24 And÷daughter_of÷his \add was\add*_Sheʼₑrāh and÷she_built DOM Bēyt Ḩōrōn (the)÷lower and=DOM (the)÷upper and=DOM ʼUzzēn Sheʼₑrāh.
@@ -342,7 +342,7 @@
 \v 31 And=the_sons of_Bərīˊāh \add were\add*_Ḩeⱱer and÷Malkī\sup ʼēl\sup* he \add was\add*_the_father_of Birzōt\f + \fr 7:31 \ft OSHB variant note: ברזות: (x-qere) 'בִרְזָֽיִת': lemma=1269 n=0 morph=HNp id=13cpy בִרְזָֽיִת\f*.
 \v 32 And÷Ḩeⱱer he_fathered DOM Yaflēţ/(Japhlet) and=DOM Shōmēr and=DOM Ḩōtām and=DOM Shūˊa sister_of÷their.
 \v 33 And=the_sons of_Yaflēţ/(Japhlet) \add were\add*_Pāşak and÷Bimhāl and÷ˊAshvāt these \add were\add*_the_sons_of Yaflēţ/(Japhlet).
-\v 34 And=the_sons of_Shemer \add were\add*_ʼAḩī and\f + \fr 7:34 \ft OSHB variant note: ו/רוהגה: (x-qere) 'וְ/רָהְגָּ֖ה': lemma=c/7303 n=0.0 morph=HC/Np id=13grp וְ/רָהְגָּ֖ה\f* and÷Hubbah\f + \fr 7:34 \ft OSHB variant note: יחבה: (x-qere) 'וְ/חֻבָּ֥ה': lemma=c/3160 morph=HC/Np id=133iU וְ/חֻבָּ֥ה\f* and÷ʼArām.
+\v 34 And=the_sons of_Shemer \add were\add*_ʼAḩī and÷Rōhₐgāh\f + \fr 7:34 \ft OSHB variant note: ו/רוהגה: (x-qere) 'וְ/רָהְגָּ֖ה': lemma=c/7303 n=0.0 morph=HC/Np id=13grp וְ/רָהְגָּ֖ה\f* and÷Hubbah\f + \fr 7:34 \ft OSHB variant note: יחבה: (x-qere) 'וְ/חֻבָּ֥ה': lemma=c/3160 morph=HC/Np id=133iU וְ/חֻבָּ֥ה\f* and÷ʼArām.
 \v 35 And÷the_son_of Helem his/its=brother \add was\add*_Tsōfaḩ/(Zophah) and÷Yimnāˊ/(Imna) and÷Shelesh and÷ˊĀmāl.
 \v 36 The_sons_of Tsōfaḩ/(Zophah) \add were\add*_Şūaḩ and÷Ḩarnefer and÷Shūˊāl and÷Bērī and÷Yimrāh/(Imra)h.
 \v 37 Beʦer and÷Hōd and÷Shammāʼ and÷Shilshāh and÷Yitrān/(Ithran) and÷Bəʼērāʼ.
@@ -375,7 +375,7 @@
 \v 22 And÷Yishpān/(Ishpan) and÷ˊĒⱱēr and÷ʼElī\sup ʼēl\sup*.
 \v 23 And÷ˊAⱱdōn and÷Zikrī and÷Ḩānān.
 \v 24 And÷Ḩₐnan\sup yāh\sup* and÷ˊĒylām and÷ˊAntotiy\sup yāh\sup*.
-\v 25 And÷Yifdə\sup yāh\sup*/(Iphdeiah) and\f + \fr 8:25 \ft OSHB variant note: ו/פניאל: (x-qere) 'וּ/פְנוּאֵ֖ל': lemma=c/6439 n=0.0 morph=HC/Np id=13KVb וּ/פְנוּאֵ֖ל\f* \add were\add*_the_sons_of Shāshshaq.
+\v 25 And÷Yifdə\sup yāh\sup*/(Iphdeiah) and÷Pənū\sup ʼēl\sup*\f + \fr 8:25 \ft OSHB variant note: ו/פניאל: (x-qere) 'וּ/פְנוּאֵ֖ל': lemma=c/6439 n=0.0 morph=HC/Np id=13KVb וּ/פְנוּאֵ֖ל\f* \add were\add*_the_sons_of Shāshshaq.
 \v 26 And÷Shamshəray and÷Shəḩar\sup yāh\sup* and÷ˊAtal\sup yāh\sup*.
 \v 27 And÷Yaˊₐresh\sup yāh\sup*/(Jaareshiah) and÷ʼĒliy\sup yāh\sup* and÷Zikrī \add were\add*_the_sons_of Yəroḩām/(Jeroham).
 \v 28 These \add were_the\add*_heads_of fathers to÷generations_of÷their chiefs these they_dwelt in÷Yərūshālaim/(Jerusalem).
@@ -441,7 +441,7 @@
 \nb
 \v 1 And_\add the\add*÷Pəlishtiy they_fought against÷Yisrā\sup ʼēl\sup*/(Israel) and= the_man_of Yisrā\sup ʼēl\sup*/(Israel) =he_fled from=face/in_front_of \add the\add*_Pəlishtiy and= slain =they_fell on÷the_mountain_of Gilboˊa.
 \v 2 And= \add the\add*_Pəlishtiy =they_pursued_closely after Shāʼūl and=after sons_of÷his and= \add the\add*_Pəlishtiy =they_struck_down DOM Yōnātān and=DOM ʼAⱱīnādāⱱ and=DOM Malkī- Shūˊa the_sons_of Shāʼūl.
-\v 3 And= the÷battle =it_was_heavy on Shāʼūl and÷they÷found_him the÷archers with÷bow and÷he_was_in_severe_pain from the÷archers.
+\v 3 And= the÷battle =it_was_heavy on Shāʼūl and= the÷archers with÷bow =they÷found_him and÷he_was_in_severe_pain from the÷archers.
 \v 4 And= Shāʼūl/(Saul) =he/it_said to the_bearer_of his_armour(s)_of÷his draw sword_of÷your and÷pierce÷me_through with÷it lest the_uncircumcised÷\add men\add* the=these they_should_come and÷they_will_deal_wantonly with÷me and=not the_bearer_of his_armour(s)_of÷his he_was_willing if/because he_was_afraid exceedingly and= Shāʼūl =he/it_took DOM the=drought//sword/knife and÷he_fell on÷it.
 \v 5 And= the_bearer_of his_armour(s)_of÷his =he/it_saw if/because_that Shāʼūl he_had_died and= also he =he_fell on the=drought//sword/knife and=he/it_died.
 \v 6 And= Shāʼūl and÷three_of his_sons_of÷his =he/it_died and=all household_of÷his together they_died.
@@ -457,10 +457,10 @@
 \nb
 \v 1 And= all_of Yisrā\sup ʼēl\sup*/(Israel) =they_gathered_together to Dāvid to÷Ḩeⱱrōn to=say HERE bone_of÷\add are\add*_your and÷flesh_of÷your we.
 \v 2 Both yesterday as_well_as three_days_ago also when÷was Shāʼūl king you \add were\add*_the÷\add one_who\add*_led_out and÷the_\add one÷who\add*_brought DOM Yisrā\sup ʼēl\sup*/(Israel) and= \nd YHWH\nd* god_of÷your =he/it_said to/for=yourself(m) you you_will_shepherd DOM people_of÷my DOM Yisrā\sup ʼēl\sup*/(Israel) and=you(ms) you_will_be ruler over people_of÷my Yisrā\sup ʼēl\sup*/(Israel).
-\v 3 And= all_of the_elders_of Yisrā\sup ʼēl\sup*/(Israel) =they_came to the=king to÷Ḩeⱱrōn and÷he_made to/for=them Dāvid a_covenant at÷Ḩeⱱrōn to=(the)_face_of/in_front_of/before \nd YHWH\nd* and÷they_anointed DOM Dāvid to÷king over Yisrā\sup ʼēl\sup*/(Israel) according÷to_the_message_of \nd YHWH\nd* by÷the_hand_of Shəmū\sup ʼēl\sup*/(Samuel).
+\v 3 And= all_of the_elders_of Yisrā\sup ʼēl\sup*/(Israel) =they_came to the=king to÷Ḩeⱱrōn and= Dāvid =he_made to/for=them a_covenant at÷Ḩeⱱrōn to=(the)_face_of/in_front_of/before \nd YHWH\nd* and÷they_anointed DOM Dāvid to÷king over Yisrā\sup ʼēl\sup*/(Israel) according÷to_the_message_of \nd YHWH\nd* by÷the_hand_of Shəmū\sup ʼēl\sup*/(Samuel).
 \v 4 And= Dāvid and=all Yisrā\sup ʼēl\sup*/(Israel) =he/it_went Yərūshālaim/(Jerusalem) that \add was\add*_Yəⱱūş/(Jebus) and=there the=Yəⱱūşī the_inhabitants_of the=earth/land.
 \v 5 And= the_inhabitants_of Yəⱱūş/(Jebus) =they_said to÷Dāvid not you_will_come here and= Dāvid =he_captured DOM the_stronghold_of Tsiyyōn/(Zion) that \add is\add*_the_city_of Dāvid.
-\v 6 And= Dāvid =he/it_said any_of \add one_who\add*_attacks_of (of)_a_Yəⱱūşī/(Jebusite) at÷first he_will_become (into)_a÷chief and_(into)÷a÷commander and=he/it_ascended at÷first Yōʼāⱱ/(Joab) the_son_of Tsərū\sup yāh\sup*/(Zeruiah) and=he/it_was (into)_a÷chief.
+\v 6 And= Dāvid =he/it_said any_of \add one_who\add*_attacks_of (of)_a_Yəⱱūşī/(Jebusite) at÷first he_will_become (into)_a÷chief and_(into)÷a÷commander and= Yōʼāⱱ/(Joab) the_son_of Tsərū\sup yāh\sup*/(Zeruiah) =he/it_ascended at÷first and=he/it_was (into)_a÷chief.
 \v 7 And= Dāvid =he/it_sat_down//remained//lived in÷stronghold therefore yes/correct/thus/so people_called to=him/it the_city_of Dāvid.
 \v 8 And=he/it_built the=city from÷round_about from the÷Millōʼ and=unto the÷surroundings and÷Yōʼāⱱ he_restored DOM the_remainder_of the=city.
 \v 9 And= Dāvid =he/it_went going and÷becoming_great and÷\nd YHWH\nd* soldiers/messengers with=him/it.
@@ -471,7 +471,7 @@
 \v 14 And÷they_took_their_stand in÷the_middle_of the_portion and÷they÷delivered_it and÷they_struck_down DOM \add the\add*_Pəlishtiy and= \nd YHWH\nd* =he_gave_victory a_victory great.
 \v 15 And= three of the÷thirty chief[s] =they_went_down to the÷rock to Dāvid to the_cave_of ˊAdullām and÷a_camp_of Pəlishtiy \add was\add*_encamping in÷the_valley_of Rəfāʼīm.
 \v 16 And÷Dāvid then \add was\add*_in÷stronghold and÷a_garrison_of Pəlishtiy then in=house_of lehem.
-\v 17 And\f + \fr 11:17 \ft OSHB variant note: ו/יתאו: (x-qere) 'וַ/יִּתְאָ֥יו': lemma=c/183 morph=HC/Vtw3ms id=13yML וַ/יִּתְאָ֥יו\f* Dāvid he_said who will÷he_give_me_to_drink water from÷the_well_of Bēyt- lehem which \add is\add*_at÷gate.
+\v 17 And÷he_desired\f + \fr 11:17 \ft OSHB variant note: ו/יתאו: (x-qere) 'וַ/יִּתְאָ֥יו': lemma=c/183 morph=HC/Vtw3ms id=13yML וַ/יִּתְאָ֥יו\f* Dāvid and÷he_said who will÷he_give_me_to_drink water from÷the_well_of Bēyt- lehem which \add is\add*_at÷gate.
 \v 18 And= the÷three =they_broke_through in÷the_camp_of \add the\add*_Pəlishtiy and÷they_drew water from÷the_well_of Bēyt- lehem which \add was\add*_at÷gate and÷they_carried_\add them\add* and÷they_brought_\add them\add* to Dāvid and=not Dāvid he_was_willing to÷drink÷them and÷he_poured_out DOM=them to/for=\nd YHWH\nd*.
 \v 19 And=he/it_said far÷be_it to/for=me from÷god_of÷my from÷doing this_\add thing\add* the÷blood_of the_men the=these will_I_drink with÷lives_of÷their if/because with÷lives_of÷their they÷brought_them and=not he_was_willing to÷drink÷them these_\add things\add* the_three_of the÷warriors they_did.
 \v 20 And÷ʼAⱱshay the_brother_of Yōʼāⱱ/(Joab) he\f + \fr 11:20 \ft OSHB note: We read one or more accents in L differently than BHS. Often this notation indicates a typographical error in BHS.\f* he_was the_chief_of the_three and=he he_wielded DOM spear_of÷his on three hundred(s) slain and\f + \fr 11:20 \ft OSHB variant note: ו/לא: (x-qere) 'וְ/ל/וֹ': lemma=c/l morph=HC/R/Sp3ms id=13WV1 וְ/ל/וֹ\f* a_name among÷three.
@@ -479,7 +479,7 @@
 \v 22 Bənā\sup yāh\sup* the_son_of Yəhōyādāˊ/(Jehoiada) \add was\add*_a_son_of a_man_of strength great_of deeds from Qaⱱʦə\sup ʼēl\sup* he he_struck_down DOM the_two_of the_warrior[s] of_Mōʼāⱱ and=he he_went_down and÷he_struck_down DOM the÷lion in_the=middle of÷the_pit in/on=day of÷the_snow.
 \v 23 And=he he_struck_down DOM the=man (the)÷from_Miʦrayim/(Miʦrayim/(Egypt)) a_man_of stature five by÷cubit and_\add was\add*÷in÷the_hand_of the_from_Miʦrayim/(Miʦrayim) a_spear like÷a_beam_of weavers and=he/it_descended to=him/it with÷club and÷he_seized DOM the÷spear from÷the_hand_of the_from_Miʦrayim/(Miʦrayim) and=he/it_killed=him/it with÷his_own_of÷spear.
 \v 24 These_\add things\add* Bənā\sup yāh\sup* the_son_of Yəhōyādāˊ he_did and=to/for=him/it a_name among_\add the\add*÷three the=powerful/mighty(pl).
-\v 25 More_than the÷thirty THERE÷he \add was\add*_honoured he and=near/to the÷three not he_came and÷he÷appointed_him Dāvid over bodyguard_of÷his.
+\v 25 More_than the÷thirty THERE÷he \add was\add*_honoured he and=near/to the÷three not he_came and= Dāvid =he÷appointed_him over bodyguard_of÷his.
 \v 26 And÷the_mighty_\add men\add*_of (the)÷strength(s) \add were\add*_ˊAsāh- \sup ʼēl\sup* the_brother_of Yōʼāⱱ/(Joab) ʼElḩānān the_son_of Dōdō from÷Bēyt- lehem.
 \v 27 Shammōt the÷Hₐrōrī Ḩeleʦ the÷Pəlōnī.
 \v 28 ˊĪrāʼ the_son_of ˊIqqēsh the÷Təqōˊī ʼAⱱīˊezer the÷ˊAnnətotī.
@@ -498,7 +498,7 @@
 \v 41 ʼŪriy\sup yāh\sup* the÷Hittite Zāⱱād the_son_of ʼAḩlay.
 \v 42 ˊAdīnāʼ the_son_of Shizāʼ the÷Rəʼūⱱēnite a_chief of÷Rəʼūⱱēnī and_\add were\add*÷with÷him thirty_\add warriors\add*.
 \v 43 Ḩānān the_son_of Maˊₐkāh and÷Yōshāfāţ/(Joshaphat) the÷Mitnī.
-\v 44 ˊUzziyyāʼ the÷ˊAshtərātī Shāmāˊ and\f + \fr 11:44 \ft OSHB variant note: ו/יעואל: (x-qere) 'וִֽ/יעִיאֵ֔ל': lemma=c/3273 n=0.1 morph=HC/Np id=13JnZ וִֽ/יעִיאֵ֔ל\f* the_sons_of Ḩōtām the÷ˊArōˊērite.
+\v 44 ˊUzziyyāʼ the÷ˊAshtərātī Shāmāˊ and÷Yəˊī\sup ʼēl\sup*/(Jeiel)\f + \fr 11:44 \ft OSHB variant note: ו/יעואל: (x-qere) 'וִֽ/יעִיאֵ֔ל': lemma=c/3273 n=0.1 morph=HC/Np id=13JnZ וִֽ/יעִיאֵ֔ל\f* the_sons_of Ḩōtām the÷ˊArōˊērite.
 \v 45 Yədīˊₐ\sup ʼēl\sup*/(Jediael) the_son_of Shimrī and÷Yōḩāʼ/(Joha) his/its=brother the÷Tiyʦī.
 \v 46 ʼElī\sup ʼēl\sup* the÷Maḩₐvīm and÷Yərīⱱay/(Jeribai) and÷Yōshav\sup yāh\sup*/(Joshaviah) the_sons_of ʼElnaˊam and÷Yitmāh/(Ithmah) the÷Mōʼāⱱite.
 \v 47 ʼElī\sup ʼēl\sup* and÷ˊŌⱱēd and÷Yaˊₐsiy\sup ʼēl\sup*/(Jaasiel) the÷Məʦoⱱā\sup yāh\sup*.
@@ -506,25 +506,25 @@
 \nb
 \v 1 And=these the=(ones_who)_went to Dāvid to÷Tsiqlag/(Ziklag) still \add he\add*_\add was\add*_kept_back from=face/in_front_of Shāʼūl/(Saul) the_son_of Qīsh and÷they \add were\add*_among÷warriors \add who\add*_helped_of the_war.
 \v 2 \add They\add*_\add were\add*_equipped_of bow using_right_hand and÷using_left_hand with÷stones and÷with÷arrows with÷bow some÷of_the_relatives_of Shāʼūl from÷Binyāmīn.
-\v 3 The÷chief ʼAḩīˊezer and÷Yōʼāsh/(Joash) the_sons_of (the)÷Shəmāˊāh the÷Giⱱˊātī and\f + \fr 12:3 \ft OSHB variant note: ו/יזואל: (x-qere) 'וִ/יזִיאֵ֥ל': lemma=c/3149 morph=HC/Np id=13cLd וִ/יזִיאֵ֥ל\f* and÷Peleţ the_sons_of ˊAzmāvet and÷Bərākāh and÷Yēhūʼ/(Jehu) the÷ˊAnnətotī.
+\v 3 The÷chief ʼAḩīˊezer and÷Yōʼāsh/(Joash) the_sons_of (the)÷Shəmāˊāh the÷Giⱱˊātī and÷Yəzav\sup ʼēl\sup*/(Jeziel)\f + \fr 12:3 \ft OSHB variant note: ו/יזואל: (x-qere) 'וִ/יזִיאֵ֥ל': lemma=c/3149 morph=HC/Np id=13cLd וִ/יזִיאֵ֥ל\f* and÷Peleţ the_sons_of ˊAzmāvet and÷Bərākāh and÷Yēhūʼ/(Jehu) the÷ˊAnnətotī.
 \v 4 And÷Yishmaˊ\sup yāh\sup*/(Ishmaiah) the÷Giⱱˊōnite a_mighty_\add man\add* among÷thirty and÷over the÷thirty.
 \v 5 \f + \fr 12:5 \ft Note: KJB: 1Chr.12.4\f* And÷Yirmə\sup yāh\sup*/(Jeremiah) and÷Yaḩₐzī\sup ʼēl\sup*/(Jahaziel) and÷Yōḩānān/(Johanan) and÷Yōzāⱱād/(Jozabad) the÷Gədērātī.
-\v 6 \f + \fr 12:6 \ft Note: KJB: 1Chr.12.5\f* ʼElˊūzay and÷Yərīmōt/(Jerimoth) and÷Bəˊal\sup yāh\sup* and÷Shəmar\sup yāh\sup* and÷Shəfaţ\sup yāh\sup* the\f + \fr 12:6 \ft OSHB variant note: ה/חריפי: (x-qere) 'הַ/חֲרוּפִֽי': lemma=d/2741 n=0 morph=HTd/Ngmsa id=13FpW הַ/חֲרוּפִֽי\f*.
+\v 6 \f + \fr 12:6 \ft Note: KJB: 1Chr.12.5\f* ʼElˊūzay and÷Yərīmōt/(Jerimoth) and÷Bəˊal\sup yāh\sup* and÷Shəmar\sup yāh\sup* and÷Shəfaţ\sup yāh\sup* the÷Ḩₐrūfī\f + \fr 12:6 \ft OSHB variant note: ה/חריפי: (x-qere) 'הַ/חֲרוּפִֽי': lemma=d/2741 n=0 morph=HTd/Ngmsa id=13FpW הַ/חֲרוּפִֽי\f*.
 \v 7 \f + \fr 12:7 \ft Note: KJB: 1Chr.12.6\f* ʼElqānāh and÷Yishshiy\sup yāh\sup*/(Isshiah) and÷ˊAzar\sup ʼēl\sup* and÷Yōˊezer/(Joezer) and÷Yāshoⱱˊām/(Jashobeam) the÷Qoraḩites.
 \v 8 \f + \fr 12:8 \ft Note: KJB: 1Chr.12.7\f* And÷Yōˊēʼlāh/(Joelah) and÷Zəⱱad\sup yāh\sup* the_sons_of Yəroḩām/(Jeroham) from (the)÷Gədor.
-\v 9 \f + \fr 12:9 \ft Note: KJB: 1Chr.12.8\f* And=from the÷Gādī they_separated_themselves to Dāvid to÷stronghold wilderness÷towards_\add the\add* the_mighty_\add men\add*_of (the)÷strength men_of war for÷battle \add who\add*_deployed_of (of)_shield and÷spear and_\add were\add*÷faces_of a_lion faces_of÷their and÷like÷gazelles on the÷mountains to÷hastening.
+\v 9 \f + \fr 12:9 \ft Note: KJB: 1Chr.12.8\f* And=from the÷Gādī the_mighty_\add men\add*_of (the)÷strength men_of war for÷battle \add who\add*_deployed_of (of)_shield and÷spear they_separated_themselves to Dāvid to÷stronghold wilderness÷towards_\add the\add* and_\add were\add*÷faces_of a_lion faces_of÷their and÷like÷gazelles on the÷mountains to÷hastening.
 \v 10 \f + \fr 12:10 \ft Note: KJB: 1Chr.12.9\f* ˊĒzer \add was\add*_the÷chief ˊOⱱad\sup yāh\sup* the=second ʼElīʼāⱱ \add was\add*_the÷third.
 \v 11 \f + \fr 12:11 \ft Note: KJB: 1Chr.12.10\f* Mishmāˊnnah the=fourth Yirmə\sup yāh\sup* \add was\add*_the÷fifth.
 \v 12 \f + \fr 12:12 \ft Note: KJB: 1Chr.12.11\f* ˊAttay the=sixth ʼElī\sup ʼēl\sup* \add was\add*_the÷seventh.
 \v 13 \f + \fr 12:13 \ft Note: KJB: 1Chr.12.12\f* Yōḩānān \add was\add*_the÷eighth ʼElzāⱱād \add was\add*_the÷ninth.
 \v 14 \f + \fr 12:14 \ft Note: KJB: 1Chr.12.13\f* Yirmə\sup yāh\sup* \add was\add*_the÷tenth Makbannay \add was\add*_\add the\add*_one_plus_of ten.
 \v 15 \f + \fr 12:15 \ft Note: KJB: 1Chr.12.14\f* These from=(the)_sons of_Gād \add were\add*_the_chiefs_of the_army \add was\add*_one to÷a_hundred the÷little and÷the÷great \add was÷one\add*_to_a_thousand.
-\v 16 \f + \fr 12:16 \ft Note: KJB: 1Chr.12.15\f* These \add were\add*_they who they_passed_over DOM the÷Yardēn/(Jordan) in÷month (the)÷first and=he \add was\add*_overflowing over all_of its\f + \fr 12:16 \ft OSHB variant note: גדיתי/ו: (x-qere) 'גְּדוֹתָ֑י/ו': lemma=1415 n=1 morph=HNcfpc/Sp3ms id=13hNu גְּדוֹתָ֑י/ו\f* and÷they_put_to_flight DOM all_of the÷valleys to÷east and÷to÷west.
+\v 16 \f + \fr 12:16 \ft Note: KJB: 1Chr.12.15\f* These \add were\add*_they who they_passed_over DOM the÷Yardēn/(Jordan) in÷month (the)÷first and=he \add was\add*_overflowing over all_of mmm\f + \fr 12:16 \ft OSHB variant note: גדיתי/ו: (x-qere) 'גְּדוֹתָ֑י/ו': lemma=1415 n=1 morph=HNcfpc/Sp3ms id=13hNu גְּדוֹתָ֑י/ו\f* and÷they_put_to_flight DOM all_of the÷valleys to÷east and÷to÷west.
 \v 17 \f + \fr 12:17 \ft Note: KJB: 1Chr.12.16\f* And= some_of the_descendants_of Binyāmīn and=Yəhūdāh/(Yihudah) =they_came to to÷stronghold to÷Dāvid.
 \v 18 \f + \fr 12:18 \ft Note: KJB: 1Chr.12.17\f* And= Dāvid =he/it_went_out before÷them and÷he_answered and=he/it_said to/for=them if to÷peace you(pl)_have_come to=me to÷help÷me it_will_belong to/for=me towards÷you(pl) a_heart for÷unity and=if to÷betray÷me to÷foes_of÷my with÷not violence in÷palms_of÷my the_god_of our_ancestors_of÷our may_he_see and÷may_he_judge.
-\v 19 \f + \fr 12:19 \ft Note: KJB: 1Chr.12.18\f* And=spirit it_clothed DOM ˊAmāsāʼi the_chief_of the\f + \fr 12:19 \ft OSHB variant note: ה/שלושים: (x-qere) 'הַ/שָּׁלִישִׁים֒': lemma=d/7970 n=1.3 morph=HTd/Acbpa id=13icS הַ/שָּׁלִישִׁים֒\f* to/for=yourself(m) Oh_Dāvid and÷with÷you Oh_son_of Yishay/(Jesse) peace peace to/for=yourself(m) and÷peace \add be\add*_to÷the_\add one_of÷who\add*_helps_you if/because he÷has_helped_you god_of÷your and÷he÷accepted_them Dāvid and÷he÷appointed_them (in)_the÷chiefs_of the_marauding_band.
-\v 20 \f + \fr 12:20 \ft Note: KJB: 1Chr.12.19\f* And÷some÷of_Mənashsheh they_fell on Dāvid when÷went÷he with \add the\add*_Pəlishtiy on Shāʼūl/(Saul) for÷battle and=not they÷helped_them if/because by÷plan they÷sent_him_away the_rulers_of \add the\add*_Pəlishtiy to=say by÷heads_of÷our he_will_fall to master(s)_of÷his Shāʼūl.
-\v 21 \f + \fr 12:21 \ft Note: KJB: 1Chr.12.20\f* When÷went÷he to Tsiqlag/(Ziklag) they_fell on/upon/above=him/it from÷Mənashsheh ˊAdnaḩ and÷Yōzāⱱād/(Jozabad) and÷Yədīˊₐ\sup ʼēl\sup*/(Jediael) and÷Mīkā\sup ʼēl\sup* and÷Yōzāⱱād and÷ʼElīhū and÷Tsillətay/(Zillethai) the_chiefs_of the_thousands who \add belonged\add*_to÷Mənashsheh.
+\v 19 \f + \fr 12:19 \ft Note: KJB: 1Chr.12.18\f* And=spirit it_clothed DOM ˊAmāsāʼi the_chief_of the_officers\f + \fr 12:19 \ft OSHB variant note: ה/שלושים: (x-qere) 'הַ/שָּׁלִישִׁים֒': lemma=d/7970 n=1.3 morph=HTd/Acbpa id=13icS הַ/שָּׁלִישִׁים֒\f* to/for=yourself(m) Oh_Dāvid and÷with÷you Oh_son_of Yishay/(Jesse) peace peace to/for=yourself(m) and÷peace \add be\add*_to÷the_\add one_of÷who\add*_helps_you if/because god_of÷your he÷has_helped_you and= Dāvid =he÷accepted_them and÷he÷appointed_them (in)_the÷chiefs_of the_marauding_band.
+\v 20 \f + \fr 12:20 \ft Note: KJB: 1Chr.12.19\f* And÷some÷of_Mənashsheh they_fell on Dāvid when÷he÷went with \add the\add*_Pəlishtiy on Shāʼūl/(Saul) for÷battle and=not they÷helped_them if/because by÷plan the_rulers_of \add the\add*_Pəlishtiy they÷sent_him_away to=say by÷heads_of÷our he_will_fall to master(s)_of÷his Shāʼūl.
+\v 21 \f + \fr 12:21 \ft Note: KJB: 1Chr.12.20\f* When÷he÷went to Tsiqlag/(Ziklag) they_fell on/upon/above=him/it from÷Mənashsheh ˊAdnaḩ and÷Yōzāⱱād/(Jozabad) and÷Yədīˊₐ\sup ʼēl\sup*/(Jediael) and÷Mīkā\sup ʼēl\sup* and÷Yōzāⱱād and÷ʼElīhū and÷Tsillətay/(Zillethai) the_chiefs_of the_thousands who \add belonged\add*_to÷Mənashsheh.
 \v 22 \f + \fr 12:22 \ft Note: KJB: 1Chr.12.21\f* And÷they they_helped with Dāvid on the_marauding÷band[s] if/because \add were\add*_mighty_\add men\add*_of strength of_them_of÷all and=they_were commanders in÷army.
 \v 23 \f + \fr 12:23 \ft Note: KJB: 1Chr.12.22\f* If/because to÷a_time_of a_day in/on=day they_came to Dāvid to÷help÷him until to÷a_camp great like÷the_camp_of god.
 \v 24 \f + \fr 12:24 \ft Note: KJB: 1Chr.12.23\f* And=these \add are\add*_the_numbers_of the_chiefs_of the_\add man\add*_equipped for÷war \add who\add*_they_came to Dāvid to÷Ḩeⱱrōn to÷turn_over the_kingdom_of Shāʼūl to=him/it according÷to_the_mouth_of \nd YHWH\nd*.
@@ -543,7 +543,7 @@
 \v 37 \f + \fr 12:37 \ft Note: KJB: 1Chr.12.36\f* And÷of÷ʼĀshēr \add those_who\add*_go_forth_of war to÷deploy battle \add were\add*_forty thousand.
 \v 38 \f + \fr 12:38 \ft Note: KJB: 1Chr.12.37\f* And÷from_\add the\add*÷other_side of÷Yardēn/(Jordan) of the÷Rəʼūⱱēnī and÷the÷Gādī and÷the_half_of the_tribe_of Mənashsheh with÷all_of weapons_of war_of battle one_hundred and=twenty thousand.
 \v 39 \f + \fr 12:39 \ft Note: KJB: 1Chr.12.38\f* All_of these men_of war \add who\add*_helped_of a_battle_line with÷a_heart complete they_came to÷Ḩeⱱrōn to÷make_king DOM Dāvid over all_of Yisrā\sup ʼēl\sup*/(Israel) and=also all_of the_remainder_of Yisrā\sup ʼēl\sup*/(Israel) a_heart one to÷make_king DOM Dāvid.
-\v 40 \f + \fr 12:40 \ft Note: KJB: 1Chr.12.39\f* And=they_were there with Dāvid days three eating and÷drinking if/because they_had_prepared to/for=them relatives_of÷their.
+\v 40 \f + \fr 12:40 \ft Note: KJB: 1Chr.12.39\f* And=they_were there with Dāvid days three eating and÷drinking if/because relatives_of÷their they_had_prepared to/for=them.
 \v 41 \f + \fr 12:41 \ft Note: KJB: 1Chr.12.40\f* And=also the_\add people\add*÷near to÷them to Yissāskār/(Issachar) and÷Zəⱱūlūn and=Naftālī \add were\add*_bringing food on÷donkeys and÷on÷camels and÷on÷mules and÷on÷ox[en] food flour fig_cakes and÷bunches_of_raisins and÷wine and÷oil and÷ox[en] and÷sheep to=increase_in_number if/because joy \add was\add*_in÷Yisrā\sup ʼēl\sup*/(Israel).
 \c 13
 \nb
@@ -564,7 +564,7 @@
 \c 14
 \nb
 \v 1 And÷he_sent Ḩūrām\f + \fr 14:1 \ft OSHB variant note: חירם: (x-qere) 'חוּרָ֨ם': lemma=2438 morph=HNp id=13WLs חוּרָ֨ם\f* the_king_of Tsor/(Tyre) messengers to Dāvid and÷wood(s)_of cedars and÷craftsmen_of a_wall and÷craftsmen_of wood(s) to÷build to=him/it a_house.
-\v 2 And= Dāvid =he/it_knew if/because_that he÷had_appointed_him \nd YHWH\nd* to÷king over Yisrā\sup ʼēl\sup*/(Israel) if/because_that \add was\add*_exalted (to)÷upwards his/its=kingdom in=account_of people_of÷his Yisrā\sup ʼēl\sup*/(Israel).
+\v 2 And= Dāvid =he/it_knew if/because_that \nd YHWH\nd* he÷had_appointed_him to÷king over Yisrā\sup ʼēl\sup*/(Israel) if/because_that his/its=kingdom \add was\add*_exalted (to)÷upwards in=account_of people_of÷his Yisrā\sup ʼēl\sup*/(Israel).
 \v 3 And= Dāvid =he/it_took again wives in÷Yərūshālaim/(Jerusalem) and= Dāvid =he/it_fathered again sons and=daughters.
 \v 4 And=these \add are\add*_the_names_of the_\add ones\add*_born who they_belonged to=him/it in÷Yərūshālaim/(Jerusalem) Shammūˊa and÷Shōⱱāⱱ Nātān and÷Shəlomoh/(Solomon).
 \v 5 And÷Yāⱱəḩar/(Ibhar) and÷ʼElīshūˊa and÷ʼElīfeleţ.
@@ -572,13 +572,13 @@
 \v 7 And÷ʼElīshāˊma and÷Bəˊelyādāˊ and÷ʼElīfeleţ.
 \v 8 And= \add the\add*_Pəlishtiy =they_heard if/because_that Dāvid he_had_been_anointed to÷king over all_of Yisrā\sup ʼēl\sup*/(Israel) and= all_of \add the\add*_Pəlishtiy =they_went_up to÷seek DOM Dāvid and= Dāvid =he/it_listened and=he/it_went_out before÷them.
 \v 9 And_\add the\add*÷Pəlishtiy they_had_come and÷they_had_made_a_raid in÷the_valley_of Rəfāʼīm.
-\v 10 And= Dāvid =he_enquired by÷god to=say will÷I_go_up on \add the\add*_Pəlishtiy\f + \fr 14:10 \ft OSHB variant note: פלשתיים: (x-qere) 'פְּלִשְׁתִּ֔ים': lemma=6430 n=1.1 morph=HNgmpa id=13XTu פְּלִשְׁתִּ֔ים\f* and÷will÷you(pl)_give_them in÷hand_of÷my and=he/it_said to=him/it \nd YHWH\nd* go_up and÷I÷will_give_them in÷hand_of÷your.
-\v 11 And÷they_went_up in÷Baˊal- pərāʦīm and÷he÷defeated_them there Dāvid and= Dāvid =he/it_said the=ʼElohīm he_has_broken_through DOM enemies_of÷my by÷hand_of÷my like÷a_breaking_out_of water therefore yes/correct/thus/so people_called the_name_of the_place (the)=that Baˊal Pərāʦīm.
+\v 10 And= Dāvid =he_enquired by÷god to=say will÷I_go_up on \add the\add*_Pəlishtiy\f + \fr 14:10 \ft OSHB variant note: פלשתיים: (x-qere) 'פְּלִשְׁתִּ֔ים': lemma=6430 n=1.1 morph=HNgmpa id=13XTu פְּלִשְׁתִּ֔ים\f* and÷will÷you(pl)_give_them in÷hand_of÷my and= \nd YHWH\nd* =he/it_said to=him/it go_up and÷I÷will_give_them in÷hand_of÷your.
+\v 11 And÷they_went_up in÷Baˊal- pərāʦīm and= Dāvid =he÷defeated_them there and= Dāvid =he/it_said the=ʼElohīm he_has_broken_through DOM enemies_of÷my by÷hand_of÷my like÷a_breaking_out_of water therefore yes/correct/thus/so people_called the_name_of the_place (the)=that Baˊal Pərāʦīm.
 \v 12 And÷they_abandoned there DOM gods_of÷their and= Dāvid =he/it_said and÷they_were_burnt with÷fire.
-\v 13 And÷they_repeated again \add the\add*_Pəlishtiy and÷they_made_a_raid in÷valley.
-\v 14 And÷he_enquired again Dāvid by÷god and=he/it_said to=him/it the=ʼElohīm not you_must_go_up after÷them go_around from÷on÷them and÷you_will_come to/for=them from÷in_front_of the_balsam÷trees.
+\v 13 And= \add the\add*_Pəlishtiy =they_repeated again and÷they_made_a_raid in÷valley.
+\v 14 And= Dāvid =he_enquired again by÷god and= the=ʼElohīm =he/it_said to=him/it not you_must_go_up after÷them go_around from÷on÷them and÷you_will_come to/for=them from÷in_front_of the_balsam÷trees.
 \v 15 And=let_it_be just÷as÷you_hear DOM the_sound_of (the)÷marching in÷the_tops_of the_balsam_trees then you_will_go_out in÷battle if/because the=ʼElohīm he_has_gone_out to=your=face to÷attack DOM the_camp_of \add the\add*_Pəlishtiy.
-\v 16 And= Dāvid =he/it_made just=as he÷had_commanded_him the=ʼElohīm and÷they_defeated DOM the_camp_of \add the\add*_Pəlishtiy from÷Giⱱˊōn and=unto (to)÷Gezer.
+\v 16 And= Dāvid =he/it_made just=as the=ʼElohīm he÷had_commanded_him and÷they_defeated DOM the_camp_of \add the\add*_Pəlishtiy from÷Giⱱˊōn and=unto (to)÷Gezer.
 \v 17 And= the_name_of Dāvid =he/it_went_out in=all the÷lands and=\nd YHWH\nd* he_put DOM of_him_of÷dread on all_of the=nations.
 \c 15
 \nb
@@ -613,7 +613,7 @@
 \v 29 And=he/it_was the_box_of the_covenant_of \nd YHWH\nd* \add was\add*_coming to the_city_of Dāvid and÷Mīkāl the_daughter_of Shāʼūl/(Saul) she_looked_down through the÷window and=she/it_saw DOM the=king Dāvid leaping_about and÷making_merry and÷she_despised to=him/it in÷heart_of÷her.
 \c 16
 \nb
-\v 1 And÷they_brought DOM the_box_of the=ʼElohīm and÷they_set DOM=him/it in_the=middle of÷the_tent which he_had_pitched to=him/it Dāvid and÷they_brought_near burnt_offerings and÷peace_offerings to=(the)_face_of/in_front_of/before the=ʼElohīm.
+\v 1 And÷they_brought DOM the_box_of the=ʼElohīm and÷they_set DOM=him/it in_the=middle of÷the_tent which Dāvid he_had_pitched to=him/it and÷they_brought_near burnt_offerings and÷peace_offerings to=(the)_face_of/in_front_of/before the=ʼElohīm.
 \v 2 And= Dāvid =they_were_ended/finished from÷offering_up the_burnt÷offering and÷the_peace÷offerings and=he/it_blessed DOM the÷people in/on=name_of \nd YHWH\nd*.
 \v 3 And÷he_distributed to/from=all/each/any/every (the)_person_of Yisrā\sup ʼēl\sup*/(Israel) from=man and=unto woman to÷each a_round_loaf_of bread and÷a_date-cake and÷a_raisin-cake.
 \v 4 And=he/it_gave to=(the)_face_of/in_front_of/before the_box_of \nd YHWH\nd* some_of the÷Lēviyyiy servants and÷to÷make_remembrance and÷to÷give_thanks and÷to÷praise to/for=\nd YHWH\nd* the_god_of Yisrā\sup ʼēl\sup*/(Israel).
@@ -631,7 +631,7 @@
 \v 16 Which he_made with ʼAⱱrāhām and÷oath_of÷his to÷Yiʦḩāq/(Isaac).
 \v 17 And÷he÷confirmed_it to÷Yaˊₐqoⱱ to÷a_decree to÷Yisrā\sup ʼēl\sup*/(Israel) a_covenant_of perpetuity.
 \v 18 To=say to/for=yourself(m) I_will_give the_land_of Kənaˊan/(Canaan) the_portion_of your_inheritance_of÷your(pl).
-\v 19 When÷were÷you(pl) men_of number like÷a_little and÷sojourning in÷it.
+\v 19 When÷you(pl)÷were men_of number like÷a_little and÷sojourning in÷it.
 \v 20 And÷they_went_about from÷nation to nation and÷from÷a_kingdom to a_people another.
 \v 21 Not he_permitted (to)÷anyone to÷oppress÷them and÷he_rebuked on÷them kings.
 \v 22 Do_not touch (in)_my÷anointed_of÷\add ones\add* and÷to÷prophets_of÷my do_not do_harm.
@@ -667,7 +667,7 @@
 \v 7 And=now thus you_will_say to÷servant_of÷my to÷Dāvid thus \nd YHWH\nd* soldiers/messengers he_says I I÷took_you from the÷pasture from after the÷flock to=be ruler over people_of÷my Yisrā\sup ʼēl\sup*/(Israel).
 \v 8 And÷I_have_been with÷you in÷every where you_went and÷I_cut_off DOM all_of enemies_of÷your from÷before_of÷you and÷I_will_make to/for=yourself(m) a_name like/according_to=name of÷the_great_\add people\add* who on_the=earth.
 \v 9 And÷I_will_appoint a_place for÷people_of÷my Yisrā\sup ʼēl\sup*/(Israel) and÷I÷will_plant_it and÷it_will_dwell in÷its_place and=not it_will_be_agitated again and=not sons_of injustice they_will_repeat to÷consume÷it just=as at÷\add time\add*.
-\v 10 And÷(to)÷from÷days when I_appointed judges over people_of÷my Yisrā\sup ʼēl\sup*/(Israel) and÷I_will_subdue DOM all_of enemies_of÷your and÷I_have_told to/for=you(fs) and÷a_house he_will_build for÷you \nd YHWH\nd*.
+\v 10 And÷(to)÷from÷days when I_appointed judges over people_of÷my Yisrā\sup ʼēl\sup*/(Israel) and÷I_will_subdue DOM all_of enemies_of÷your and÷I_have_told to/for=you(fs) and÷a_house \nd YHWH\nd* he_will_build for÷you.
 \v 11 And=it_was if/because days_of÷your they_have_been_completed to=go with ancestors_of÷your and÷I_will_raise_up DOM your(ms)=seed/fruit after÷you who he_will_be one÷of÷your_sons and÷I_will_establish DOM his/its=kingdom.
 \v 12 He he_will_build to/for=me a_house and÷I_will_establish DOM throne_of÷his until perpetuity.
 \v 13 I I_will_become for=him/it (into)_a÷father and=he he_will_become to/for=me (into)_a÷son and÷my_covenant_of÷loyalty not I_will_remove from÷with÷him just=as I_removed_\add it\add* from÷\add the\add*_\add one\add*_who he_was before÷you.
@@ -675,7 +675,7 @@
 \v 15 According÷to_all_of the÷words/messages the=these and÷according÷to_all_of the÷vision the=this so Nātān he_spoke to Dāvid.
 \v 16 And= the=king Dāvid =he_went and=he/it_sat_down//remained//lived to=(the)_face_of/in_front_of/before \nd YHWH\nd* and=he/it_said who \add am\add*_I Oh_\nd YHWH\nd* god and÷who house_of÷\add is\add*_my that/for/because/then/when you÷have_brought_me to here.
 \v 17 And= this_\add thing\add* =it_was_small in÷eyes_of÷your Oh_god and÷you_have_spoken on the_house_of your_servant_of÷your (to)_from÷distant÷\add time\add* and÷you÷have_seen_me according÷to_the_order_of the=humankind the_going÷up Oh_\nd YHWH\nd* god.
-\v 18 What will_he_increase again Dāvid to÷you for÷honour DOM servant_of÷your and=you(ms) DOM servant_of÷your you_know.
+\v 18 What Dāvid will_he_increase again to÷you for÷honour DOM servant_of÷your and=you(ms) DOM servant_of÷your you_know.
 \v 19 Oh_\nd YHWH\nd* in=account_of servant_of÷your and÷according÷to_of÷your_own_heart you_have_done DOM all_of the÷greatness (the)÷this by÷making_known DOM all_of the÷greatness(es).
 \v 20 Oh_\nd YHWH\nd* there_\add is\add*_not like÷you and÷there_\add is\add*_not a_god except÷you in÷all that we_have_heard with÷ears_of÷our.
 \v 21 And÷who \add is\add*_like÷people_of÷your Yisrā\sup ʼēl\sup*/(Israel) a_nation one on_the=earth which the=ʼElohīm he_went to÷redeem to=him/it a_people to÷make to/for=yourself(m) a_name greatness(es) and÷awesome_\add deeds\add* by÷driving_out from=face/in_front_of people_of÷your which you_had_redeemed from=Miʦrayim/(Egypt) nations.
@@ -689,14 +689,14 @@
 \nb
 \v 1 And=he/it_was after thus and= Dāvid =he_defeated DOM \add the\add*_Pəlishtiy and÷he÷subdued_them and=he/it_took DOM Gat and÷daughters_of÷its from÷the_hand_of \add the\add*_Pəlishtiy.
 \v 2 And÷he_defeated DOM Mōʼāⱱ and= Mōʼāⱱ =they_were subjects of÷Dāvid \add who\add*_brought_of (of)_tribute.
-\v 3 And= Dāvid =he_defeated DOM Hₐdadˊezer the_king_of Tsōⱱāh/(Zobah) to÷Ḩₐmāt when÷went÷he to÷establish his/its=hand at÷the_river_of Pərāt.
+\v 3 And= Dāvid =he_defeated DOM Hₐdadˊezer the_king_of Tsōⱱāh/(Zobah) to÷Ḩₐmāt when÷he÷went to÷establish his/its=hand at÷the_river_of Pərāt.
 \v 4 And= Dāvid =he_captured from=him/it one_thousand chariot[s] and÷seven_of thousand(s) horsemen and=twenty thousand man on_foot and= Dāvid =he_hamstrung DOM all_of the÷chariotry and÷he_left from=him/it one_hundred chariot[s].
 \v 5 And= ʼArām Darmeseq =it_came to÷help (to)÷Hₐdadˊezer the_king_of Tsōⱱāh and= Dāvid =he_struck_down among÷ʼArām twenty and÷two thousand man.
 \v 6 And= Dāvid =he/it_assigned in÷ʼArām_of Darmeseq and= ʼArām =he/it_was of÷Dāvid subjects \add who\add*_brought_of (of)_tribute and= \nd YHWH\nd* =he_gave_victory to÷Dāvid in÷every where he_went.
 \v 7 And= Dāvid =he/it_took DOM the_shields_of the=gold which they_were on the_servants_of Hₐdadˊezer and=he/it_brought=them Yərūshālaim/(Jerusalem).
 \v 8 And÷from÷Ţiⱱḩat and÷from÷Kūn the_cities_of Hₐdadˊezer Dāvid he_took bronze much very with÷it Shəlomoh/(Solomon) he_made DOM the_sea_of (the)÷bronze and=DOM the÷pillars and=DOM the_articles_of (the)÷bronze.
 \v 9 And= Toˊū the_king_of Ḩₐmāt =he/it_listened if/because_that Dāvid he_had_defeated DOM all_of the_army_of Hₐdadˊezer the_king_of Tsōⱱāh.
-\v 10 And÷he_sent DOM Hₐdōrām his/its=son to the÷king Dāvid mmm\f + \fr 18:10 \ft OSHB variant note: ל/שאול: (x-qere) 'לִ/שְׁאָל': lemma=l/7592 morph=HR/Vqc id=13Qnx לִ/שְׁאָל\f* to=him/it to÷welfare and÷to÷bless÷him on that he_had_fought against÷Hₐdadˊezer and÷he÷had_defeated_him if/because (the)_man_of (the)_wars_of Toˊū Hₐdadˊezer he_was and=all/each/any/every articles_of gold and÷silver and÷bronze.
+\v 10 And÷he_sent DOM Hₐdōrām his/its=son to the÷king Dāvid to÷ask\f + \fr 18:10 \ft OSHB variant note: ל/שאול: (x-qere) 'לִ/שְׁאָל': lemma=l/7592 morph=HR/Vqc id=13Qnx לִ/שְׁאָל\f* to=him/it to÷welfare and÷to÷bless÷him on that he_had_fought against÷Hₐdadˊezer and÷he÷had_defeated_him if/because (the)_man_of (the)_wars_of Toˊū Hₐdadˊezer he_was and=all/each/any/every articles_of gold and÷silver and÷bronze.
 \v 11 Also DOM=them the=king Dāvid he_consecrated to/for=\nd YHWH\nd* with the÷silver and÷the÷gold which he_had_carried_off from=all the=nations from÷ʼEdōm and÷from÷Mōʼāⱱ and÷from÷the_people_of ˊAmmōn and÷from_\add the\add*÷Pəlishtiy and÷from÷ˊAmālēq.
 \v 12 And÷ʼAⱱshay the_son_of Tsərū\sup yāh\sup*/(Zeruiah) he_struck_down DOM ʼEdōm in÷Valley_of Salt eight- teen thousand.
 \v 13 And=he/it_assigned in÷ʼEdōm garrisons and= all_of ʼEdōm =they_were subjects of÷Dāvid and= \nd YHWH\nd* =he_gave_victory DOM Dāvid in÷every where he_went.
@@ -717,7 +717,7 @@
 \v 9 And= the_people_of ˊAmmōn =they_went_out and÷they_deployed battle the_entrance_of the=city and÷the÷kings who they_had_come they÷alone \add were\add*_in÷country.
 \v 10 And= Yōʼāⱱ =he/it_saw if/because_that it_was the_face_of the_battle to=him/it before and÷behind and÷he_chose from=all chosen_\add man\add* in÷Yisrā\sup ʼēl\sup*/(Israel) and÷he_deployed to÷meet ʼArām.
 \v 11 And=DOM the_rest_of the_people he_put in÷the_hand_of ʼAⱱshay his/its=brother and÷they_deployed to÷meet the_people_of ˊAmmōn.
-\v 12 And=he/it_said if it_will_be_\add too\add*_strong for÷me ʼArām and÷you_will_become to/for=me (into)÷deliverance and=if the_people_of ˊAmmōn they_will_be_\add too\add*_strong for÷you and÷I÷will_deliver_you.
+\v 12 And=he/it_said if ʼArām it_will_be_\add too\add*_strong for÷me and÷you_will_become to/for=me (into)÷deliverance and=if the_people_of ˊAmmōn they_will_be_\add too\add*_strong for÷you and÷I÷will_deliver_you.
 \v 13 Be_strong and÷let_us_show_ourselves_strong for people_of÷our and÷for the_cities_of our_god_of÷our and=\nd YHWH\nd* the÷good in÷eyes_of÷his he_will_do.
 \v 14 And= Yōʼāⱱ and÷the÷people which with=him/it =he_drew_near to=(the)_face_of/in_front_of/before ʼArām for÷battle and÷they_fled from÷before_of÷him.
 \v 15 And=the_sons of_ˊAmmōn they_saw if/because_that ʼArām it_had_fled and= also they =they_fled from=face/in_front_of ʼAⱱshay his/its=brother and=they_came to÷the÷city and= Yōʼāⱱ/(Joab) =he_went Yərūshālaim/(Jerusalem).
@@ -733,7 +733,7 @@
 \v 4 And=he/it_was afterwards so\f + \fr 20:4 \ft OSHB exegesis note: A single word in the text has been divided for exegesis.\f* and= a_battle =it_arose at÷Gezer with \add the\add*_Pəlishtiy then Şibkay the÷Ḩushātī he_struck_down DOM Şipay one÷of_those_born_of the_Rəfāʼīm and÷they_were_subdued.
 \v 5 And=it_became again a_battle with \add the\add*_Pəlishtiy and÷he_struck_down ʼElḩānān the_son_of Yāʼīr/(Jair)\f + \fr 20:5 \ft OSHB variant note: יעור: (x-qere) 'יָעִ֗יר': lemma=3265 n=0.2.2 morph=HNp id=13oQN יָעִ֗יר\f* DOM Laḩmī the_brother_of Golyat the÷Gittiy and=tree his_spear_of÷his \add was\add*_like÷a_beam_of weavers.
 \v 6 And=it_became again a_battle at÷Gat and=he/it_was a_man_of stature and÷digits_of÷his \add were\add*_six and÷six twenty and=four and=also he he_was_born to÷the÷Rapha.
-\v 7 And÷he_taunted DOM Yisrā\sup ʼēl\sup*/(Israel) and÷he÷struck_him_down Yōnātān/(Yəhōnātān/(Jonathan)) the_son_of Shimˊāʼ the_brother_of Dāvid.
+\v 7 And÷he_taunted DOM Yisrā\sup ʼēl\sup*/(Israel) and= Yōnātān/(Yəhōnātān/(Jonathan)) the_son_of Shimˊāʼ the_brother_of Dāvid =he÷struck_him_down.
 \v 8 These they_were_born to÷the÷Rapha in÷Gat and÷they_fell by÷the_hand_of Dāvid and÷by÷the_hand_of his_servants_of÷his.
 \c 21
 \nb
@@ -750,7 +750,7 @@
 \v 11 And= Gād =he_went to Dāvid and=he/it_said to=him/it thus \nd YHWH\nd* he_says take to/for=you(fs).
 \v 12 Whether three years famine and=if three months being_swept_away from=face/in_front_of foes_of÷your and÷the_sword_of your(pl)_enemies_of÷your to÷overtaking_\add you\add* and=if three_of days the_sword_of \nd YHWH\nd* and÷pestilence on_the=earth and÷the_messenger_of \nd YHWH\nd* destroying in=all the_territory_of Yisrā\sup ʼēl\sup*/(Israel) and=now consider what will_I_bring_back DOM the_\add one_of÷who\add*_sent_me message.
 \v 13 And= Dāvid =he/it_said to Gād it_is_distress to=me exceedingly let_me_fall please in÷the_hand_of \nd YHWH\nd* if/because \add are\add*_great compassion(s)_of÷his exceedingly and÷in÷the_hand_of a_human not let_me_fall.
-\v 14 And= \nd YHWH\nd* =he/it_gave a_pestilence on÷Yisrā\sup ʼēl\sup*/(Israel) and÷he_fell of÷Yisrā\sup ʼēl\sup*/(Israel) seventy thousand person[s].
+\v 14 And= \nd YHWH\nd* =he/it_gave a_pestilence on÷Yisrā\sup ʼēl\sup*/(Israel) and= seventy thousand person[s] =he_fell of÷Yisrā\sup ʼēl\sup*/(Israel).
 \v 15 And= the=ʼElohīm =he_sent an_messenger to÷Yərūshālaim/(Jerusalem) to÷destroy÷it and÷just÷as_was_destroying_\add it\add* \nd YHWH\nd* he_saw and=he/it_sighed/regretted on the÷harm and=he/it_said to÷messenger (the)÷destroying enough now let_drop hand_of÷your and÷the_messenger_of \nd YHWH\nd* \add was\add*_standing near the_threshing_floor_of ʼOrnān the=Yəⱱūşī.
 \v 16 And= Dāvid =he_lifted_up DOM eyes_of÷his and=he/it_saw DOM the_messenger_of \nd YHWH\nd* standing between the=earth/land and=between the=heavens and÷sword_of÷his \add was\add*_drawn in=his/its=hand \add it\add*_\add was\add*_stretched_out over Yərūshālaim/(Jerusalem) and= Dāvid and÷the÷elders covered in÷sackcloth(s) =he_fell on faces_of÷their.
 \v 17 And= Dāvid =he/it_said to the=ʼElohīm not I did_I_say to÷count (in)÷people and÷I \add am\add*_he who I_have_sinned and÷exceedingly_(do_evil) I_have_done_evil and=these the÷sheep what have_they_done Oh_\nd YHWH\nd* god_of÷my let_it_be please hand_of÷your on÷me and÷on÷the_house_of my_father_of÷my and÷on÷people_of÷your not to÷a_plague.
@@ -762,9 +762,9 @@
 \v 23 And= ʼOrnān =he/it_said to Dāvid take_\add it\add* to/for=you(fs) and= my=master the=king =let_him_do the÷good in÷eyes_of÷his see I_give the÷ox[en] for÷offerings and÷the÷threshing-sledges for÷wood(s) and÷the÷wheat(s) for÷offering (the)÷everything I_give.
 \v 24 And= the=king Dāvid =he/it_said to÷ʼOrnān no if/because certainly_(buy) I_will_buy_\add it\add* for÷money full if/because not I_will_take \add that\add*_which to/for=yourself(m) to/for=\nd YHWH\nd* and÷to_offer_up a_burnt_offering without_paying.
 \v 25 And= Dāvid =he/it_gave to÷ʼOrnān for÷place shekels_of gold weight six hundred(s).
-\v 26 And=he/it_built there Dāvid an_altar to/for=\nd YHWH\nd* and=he/it_ascended burnt_offerings and÷peace_offerings and=he/it_called to \nd YHWH\nd* and÷he÷answered_him by÷fire from the=heavens on the_altar_of the_burnt_offering.
+\v 26 And= Dāvid =he/it_built there an_altar to/for=\nd YHWH\nd* and=he/it_ascended burnt_offerings and÷peace_offerings and=he/it_called to \nd YHWH\nd* and÷he÷answered_him by÷fire from the=heavens on the_altar_of the_burnt_offering.
 \v 27 And= \nd YHWH\nd* =he/it_said to÷messenger and÷he_returned sword_of÷his to sheath_of÷its.
-\v 28 At÷time (the)÷that when= Dāvid =saw if/because_that he÷had_answered_him \nd YHWH\nd* on÷the_threshing_floor_of ʼOrnān the=Yəⱱūşī and=he/it_sacrificed there.
+\v 28 At÷time (the)÷that when= Dāvid =saw if/because_that \nd YHWH\nd* he÷had_answered_him on÷the_threshing_floor_of ʼOrnān the=Yəⱱūşī and=he/it_sacrificed there.
 \v 29 And÷the_tabernacle_of \nd YHWH\nd* which Mosheh he_had_made in÷wilderness and÷the_altar_of the_burnt_offering at÷time (the)÷that \add were\add*_in÷place at÷Giⱱˊōn.
 \v 30 And=not Dāvid he_was_able to=go before÷it to÷seek god if/because he_was_terrified from=face/in_front_of the_sword_of the_messenger_of \nd YHWH\nd*.
 \c 22
@@ -776,11 +776,11 @@
 \v 5 And= Dāvid =he/it_said Shəlomoh/(Solomon) son_of÷my \add is\add*_a_youth and÷weak and÷the÷house to÷build to/for=\nd YHWH\nd* \add is\add*_to÷make_great (to)÷upwards for÷a_name and÷for÷honour to/from=all/each/any/every the÷lands I_will_prepare please to=him/it and= Dāvid =he_prepared to=increase_in_number to=(the)_face_of/in_front_of/before death_of÷his.
 \v 6 And=he/it_called (to)÷Shəlomoh son_of÷his and÷he÷commanded_him to÷build a_house to/for=\nd YHWH\nd* the_god_of Yisrā\sup ʼēl\sup*/(Israel).
 \v 7 And= Dāvid =he/it_said to÷Shəlomoh mmm\f + \fr 22:7 \ft OSHB variant note: בנ/ו: (x-qere) 'בְּנִ֕/י': lemma=1121 a n=0.3 morph=HNcmsc/Sp1cs id=13W2d בְּנִ֕/י\f* I it_was with heart_of÷my to÷build a_house for÷the_name_of \nd YHWH\nd* god_of÷my.
-\v 8 And=he/it_was to÷me the_message_of \nd YHWH\nd* to=say blood to=increase_in_number you_have_shed and÷wars great you_have_made not you_will_build a_house for÷name_of÷my if/because blood(s) much you_have_shed towards=land before÷me.
+\v 8 And= the_message_of \nd YHWH\nd* =he/it_was to÷me to=say blood to=increase_in_number you_have_shed and÷wars great you_have_made not you_will_build a_house for÷name_of÷my if/because blood(s) much you_have_shed towards=land before÷me.
 \v 9 HERE a_son \add is\add*_about_to_be_born to/for=you(fs) he he_will_be a_man_of rest and÷I_will_give_rest to=him/it from=all enemies_of÷his from÷round_about if/because Shəlomoh it_will_be his/its=name and÷peace and÷quietness I_will_give to Yisrā\sup ʼēl\sup*/(Israel) in÷days_of÷his.
 \v 10 He he_will_build a_house for÷name_of÷my and=he he_will_become to/for=me (into)_a÷son and÷I to=him/it (into)_a÷father and÷I_will_establish the_throne_of his/its=kingdom over Yisrā\sup ʼēl\sup*/(Israel) until perpetuity.
 \v 11 Now my_son_of÷my may_he_be \nd YHWH\nd* with÷you and÷you_will_be_successful and÷you_will_build the_house_of \nd YHWH\nd* god_of÷your just=as he_spoke on÷you.
-\v 12 Only may_he_give to÷you \nd YHWH\nd* insight and÷understanding and÷he÷will_appoint_you over Yisrā\sup ʼēl\sup*/(Israel) and÷to÷keep DOM the_law_of \nd YHWH\nd* god_of÷your.
+\v 12 Only \nd YHWH\nd* may_he_give to÷you insight and÷understanding and÷he÷will_appoint_you over Yisrā\sup ʼēl\sup*/(Israel) and÷to÷keep DOM the_law_of \nd YHWH\nd* god_of÷your.
 \v 13 Then you_will_be_successful if you_will_take_care for=doing DOM the÷decrees and=DOM the÷judgements which \nd YHWH\nd* he_commanded DOM Mosheh on Yisrā\sup ʼēl\sup*/(Israel) be_strong and÷be_courageous do_not be_afraid and÷do_not be_dismayed.
 \v 14 And=BEHOLD/LO/SEE in÷affliction_of÷my I_have_prepared for÷the_house_of \nd YHWH\nd* gold talents one_hundred thousand and÷silver one_thousand thousand(s) talents and÷to÷bronze and÷to÷iron there_\add was\add*_not weight if/because to=increase_in_number it_is and÷wood(s) and÷stone(s) I_have_prepared and÷to÷them you_will_add.
 \v 15 And_\add are\add*÷with÷you to=increase_in_number doers_of work stonemasons and÷craftsmen_of stone and÷wood and=all skillful_\add person\add* in=all work.
@@ -795,23 +795,23 @@
 \v 3 And= the÷Lēviyyiy =they_were_counted from÷a_son_of thirty year[s] and÷upwards and=he/it_was number_of÷their to÷heads_of÷their to÷men thirty and÷eight thousand.
 \v 4 From=these \add are\add*_to÷act_as_overseers over the_work_of the_house_of \nd YHWH\nd* twenty and÷four thousand and÷\add will_be\add*_officials and÷judges six_of thousand(s).
 \v 5 And÷four_of thousand(s) \add will_be\add*_gatekeepers and÷four_of thousand(s) \add will_be\add*_praising to/for=\nd YHWH\nd* with÷instruments which I_made to÷praise.
-\v 6 And÷he÷divided_them Dāvid divisions (to)_the÷sons_of Lēvī to÷Gērəshōn Qəhāt and÷Mərārī.
+\v 6 And= Dāvid =he÷divided_them divisions (to)_the÷sons_of Lēvī to÷Gērəshōn Qəhāt and÷Mərārī.
 \v 7 \add Belonged\add*_to÷Gērəshōnite\add s\add* Laˊdān and÷Shimˊī.
 \v 8 The_sons_of Laˊdān \add were\add*_the÷chief Yəḩī\sup ʼēl\sup*/(Jehiel) and÷Zētām and÷Yō\sup ʼēl\sup*/(Joel) three.
 \v 9 The_sons_of Shimˊī \add were\add*_Shəlomīt\f + \fr 23:9 \ft OSHB variant note: שלמות: (x-qere) 'שְׁלוֹמִ֧ית': lemma=8019 a morph=HNp id=13UFD שְׁלוֹמִ֧ית\f* and÷Ḩₐzī\sup ʼēl\sup* and=Ḩārān three these \add were\add*_the_heads_of the_fathers of÷Laˊdān.
 \v 10 And=the_sons of_Shimˊī \add were\add*_Yaḩat/(Jahath) Zīnāʼ and÷Yəˊūsh/(Jeush) and÷Bərīˊāh these \add were\add*_the_sons_of Shimˊī four.
 \v 11 And=he/it_was Yaḩat the÷chief and÷Zīzāh the=second and÷Yəˊūsh and÷Bərīˊāh not they_had_many sons and=they_were (into)_a÷house_of a_father (into)_a÷group one.
 \v 12 The_sons_of Qəhāt \add were\add*_ˊAmrām Yiʦhār/(Izhar) Ḩeⱱrōn and÷ˊUzziy\sup ʼēl\sup* four.
-\v 13 The_sons_of ˊAmrām \add were\add*_ʼAhₐron and÷Mosheh and= ʼAhₐron =he_was_separated to÷consecrate÷it a_holy_one_of holy_ones he and÷descendants_of÷his until perpetuity to÷make_smoke to=(the)_face_of/in_front_of/before \nd YHWH\nd* to÷serve÷him and÷to÷bless in÷name_of÷his until perpetuity.
+\v 13 The_sons_of ˊAmrām \add were\add*_ʼAhₐron and÷Mosheh and= ʼAhₐron =he_was_separated to÷it÷consecrate a_holy_one_of holy_ones he and÷descendants_of÷his until perpetuity to÷make_smoke to=(the)_face_of/in_front_of/before \nd YHWH\nd* to÷serve÷him and÷to÷bless in÷name_of÷his until perpetuity.
 \v 14 And÷Mosheh the_man_of the=ʼElohīm descendants_of÷his they_were_named on the_tribe_of the_Lēvī.
 \v 15 The_sons_of Mosheh \add were\add*_Gērəshom and÷ʼElīˊezer.
 \v 16 The_sons_of Gērəshom \add were\add*_Shəⱱū\sup ʼēl\sup* the÷chief.
-\v 17 And= the_sons_of ʼElīˊezer =they_were Rəḩaⱱ\sup yāh\sup* the÷chief and=not it_belonged to÷ʼElīˊezer sons other and=the_sons of_Rəḩaⱱ\sup yāh\sup* they_were_numerous (to)÷upwards.
+\v 17 And= the_sons_of ʼElīˊezer =they_were Rəḩaⱱ\sup yāh\sup* the÷chief and=not sons other it_belonged to÷ʼElīˊezer and=the_sons of_Rəḩaⱱ\sup yāh\sup* they_were_numerous (to)÷upwards.
 \v 18 The_sons_of Yiʦhār/(Izhar) \add were\add*_Shəlomīt the÷chief.
 \v 19 The_sons_of Ḩeⱱrōn \add were\add*_Yəriy\sup yāh\sup*/(Jeriah) the÷chief ʼAmar\sup yāh\sup* the=second Yaḩₐzī\sup ʼēl\sup*/(Jahaziel) the=third and÷Yəqamˊām/(Jekameam) the=fourth.
 \v 20 The_sons_of ˊUzziy\sup ʼēl\sup* \add were\add*_Mīkāh the÷chief and÷Yishshiy\sup yāh\sup*/(Isshiah) the=second.
 \v 21 The_sons_of Mərārī \add were\add*_Maḩlī and÷Mūshiy the_sons_of Maḩlī \add were\add*_ʼElˊāzār and÷Qīsh.
-\v 22 And= ʼElˊāzār =he/it_died and=not they_belonged to=him/it sons if/because (if) daughters and÷they÷took_them the_sons_of Qīsh relatives_of÷their.
+\v 22 And= ʼElˊāzār =he/it_died and=not sons they_belonged to=him/it if/because (if) daughters and= the_sons_of Qīsh relatives_of÷their =they÷took_them.
 \v 23 The_sons_of Mūshiy \add were\add*_Maḩlī and÷ˊĒder and÷Yərīmōt/(Jeremoth) three.
 \v 24 These \add were\add*_the_descendants_of Lēvī to÷the_house_of their_ancestors_of÷their the_heads_of the_fathers to÷their_\add men\add*_of÷enrolled by÷number_of names to÷heads_of÷their the_doer[s]_of the_work for÷the_service_of the_house_of \nd YHWH\nd* from÷a_son_of twenty year[s] and÷upward÷upwards.
 \v 25 If/because Dāvid he_had_said \nd YHWH\nd* the_god_of Yisrā\sup ʼēl\sup*/(Israel) he_has_given_rest to÷people_of÷his and÷he_has_settled in÷Yərūshālaim/(Jerusalem) until forever÷perpetuity.
@@ -826,10 +826,10 @@
 \nb
 \v 1 And÷to÷the_descendants_of ʼAhₐron divisions_of÷their the_sons_of ʼAhₐron \add were\add*_Nādāⱱ and÷ʼAⱱīhūʼ ʼElˊāzār and÷ʼĪtāmār.
 \v 2 And= Nādāⱱ and÷ʼAⱱīhūʼ =he/it_died to=(the)_face_of/in_front_of/before father_of÷their and÷sons not they_belonged to/for=them and= ʼElˊāzār and÷ʼĪtāmār =they_served_as_priests.
-\v 3 And÷he÷divided_them Dāvid and÷Tsādōq/(Zadok) one_of the_descendants_of ʼElˊāzār and÷ʼAḩīmelek one_of the_descendants_of ʼĪtāmār to÷group_of÷their by÷service_of÷their.
-\v 4 And÷they_were_found the_descendants_of ʼElˊāzār many to÷the_chiefs_of the_men more_than the_descendants_of ʼĪtāmār and÷they÷divided_them \add belonged\add*_to÷the_descendants_of ʼElˊāzār heads of÷a_house_of fathers six- teen and_\add belonged\add*÷to÷the_descendants_of ʼĪtāmār of÷the_house_of their_ancestors_of÷their eight.
+\v 3 And= Dāvid and÷Tsādōq/(Zadok) one_of the_descendants_of ʼElˊāzār and÷ʼAḩīmelek one_of the_descendants_of ʼĪtāmār =he÷divided_them to÷group_of÷their by÷service_of÷their.
+\v 4 And= many to÷the_chiefs_of the_men =they_were_found the_descendants_of ʼElˊāzār more_than the_descendants_of ʼĪtāmār and÷they÷divided_them \add belonged\add*_to÷the_descendants_of ʼElˊāzār heads of÷a_house_of fathers six- teen and_\add belonged\add*÷to÷the_descendants_of ʼĪtāmār of÷the_house_of their_ancestors_of÷their eight.
 \v 5 And÷they÷divided_them by÷lots these with these if/because officials_of holiness and÷the_officials_of the=ʼElohīm they_were from=(the)_sons of_ʼElˊāzār and÷among÷the_descendants_of ʼĪtāmār.
-\v 6 And÷he÷recorded_them Shəmaˊ\sup yāh\sup* the_son_of Nətan\sup ʼēl\sup* the÷scribe one_of the÷Lēvī to=(the)_face_of/in_front_of/before the=king and÷the÷officials and÷Tsādōq the=priest/officer and÷ʼAḩīmelek the_son_of ʼEⱱyātār and÷the_heads_of the_fathers of÷priests and÷of÷Lēviyyiy a_house_of a_father one \add was\add*_drawn for÷ʼElˊāzār and÷drawn drawn for÷ʼĪtāmār.
+\v 6 And= Shəmaˊ\sup yāh\sup* the_son_of Nətan\sup ʼēl\sup* the÷scribe one_of the÷Lēvī =he÷recorded_them to=(the)_face_of/in_front_of/before the=king and÷the÷officials and÷Tsādōq the=priest/officer and÷ʼAḩīmelek the_son_of ʼEⱱyātār and÷the_heads_of the_fathers of÷priests and÷of÷Lēviyyiy a_house_of a_father one \add was\add*_drawn for÷ʼElˊāzār and÷drawn drawn for÷ʼĪtāmār.
 \v 7 And= the÷lot (the)÷first =he/it_went_out to÷Yəhōyārīⱱ/(Jehoiarib) to÷Yədaˊ\sup yāh\sup*/(Jedaiah) the=second.
 \v 8 To÷Ḩārim the=third to÷Səˊorīm the÷fourth.
 \v 9 To÷Malkīy\sup yāh\sup* the÷fifth to÷Miyyāmin the=sixth.
@@ -842,7 +842,7 @@
 \v 16 To÷Pətaḩ\sup yāh\sup* nine- teen to÷Yəḩezq\sup ʼēl\sup* the÷twenty.
 \v 17 To÷Yākīn/(Jakin) one and=twenty to÷Gəmūl two and=twenty.
 \v 18 To÷Dəlā\sup yāh\sup* three and=twenty to÷Maˊaz\sup yāh\sup* four and=twenty.
-\v 19 These group[s]_of÷\add were\add*_their for÷service_of÷their to÷go to÷the_house_of \nd YHWH\nd* according÷to_of÷their_ordinance by÷the_hand_of ʼAhₐron ancestor_of÷their just=as he÷had_commanded_him \nd YHWH\nd* the_god_of Yisrā\sup ʼēl\sup*/(Israel).
+\v 19 These group[s]_of÷\add were\add*_their for÷service_of÷their to÷go to÷the_house_of \nd YHWH\nd* according÷to_of÷their_ordinance by÷the_hand_of ʼAhₐron ancestor_of÷their just=as \nd YHWH\nd* the_god_of Yisrā\sup ʼēl\sup*/(Israel) he÷had_commanded_him.
 \v 20 And÷to÷the_sons_of Lēvī \add who\add*÷remained of÷the_sons_of of_ˊAmrām Shūⱱā\sup ʼēl\sup* of÷the_sons_of of_Shūⱱā\sup ʼēl\sup* Yeḩdiy\sup yāh\sup*ū/(Jehdeiah).
 \v 21 For÷Rəḩaⱱ\sup yāh\sup* of÷the_sons_of of_Rəḩaⱱ\sup yāh\sup* the÷chief \add was\add*_Yishshiy\sup yāh\sup*/(Isshiah).
 \v 22 For÷Yiʦhārī Shəlomōt of÷the_sons_of of_Shəlomōt Yaḩat/(Jahath).
@@ -851,13 +851,13 @@
 \v 25 The_brother_of Mīkāh \add was\add*_Yishshiy\sup yāh\sup* of÷the_sons_of of_Yishshiy\sup yāh\sup* Zəkar\sup yāh\sup*.
 \v 26 The_sons_of Mərārī \add were\add*_Maḩlī and÷Mūshiy the_sons_of Yaˊₐziy\sup yāh\sup*ū/(Jaaziah) Bənō_of÷\add were\add*.
 \v 27 The_sons_of Mərārī of÷Yaˊₐziy\sup yāh\sup*ū/(Jaaziah) Beno_of÷his and÷Shoham and÷Zakkūr and÷ˊIⱱrī.
-\v 28 Of_\add the\add*÷Maḩlī ʼElˊāzār and=not it_belonged to=him/it sons.
+\v 28 Of_\add the\add*÷Maḩlī ʼElˊāzār and=not sons it_belonged to=him/it.
 \v 29 For÷Qīsh the_sons_of Qīsh \add were\add*_Yəraḩmə\sup ʼēl\sup*/(Jerahmeel).
 \v 30 And=the_sons of_Mūshiy \add were\add*_Maḩlī and÷ˊĒder and÷Yərīmōt/(Jerimoth) these \add were\add*_the_sons_of the_Lēviyyiy to÷the_house_of their_ancestors_of÷their.
 \v 31 And= also they =they_throw lots corresponding÷to_of relatives_of÷their the_descendants_of ʼAhₐron to=(the)_face_of/in_front_of/before Dāvid the=king and÷Tsādōq/(Zadok) and÷ʼAḩīmelek and÷the_heads_of the_fathers of÷priests and÷of÷Lēviyyiy fathers the÷chief \add was\add*_corresponding÷to_of his/its=brother (the)÷young.
 \c 25
 \nb
-\v 1 And=he/it_separated Dāvid and÷the_commanders_of the_army for÷service (to)_the÷sons_of ʼĀşāf and÷Hēymān and÷Yədūtūn/(Jeduthun) the\f + \fr 25:1 \ft OSHB variant note: ה/נביאים: (x-qere) 'הַֽ/נִּבְּאִ֛ים': lemma=d/5012 n=1.0.0 morph=HTd/VNsmpa id=13veq הַֽ/נִּבְּאִ֛ים\f*\f + \fr 25:1 \ft OSHB note: Yathir readings in L which we have designated as Qeres when both Dothan and BHS list a Qere.\f* with÷harps with÷lyres and÷with÷cymbals and=he/it_was number_of÷their men_of work for÷service_of÷their.
+\v 1 And= Dāvid and÷the_commanders_of the_army =he/it_separated for÷service (to)_the÷sons_of ʼĀşāf and÷Hēymān and÷Yədūtūn/(Jeduthun) the\f + \fr 25:1 \ft OSHB variant note: ה/נביאים: (x-qere) 'הַֽ/נִּבְּאִ֛ים': lemma=d/5012 n=1.0.0 morph=HTd/VNsmpa id=13veq הַֽ/נִּבְּאִ֛ים\f*\f + \fr 25:1 \ft OSHB note: Yathir readings in L which we have designated as Qeres when both Dothan and BHS list a Qere.\f* with÷harps with÷lyres and÷with÷cymbals and=he/it_was number_of÷their men_of work for÷service_of÷their.
 \v 2 Of÷the_sons_of ʼĀşāf Zakkūr and÷Yōşēf/(Joseph) and÷Nətan\sup yāh\sup* and÷ʼAsar\sup ʼēl\sup*āh the_sons_of ʼĀşāf \add were\add*_on the_hand_of ʼĀşāf \add who\add*÷prophesied on the_hands_of the_king.
 \v 3 For÷Yədūtūn the_sons_of Yədūtūn \add were\add*_Gədal\sup yāh\sup* and÷Tsərī/(Zeri) and÷Yəshaˊ\sup yāh\sup*/(Jeshaiah) Ḩₐshaⱱ\sup yāh\sup* and÷Mattit\sup yāh\sup* six on the_hands_of their_father_of÷their Yədūtūn with÷harp \add who\add*÷prophesied on to_give_thanks and÷to_praise to/for=\nd YHWH\nd*.
 \v 4 For÷Hēymān the_sons_of Hēymān \add were\add*_Buqqiy\sup yāh\sup* Mattan\sup yāh\sup* ˊUzziy\sup ʼēl\sup* Shəⱱū\sup ʼēl\sup* and÷Yərīmōt/(Jerimoth) Ḩₐnan\sup yāh\sup* Ḩₐnānī ʼElīʼātāh Giddaltiy and÷Rōmamtiy- ˊezer Yoshbəqāshāh/(Joshbekashah) Mallōtī Hōtīr Maḩₐzīʼōt.
@@ -894,12 +894,12 @@
 \v 2 And_\add belonged\add*÷to÷Məshelem\sup yāh\sup* sons \add was\add*_Zəkar\sup yāh\sup* the÷firstborn \add was\add*_Yədīˊₐ\sup ʼēl\sup*/(Jediael) the=second \add was\add*_Zəⱱad\sup yāh\sup* the=third \add was\add*_Yatnī\sup ʼēl\sup*/(Jathniel) the=fourth.
 \v 3 \add Was\add*_ˊĒylām the÷fifth \add was\add*_Yəhōḩānān/(Jehohanan) the=sixth \add was\add*_ʼElyəhōˊēynay the=seventh.
 \v 4 And÷\add belonged\add*÷ˊŌⱱēd- ʼₑdōm sons \add was\add*_Shəmaˊ\sup yāh\sup* the÷firstborn \add was\add*_Yəhōzāⱱād/(Jehozabad) the=second \add was\add*_Yōʼāḩ/(Joah) the÷third and_\add was\add*÷Sākār the=fourth and_\add was\add*÷Nətan\sup ʼēl\sup* the÷fifth.
-\v 5 \add Was\add*_ˊAmmiy\sup ʼēl\sup* the=sixth \add was\add*_Yissāskār/(Issachar) the=seventh \add was\add*_Pəˊullətay the÷eighth if/because he÷had_blessed_him god.
+\v 5 \add Was\add*_ˊAmmiy\sup ʼēl\sup* the=sixth \add was\add*_Yissāskār/(Issachar) the=seventh \add was\add*_Pəˊullətay the÷eighth if/because god he÷had_blessed_him.
 \v 6 And÷to÷Shəmaˊ\sup yāh\sup* son_of÷his sons the÷rulers of÷the_house_of their_father_of÷their it_was_born if/because \add were\add*_mighty_\add men\add*_of ability they.
 \v 7 The_sons_of Shəmaˊ\sup yāh\sup* \add were\add*_ˊOtnī and÷Rəfā\sup ʼēl\sup* and÷ˊŌⱱēd ʼElzāⱱād relatives_of÷his \add were\add*_sons_of ability ʼElīhū and÷Şəmak\sup yāh\sup*ū.
 \v 8 All_of these from=(the)_sons of_ˊŌⱱēd- ʼEdōm they and÷sons_of÷their and÷relatives_of÷their \add were\add*_man_of ability with÷strength for÷service sixty and÷two \add belonged\add*÷ˊŌⱱēd- ʼₑdōm.
 \v 9 And_\add belonged\add*÷to÷Məshelem\sup yāh\sup* sons and÷relatives sons_of ability eight- teen.
-\v 10 And_\add belonged\add*÷to÷Ḩoşāh one_of the_descendants_of Mərārī sons \add was\add*_Shimrī the÷chief if/because not he_was firstborn and÷he÷had_appointed_him father_of÷his to÷chief.
+\v 10 And_\add belonged\add*÷to÷Ḩoşāh one_of the_descendants_of Mərārī sons \add was\add*_Shimrī the÷chief if/because not he_was firstborn and= father_of÷his =he÷had_appointed_him to÷chief.
 \v 11 \add Was\add*_Ḩilqiy\sup yāh\sup* the=second \add was\add*_Ţəⱱal\sup yāh\sup*ū the÷third \add was\add*_Zəkar\sup yāh\sup* the÷fourth all_of \add the\add*_sons and÷relatives of÷Ḩoşāh \add were\add*_thir- teen.
 \v 12 \add Belonged\add*_to÷these the_divisions_of the_gatekeepers to÷the_chiefs_of the_men duties corresponding÷to_of relatives_of÷their to÷serve in=house_of \nd YHWH\nd*.
 \v 13 And÷they_throw lots as÷small as÷great to÷the_house_of their_ancestors_of÷their for÷a_gate and÷a_gate.
@@ -914,14 +914,14 @@
 \v 22 The_sons_of Yəḩī\sup ʼēl\sup*i Zētām and÷Yō\sup ʼēl\sup*/(Joel) his/its=brother \add were\add*_over the_storehouses_of the_house_of \nd YHWH\nd*.
 \v 23 To÷ˊAmrāmī to÷Yiʦhārī to÷Ḩeⱱrōnī to÷ˊOzziy\sup ʼēl\sup*ī.
 \v 24 And÷Shəⱱū\sup ʼēl\sup* the_son_of Gērəshom the_son_of Mosheh \add was\add*_\add the\add*_chief over the÷storehouses.
-\v 25 And÷relatives_of÷his \add belonged\add*_to÷ʼElīˊezer Rəḩaⱱ\sup yāh\sup* son_of÷his and÷Yəshaˊ\sup yāh\sup*/(Jeshaiah) son_of÷his and÷Yəhōrām/(Joram) his/its=son and÷Zikrī son_of÷his and\f + \fr 26:25 \ft OSHB variant note: ו/שלמות: (x-qere) 'וּ/שְׁלֹמִ֥ית': lemma=c/8013 morph=HC/Np id=13F7i וּ/שְׁלֹמִ֥ית\f* his/its=son.
+\v 25 And÷relatives_of÷his \add belonged\add*_to÷ʼElīˊezer Rəḩaⱱ\sup yāh\sup* son_of÷his and÷Yəshaˊ\sup yāh\sup*/(Jeshaiah) son_of÷his and÷Yəhōrām/(Joram) his/its=son and÷Zikrī son_of÷his and÷Shəlomīt\f + \fr 26:25 \ft OSHB variant note: ו/שלמות: (x-qere) 'וּ/שְׁלֹמִ֥ית': lemma=c/8013 morph=HC/Np id=13F7i וּ/שְׁלֹמִ֥ית\f* his/its=son.
 \v 26 That Shəlomōt and÷relatives_of÷his \add were\add*_over all_of the_storehouses_of the_holy_things which Dāvid the=king and÷the_heads_of the_fathers to÷the_commanders_of the_thousands and÷the÷hundreds and÷the_commanders_of the_army he_had_consecrated.
 \v 27 Some_of the÷wars and=from the÷plunder they_consecrated to÷repair (to)_the÷house_of \nd YHWH\nd*.
 \v 28 And=all/each/any/every that= Shəmū\sup ʼēl\sup*/(Samuel) the÷seer and÷Shāʼūl/(Saul) the_son_of Qīsh and÷ʼAⱱnēr the_son_of Nēr and÷Yōʼāⱱ/(Joab) the_son_of Tsərū\sup yāh\sup*/(Zeruiah) =he_had_consecrated every_of (the)_\add one÷who\add*_consecrated \add was\add*_on the_hand_of Shəlomīt and÷relatives_of÷his.
 \v 29 To÷Yiʦhārī Kənan\sup yāh\sup* and÷sons_of÷his \add were\add*_for÷work (the)÷outside over Yisrā\sup ʼēl\sup*/(Israel) to÷officials and÷to÷judges.
 \v 30 To÷Ḩeⱱrōnī Ḩₐshaⱱ\sup yāh\sup* and÷relatives_of÷his sons_of ability one_thousand and=seven hundred(s) \add were\add*_over the_oversight_of Yisrā\sup ʼēl\sup*/(Israel) from_\add the\add*÷other_side of÷Yardēn/(Jordan) westward÷at to=all/each/any/every the_work_of \nd YHWH\nd* and÷to÷the_service_of the_king.
-\v 31 To÷Ḩeⱱrōnī Yəriy\sup yāh\sup*/(Jeriah) \add was\add*_the÷chief of÷Ḩeⱱrōnī to÷generations_of÷his of÷fathers in=year of÷the_forty of=(the)_reign of_Dāvid they_were_investigated and÷it_was_found in/among=them mighty_\add men\add*_of ability at÷Yaˊzēr/(Jazer) of_Gilˊād.
-\v 32 And÷relatives_of÷his \add were\add*_sons_of ability two_thousand and=seven hundred(s) the_heads_of the_fathers and÷he÷appointed_them Dāvid the=king over the÷Rəʼūⱱēnī and÷the÷Gādī and÷the_half_of the_tribe_of the_Mənashshiy to/from=all/each/any/every (the)_matter_of the=ʼElohīm and_(the)÷matter_of the_king.
+\v 31 To÷Ḩeⱱrōnī Yəriy\sup yāh\sup*/(Jeriah) \add was\add*_the÷chief of÷Ḩeⱱrōnī to÷generations_of÷his of÷fathers in=year of÷the_forty of=(the)_reign of_Dāvid they_were_investigated and= mighty_\add men\add*_of ability =it_was_found in/among=them at÷Yaˊzēr/(Jazer) of_Gilˊād.
+\v 32 And÷relatives_of÷his \add were\add*_sons_of ability two_thousand and=seven hundred(s) the_heads_of the_fathers and= Dāvid the=king =he÷appointed_them over the÷Rəʼūⱱēnī and÷the÷Gādī and÷the_half_of the_tribe_of the_Mənashshiy to/from=all/each/any/every (the)_matter_of the=ʼElohīm and_(the)÷matter_of the_king.
 \c 27
 \nb
 \v 1 And=the_sons of_Yisrā\sup ʼēl\sup*/(Israel) to÷number_of÷their the_heads_of the_fathers and÷the_commanders_of the_thousands and÷the÷hundreds and÷officials_of÷their \add who\add*÷serve DOM the=king to=all/each/any/every (the)_matter_of the_divisions \add which\add*÷come and_\add which\add*÷go÷out month by÷month to=all/each/any/every the_months_of the_year the÷division the=one(f) \add was\add*_twenty and÷four thousand.
@@ -935,7 +935,7 @@
 \v 9 The=sixth for÷month the=sixth ˊĪrāʼ the_son_of ˊIqqēsh the÷Təqōˊī and_\add were\add*÷with division_of÷his twenty and÷four thousand.
 \v 10 The=seventh for÷month the=seventh Ḩeleʦ the÷Pəlōnī one_of the_descendants_of ʼEfrayim and_\add were\add*÷with division_of÷his twenty and÷four thousand.
 \v 11 \add Was\add*_the÷eighth for÷month (the)÷eighth Şibkay the÷Ḩushātī of÷Zarḩī and_\add were\add*÷with division_of÷his twenty and÷four thousand.
-\v 12 \add Was\add*_the÷ninth month (the)÷ninth ʼAⱱīˊezer the÷ˊAnnətotī mmm\f + \fr 27:12 \ft OSHB variant note: ל/בנימיני: (x-qere) 'לַ/בֵּ֣ן': lemma=l/1121 a n=1.0 morph=HRd/Ngmsa id=13mHz לַ/בֵּ֣ן׀ ׀'יְמִינִ֑י': lemma=3227 n=1 morph=HNgmsa id=13Eb6 יְמִינִ֑י\f* and_\add were\add*÷with division_of÷his twenty and÷four thousand.
+\v 12 \add Was\add*_the÷ninth for÷month (the)÷ninth ʼAⱱīˊezer the÷ˊAnnətotī mmm\f + \fr 27:12 \ft OSHB variant note: ל/בנימיני: (x-qere) 'לַ/בֵּ֣ן': lemma=l/1121 a n=1.0 morph=HRd/Ngmsa id=13mHz לַ/בֵּ֣ן׀ ׀'יְמִינִ֑י': lemma=3227 n=1 morph=HNgmsa id=13Eb6 יְמִינִ֑י\f* and_\add were\add*÷with division_of÷his twenty and÷four thousand.
 \v 13 \add Was\add*_the÷tenth for÷month (the)÷tenth Mahₐray the÷Nəţofātī of÷Zarḩī and_\add were\add*÷with division_of÷his twenty and÷four thousand.
 \v 14 \add Was\add*_one_plus_of ten for÷the_one_plus_of ten the÷month Bənā\sup yāh\sup* the÷Pirˊātōnī one_of the_descendants_of ʼEfrayim and_\add were\add*÷with division_of÷his twenty and÷four thousand.
 \v 15 The_two÷plus ten for÷two_plus ten the÷month Ḩelday the÷Nəţofātī of÷ˊOtnī\sup ʼēl\sup* and_\add were\add*÷with division_of÷his twenty and÷four thousand.
@@ -947,7 +947,7 @@
 \v 21 For÷the_half_of (the)÷Mənashsheh to÷Gilˊād Yiddō/(Iddo) the_son_of Zəkar\sup yāh\sup* for÷Binyāmīn Yaˊₐsiy\sup ʼēl\sup*/(Jaasiel) the_son_of ʼAⱱnēr.
 \v 22 For÷Dān ˊAzar\sup ʼēl\sup* the_son_of Yəroḩām/(Jeroham) these \add were\add*_the_commanders_of the_tribes_of Yisrā\sup ʼēl\sup*/(Israel).
 \v 23 And=not Dāvid he_took number_of÷their (to)_from÷a÷son_of twenty year[s] and÷(to)÷downwards if/because \nd YHWH\nd* he_had_said to÷multiply DOM Yisrā\sup ʼēl\sup*/(Israel) like÷the_stars_of the=heavens.
-\v 24 Yōʼāⱱ/(Joab) the_son_of Tsərū\sup yāh\sup*/(Zeruiah) he_began to÷count and=not he_finished and=he/it_was by÷this severe_anger \add was\add*_towards Yisrā\sup ʼēl\sup*/(Israel) and=not the÷number it_went_up in÷the_number_of the_words/messages_of the=days to/for=the_king Dāvid.
+\v 24 Yōʼāⱱ/(Joab) the_son_of Tsərū\sup yāh\sup*/(Zeruiah) he_began to÷count and=not he_finished and= severe_anger =he/it_was by÷this \add was\add*_towards Yisrā\sup ʼēl\sup*/(Israel) and=not the÷number it_went_up in÷the_number_of the_words/messages_of the=days to/for=the_king Dāvid.
 \v 25 And_\add was\add*÷over the_storehouses_of the=king ˊAzmāvet the_son_of ˊAdī\sup ʼēl\sup* and_\add was\add*÷over the÷storehouses in_the=field in÷cities and÷in÷villages and÷in÷towers Yōnātān/(Yəhōnātān/(Jonathan)) the_son_of ˊUzziy\sup yāh\sup*.
 \v 26 And_\add was\add*÷over the_doers_of the_work_of the=field for÷the_labour_of the=soil ˊEzrī the_son_of Kəlūⱱ.
 \v 27 And_\add was\add*÷over the÷vineyards Shimˊī the÷Rāmātī and_\add was\add*÷over \add that\add*_which_\add was\add*÷in÷vineyards to÷the_storehouses_of the_wine Zaⱱdiy the÷Shifmī.
@@ -964,7 +964,7 @@
 \v 2 And= Dāvid the=king =he/it_rose_up on feet_of÷his and=he/it_said listen÷to_me my_brothers_of÷my and÷people_of÷my I \add was\add*_with heart_of÷my to÷build a_house_of rest for÷the_box_of the_covenant_of \nd YHWH\nd* and÷for÷the_footstool_of the_feet_of our_god_of÷our and÷I_prepared to÷build.
 \v 3 And÷(the)÷god he_said to=me not you_will_build a_house for÷name_of÷my if/because \add are\add*_a_man_of wars you and÷blood(s) you_have_shed.
 \v 4 And= \nd YHWH\nd* the_god_of Yisrā\sup ʼēl\sup*/(Israel) =he_chose (in)÷me from=all the_house_of my_father_of÷my to=be (into)÷king over Yisrā\sup ʼēl\sup*/(Israel) forever÷perpetuity if/because (in)÷Yəhūdāh/(Judah) he_chose to÷ruler and÷among÷the_house_of Yəhūdāh the_house_of my_father_of÷my and÷among÷the_sons_of my_father_of÷my in÷me he_took_pleasure to÷make_\add me\add*_king over all_of Yisrā\sup ʼēl\sup*/(Israel).
-\v 5 And÷from÷all_of sons_of÷my if/because many sons he_has_given to=me \nd YHWH\nd* and÷he_has_chosen (in)÷Shəlomoh/(Solomon) son_of÷my to÷sit on the_throne_of the_kingdom_of \nd YHWH\nd* over Yisrā\sup ʼēl\sup*/(Israel).
+\v 5 And÷from÷all_of sons_of÷my if/because many sons \nd YHWH\nd* he_has_given to=me and÷he_has_chosen (in)÷Shəlomoh/(Solomon) son_of÷my to÷sit on the_throne_of the_kingdom_of \nd YHWH\nd* over Yisrā\sup ʼēl\sup*/(Israel).
 \v 6 And=he/it_said to=me Shəlomoh son_of÷your he he_will_build house_of÷my and÷courts_of÷my if/because I_have_chosen in=him/it to=me to÷a_son and÷I I_will_become for=him/it (into)_a÷father.
 \v 7 And÷I_will_establish DOM his/its=kingdom until forever÷perpetuity if he_will_be_strong for=doing commands_of÷my and÷judgements_of÷my as÷day (the)÷this.
 \v 8 And=now to÷the_eyes_of all_of Yisrā\sup ʼēl\sup*/(Israel) the_assembly_of \nd YHWH\nd* and÷in÷the_ears_of our_god_of÷our observe and÷seek all_of the_commands_of \nd YHWH\nd* god_of÷your(pl) so_that you(pl)_may_possess DOM the=earth/land (the)÷good and÷you(pl)_will_give_\add it\add*_as_inheritance to÷descendants_of÷your(pl) after÷you(pl) until perpetuity.
@@ -983,14 +983,14 @@
 \v 21 And=BEHOLD/LO/SEE the_divisions_of the_priests and÷the÷Lēviyyiy to/from=all/each/any/every the_service_of the_house_of the=ʼElohīm and÷\add will÷be\add*_with_you in÷all_of \add the\add*_work to/from=all/each/any/every willing_\add person\add* with÷skill to/from=all/each/any/every service and÷the÷officials and=all the÷people to/from=all/each/any/every words/messages_of÷your.
 \c 29
 \nb
-\v 1 And= Dāvid the=king =he/it_said to/from=all/each/any/every the÷assembly Shəlomoh son_of÷my \add whom\add*_one he_has_chosen in/on/over=him/it god \add is\add*_a_youth and÷weak and÷the÷work \add is\add*_great if/because not to/for=ʼĀdām/humankind the÷temple if/because to/for=\nd YHWH\nd* god.
+\v 1 And= Dāvid the=king =he/it_said to/from=all/each/any/every the÷assembly Shəlomoh son_of÷my \add whom\add*_one god he_has_chosen in/on/over=him/it \add is\add*_a_youth and÷weak and÷the÷work \add is\add*_great if/because not to/for=ʼĀdām/humankind the÷temple if/because to/for=\nd YHWH\nd* god.
 \v 2 And÷according÷to_all_of power_of÷my I_have_prepared for÷the_house_of my_god_of÷my the=gold for÷gold and÷the÷silver for÷silver and÷the÷bronze for÷bronze the÷iron for÷iron and÷the÷wood(s) for÷wood(s) stones_of onyx and÷settings stones_of antimony and÷multicoloured_\add stones\add* and=all/each/any/every stone precious and÷stones_of alabaster to=increase_in_number.
-\v 3 And÷again because÷delight÷I in=house_of my_god_of÷my there_\add belongs\add* to=me treasure gold and÷silver I_give for÷the_house_of my_god_of÷my (to)÷upwards from=all \add that\add*_I_have_prepared for÷the_house_of (the)÷holiness.
+\v 3 And÷again because÷I÷delight in=house_of my_god_of÷my there_\add belongs\add* to=me treasure gold and÷silver I_give for÷the_house_of my_god_of÷my (to)÷upwards from=all \add that\add*_I_have_prepared for÷the_house_of (the)÷holiness.
 \v 4 Three_of thousand(s) talents_of gold from÷the_gold_of ʼŌfīr and÷seven_of thousand(s) talent[s]_of silver refined to÷overlay the_walls_of the_houses.
 \v 5 (To)÷gold for÷gold and÷(to)÷silver for÷silver and=to/for=all work by_\add the\add*÷hand_of craftsmen and÷who \add is\add*_making_a_contribution to÷fill his/its=hand the=day to/for=\nd YHWH\nd*.
 \v 6 And÷they_made_a_contribution the_leaders_of the_fathers and÷the_leaders_of the_tribes_of Yisrā\sup ʼēl\sup*/(Israel) and÷the_commanders_of the_thousands and÷the÷hundreds and_(to)÷the÷leaders_of the_work_of the_king.
 \v 7 And÷they_gave for÷the_service_of the_house_of the=ʼElohīm gold talents five_of thousand(s) and÷darics ten_thousand and÷silver talents ten_of thousand(s) and÷bronze ten_thousand and÷eight_of thousand(s) talents and=iron one_hundred thousand talents.
-\v 8 And÷the_\add one÷who_was\add*_found with=him/it stones they_gave_\add them\add* to÷the_treasury_of the_house_of \nd YHWH\nd* on the_hand_of Yəḩī\sup ʼēl\sup*/(Jehiel) the÷Gērəshōnite.
+\v 8 And÷the_\add one= stones =who_was\add*_found with=him/it they_gave_\add them\add* to÷the_treasury_of the_house_of \nd YHWH\nd* on the_hand_of Yəḩī\sup ʼēl\sup*/(Jehiel) the÷Gērəshōnite.
 \v 9 And= the÷people =they_rejoiced because they÷had_made_a_contribution if/because with÷a_heart complete they_had_made_a_contribution to/for=\nd YHWH\nd* and=also Dāvid the=king he_rejoiced joy great.
 \v 10 And= Dāvid =he/it_blessed DOM \nd YHWH\nd* to÷the_eyes_of all_of the÷assembly and= Dāvid =he/it_said you \add be\add*_blessed Oh_\nd YHWH\nd* the_god_of Yisrā\sup ʼēl\sup*/(Israel) ancestor_of÷our from=long_ago/eternity and=unto perpetuity.
 \v 11 To/for=yourself(m) Oh_\nd YHWH\nd* the÷greatness and÷the÷strength and÷the÷splendour and÷the÷eminence and÷the÷majesty if/because everything in÷heavens and÷on÷earth to/for=yourself(m) Oh_\nd YHWH\nd* the÷kingdom and÷\add you÷are\add*_the_\add one_who\add*_raises_himself to=all/each/any/every to÷head.
@@ -1005,7 +1005,7 @@
 \v 20 And= Dāvid =he/it_said to/from=all/each/any/every the÷assembly bless please DOM \nd YHWH\nd* god_of÷your(pl) and= all_of the÷assembly =they_blessed to/for=\nd YHWH\nd* the_god_of their_ancestors_of÷their and÷they_bowed_low and÷they_bowed_down to/for=\nd YHWH\nd* and÷to÷king.
 \v 21 And÷they_sacrificed to/for=\nd YHWH\nd* sacrifices and÷they_offered_up burnt_offerings to/for=\nd YHWH\nd* to÷the_next_day_of the=day (the)=that young_bulls one_thousand rams one_thousand lambs one_thousand and÷their_drink_of÷offerings and÷sacrifices to=increase_in_number to/from=all/each/any/every Yisrā\sup ʼēl\sup*/(Israel).
 \v 22 And÷they_ate and÷they_drank to=(the)_face_of/in_front_of/before \nd YHWH\nd* in_the=day (the)=that with÷joy great and÷they_made_king a_second_\add time\add* (to)÷Shəlomoh the_son_of Dāvid and÷they_anointed_\add him\add* to/for=\nd YHWH\nd* to÷ruler and÷(to)÷Tsādōq/(Zadok) to÷priest.
-\v 23 And= Shəlomoh =he/it_sat_down//remained//lived on the_throne_of \nd YHWH\nd* to÷king in_place_of Dāvid his/its=father and÷he_was_successful and÷they_listened to=him/it all_of Yisrā\sup ʼēl\sup*/(Israel).
+\v 23 And= Shəlomoh =he/it_sat_down//remained//lived on the_throne_of \nd YHWH\nd* to÷king in_place_of Dāvid his/its=father and÷he_was_successful and= all_of Yisrā\sup ʼēl\sup*/(Israel) =they_listened to=him/it.
 \v 24 And=all the÷officials and÷the÷warriors and=also all_of the_sons_of the=king Dāvid they_gave a_hand under Shəlomoh/(Solomon) the÷king.
 \v 25 And= \nd YHWH\nd* =he_made_great DOM Shəlomoh (to)÷upwards to÷the_eyes_of all_of Yisrā\sup ʼēl\sup*/(Israel) and=he/it_gave on/upon/above=him/it majesty_of royalty which not it_had_been on any_of king before÷him over Yisrā\sup ʼēl\sup*/(Israel).
 \v 26 And÷Dāvid the_son_of Yishay/(Jesse) he_reigned over all_of Yisrā\sup ʼēl\sup*/(Israel).
