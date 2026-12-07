@@ -427,9 +427,9 @@ Arabah Sea	OT		Aravah Sea			(1) Sea
 Arabia	OT	ˊArav	Arabia			(1) Region
 Arabia	NT	Arabia	Arabia			(1) Region
 Arabia	DC	Arabia	Arabia			(1) Region
-Arabia	OT	ˊArav	Arav			(1) Region
-Arabia	NT	Arabia	Arav			(1) Region
-Arabia	DC	Arabia	Arav			(1) Region
+Arabia	OT	ˊArav	Arav	Arabia	\add !(Arabia)\add*	(1) Region
+Arabia	NT	Arabia	Arav	Arabia	\add !(Arabia)\add*	(1) Region
+Arabia	DC	Arabia	Arav	Arabia	\add !(Arabia)\add*	(1) Region
 Arabian	OT	ˊAravi	Aravi			(1) People-group
 Arabian	NT	Araps	Aravi			(1) People-group
 Arabian	DC	Araps	Aravi			(1) People-group
@@ -498,7 +498,7 @@ Arius	DC		Arius			(1) Man; MA1 12:7
 Arkesaeus	DC	Arkesaios	Arkesaeus			(1) Man; ESG 1:14
 Arkite	OT	ˊArqi	Arki			(1) People-group. Ayin-root name; distinct from Archite despite the shared RV spelling
 Arkites	OT	ˊArqi	Arkim			(1) People-group
-Armageddon	NT	Harmagedon	Harmagedon			(1) Battle gathering-place
+Armageddon	NT	Harmagedon	Harmagedon	Armageddon	\add !(Armageddon)\add*	(1) Battle gathering-place
 Armoni	OT	ʼArmoni	Armoni			(1) Man
 Arna	DC		Arna			(1) Man; Source form retained; Hebrew equivalent uncertain
 Arnan	OT	ʼArnan	Arnan			(1) Man
@@ -646,8 +646,8 @@ Atharim	OT	ʼAtarim	Atarim			(1) Locality
 Athenian	NT	Athainaios	Athainaios			(1) People-group
 Athenians	NT	Athainai	Athainai			(1) People-group
 Athenobius	DC	Athainobios	Athenobios			(1) Man; MA1 15:28
-Athens	NT	Athainai	Athainai			(1) City
-Athens	DC	Athainai	Athainai			(1) City
+Athens	NT	Athainai	Athainai	Athens	\add !(Athens)\add*	(1) City
+Athens	DC	Athainai	Athainai	Athens	\add !(Athens)\add*	(1) City
 Athlai	OT	ˊAtlay	Atlay			(1) Man
 Athlai	DC		Atlay			(1) Man
 Atipha	DC		Hatifa			(1) Man; DC form of Hatipha
@@ -1118,7 +1118,7 @@ Buzites	OT		Buzim			(1) People-group
 Cabbon	OT	Kabon	Kabon			(1) Settlement or boundary locality
 Cabul	OT	Kavul	Kavul			(2) Places
 Caesar	NT	Kaisar	Kaisar			(4) People
-Caesarea	NT	Kaisareia	Kaisareia			(1) City
+Caesarea	NT	Kaisareia	Kaisareia	Caesarea	\add !(Caesarea)\add*	(1) City
 Caesarea Philippi	NT		Kaisareia-Filippi	Caesarea Philippi	\add !(Caesarea Philippi)\add*	(1) City
 Caiaphas	NT	Kaiafas	Kayafa	Caiaphas	\add !(Caiaphas; Grk. Kaiafas)\add*	(1) Man. Semitic name; vocalization is less certain
 Cain	OT	Qayin	Kayin	Cain	\add !(Cain)\add*	(2) 1 person, 1 place
@@ -1850,9 +1850,9 @@ Galed	OT	Galˊed	Gal’ed			(1) Memorial cairn
 Galeed	OT	Galˊed	Gal’ed			(1) Memorial cairn; Alternate source label; same name as Galed
 Galilean	NT	Galilaios	Galili			(1) People-group. Hebrew singular form derived from Galil
 Galileans	NT	Galilaios	Galilim			(1) People-group. Hebrew plural form derived from Galil
-Galilee	OT	Galil	Galil			(3) Places
-Galilee	NT	Galilaia	Galil			(3) Places
-Galilee	DC	Galilaia	Galil			(3) Places
+Galilee	OT	Galil	Galil	Galilee	\add !(Galilee)\add*	(3) Places
+Galilee	NT	Galilaia	Galil	Galilee	\add !(Galilee)\add*	(3) Places
+Galilee	DC	Galilaia	Galil	Galilee	\add !(Galilee)\add*	(3) Places
 Gallim	OT	Gallim	Galim			(1) Place. Simplified ll
 Gallio	NT	Gallion	Gallion			(1) Man
 Gamad	OT	Gammadim	Gamadim			(1) People-group; Alternate source label; same name as Gammadim
@@ -1934,7 +1934,7 @@ Geshuri	OT	Gəshuri	Geshuri			(2) People-groups. Northern and southern people-gr
 Geshurite	OT	Gəshuri	Geshuri			(1) People-group
 Geshurites	OT	Gəshuri	Geshurim			(2) People-groups. Northern and southern people-groups counted separately
 Gether	OT	Geter	Geter			(1) Man
-Gethsemane	NT	Gethsaimanai	Gethsaimanai			(1) Garden
+Gethsemane	NT	Gethsaimanai	Gethsaimanai	Gethsemane	\add !(Gethsemane)\add*	(1) Garden
 Geuel	OT	Gəʼuʼel	Geuel			(1) Man
 Gezer	OT	Gezer	Gezer			(1) City
 Gezer	DC		Gezer			(1) City
@@ -2045,8 +2045,8 @@ Hadadezer	OT	Hₐdadˊezer	Hadadezer			(1) Man
 Hadar	OT	Hₐdar	Hadar			(1) Man
 Hadashah	OT	Hₐdashah	Hadashah			(1) City
 Hadassah	OT	Hₐdassah	Hadasah			(1) Woman. Also known as Esther/Ester; simplified ss
-Hades	NT	Haidais	Haidais			(1) Realm
-Hades	DC	Haidais	Haidais			(1) Realm
+Hades	NT	Haidais	Haidais	Hades	\add !(Hades)\add*	(1) Realm
+Hades	DC	Haidais	Haidais	Hades	\add !(Hades)\add*	(1) Realm
 Hadid	OT	Hadid	Hadid			(1) Place
 Hadid	DC		Hadid			(1) Place
 Hadlai	OT	Hadlay	Hadlay			(1) Man
@@ -2475,8 +2475,8 @@ Imnites	OT	Yimnah	Yimnah			(1) People-group
 Imra	OT	Yimrah	Yimrah			(1) Man
 Imrah	OT	Yimrah	Yimrah			(1) Man; Alternate source label; same name as Imra
 Imri	OT	ʼImri	Imri			(2) People
-India	OT	Hoddu	Hodu			(1) Region around the Indus
-India	DC		Hodu			(1) Region around the Indus
+India	OT	Hoddu	Hodu	India	\add !(India)\add*	(1) Region around the Indus
+India	DC		Hodu	India	\add !(India)\add*	(1) Region around the Indus
 Indian	DC		Indian			(1) People-group; MA1 6:37
 Iphdeiah	OT	Yifdəyah	Yifdeyah			(1) Man
 Iphedeiah	OT	Yifdəyah	Yifdeyah			(1) Man
@@ -3354,7 +3354,7 @@ Lycia	NT	Lukia	Lukia			(1) Region
 Lycia	DC	Lukia	Lukia			(1) Region
 Lyconian	NT	Lukaonisti	Lukaonisti			(1) People-group
 Lydda	OT	Lod	Lod			(1) City. Match the Hebrew place name Lod
-Lydda	NT	Ludda	Lod			(1) City. Match the Hebrew place name Lod
+Lydda	NT	Ludda	Lod	Lydda	\add !(Lydda)\add*	(1) City. Match the Hebrew place name Lod
 Lydda	DC	Ludda	Lod			(1) City. Match the Hebrew place name Lod
 Lydia	NT	Ludia	Ludia			(2) 1 person, 1 place
 Lydia	DC	Loud	Ludia			(2) 1 person, 1 place
@@ -3476,7 +3476,7 @@ Mallothi	OT	Malloti	Maloti			(1) Man. Simplified ll
 Malluch	OT	Malluk	Maluk			(5) People. Simplified ll
 Malluch	DC		Maluk			(5) People. Simplified ll
 Mallus	DC		Malos			(1) Town or locality; MA2 4:30
-Malta	NT	Melitai	Melitai			(1) Island; Alternate source label; same name as Melita
+Malta	NT	Melitai	Melitai	Malta	\add !(Malta)\add*	(1) Island; Alternate source label; same name as Melita
 Maltanneus	DC		Matenay			(3) People; DC form of Mattenai
 Mamdai	DC		Amram			(2) People; DC form of Amram
 Mamnitamenus	DC		Mamnitamenus			(1) Man; Source form retained; Hebrew equivalent uncertain
@@ -4248,12 +4248,12 @@ Philip	NT	Filippos	Filippos			(2) People. Not well known, so not explained: Hero
 Philip	DC	Filippos	Filippos	Philip	\add !(Philip)\add*	(1) Man. Well known: Philip II of Macedon, Alexander the Great's father (1MA 1:1; 6:2). The regent and the Phrygian may be one man
 Philip	DC	Filippos	Filippos			(3) People. Not well known, so not explained: Philip V of Macedon (1MA 8:5); Antiochus IV's regent (1MA 6:14, 55, 63; 2MA 9:29; 13:23); Philip the Phrygian (2MA 5:22; 6:11; 8:8). The regent and the Phrygian may be one man
 Philippi	NT	Filippou	Filippou	Philippi	\add !(Philippi)\add*	(1) City
-Philippian	NT	Filippaisios	Filippaisios			(1) People-group
 Philippians	NT	Filippaisios	Filippaisios	Philippians	\add !(Philippians)\add*	(1) People-group
-Philistia	OT	Pəleshet	Peleshet			(1) Region
-Philistine	OT	Pəlishti	Pelishti			(1) People-group
-Philistines	OT	Pəlishtiy	Pelishtim			(1) People-group
-Philistines	DC		Pelishtim			(1) People-group
+Philistia	OT	Pəleshet	Peleshet	Philistia	\add !(Philistia)\add*	(1) Region
+Philistine	OT	Pəlishti	Pelishti	Philistine	\add !(Philistine)\add*	(1) People-group
+Philistine	DC		Pelishti	Philistine	\add !(Philistine)\add*	(1) People-group
+Philistines	OT	Pəlishtiy	Pelishtim	Philistines	\add !(Philistines)\add*	(1) People-group
+Philistines	DC		Pelishtim	Philistines	\add !(Philistines)\add*	(1) People-group
 Philistines Sea	OT		Philistine Sea			(1) Sea
 Philologus	NT	Filologos	Filologos			(1) Man
 Philometor	DC		Filometor			(1) Man (epithet); MA2 4:21
@@ -4265,8 +4265,8 @@ Phinehas	DC		Pinhas			(3) People
 Phinoe	DC	Finoe	Paseah			(3) People; DC form of Paseah
 Phlegon	NT	Flegon	Flegon			(1) Man
 Phoebe	NT	Foibai	Foibe	Phoebe	\add !(Phoebe)\add*	(1) Woman
-Phoenicia	NT	Foinikai	Foinikai			(1) Region
-Phoenicia	DC	Foinikai	Foinikai			(1) Region
+Phoenicia	NT	Foinikai	Foinikai	Phoenicia	\add !(Phoenicia)\add*	(1) Region
+Phoenicia	DC	Foinikai	Foinikai	Phoenicia	\add !(Phoenicia)\add*	(1) Region
 Phoenix	NT	Foinix	Foinix			(1) City
 Phoros	DC		Par’osh			(4) People; DC form of Parosh
 Phrygia	NT	Frugia	Frugia			(1) Region
@@ -4991,9 +4991,9 @@ So	OT	Soʼ	So			(1) Man
 Soco	OT	Sokoh	Sokoh			(2) Places; Place-name reading; not a separate man merely because Heber is called its father
 Socoh	OT	Sokoh	Sokoh			(2) Places
 Sodi	OT	Sodi	Sodi			(1) Man
-Sodom	OT	Sədom	Sedom			(1) City
-Sodom	NT	Sodoma	Sedom			(1) City
-Sodom	DC	Sodoma	Sedom			(1) City
+Sodom	OT	Sədom	Sedom	Sodom	\add !(Sodom)\add*	(1) City
+Sodom	NT	Sodoma	Sedom	Sodom	\add !(Sodom)\add*	(1) City
+Sodom	DC	Sodoma	Sedom	Sodom	\add !(Sodom)\add*	(1) City
 Sodomite	DC		Sodomite			(1) Geographical adjective (Sodomite Sea); LES 5:7
 Sodomites	DC	Sodomitais	Sodomites			(1) People-group; MA3 2:5
 Solomon	OT	Shəlomoh	Shelomoh	Solomon	\add !(Solomon)\add*	(1) Man
@@ -5181,8 +5181,8 @@ Tidal	OT	Tidˊal	Tid’al			(1) Man
 Tiglath	OT	Tiglat	Tiglat			(0) Name component: Tiglath-pileser
 Tiglath-pileser	OT	Tiglat-pilʼeser	Tiglat-Pileser			(1) Man
 Tiglathpileser	OT	Tiglat-pilʼeser	Tiglat-Pileser			(1) Man
-Tigris	OT	Hiddeqel	Hidekel			(1) River
-Tigris	DC	Tigris	Hidekel			(1) River
+Tigris	OT	Hiddeqel	Hidekel	Tigris	\add !(Tigris)\add*	(1) River
+Tigris	DC	Tigris	Hidekel	Tigris	\add !(Tigris)\add*	(1) River
 Tikvah	OT	Tiqvah	Tikvah			(2) People
 Tikvah	DC		Tikvah			(2) People
 Tilgath	OT	Tiglat	Tiglat			(0) Name component: Tiglath-pileser
