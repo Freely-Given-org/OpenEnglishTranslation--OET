@@ -35,6 +35,7 @@ def render_entries(verseData, VV, BBB):
         elif marker == 'c': pass # Ignore
         elif marker == 'c~': pass # Ignore text after chapter marker
         elif marker == 'c#': pass # Ignore print chapter number
+        elif marker == 'cp': pass # Ignore published chapter number, e.g., Psalm 151
         elif marker == 'cl': pass # Ignore cl markers AFTER the '\c 1' marker (the text for the individual chapter/psalm heading)
         elif marker == 'v=': pass # Ignore the verse number (not to be printed) that the next field(s) (usually a section heading) logically belong together with
         elif marker == 'd': verseText += '¦' + cleanText + '¦'
@@ -42,7 +43,7 @@ def render_entries(verseData, VV, BBB):
         elif marker in ('rem',): pass
         elif marker in ('ms1','mr','sr'): pass
         elif marker in ('s1','s2','s3','s4','r'): pass
-        elif marker in ('b','nb'): pass
+        elif marker in ('b','nb','pc'): pass # pc is only used for decorative dividers
         elif marker in ('sp','qa'): pass
         elif marker == 'p': verseText = f'{verseText}¶ {cleanText}'
         elif marker == 'q1': verseText += '₁ ' + cleanText
@@ -77,10 +78,12 @@ def export_passage(bible, source_profile, refs, cache=None):
     return text, record
 
 
-def native_passages(bible):
-    """Yield stored native passages once, including declared Psalm titles."""
+def native_passages(bible, books=None):
+    """Yield stored native passages once, including declared Psalm titles.
+
+    books defaults to the 66 protocanonical books (all must be present)."""
     cache, seen = {}, set()
-    for book in BOOKLIST_66:
+    for book in (BOOKLIST_66 if books is None else books):
         count = bible.getNumChapters(book)
         if count is None:
             raise ValueError(f'{bible.abbreviation}: missing export book {book}')

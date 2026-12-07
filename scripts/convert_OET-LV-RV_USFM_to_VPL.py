@@ -17,12 +17,12 @@
 Script to convert cleaned OET USFM files
     to even more cleaned verse-per-line (VPL) files.
 
-TODO: Doesn't delete the \\rem ESFM headers yet
-
 NOTE: This script doesn't need to remove special ESFM formatting
         because that was already removed when the USFM files were exported
 
-Creates a VPL format for the 66 books in a single file for each of the LV and RV like:
+Creates a VPL format for all the books in a single file for each of the LV and RV
+    (the 66 protocanonical books, then any others, e.g., RV deuterocanon, in USFM number order)
+    using two-character USFM book numbers (e.g., 68=Tobit, B2=Daniel Greek, C3=Laodiceans), like:
     # language_name:        English
     # closest ISO 639-3:    eng
     # year_short:           2026
@@ -41,6 +41,7 @@ Creates a VPL format for the 66 books in a single file for each of the LV and RV
     67022021	The last verse of Revelation.
 
 CHANGELOG:
+    2026-12-08 Export all loaded books (incl. RV deuterocanon), not just the 66
     2026-10-22 Use BOS source profiles for mapped metadata, passages and export/navigation.
     2026-09-21 Created from convert_OET-LV-RV_USFM_to_VREF.py
 """
@@ -58,10 +59,10 @@ from bible_organisational_system import InternalBibleEntryList
 import bos_books_codes_py
 
 
-LAST_MODIFIED_DATE = '2026-10-22' # by RJH
+LAST_MODIFIED_DATE = '2026-12-08' # by RJH
 SHORT_PROGRAM_NAME = "convert_OET-LV-RV_USFM_to_VPL"
 PROGRAM_NAME = "Convert OET LV & RV USFM files to Verse-per-line format"
-PROGRAM_VERSION = '0.15'
+PROGRAM_VERSION = '0.16'
 PROGRAM_NAME_VERSION = f'{SHORT_PROGRAM_NAME} v{PROGRAM_VERSION}'
 
 DEBUGGING_THIS_MODULE = False
@@ -100,9 +101,15 @@ def main():
         if (DEBUGGING_THIS_MODULE) or BibleOrgSysGlobals.verbosityLevel >= 2:
             vPrint( 'Normal', DEBUGGING_THIS_MODULE, f"preloadVersion() loaded {thisBible}" )
 
+        # The 66 books are required; any extra loaded books follow in USFM number order
+        extraBooks = sorted( (BBB for BBB in thisBible.books if BBB not in BOOKLIST_66 and bos_books_codes_py.is_chapter_verse_book(BBB)),
+                                key=bos_books_codes_py.bos_book_code_to_usfm_num_str )
+        exportBooks = [*BOOKLIST_66, *extraBooks]
+        vPrint( 'Quiet', DEBUGGING_THIS_MODULE, f"Exporting {len(exportBooks)} books: {' '.join(exportBooks)}" )
+
         # Retrieve first, so a missing mapping cannot leave a truncated export.
         rows, records = [], []
-        for (book,c,v,suffix), text, record in native_passages(thisBible):
+        for (book,c,v,suffix), text, record in native_passages(thisBible, exportBooks):
             number = bos_books_codes_py.bos_book_code_to_usfm_num_str(book)
             key = f'{number.zfill(2)}{c.zfill(3)}{v.zfill(3)}{suffix or ""}'
             rows.append(f'{key}\t{text}')
