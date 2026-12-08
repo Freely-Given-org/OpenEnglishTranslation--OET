@@ -1,4 +1,4 @@
-\id LEV - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.2.12
+\id LEV - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.2.13
 \usfm 3.0
 \ide UTF-8
 \rem ESFM v0.7 LEV
@@ -22,7 +22,7 @@
 \io1 Instructions about ‘clean’ and ‘unclean’ \ior 11:1–15:33\ior*
 \io1 The day for getting right with Yahweh \ior 16:1-34\ior*
 \io1 Instructions for living and worshipping as a sacred people \ior 17:1–27:34\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible (Explorers' Edition). Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers' Edition)\em*. Please double-check the text in advance before using in public.
 \ie
 \c 1
 \s1 Procedures for burnt sacrifices
@@ -371,7 +371,7 @@
 \p
 \v 8 Then¦50538 Yahweh¦50539 told¦50538 Aharon¦50542 \add !(Aaron¦50542)\add*,
 \v 9 “\add Neither\add* you¦50551 or your¦50553 sons¦50553 should drink wine¦50545 or strong¦50546 drink when¦50553 you're¦50554 \add going to\add* go¦50555 into¦50556 the¦50558 \add ≈sacred\add* tent¦50558 so¦50560 that you¦50561 won't die¦50561. This regulation¦50562 is permanent¦50563 \add ≈and for future\add* generations¦50564.
-\v 10 You must \add carefully\add* \add ≈distinguish¦50566\add* between¦50567 what's sacred¦50568 and¦50569 what's common, and¦50571 what's ‘unclean¦50572’ and¦50573 ‘clean¦50574’.
+\v 10 You must \add carefully\add* \add ≈distinguish¦50566\add* between¦50567 what's sacred¦50568 and¦50569 what's common, and¦50571 what's ‘unclean¦50572’ and¦50573 ‘clean¦50574’,
 \v 11 and¦50576 you must teach¦50576 the¦50579 \add ≈Israelis¦50580\add* all¦50582 the¦50584 instructions¦50584 that¦50585 Yahweh¦50587 has¦50586 \add ≈given\add* them¦50588 \add ≈via\add* Mosheh¦50591 \add !(Moses¦50591)\add*.”
 \p
 \v 12 Then¦50594 Mosheh¦50595 told¦50594 Aharon¦50598 and¦50599 his¦50605 \add ≈remaining¦50606\add* sons¦50605 Eleazar¦50600 and¦50601 Itamar¦50603, “Take¦50607 the¦50610 remainder¦50611 of¦50612 the¦50612 grain¦50610 offering¦50612 after \add the memorial portion has been given\add* to Yahweh¦50613, and¦50614 eat¦50614 that¦50611 \add ≈flat¦50615 bread¦50615\add* \add there\add* beside¦50616 the¦50617 altar¦50617, because¦50618 it's¦50621 \add ≈very sacred\add*.\x + \xo 10:12-13: \xt Lev 6:14-18.\x*
@@ -816,7 +816,7 @@
 \v 27 Don't¦56255 \add have haircuts that\add* round¦56256 off¦56256 your hair at the¦56257 sides¦56257, and¦56259 \add men\add*, don't¦56259 trim¦56260 the¦56262 edges of¦56262 your¦56263 \add #beards¦56263\add*.\x + \xo 19:27-28: \xt Lev 21:5; Deu 14:1.\x*
 \v 28 Don't¦56267 make¦56268 cuts¦56265 on your¦56269 bodies \add ≈when someone dies\add*, and¦56270 don't \add ≈tattoo¦56270\add* yourselves¦56274. I¦56275 am Yahweh¦56276.
 \p
-\v 29 don't¦56278 defile¦56280 your¦56283 daughter¦56283 by¦56284 making¦56284 her¦56284 prostitute¦56284 herself¦56284,\x + \xo 19:29: \xt Deu 23:17.\x* \add ≈so¦56285 the¦56288 country¦56288\add* doesn't prostitute¦56287 itself¦56287 and¦56289 become full¦56289 of wickedness¦56291.
+\v 29 Don't¦56278 defile¦56280 your¦56283 daughter¦56283 by¦56284 making¦56284 her¦56284 prostitute¦56284 herself¦56284,\x + \xo 19:29: \xt Deu 23:17.\x* \add ≈so¦56285 the¦56288 country¦56288\add* doesn't prostitute¦56287 itself¦56287 and¦56289 become full¦56289 of wickedness¦56291.
 \v 30 Keep¦56296 my rest days, and¦56297 \add ≈respect¦56298\add* my¦56297 sanctuary¦56297.\x + \xo 19:30: \xt Lev 26:2.\x* I¦56299 am Yahweh¦56300.
 \p
 \v 31 Don't¦56302 turn¦56304 to¦56305 mediums¦56307 and¦56308 diviners¦56310\x + \xo 19:31: \xt Deu 18:11; 1Sam 28:3; 2Ki 23:24; Isa 8:19.\x*—don't¦56311 make¦56314 yourselves ‘unclean¦56314’ by means of them¦56315. I¦56316 am your¦56318 god¦56318 Yahweh¦56317.
@@ -1115,7 +1115,7 @@
 \s1 Returning property to the clan
 \rem /s1 Restoration of Property
 \p
-\v 23 The¦59257 land¦59257 can not¦59258 be¦59259 \add ≈irrevocably\add* sold¦59259, because¦59261 it belongs to¦59263 me¦59263 and you all are foreigners¦59268 and¦59268 temporary \add #residents¦59268\add* \add ≈on my\add* \add land\add*.
+\v 23 The¦59257 land¦59257 can not¦59258 be¦59259 \add ≈irrevocably\add* sold¦59259, because¦59261 it belongs to¦59263 me¦59263 and you all are foreigners¦59268 and¦59268 temporary \add #residents¦59268\add* \add ≈on my\add* \add land\add*,
 \rem /s1 Redemption of Property
 \v 24 \add ≈so¦59272\add* for all¦59272 the¦59273 land¦59273 \add ≈that you take possession¦59274 of¦59274\add*, \add ≈there must¦59276 be a way to get back the¦59275 family\add* land¦59277.
 \v 25 \add For example,\add* if¦59280 an \add ≈Israeli man\add* becomes¦59282 poor and¦59284 sells¦59284 off some¦59285 of¦59285 his¦59285 \add ≈inherited¦59285 land\add*, then¦59286 a close¦59288 relative \add must have the right to\add* go¦59286 and¦59290 \add ≈buy back\add* that land.

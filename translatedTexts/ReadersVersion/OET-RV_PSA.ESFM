@@ -1,4 +1,4 @@
-\id PSA - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.5.1
+\id PSA - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.5.3
 \usfm 3.0
 \ide UTF-8
 \rem ESFM v0.7 PSA
@@ -23,7 +23,7 @@
 \io1 Fourth collection: Songs \ior 90–106\ior*
 \io1 Fifth collection: Songs \ior 107–150\ior*
 \im There are a hundred and fifty songs, poems, and prayers in this collection that were used by the Ivrim in their worship. Many seem to have been written in the time of King David and others around the time of the end of David's kingdom. These songs and prayers are still important today for use by Jewish believers in their worship. These songs reveal the inner emotions of the author like anger and sorrow, happiness and trusting, and hope.
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible (Explorers' Edition). Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers' Edition)\em*. Please double-check the text in advance before using in public.
 \ie
 \cl Song
 \c 1
@@ -802,7 +802,7 @@
 \q1 ≈He¦245559 saved¦245559 me¦245559 because¦245560 he¦245561 was pleased¦245561 with me¦245562.
 \q1
 \v 20 \z3 Yahweh¦245566 has rewarded¦245570 me because \add ≈I've done nothing wrong\add*.
-\q1 ≈He¦245570 has restored¦245570 me¦245571 because \add ≈I'm innocent\add*.
+\q1 ≈He¦245570 has restored¦245570 me¦245571 because \add ≈I'm innocent\add*,
 \q1
 \v 21 because¦245574 I've¦245576 \add ≈followed¦245576\add* Yahweh's¦245578 \add ≈instructions\add*
 \q1 and¦245579 haven't acted¦245581 wickedly¦245581 towards my¦245582 god¦245582.
@@ -3099,7 +3099,7 @@
 \q1 I'll¦253003 wake¦253003 up¦253003 the dawn¦253004.
 \q1
 \v 9 My¦253010 master¦253010, I'll¦253007 give¦253007 thanks¦253007 to¦253007 you¦253007 among¦253008 the peoples¦253008.
-\q1 ≈I'll¦253011 sing¦253011 praises¦253011 to¦253011 you¦253011 among the nations¦253014.
+\q1 ≈I'll¦253011 sing¦253011 praises¦253011 to¦253011 you¦253011 among the nations¦253014,
 \q1
 \v 10 because¦253017 your \z1hilite loyal¦253023 commitment¦253023\z1hilite* is great¦253019—reaching to¦253020 the heavens¦253022,
 \q1 ≈and¦253024 your¦253027 \z1hilite faithfulness¦253027\z1hilite* to¦253024 the clouds¦253026.
@@ -3267,7 +3267,7 @@
 \v 4 Let¦253598 me¦253598 live¦253598 in¦253599 your¦253599 tent¦253599 forever¦253600.
 \q1 ≈Let¦253601 me¦253601 \add ≈find protection¦253601\add* under the¦253602 shelter¦253602 of¦253602 your¦253603 wings¦253603. \qs (\+add ≈Instrumental¦253604 break¦253604\+add*.)\qs*
 \q1
-\v 5 \z2 because¦253607 you¦253609, God¦253610, have¦253611 heard¦253611 my¦253612 \z2hilite promises¦253612\z2hilite*.
+\v 5 \z2 \add ≈Yes¦253607,\add* you¦253609, God¦253610, have¦253611 heard¦253611 my¦253612 \z2hilite promises¦253612\z2hilite*.
 \q1 You've¦253613 given¦253613 me the¦253614 inheritance \add that's given to\add* those who honour¦253615 you.
 \q1
 \v 6 \z3 You'll¦253625 \add ≈prolong¦253625\add* the king's¦253624 life—
@@ -3527,10 +3527,10 @@
 \d For the musical director¦254420: a praise song \add ≈to¦254420 be accompanied by\add* stringed¦254421 instruments¦254421.
 \q1
 \v 1 \z1 May God¦254426 be gracious¦254427 to¦254427 us¦254427 and¦254428 \z1hilite bless¦254428\z1hilite* us¦254428,
-\q1 and \add ≈show¦254427 kindness towards\add* us¦254431 \qs (\+add ≈Instrumental¦254432 break¦254432\+add*.)\qs*
+\q1 and \add ≈show¦254427 kindness towards\add* us¦254431. \qs (\+add ≈Instrumental¦254432 break¦254432\+add*.)\qs*
 \q1
-\v 2 so that those living on¦254436 \z1hilite earth¦254436\z1hilite* will know¦254435 what you're like.
-\q1 All¦254438 the nations¦254440 will \add ≈learn about¦254441\add* your¦254441 salvation¦254441.
+\v 2 Then those living on¦254436 \z1hilite earth¦254436\z1hilite* will know¦254435 what you're like.
+\q1 ≈All¦254438 the nations¦254440 will \add ≈learn about¦254441\add* your¦254441 salvation¦254441.
 \q1
 \v 3 \zr Let the peoples¦254445 praise¦254444 you¦254444, God¦254447.
 \q1 ≈Let all¦254450 the \add ≈people groups\add* praise¦254448 you¦254448.
@@ -4986,7 +4986,7 @@
 \d A¦259068 song¦259068\f + \fr 89:0 \ft In Hebrew, ‘maskil’ is perhaps the name of this class of song.\f* of¦259069 Eytan¦259069 the¦259070 Ezrahi¦259070.\f + \fr 89:0 \ft ‘Ezrahi’ probably means a descendant of Zerah. (See 1 Chronicles 2:6.)\f*
 \q1
 \v 1 \z1 I¦259076 will¦259076 sing¦259076 of¦259073 Yahweh's¦259074 acts of \z1hilite loyal¦259073 commitment¦259073\z1hilite* forever¦259075.
-\q1 ≈I¦259080 will¦259080 declare¦259080 your truthfulness¦259081 to¦259077 future generations.
+\q1 ≈I¦259080 will¦259080 declare¦259080 your truthfulness¦259081 to¦259077 future generations,
 \q1
 \v 2 because¦259085 I've¦259087 said¦259087, “\z1hilite Loyal¦259089 commitment¦259089\z1hilite* has been¦259090 established forever¦259088.
 \q1 ≈You¦259093 have established¦259093 your¦259094 truthfulness¦259094 in¦259095 the heavens¦259091.”
@@ -5035,7 +5035,7 @@
 \q1 ≈and¦259249 they¦259250 \add ≈praise you for always doing what is¦259250 right¦259249\add*.
 \q1
 \v 17 You are their¦259256 majestic strength¦259256,
-\q1 ≈and¦259258 by your¦259258 favour¦259258 our¦259261 \add ≈strength turns into victory\add*.
+\q1 ≈and¦259258 by your¦259258 favour¦259258 our¦259261 \add ≈strength turns into victory\add*,
 \q1
 \v 18 because¦259264 our¦259266 shield¦259266 belongs to¦259265 Yahweh¦259265—
 \q1 ≈our¦259269 king¦259269 belongs¦259267 to¦259267 Yisrael's¦259268 \add !(Israel's¦259268)\add* holy¦259267 \add >one\add*.
@@ -5966,7 +5966,7 @@
 \q1 His¦262048 judgements¦262048 \add are felt\add* throughout the¦262047 entire¦262045 world¦262047.
 \q1
 \v 8 He¦262050 \add ^never forgets\add* his¦262052 agreement¦262052 \add with us\add*—
-\q1 \add ≈Any promise he¦262054 made\add* \add will endure\add* for¦262055 a¦262055 thousand¦262055 generations¦262056.
+\q1 \add ≈Any promise he¦262054 made\add* \add will endure\add* for¦262055 a¦262055 thousand¦262055 generations¦262056,
 \q1
 \v 9 \add ≈like\add* \add the one\add* he¦262059 made¦262059 with¦262060 Avraham¦262062,\x + \xo 105:9: \xt Gen 12:7; 17:8.\x*
 \q1 and¦262063 his¦262063 oath¦262063 to¦262064 Yitshak¦262064 \add !(Isaac¦262064)\add*.\x + \xo 105:9: \xt Gen 26:3.\x*
