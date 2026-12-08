@@ -1,7 +1,7 @@
-\id 1CH - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.3.2
+\id 1CH - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.3.3
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 CH1
+\rem ESFM v0.7 CH1
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \h 1 Chronicles
 \toc1 1 Chronicles
@@ -658,7 +658,7 @@
 \rem /s1 The Returning Priests; Priestly Families; The Priests Who Lived in Jerusalem
 \p
 \v 10 Some of the¦191690 priests¦191690 \add who returned to Yehudah\add* \add !(Judah)\add* were: Yedayah¦191691, Yehoyariv¦191692, Yakin¦191693,
-\v 11 Azaryah¦191695, the leading official at the temple¦191712 (Azaryah was Hilkiyah's son, Hilkiyah was Meshulam's son, Meshulam was Tsadok's son, Tsadok was Merayot's son, Merayot was Ahituv's¦191710 son),
+\v 11 Azaryah¦191695, the leading official at the temple¦191712+191713 (Azaryah was Hilkiyah's son, Hilkiyah was Meshulam's son, Meshulam was Tsadok's son, Tsadok was Merayot's son, Merayot was Ahituv's¦191710 son),
 \v 12 Adayah¦191716 (who was Yeroham's son, Yeroham was Pashhur's son, Pashhur was Malkiyah's¦191725 son), and¦191726 Ma'asay¦191726 (who was Adiel's son, Adiel was Yahzerah's son, Yahzerah was Meshulam's son, Meshulam was Meshilemit's son, Meshilemit was Imer's¦191741 son).
 \p
 \v 13 Altogether there were 1,760 \add priests who returned to Yehudah\add*. \add ≈They were leaders of their clans, and¦191748 they were all capable and¦191750 responsible\add* to work¦191753 in God's residence.
@@ -722,7 +722,7 @@
 \v 4 Then¦192248 Sha'ul¦192249 said¦192248 to¦192250 his¦192253 equipment carrier, “Draw¦192254 your¦192255 sword and¦192257 pierce¦192257 me¦192257 with¦192258 it¦192258, so those¦192263 uncircumcised¦192262 \add Pelishtim\add* \add ^can't come here\add* and¦192264 torture me¦192266.” But¦192267 his¦192270 equipment carrier was¦192272 very¦192273 scared¦192272 and wasn't willing¦192268 to do it, so¦192275 Sha'ul¦192276 took¦192275 \add &his¦192279\add* sword¦192279 and¦192280 fell¦192280 onto it¦192281.
 \v 5 Then¦192283 his¦192286 equipment carrier, seeing¦192283 that¦192287 \add King\add* Sha'ul¦192289 had¦192288 died¦192288, also¦192290 fell¦192290 on¦192294 \add &his¦192296\add* sword¦192296 and¦192297 died¦192297.
 \v 6 \add ≈So¦192300\add* Sha'ul¦192301 and¦192302 his three¦192302 sons¦192303 died, \add ≈thus ending his¦192303 family's¦192306 rule\add*.
-\v 7 \add ≈When¦192310 all¦192311 the¦192313 Israelis¦192314 living\add* in¦192317 the valley¦192317 saw¦192310 that¦192318 \add @the army\add* had¦192319 fled¦192319, and¦192320 that Sha'ul¦192323 and¦192324 his¦192324 sons¦192324 were dead¦192322, they¦192325 abandoned¦192325 their¦192326 cities¦192326 and¦192327 fled¦192327. Then¦192328 the Pelishtim¦192329 came¦192328, and¦192330 they¦192330 lived¦192330 there \add instead\add*.
+\v 7 \add ≈When¦192310 all¦192311 the Israelis¦192313+192314 living\add* in¦192317 the valley¦192317 saw¦192310 that¦192318 \add @the army\add* had¦192319 fled¦192319, and¦192320 that Sha'ul¦192323 and¦192324 his¦192324 sons¦192324 were dead¦192322, they¦192325 abandoned¦192325 their¦192326 cities¦192326 and¦192327 fled¦192327. Then¦192328 the Pelishtim¦192329 came¦192328, and¦192330 they¦192330 lived¦192330 there \add instead\add*.
 \p
 \v 8 The next¦192335 day¦192335, \add ≈when¦192336\add* the Pelishtim¦192337 came¦192336 to¦192338 strip¦192338 the¦192341 dead¦192341, they¦192342 found¦192342 Sha'ul¦192345 and¦192346 his¦192348 sons'¦192348 \add ≈bodies\add* on¦192350 Mt¦192350. Gilboa¦192351.
 \v 9 They¦192353 stripped¦192353 him¦192353 and¦192354 carried¦192354 away his¦192357 head¦192357 and¦192358 his¦192360 armour¦192360. Then¦192361 they¦192361 sent¦192361 \add messengers\add* all¦192366 around¦192366 the Pelishti \add !(Philistine)\add* \add ≈regions¦192362\add* to¦192367 take¦192354 the¦192367 news¦192367 to their¦192370 idols¦192370 and¦192371 the¦192373 people¦192373.
@@ -883,7 +883,7 @@
 \v 8 and¦193942 David¦193942 and¦193943 all¦193943 of Yisrael¦193945 were celebrating \add ≈in¦193947 front¦193947\add* of¦193947 God with all¦193949 \add ≈their energy\add*, with songs¦193952, and¦193953 with lyres¦193953, harps¦193954, tambourines¦193955, cymbals¦193956, and¦193957 trumpets¦193957.
 \p
 \v 9 \add However,\add* \add ≈just as they¦193959 were passing\add* Kidon's¦193963 threshing¦193962 floor¦193962, the¦193975 oxen¦193975 stumbled¦193974 and¦193964 Uza¦193965 \add ≈reached¦193964 out¦193964 to¦193969 steady\add* the¦193972 box¦193972.
-\v 10 \add That made\add* Yahweh¦193980 \add ≈very angry¦193979 with\add* Uza¦193981, and¦193982 he¦193982 struck¦193982 him¦193982 down¦193982 because \add ≈he'd¦193986 reached¦193986 out¦193986 to touch\add* the¦193990 box¦193990, and¦193991 he¦193991 died¦193991 \add right\add* there¦193992 \add ≈in¦193993 front¦193993\add* of¦193993 God¦193994.
+\v 10 \add That made\add* Yahweh¦193980 \add ≈very angry¦193977+193979 with\add* Uza¦193981, and¦193982 he¦193982 struck¦193982 him¦193982 down¦193982 because \add ≈he'd¦193986 reached¦193986 out¦193986 to touch\add* the¦193990 box¦193990, and¦193991 he¦193991 died¦193991 \add right\add* there¦193992 \add ≈in¦193993 front¦193993\add* of¦193993 God¦193994.
 \v 11 \add That in turn made\add* David¦193997 \add ≈angry\add* because¦193998 Yahweh¦194001 \add ≈had¦194000 burst out\add* against¦194003 Uza¦194003, and¦194004 he¦194004 named¦194004 that¦194006 place¦194005 Perets¦194007-Uza¦194008 \add (which means ‘outburst against Uza’), which it's still called,\add* to this¦194011 day¦194010.
 \p
 \v 12 David¦194014 \add ≈was afraid¦194013 of\add* God that¦194019 day¦194018 \add ≈and asked¦194020 himself\add*, “How¦194021 can I¦194022 \add possibly\add* bring¦194022 God's box¦194025 to where I am \add in Yerushalem\add* \add !(Jerusalem)\add*?”
@@ -1676,7 +1676,7 @@
 \v 5 \add as well as\add* gold¦200234 for¦200235 the gold¦200235 things, silver¦200236 for¦200237 the silver¦200237 things, and¦200238 for¦200238 everything the craftsmen¦200242 \add ≈are going to make\add*. \add ≈So¦200243\add* who's¦200243 willing \add ≈to commit themselves\add* today to making¦200244 a¦200244 contribution¦200244 towards Yahweh's¦200248 work¦200240?
 \p
 \v 6 Then¦200250 the¦200251 family leaders¦200251 and¦200253 the¦200253 leaders¦200253 of¦200253 the¦200255 \add ≈tribes¦200255\add*, and¦200257 the¦200257 \add ≈various levels of military\add* commanders¦200257, and the¦200262 king's¦200262 \add ≈construction overseers\add*, \add all\add* \add ≈contributed¦200250\add* willingly.
-\v 7 They¦200264 donated¦200264 \add a total of\add* \add $170 tonnes\add* of¦200265 gold and \add $100 kilograms\add* of gold¦200269 coins, \add $350 tonnes\add* of¦200271 silver¦200276, \add $600 tonnes\add* of¦200278 bronze¦200280, and¦200282 3,400 tonnes of¦200282 iron¦200285 for the \add ≈temple¦200266\add* construction,
+\v 7 They¦200264 donated¦200264 \add a total of\add* \add $170 tonnes\add* of¦200265 gold and \add $100 kilograms\add* of gold¦200269 coins, \add $350 tonnes\add* of¦200271 silver¦200276, \add $600 tonnes\add* of¦200278 bronze¦200280, and¦200282 3,400 tonnes of¦200282 iron¦200285 for the \add ≈temple¦200266+200268\add* construction,
 \v 8 plus¦200291 anyone¦200291 who¦200291 had precious stones¦200293 donated them¦200294 to¦200295 the¦200295 treasury¦200295 for the¦200296 \add ≈temple¦200296\add*. Yehiel¦200302 (a Gershoni) \add ≈was in charge of those\add*.
 \v 9 The¦200306 people¦200306 were \add ≈excited\add*, because they'd \add all\add* given willingly to¦200314 Yahweh¦200314, and¦200315 King¦200317 David¦200316 was also¦200315 very pleased.
 \s1 The praying for David

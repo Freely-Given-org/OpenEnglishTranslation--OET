@@ -64,6 +64,15 @@ class PhraseAlignmentTests(unittest.TestCase):
                                                [(0,1,0,2,110)]), {0:(7,frozenset((0,1)))})
 
 
+class MultipleNumberTokenTests(unittest.TestCase):
+    def test_plus_joined_numbers_stay_with_one_word(self):
+        # One RV word translating several source words, e.g., בְּנֵי יִשְׂרָאֵל -> 'Israelis'
+        tokens = tokenize('the Israelis¦25551+25552 and Beyt¦4882-El¦4884 left¦7.')
+        self.assertEqual([(t.text, t.number, t.extra_numbers) for t in tokens],
+                         [('the', None, ()), ('Israelis', 25551, (25552,)), ('and', None, ()),
+                          ('Beyt', 4882, ()), ('El', 4884, ()), ('left', 7, ())])
+
+
 class ApostropheTokenTests(unittest.TestCase):
     def test_terminal_apostrophe_is_part_of_word_and_existing_number(self):
         text = "‘houses'¦12’, Yudas'¦13; waters'¦14."

@@ -1329,7 +1329,7 @@ def convert_ESFM_to_simple_HTML( BBB:str, usfm_text:str, word_table:Optional[Lis
 # end of convert_OET-RV_to_simple_HTML.convert_ESFM_to_simple_HTML function
 
 
-wordRegex1 = re.compile( '([-A-za-z/()]+)¦([1-9][0-9]{0,5})' )
+wordRegex1 = re.compile( '([-A-za-z/()]+)¦([1-9][0-9]{0,5})((?:\\+[1-9][0-9]{0,5})*)' ) # Group 3 holds any further '+'-joined numbers, e.g., 'Israelis¦25551+25552'
 # wordRegex2 = re.compile( '([-A-za-z/()]{2,})<span class="ul">_</span>([-A-za-z/()]+)¦([1-9][0-9]{0,5})' )
 # wordRegex3 = re.compile( '([-A-za-z/()]{2,})<span class="ul">_</span>([-A-za-z/()]+)<span class="ul">_</span>([-A-za-z/()]+)¦([1-9][0-9]{0,5})' )
 def convert_ESFM_words( BBB:str, book_html:str, word_table:List[str] ) -> str:
@@ -1381,7 +1381,7 @@ def convert_ESFM_words( BBB:str, book_html:str, word_table:List[str] ) -> str:
         # print( f"{BBB} word match 1='{match.group(1)}' 2='{match.group(2)}' all='{book_html[match.start():match.end()]}'" )
         assert match.group(2).isdigit()
         row_number = int( match.group(2) )
-        try: greek = word_table[row_number].split('\t')[1]
+        try: greek = ' + '.join( word_table[int(numberStr)].split('\t')[1] for numberStr in f'{match.group(2)}{match.group(3)}'.split('+') ) # One RV word might translate several source words
         except IndexError:
             logging.critical( f"convert_ESFM_words( {BBB} ) index error: word='{match.group(1)}' {row_number=}/{len(word_table)} entries")
             assert False, "We want to stop here"

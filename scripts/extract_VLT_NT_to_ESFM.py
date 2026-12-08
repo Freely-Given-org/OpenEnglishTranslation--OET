@@ -39,6 +39,7 @@ CHANGELOG:
     2025-02-16 Change gloss helper to use ˓˒ instead of // around gloss helper (since / also used for alternative glosses)
     2025-03-03 Added /nb line after chapter numbers
     2026-02-09 Handle updated tables with no 'Medieval' column in the collation table (plus other relatively minor changes)
+    2026-12-08 Write ESFM v0.7 header (spec now allows '+'-joined word numbers)
     ####2026-04-01 Added /ie at end of introduction (as although it's optional in USFM, it's part of the ESFM spec)
                     Reversed 2026-09-16 because we have no introductory text at all so it doesn't really make sense
 """
@@ -55,10 +56,10 @@ import BibleOrgSysGlobals
 from BibleOrgSysGlobals import fnPrint, vPrint, dPrint
 
 
-LAST_MODIFIED_DATE = '2026-10-31' # by RJH
+LAST_MODIFIED_DATE = '2026-12-08' # by RJH
 SHORT_PROGRAM_NAME = "Extract_VLT_NT_to_ESFM"
 PROGRAM_NAME = "Extract VLT NT ESFM files from TSV"
-PROGRAM_VERSION = '1.0.1'
+PROGRAM_VERSION = '1.0.2'
 PROGRAM_NAME_VERSION = f'{SHORT_PROGRAM_NAME} v{PROGRAM_VERSION}'
 
 DEBUGGING_THIS_MODULE = False
@@ -475,7 +476,7 @@ def export_esfm_literal_English_gloss() -> bool:
                 esfm_text = f"""\\id {USFM_book_code}
 \\usfm 3.0
 \\ide UTF-8
-\\rem ESFM v0.6 {BOS_BOOK_ID_MAP[book_number]}
+\\rem ESFM v0.7 {BOS_BOOK_ID_MAP[book_number]}
 \\rem WORDTABLE {final_NT_word_table_filename}
 \\rem The VLT source table used to create this file is Copyright © 2022 by https://GreekCNTR.org
 \\rem ESFM file created {datetime.now().strftime('%Y-%m-%d %H:%M')} by {PROGRAM_NAME_VERSION}

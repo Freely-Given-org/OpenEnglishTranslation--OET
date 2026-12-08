@@ -780,7 +780,7 @@ def render_books(verses: dict, rows: list[dict]) -> dict[str, str]:
         source = ('H. B. Swete, volume III (1905); Open Greek and Latin / First1KGreek, CC BY-SA 4.0.'
                   if book in TEI_SOURCES else 'Brenton Greek Septuagint (eBible.org), Public Domain.')
         lines = [f'\\id {usfm}', '\\usfm 3.0', '\\ide UTF-8',
-                 f'\\rem ESFM v0.6 {book}', f'\\rem WORDTABLE {TABLE}',
+                 f'\\rem ESFM v0.7 {book}', f'\\rem WORDTABLE {TABLE}',
                  '\\rem DRAFT: automatic dictionary glosses in Greek order; grammar and context are unreviewed.',
                  '\\rem Unresolved words are enclosed in ⟦ ⟧. These files are not publication-ready translations.',
                  '\\rem Names use the NT Greek transliterator; slash-separated gloss alternatives need contextual review.',

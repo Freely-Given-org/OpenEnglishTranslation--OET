@@ -1,7 +1,7 @@
-\id 1KI - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.2.26
+\id 1KI - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.2.27
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 KI1
+\rem ESFM v0.7 KI1
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \h 1 Kings
 \toc1 1 Kings
@@ -274,7 +274,7 @@
 \q1
 \v 9 Ben¦158254-Deker¦158256 in¦158257 Makats¦158257, Sha'alvim¦158258, Beyt¦158259-Shemesh¦158260, and¦158261 Elon¦158261-Beyt-Hanan¦158263,
 \q1
-\v 10 Ben¦158266-Hesed¦158268 in¦158269 Arubot¦158269, Sokoh¦158271, and¦158272 all¦158272 of¦158274 Hefer¦158275,
+\v 10 Ben¦158266-Hesed¦158268 in¦158269 Arubot¦158269, Sokoh¦158271, and¦158272 all¦158272 of Hefer¦158274+158275,
 \q1
 \v 11 Ben¦158278-Avinadav¦158280 (who was married to Shelomoh's¦158288 daughter¦158286 Tafat¦158285) in Nafat-Dor¦158284,
 \q1
@@ -352,7 +352,7 @@
 \rem /s1 Solomon Builds the Temple
 \s4 Full kingdom
 \p
-\v 1 \add ≈So\add* \add it was that\add* four¦159065 hundred¦159066 and eighty¦159063 years¦159067 after the¦159069 Israelis¦159071 left¦159068 Mitsrayim¦159074 \add !(Egypt¦159074)\add*, in the¦159081 second¦159081 month of the¦159076 fourth¦159076 year of Shelomoh's¦159083 \add !(Solomon's¦159083)\add* reign¦159082 over¦159084 Yisrael¦159086 \add !(Israel¦159086)\add*, he¦159087 began the¦159088 construction of Yahweh's¦159089 residence.
+\v 1 \add ≈So\add* \add it was that\add* four¦159065 hundred¦159066 and eighty¦159063 years¦159067 after the Israelis¦159069+159071 left¦159068 Mitsrayim¦159074 \add !(Egypt¦159074)\add*, in the¦159081 second¦159081 month of the¦159076 fourth¦159076 year of Shelomoh's¦159083 \add !(Solomon's¦159083)\add* reign¦159082 over¦159084 Yisrael¦159086 \add !(Israel¦159086)\add*, he¦159087 began the¦159088 construction of Yahweh's¦159089 residence.
 \v 2 \add ≈It would be¦159097\add* twenty-seven metres long¦159100, nine metres wide¦159102, and¦159103 fourteen metres high¦159105.\f + \fr 6:2 \ft About the height of a modern five-storey building (and the same height as Noah's barge).\f*
 \v 3 \add $The¦159107 five-metre wide porch¦159107 on¦159108 the¦159110 front¦159110 was the same length¦159115 as the temple¦159120 width¦159123, so¦159107 nine metres long\add*.
 \v 4 The window¦159131 \add openings\add* narrowed¦159133 \add towards the outer edge of the wall\add*.
@@ -509,7 +509,7 @@
 \v 6 Then¦160758 the¦160759 priests¦160759 brought¦160758 the¦160762 box¦160762 containing the¦160763 agreement¦160763 into the¦160771 inner¦160771 room¦160771 in the¦160772 temple¦160772 (the¦160775 very holy¦160775 place¦160775), and \add placed it\add* beneath¦160779 the¦160780 wings¦160780 of¦160780 the¦160781 \add two wooden\add* winged creatures,
 \v 7 The two creatures had \add &their\add* wings stretched¦160785 out¦160785 \add and touching in the middle of the room\add* where the¦160789 \add sacred\add* box was placed¦160789, so \add &their¦160790\add* wings covered¦160791 over¦160793 the top of the¦160795 box¦160795 and¦160796 its \add carrying\add* poles¦160798.
 \v 8 The¦160802 poles¦160802 were¦160801 \add very\add* long¦160801 and¦160803 the¦160804 ends of¦160804 \add *them\add* could be¦160803 seen¦160803 from¦160806 the entrance to that inner¦160812 room¦160812, \add ≈but¦160813\add* \add otherwise\add* they¦160814 couldn't be¦160814 seen¦160814 from the¦160815 outside¦160815, and¦160816 they're¦160816 still there¦160817 to this¦160820 day¦160819.
-\v 9 There¦160822 was nothing in¦160823 the box¦160823 except for the¦160825 two¦160825 stone¦160827 slabs that¦160828 Mosheh¦160831 \add !(Moses¦160831)\add* had¦160829 put¦160829 inside at¦160832 \add ≈Mt. Sinay (also called Horev¦160832)\add*\x + \xo 8:9: \xt Deu 10:5.\x* where¦160833 Yahweh¦160835 made¦160834 the agreement with¦160836 the¦160838 Israelis¦160839 after \add ≈he'd brought¦160840 them out¦160840\add* of¦160841 Mitsrayim¦160842 \add !(Egypt¦160842)\add*.
+\v 9 There¦160822 was nothing in¦160823 the box¦160823 except for the¦160825 two¦160825 stone¦160827 slabs that¦160828 Mosheh¦160831 \add !(Moses¦160831)\add* had¦160829 put¦160829 inside at¦160832 \add ≈Mt. Sinay (also called Horev¦160832)\add*\x + \xo 8:9: \xt Deu 10:5.\x* where¦160833 Yahweh¦160835 made¦160834 the agreement with¦160836 the Israelis¦160838+160839 after \add ≈he'd brought¦160840 them out¦160840\add* of¦160841 Mitsrayim¦160842 \add !(Egypt¦160842)\add*.
 \p
 \v 10 When¦160845 the¦160846 priests¦160846 came¦160845 back out¦160845 of the¦160849 holy¦160849 place¦160849, a cloud¦160850 filled¦160851 Yahweh's¦160855 residence\x + \xo 8:10-11: \xt Exo 40:34-35.\x*
 \v 11 and¦160857 the¦160860 priests¦160860 were¦160859 unable to¦160861 stand¦160861 to¦160862 minister¦160862 because of the¦160864 cloud¦160864, because¦160865 Yahweh's \add ≈presence¦160863\add* had filled¦160867 \add *his¦160870\add* temple¦160873.
@@ -813,7 +813,7 @@
 \v 21 \add ≈So¦164468 when¦164472\add* Shelomoh's¦164501 \add !(Solomon's¦164501)\add* son¦164499 Rehav'am \add !(Rehoboam)\add* \add ≈returned¦164468 to\add* Yerushalem¦164471 \add !(Jerusalem¦164471)\add*, he¦164472 assembled¦164472 all¦164475 the¦164477 \add ≈tribes\add* of¦164477 Yehudah¦164478 \add !(Judah¦164478)\add* and¦164479 Benyamin¦164482, and¦164484 180,000 \add warriors\add* were chosen¦164486 to¦164489 fight¦164489 against the¦164492 \add ≈northern tribes\add* to¦164494 return¦164494 the¦164497 kingship to¦164498 \add *him\add*.
 \v 22 \add ≈But¦164504\add* God \add ≈told¦164513 the prophet\add* Shemayah¦164509,
 \v 23 “\add Go and\add* tell¦164515 Shelomoh's¦164521 son¦164519 Rehav'am¦164518, the¦164522 king¦164522 of¦164522 Yehudah¦164523, and¦164524 \add ≡tell¦164515\add* all¦164526 the¦164528 \add ≈descendants of¦164528\add* Yehudah¦164529 and¦164530 Benyamin¦164530, and¦164531 the¦164531 remainder¦164531 of¦164531 the¦164532 people¦164532, saying¦164533,
-\v 24 ‘Yahweh¦164538 says¦164537 this¦164558: Don't¦164539 go¦164541 and¦164542 fight¦164544 against your¦164547 \add ≈Israeli¦164550 relatives\add*. \add ≈Everyone should just return¦164551 home¦164553 because¦164554 everything that happened¦164556 there was initiated\add* by me¦164555.’ ” \add ≈When¦164559\add* they¦164559 heard¦164559 Yahweh's message¦164562, \add ≈they took note of¦164562 it and¦164564 everyone went back¦164564 home\add*.
+\v 24 ‘Yahweh¦164538 says¦164537 this¦164558: Don't¦164539 go¦164541 and¦164542 fight¦164544 against your¦164547 \add ≈Israeli¦164548+164550 relatives\add*. \add ≈Everyone should just return¦164551 home¦164553 because¦164554 everything that happened¦164556 there was initiated\add* by me¦164555.’ ” \add ≈When¦164559\add* they¦164559 heard¦164559 Yahweh's message¦164562, \add ≈they took note of¦164562 it and¦164564 everyone went back¦164564 home\add*.
 \s1 Yarov'am/Jeroboam makes gold calves
 \rem /s1 Jeroboam Turns Away from God; Golden Calves at Beyt-El and Dan; Jeroboam's Golden Calves; Jeroboam Makes Gold Calves
 \s4 Northern kingdom
@@ -970,7 +970,7 @@
 \p
 \v 16 Asa¦166371 and¦166372 King¦166374 Baesha¦166373 of¦166374 Yisrael¦166376 \add ≈were in a continual state of war¦166368 during their¦166379 reigns\add*.
 \v 17 King Baesha¦166382 invaded Yehudah¦166388 \add !(Judah¦166388)\add* and¦166389 \add ≈fortified\add* Ramah¦166392 \add ≈so that no one¦166395 could pass¦166395 in or out¦166395 to¦166397 help\add* King Asa¦166397 of¦166398 Yehudah¦166399.
-\v 18 \add ≈So¦166401\add* Asa¦166402 took¦166401 all¦166405 the remaining¦166409 gold¦166408 and silver¦166407 from the \add ≈temple¦166412 and¦166415 palace¦166418\add* storerooms, and¦166421 \add ≈sent¦166425 it with\add* his¦166424 servants¦166424 \add ≈to take\add* to¦166428 Ben¦166430-Hadad¦166432, son¦166433 of¦166433 Tavrimon¦166435, son¦166436 of¦166436 King Hezyon¦166438 of¦166439 Aram¦166440 \add !(Syria¦166440)\add* who¦166441 lived¦166441 in¦166442 Damesek¦166442 \add !(Damascus¦166442)\add*, \add ≈to¦166443 tell¦166443 him\add*,
+\v 18 \add ≈So¦166401\add* Asa¦166402 took¦166401 all¦166405 the remaining¦166409 gold¦166408 and silver¦166407 from the \add ≈temple¦166412+166414 and¦166415 palace¦166418\add* storerooms, and¦166421 \add ≈sent¦166425 it with\add* his¦166424 servants¦166424 \add ≈to take\add* to¦166428 Ben¦166430-Hadad¦166432, son¦166433 of¦166433 Tavrimon¦166435, son¦166436 of¦166436 King Hezyon¦166438 of¦166439 Aram¦166440 \add !(Syria¦166440)\add* who¦166441 lived¦166441 in¦166442 Damesek¦166442 \add !(Damascus¦166442)\add*, \add ≈to¦166443 tell¦166443 him\add*,
 \v 19 “\add ≈You¦166447 and¦166450 me have an agreement between¦166450 us that¦166469 was made by our two fathers¦166451\add*, so look, I've¦166453 sent¦166453 a¦166455 present of gold¦166457 and silver¦166456 to you. \add ≈So then,\add* break¦166459 your¦166462 agreement with¦166463 King¦166466 Baesha¦166465 of¦166466 Yisrael¦166468 \add ≈so¦166469 he'll¦166469 give up¦166469 on¦166470 attacking\add* me¦166470.”
 \p
 \v 20 Ben¦166473-Hadad¦166475 \add ≈did what king¦166478 Asa¦166479 requested\add*, and¦166480 he¦166480 sent¦166480 the¦166483 commanders¦166483 of¦166483 \add ≈his best warriors\add* to¦166487 attack¦166492 Israeli¦166491 cities¦166490 \add ≈including¦166492\add* Iyon¦166495, Dan¦166498, Avel¦166500-Beyt¦166501-Ma'akah¦166503, and¦166504 all¦166505 Kineret¦166507 along with¦166508 all¦166509 Naftali¦166512 \add !(Naphtali¦166512)\add* \add ≈region¦166511\add*.
@@ -1134,7 +1134,7 @@
 \v 19 \add ≈So¦168230\add* now¦168230, \add ≈get all¦168236 Yisrael¦168238 to go to\add* Mt¦168241. Karmel¦168242, along with the¦168245 450 prophets¦168245 of¦168245 Ba'al¦168246 and the¦168250 400 prophets¦168250 of¦168250 Asherah¦168251 who¦168254 \add Queen\add* Izevel¦168256 \add !(Jezebel¦168256)\add* \add ≈feeds at her\add* table¦168255.”
 \rem /s1 Elijah's Triumph over the Priests of Baal
 \p
-\v 20 \add ≈So¦168258\add* Ahav¦168259 \add ≈summoned all¦168260 the¦168262 Israelis¦168263 and¦168264 the¦168267 prophets¦168267 to go to\add* Mt¦168270. Karmel¦168271,
+\v 20 \add ≈So¦168258\add* Ahav¦168259 \add ≈summoned all¦168260 the Israelis¦168262+168263 and¦168264 the¦168267 prophets¦168267 to go to\add* Mt¦168270. Karmel¦168271,
 \v 21 and¦168273 Eliyah¦168274 \add ≈addressed the¦168279 people¦168279\add*, “\add ≈How much longer are you¦168284 all¦168277 going to remain unsure who to follow\add*? If¦168290 Yahweh¦168292 is God, \add ≈follow¦168294\add* him¦168295, but¦168296 if¦168296 it's Ba'al¦168298, \add ≈follow¦168299\add* him¦168300.” \add ≈But¦168301\add* the¦168304 people¦168304 \add ^just stayed silent\add*.
 \v 22 Then¦168308 \add *he¦168309\add* said¦168308, “\add ≈I'm¦168314 Yahweh's¦168316 only remaining¦168314 prophet¦168315\add*, but¦168318 Ba'al¦168319 \add ≈has 450 prophets¦168318\add*.
 \v 23 Let them \add ≈get us¦168328\add* two¦168329 bulls¦168330 and¦168331 they can choose¦168331 one for themselves. Then¦168335 they can cut¦168335 it¦168335 into¦168335 pieces¦168335 and¦168336 lay them¦168336 a pile of wood¦168339 that they've¦168342 set¦168342 for a fire, but¦168343 they \add ≈can't light the\add* fire. \add ≈I'll¦168344 do the same with the other bull, but also¦168350 won't light the¦168353\add* fire¦168354.
@@ -1274,10 +1274,10 @@
 \p
 \v 28 A man¦169810 of¦169810 God approached¦169809 Yisrael's¦169816 \add !(Israel's¦169816)\add* king¦169815 and¦169817 told¦169817 \add <him\add*, “Yahweh¦169821 says¦169820 \add ≈that¦169823 the Arameans¦169825\add* have¦169824 been¦169826 saying that he's a¦169826 god¦169826 of¦169826 the hills¦169827, but¦169829 not¦169829 of¦169831 the valleys¦169832. \add ≈Because of that, he's going to help you defeat this¦169841 huge¦169840 army\add*, and¦169843 then you'll¦169843 know¦169843 that¦169844 Yahweh¦169847 \add ≈is God\add*.”
 \p
-\v 29 \add @The¦169849 two¦169849 armies¦169849\add* \add ≈remained camped¦169849 opposite¦169851 each other for\add* seven¦169853 days¦169854, then the¦169860 battle¦169860 \add ≈began and¦169861 the¦169862 Israelis¦169864 killed¦169861 a hundred¦169868 thousand¦169870 Aramean soldiers¦169871 that\add* day¦169872.
+\v 29 \add @The¦169849 two¦169849 armies¦169849\add* \add ≈remained camped¦169849 opposite¦169851 each other for\add* seven¦169853 days¦169854, then the¦169860 battle¦169860 \add ≈began and¦169861 the Israelis¦169862+169864 killed¦169861 a hundred¦169868 thousand¦169870 Aramean soldiers¦169871 that\add* day¦169872.
 \v 30 The \add ≈remainder¦169876\add* fled¦169875 into¦169878 Afek¦169878, \add ≈but\add* the¦169881 \add city\add* wall¦169883 fell¦169882 onto the¦169883 remaining twenty-seven thousand¦169888 men¦169889.
 \p Ben¦169891-Hadad ran into¦169896 the¦169898 city¦169898 and \add ≈hid in¦169900 an inner room¦169900\add*,
-\v 31 \add ≈but¦169903\add* his¦169905 servants¦169905 told¦169903 him¦169904, “Listen, we've¦169909 heard¦169909 that¦169910 the¦169911 \add ≈Israeli¦169913 kings¦169916 show\add* mercy. Please let¦169919 us¦169919 wrap \add coarse, abrasive\add* sackcloth¦169921 around our waists¦169922 and¦169925 go¦169925 out¦169925 to¦169926 Yisrael's¦169929 king¦169928 with ropes¦169923 on¦169924 our \add #heads¦169924\add*—perhaps¦169930 he'll¦169931 \add ≈spare¦169931\add* your¦169934 life¦169934.”
+\v 31 \add ≈but¦169903\add* his¦169905 servants¦169905 told¦169903 him¦169904, “Listen, we've¦169909 heard¦169909 that¦169910 the¦169911 \add ≈Israeli¦169912+169913 kings¦169916 show\add* mercy. Please let¦169919 us¦169919 wrap \add coarse, abrasive\add* sackcloth¦169921 around our waists¦169922 and¦169925 go¦169925 out¦169925 to¦169926 Yisrael's¦169929 king¦169928 with ropes¦169923 on¦169924 our \add #heads¦169924\add*—perhaps¦169930 he'll¦169931 \add ≈spare¦169931\add* your¦169934 life¦169934.”
 \v 32 \add ≈So¦169936\add* they¦169936 wrapped their¦169938 waists¦169938 in sacking and¦169939 put ropes¦169939 on¦169940 their¦169940 heads¦169940, and¦169941 went¦169941 to¦169942 Yisrael's¦169945 king¦169944, saying¦169946, “Your¦169947 servant¦169947 Ben¦169948-Hadad¦169950 \add ≈asks¦169951 you to spare his\add* life¦169955.”
 \p “Is he¦169956 still¦169957 alive¦169958?” he \add ≈asked\add*. “He's \add ≈like a brother¦169959 to me\add*.”
 \p
@@ -1345,7 +1345,7 @@
 \v 24 \add The bodies of\add* any of¦170672 \add *your¦170672\add* family who die in¦170673 the city¦170673 will¦170674 be eaten by dogs¦170675, and¦170676 any who¦170676 die¦170676 in¦170677 the¦170677 countryside¦170677 will be eaten by birds¦170679.”
 \p
 \v 25 Surely¦170682 there was never \add ≈anyone¦170685 else as evil¦170690 as Ahav¦170686 who¦170687 sold¦170688 his soul by doing¦170689 what Yahweh¦170692 was said was wrong—albeit often\add* incited¦170695 by his¦170698 wife¦170698 Izevel¦170697 \add !(Jezebel¦170697)\add*.
-\v 26 He¦170700 \add also\add* behaved¦170700 disgustingly by \add ≈worshipping\add* idols¦170704 like the¦170708 Amorim¦170708 had¦170707 done¦170707 \add before\add* Yahweh¦170711 \add ≈removed them from¦170712 the land as the Israelis¦170714 entered\add*.
+\v 26 He¦170700 \add also\add* behaved¦170700 disgustingly by \add ≈worshipping\add* idols¦170704 like the¦170708 Amorim¦170708 had¦170707 done¦170707 \add before\add* Yahweh¦170711 \add ≈removed them from¦170712 the land as the Israelis¦170713+170714 entered\add*.
 \p
 \v 27 As soon as Ahav¦170719 heard¦170718 that \add #message¦170722\add*, he¦170724 tore¦170724 his¦170725 clothes¦170725 and¦170726 dressed in sacking and¦170732 fasted¦170732. He¦170733 \add even\add* slept¦170733 in¦170734 the \add coarse, abrasive\add* sackcloth¦170734, and¦170735 he¦170735 walked¦170735 around¦170735 \add ≈slowly\add* \add with his head down\add*.
 \p

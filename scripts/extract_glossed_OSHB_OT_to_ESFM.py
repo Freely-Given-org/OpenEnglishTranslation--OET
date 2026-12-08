@@ -67,6 +67,7 @@ CHANGELOG:
     2026-11-18 Use the '=' code (not '+', which is for articles) for added copulas, e.g., '\\add =was\\add*_over¦14'
     2026-11-30 Insert a buffered subject before the stem of a verb that has pronoun suffixes, e.g., 'and= the king =he_struck=him'
                     and put an infinitive's subject suffix first (GlossInsert '<'), e.g., 'after returned÷he' -> 'after he÷returned'
+    2026-12-08 Write ESFM v0.7 header (spec now allows '+'-joined word numbers)
 """
 from gettext import gettext as _
 from typing import Dict, List, Tuple
@@ -84,10 +85,10 @@ import bos_books_codes_py
 from ot_gloss_fallbacks import fix_known_gloss_duplication, recover_missing_word_glosses, select_gloss
 
 
-LAST_MODIFIED_DATE = '2026-11-30' # by RJH
+LAST_MODIFIED_DATE = '2026-12-08' # by RJH
 SHORT_PROGRAM_NAME = "extract_glossed_OSHB_OT_to_ESFM"
 PROGRAM_NAME = "Extract glossed OSHB OT ESFM files"
-PROGRAM_VERSION = '1.0.11'
+PROGRAM_VERSION = '1.0.12'
 PROGRAM_NAME_VERSION = f'{SHORT_PROGRAM_NAME} v{PROGRAM_VERSION}'
 
 DEBUGGING_THIS_MODULE = False
@@ -343,7 +344,7 @@ def export_literal_English_gloss_esfm() -> bool:
             esfm_text = f"""\\id {USFM_book_code}
 \\usfm 3.0
 \\ide UTF-8
-\\rem ESFM v0.6 {BBB}
+\\rem ESFM v0.7 {BBB}
 \\rem WORDTABLE {final_table_filename}
 \\rem The parsed Hebrew text used to create this file is Copyright © 2019 by https://hb.openscriptures.org
 \\rem Our English glosses are released CC0 by https://Freely-Given.org

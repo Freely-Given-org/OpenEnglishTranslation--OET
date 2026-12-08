@@ -83,7 +83,7 @@ assert TED_Dict_folderpath.is_dir()
 
 # Globals
 # Prepopulate the word set with our exceptions
-BIBLE_WORD_SET = set(['3.0','UTF','ESFM','v0.6','Freely-Given.org',
+BIBLE_WORD_SET = set(['3.0','UTF','ESFM','v0.6','v0.7','Freely-Given.org',
                       'OET','WORDTABLE','LV_OT_word_table.tsv','LV_NT_word_table.tsv',
                       'b','c','d','e',
                       's1','s2','s3','s4','r','+','LXX','Grk',
@@ -470,7 +470,7 @@ def spellCheckESFMText( text:str, location:str, nameSet:set[str] ) -> bool:
         if '¦' in word:
             assert word.count( '¦' ) == 1, f"{word=} @ {location}"
             word, number = word.split( '¦', 1 )
-            assert number.isdigit(), f"'{word}¦{number}' @ {location}\n\nfrom '{adjText}'\n\nfrom '{text}'"
+            assert all( part.isdigit() for part in number.split( '+' ) ), f"'{word}¦{number}' @ {location}\n\nfrom '{adjText}'\n\nfrom '{text}'"
         # Get rid of possessives (using straight apostrophe ')
         if word.endswith("'"): word = word[:-1]
         elif word.endswith("'s"): word = word[:-2]

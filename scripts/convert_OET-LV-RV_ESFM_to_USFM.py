@@ -75,7 +75,7 @@ OET_RV_USFM_OutputFolderPath = cleaned_USFM_FolderPath.joinpath( 'ReadersVersion
 assert cleaned_USFM_FolderPath.is_dir() and OET_LV_USFM_OutputFolderPath.is_dir() and OET_RV_USFM_OutputFolderPath.is_dir()
 
 
-ESFMWordNumberRegex = re.compile( '¦[1-9][0-9]{0,5}' ) # 1..6 digits
+ESFMWordNumberRegex = re.compile( '¦[1-9][0-9]{0,5}(?:\\+[1-9][0-9]{0,5})*' ) # 1..6 digits, optionally '+'-joined, e.g., 'Israelis¦25551+25552' where one OET-RV word translates several source words
 ESFMNakedChapterRegex = re.compile( '\\\\c ([1-9][0-9]{0,2})\n\\\\v ', re.MULTILINE)
 # The OET-RV line-start characters (see above), after any paragraph/poetry marker and/or verse number
 #   Group 1 is the part of the line to keep (a line can't start with an '\\add ≈' or '\\add ^' span)

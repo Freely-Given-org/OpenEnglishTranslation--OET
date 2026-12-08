@@ -1,7 +1,7 @@
 \id JDG - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.3.2
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 JDG
+\rem ESFM v0.7 JDG
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \h Heroes and Guides
 \toc1 Various Heroes and Guides
@@ -25,7 +25,7 @@
 \s1 Yehudah and Shim'on capture Adoni-Vezek
 \rem /s1 Completing the conquest of Canaan; Israel Fights the Remaining Canaanites; Israel's Failure to Complete the Conquest of Canaan; Judah and Simeon Conquer the Land; The Tribes of Judah and Simeon Capture Adonibezek
 \p
-\v 1 After¦111578 Yehoshua's¦111580 \add !(Joshua's¦111580)\add* death¦111579, the¦111582 Israelis¦111583 asked¦111581 Yahweh¦111584, “\add ≈Which tribe should go¦111587 first¦111593 to¦111589 attack¦111594 the¦111592 Kena'anim¦111592\add* \add !(Canaanites¦111592)\add*?”
+\v 1 After¦111578 Yehoshua's¦111580 \add !(Joshua's¦111580)\add* death¦111579, the Israelis¦111582+111583 asked¦111581 Yahweh¦111584, “\add ≈Which tribe should go¦111587 first¦111593 to¦111589 attack¦111594 the¦111592 Kena'anim¦111592\add* \add !(Canaanites¦111592)\add*?”
 \v 2 “Yehudah¦111599 \add !(Judah¦111599)\add* will¦111600 go¦111600 first,” Yahweh¦111598 \add ≈answered¦111597\add*. “Listen, I've¦111602 \add ≈already determined that they'll conquer\add* the¦111605 land¦111605.”
 \p
 \v 3 Then¦111608 the Yehudah¦111609 \add leaders\add* said¦111608 to¦111610 the Shim'on¦111610 \add !(Simeon¦111610)\add* \add tribe\add*, “\add ≈Come¦111612\add* with¦111613 \add #us\add* into¦111614 the region that¦111615 we've been allocated and we¦111615 can fight¦111615 together against¦111616 the Kena'anim¦111616. Then¦111617 we'll do the same in¦111622 your¦111622 area.” So¦111623 \add ≈the warriors from the two tribes worked together\add*.
@@ -133,18 +133,18 @@
 \rem /s1 Othniel; Othniel Becomes Israel's Judge
 \p
 \v 7 \add ≈So¦112824\add* the¦112825 \add ≈Israelis¦112827 did things considered evil¦112830 by\add* Yahweh¦112832 and¦112833 they¦112833 forgot¦112833 about¦112837 their¦112837 god¦112837 Yahweh, \add ≈instead\add* serving¦112838 the¦112841 Ba'al¦112841 and¦112842 Asherot \add idols\add*.
-\v 8 \add Because of that,\add* Yahweh¦112849 \add ≈was very angry¦112848\add* with Yisrael¦112850 \add !(Israel¦112850)\add*, so¦112851 he¦112851 \add ≈handed¦112852 them¦112851 over to\add* King¦112855 Kushan¦112853-Rish'atayim¦112854 of¦112855 Aram¦112857-Naharayim¦112857. The¦112859 Israelis¦112859 served¦112858 \add *him\add* for eight¦112866 years¦112867
+\v 8 \add Because of that,\add* Yahweh¦112849 \add ≈was very angry¦112846+112848\add* with Yisrael¦112850 \add !(Israel¦112850)\add*, so¦112851 he¦112851 \add ≈handed¦112852 them¦112851 over to\add* King¦112855 Kushan¦112853-Rish'atayim¦112854 of¦112855 Aram¦112857-Naharayim¦112857. The¦112859 Israelis¦112859 served¦112858 \add *him\add* for eight¦112866 years¦112867
 \v 9 \add ≈but when\add* they¦112869 cried¦112869 out¦112869 to¦112873 Yahweh¦112875, \add *he¦112877\add* \add ≈sent them\add* a¦112878 \add ≈leader to rescue¦112881\add* them¦112881: Otniel¦112883, son¦112884 of¦112884 Kalev's¦112888 \add !(Caleb's¦112888)\add* younger brother¦112887 Kenaz¦112886.
 \v 10 Yahweh's¦112896 spirit¦112894 \add ≈empowered\add* him¦112893 and¦112897 he¦112897 led¦112897 Yisrael¦112900. He¦112901 \add ≈led them into¦112902 battle¦112902\add* against King¦112910 Kushan¦112908-Rish'atayim¦112909 of¦112910 Aram¦112911 \add !(Syria¦112911)\add*, and¦112912 Yahweh \add ≈helped them\add* defeat \add *him\add*.
 \v 11 \add ≈So¦112918\add* the¦112919 region¦112919 had peace¦112918 for forty¦112920 years¦112921, and¦112922 then Otniel¦112923 (Kenaz's¦112926 son¦112924) died¦112922.
 \s1 Ehud
 \rem /s1 Ehud; Ehud Becomes Israel's Judge
 \p
-\v 12 \add Once\add* again the¦112930 Israelis¦112931 started doing¦112932 things considered evil¦112933 by Yahweh¦112935, \add ≈so¦112936\add* because¦112948 of¦112934 that, \add *he¦112935\add* strengthened¦112936 King¦112941 Eglon¦112940 of¦112941 Moav¦112943 \add !(Moab¦112943)\add* against Yisrael¦112946 \add !(Israel¦112946)\add*.
+\v 12 \add Once\add* again the Israelis¦112930+112931 started doing¦112932 things considered evil¦112933 by Yahweh¦112935, \add ≈so¦112936\add* because¦112948 of¦112934 that, \add *he¦112935\add* strengthened¦112936 King¦112941 Eglon¦112940 of¦112941 Moav¦112943 \add !(Moab¦112943)\add* against Yisrael¦112946 \add !(Israel¦112946)\add*.
 \v 13 \add @King Eglon\add* \add ≈enlisted warriors from\add* the¦112961 Amonim and the Amalekim, and they attacked¦112965 Yisrael¦112968 and¦112969 captured¦112969 \add Yeriho\add* \add !(Jericho)\add*, the¦112972 city¦112972 of¦112972 palm¦112973 trees¦112973,
 \v 14 \add ≈so¦112975\add* the¦112976 Israelis¦112976 served¦112975 \add *him\add* for eighteen years¦112987.
 \p
-\v 15 \add ≈But¦112990\add* the¦112991 Israelis¦112991 cried¦112990 out¦112990 to¦112994 Yahweh¦112996, \add *he¦112998\add* \add ≈sent them¦112999\add* a \add ≈leader to rescue¦113000\add* them: the left-hander Ehud¦113003, son¦113004 of¦113004 Gera¦113006 the¦113007 Benyamite. The Israelis¦113016 sent¦113015 him to carry the tribute¦113020 payment to¦113021 King¦113022 Eglon¦113021 of¦113022 Moav¦113023.
+\v 15 \add ≈But¦112990\add* the¦112991 Israelis¦112991 cried¦112990 out¦112990 to¦112994 Yahweh¦112996, \add *he¦112998\add* \add ≈sent them¦112999\add* a \add ≈leader to rescue¦113000\add* them: the left-hander Ehud¦113003, son¦113004 of¦113004 Gera¦113006 the¦113007 Benyamite. The Israelis¦113016+113018 sent¦113015 him to carry the tribute¦113020 payment to¦113021 King¦113022 Eglon¦113021 of¦113022 Moav¦113023.
 \v 16 \add ≈Now\add* Ehud¦113027 had made¦113025 himself a¦113028 double-edged sword¦113028—a short one about¦113030 \add $half a¦113032 metre\add* long¦113033—and¦113034 he¦113034 strapped¦113034 it¦113035 to¦113037 his¦113037 right¦113040 thigh¦113039 beneath his¦113040 clothes¦113037.
 \v 17 Then¦113042 he¦113042 presented¦113042 the¦113045 tribute¦113045 to¦113046 King¦113047 Eglon¦113046 of¦113047 Moav¦113048, \add *who¦113049\add* was a¦113050 very¦113052 fat¦113051 man¦113050,
 \v 18 and after leaving \add for home\add*, he sent¦113061 off the¦113064 people¦113064 who'd¦113065 \add actually\add* carried¦113065 it \add all\add*.
@@ -170,7 +170,7 @@
 \s1 Deborah and Barak
 \rem /s1 Deborah Becomes Israel's Judge; Deborah; Deborah and Barak
 \p
-\v 1 ⇔After Ehud¦113327 died¦113328, the¦113321 Israelis¦113322 again started doing¦113323 things \add ≈considered evil¦113324 by\add* Yahweh¦113326,
+\v 1 ⇔After Ehud¦113327 died¦113328, the Israelis¦113321+113322 again started doing¦113323 things \add ≈considered evil¦113324 by\add* Yahweh¦113326,
 \v 2 \add ≈so¦113330\add* \add *he¦113331\add* handed¦113332 them over to King¦113334 Yavin¦113333 of¦113334 Kena'an¦113336 \add !(Canaan¦113336)\add* who¦113337 reigned¦113338 in¦113339 Hatsor¦113339. Sisera¦113343 was the¦113340 commander¦113340 of¦113340 his¦113342 army¦113342, and¦113344 he¦113344 lived¦113345 in¦113346 Haroshet¦113346-Hagoyim¦113347.
 \v 3 The¦113350 Israelis¦113350 cried¦113349 out¦113349 to¦113353 Yahweh¦113355 because¦113356 \add @Sisera\add* had nine¦113357 hundred¦113358 chariots¦113359 with iron¦113361 on them, and¦113363 he cruelly oppressed¦113364 \add *them¦113368\add* for twenty¦113370 years¦113371.
 \p
@@ -202,7 +202,7 @@
 \v 21 Then¦113747 Hever's¦113751 wife¦113749 Ya'el¦113748 got¦113747 a hammer¦113759 and a tent¦113755 peg and \add ≈crept in silently\add*, driving¦113764 the¦113767 peg¦113767 through his¦113768 temple¦113768 and¦113769 pounding it¦113769 into the¦113770 ground¦113770,. He'd¦113771 been¦113773 tired¦113774 and¦113774 was¦113774 sleeping¦113773 soundly, and¦113775 \add ≈it¦113775 killed¦113775 him\add*.
 \v 22 \add ≈Meanwhile\add* Barak¦113778 \add ≈had been¦113779 searching for\add* Sisera¦113782, and¦113783 Ya'el¦113784 went¦113783 out¦113783 to¦113785 meet¦113785 him¦113785. “Come¦113788 in here,” she¦113786 told¦113786 him¦113787, “and¦113789 I'll¦113789 show¦113789 you¦113789 the¦113792 man¦113792 you've¦113795 been¦113796 searching¦113796 for.” He¦113797 \add ≈followed her¦113798 into the tent\add* and¦113799 wow¦113799—Sisera¦113800 was lying¦113801 there dead¦113802 with the¦113803 peg¦113803 \add still\add* through his¦113804 temple¦113804.
 \p
-\v 23 \add ≈So¦113806\add* that¦113809 day¦113808 God¦113807 defeated Kena'ani \add !(Canaanite)\add* King¦113812 Yavin's¦113811 \add army\add* \add ≈in¦113815 front¦113815 of¦113815 the¦113816 Israelis¦113817\add*,
+\v 23 \add ≈So¦113806\add* that¦113809 day¦113808 God¦113807 defeated Kena'ani \add !(Canaanite)\add* King¦113812 Yavin's¦113811 \add army\add* \add ≈in¦113815 front¦113815 of¦113815 the Israelis¦113816+113817\add*,
 \v 24 and¦113819 as \add *they¦113823\add* became stronger¦113825 against \add *him\add*, they¦113833 destroyed¦113833 King Yavin¦113835 of¦113836 Kena'an¦113838 \add !(Canaan¦113838)\add*.
 \c 5
 \s1 Deborah and Barak sing together
@@ -351,7 +351,7 @@
 \s1 Gid'on
 \rem /s1 The Midianite Oppression; Gideon; Gideon Becomes Israel's Judge
 \p
-\v 1 The¦114259 Israelis¦114261 did¦114258 \add ≈things that Yahweh considered evil¦114262 so\add* \add *he¦114264\add* handed¦114265 them¦114265 over to the¦114267 Midyan¦114269 for seven¦114270 years¦114271
+\v 1 The Israelis¦114259+114261 did¦114258 \add ≈things that Yahweh considered evil¦114262 so\add* \add *he¦114264\add* handed¦114265 them¦114265 over to the¦114267 Midyan¦114269 for seven¦114270 years¦114271
 \v 2 and¦114273 the¦114274 \add ≈Midyanites oppressed\add* \add *them¦114276\add* badly. \add ≈It¦114273 was so bad that¦114290 the Israelis\add* made¦114282 dens¦114289 for themselves up in¦114291 the hills¦114291, in caves¦114294, and¦114295 \add ≈in small, fortified settlements\add*.
 \v 3 Whenever the Israelis¦114303 planted¦114302 a crop, the¦114307 Midyanites or the Amalekim, or eastern¦114309 groups would¦114304 attack \add #them\add*.
 \v 4 They¦114313 would set up their camps¦114313 around them¦114314 and¦114315 destroy¦114315 the crops as far away as Azah¦114323 \add !(Gaza¦114323)\add*—they¦114326 left¦114326 \add ≈nothing for the Israelis¦114328 to eat\add*, and¦114329 \add ≡no\add* \add #sheep¦114329, cattle, or donkeys¦114331\add*.
@@ -599,7 +599,7 @@
 \rem /s1 Oppression by the Ammonites; The Ammonites Oppress Israel; Jephthah
 \p
 \v 6 The¦117554 \add ≈Israelis¦117555\add* continued¦117552 to do¦117556 \add ≈what Yahweh¦117559 considered evil¦117557\add*: they¦117560 worshipped¦117560 the¦117563 Ba'als, the¦117566 Ashtarot¦117566, the¦117569 gods¦117569 of¦117569 Aram¦117570 \add !(Syria¦117570)\add*, the¦117573 gods¦117573 of¦117573 Tsidon¦117574 \add !(Sidon¦117574)\add*, the¦117577 gods¦117577 of¦117577 Moav¦117578 \add !(Moab¦117578)\add*, the¦117580 gods¦117580 of¦117580 the¦117581 sons of¦117581 Amon¦117583, and¦117584 the¦117585 gods¦117585 of¦117585 the Pelishtim¦117586 \add !(Philistines¦117586)\add*. They¦117587 forsook¦117587 Yahweh¦117590 and¦117591 didn't¦117591 serve¦117592 him¦117592.
-\v 7 Yahweh¦117597 \add ≈was very angry¦117596 with\add* Yisrael¦117598 \add !(Israel¦117598)\add*, so¦117599 he¦117599 \add ≈allowed the¦117600 Pelishtim¦117602 and¦117603 the Amonim to harass them\add*.
+\v 7 Yahweh¦117597 \add ≈was very angry¦117594+117596 with\add* Yisrael¦117598 \add !(Israel¦117598)\add*, so¦117599 he¦117599 \add ≈allowed the¦117600 Pelishtim¦117602 and¦117603 the Amonim to harass them\add*.
 \v 8 They¦117607 shattered¦117607 and¦117608 oppressed¦117608 the¦117611 \add ≈Israelis¦117612\add* that¦117614 year¦117613, \add ≈but it went on\add* for eighteen years¦117617 for all¦117620 the¦117622 \add ≈Israelis¦117623\add* who¦117624 were on¦117625 the¦117625 opposite side¦117625 of¦117625 the¦117626 Yarden¦117626 \add !(Jordan¦117626)\add* in¦117627 the land¦117627 of the¦117628 Amorim¦117628, which¦117629 is in¦117630 the Gilead¦117630.
 \v 9 Then¦117632 the¦117633 \add ≈Amonim\add* also¦117640 crossed¦117632 over¦117632 the¦117638 Yarden¦117638 to¦117639 fight¦117639 against¦117642 Yehudah¦117642 \add !(Judah¦117642)\add*, against¦117643 Benyamin¦117643, and¦117644 against¦117644 the¦117644 \add ≈half-tribe\add* of¦117644 Efrayim¦117645 \add !(Ephraim¦117645)\add*.
 \p That caused incredible distress¦117646 for the \add ≈Israelis¦117647\add*
@@ -994,7 +994,7 @@
 \s1 The Israelis prepare for war
 \rem /s1 Israelites Fight the Benjamites; The Other Tribes Attack Benjamin; Israel Prepares for War; Israel's War with Benjamin; The Benjamites
 \p
-\v 1 Then¦122406 all¦122407 the¦122409 Israelis¦122410 from¦122415 Dan¦122415 \add in the north\add* to¦122416 Be'er¦122418-Sheva¦122418 \add !(Beersheba¦122418)\add* \add in the south\add*, and¦122420 \add even\add* from Gilead¦122421 \add across the Yarden\add* \add !(Jordan)\add*, came¦122406 and¦122411 assembled¦122411 before Yahweh¦122424 at Mitspah¦122425 with \add ≈one¦122414 single, united purpose\add*.
+\v 1 Then¦122406 all¦122407 the Israelis¦122409+122410 from¦122415 Dan¦122415 \add in the north\add* to¦122416 Be'er¦122418-Sheva¦122418 \add !(Beersheba¦122418)\add* \add in the south\add*, and¦122420 \add even\add* from Gilead¦122421 \add across the Yarden\add* \add !(Jordan)\add*, came¦122406 and¦122411 assembled¦122411 before Yahweh¦122424 at Mitspah¦122425 with \add ≈one¦122414 single, united purpose\add*.
 \v 2 The¦122428 leaders of¦122428 all¦122429 the¦122431 Israeli¦122434 tribes¦122433 \add ≈also¦122427 came out to show their agreement with\add* the¦122435 assembly¦122435 of¦122435 the¦122436 people¦122436 of¦122436 the¦122437 true God: four¦122438 hundred¦122439 thousand¦122440 warriors all carrying \add #swords¦122444\add*.
 \p
 \v 3 \add ≈Meanwhile,\add* the¦122448 \add ≈Benyamites\add* had heard¦122447 that¦122450 the¦122453 \add ≈Israelis¦122453\add* had¦122452 gathered at Mitspah¦122456, and¦122457 \add ≈everyone¦122458 asked¦122457\add*, “Explain how¦122461 this¦122464 wicked¦122463 thing \add ≈came to happen\add*.”
@@ -1029,7 +1029,7 @@
 \p
 \v 23 Then¦122793 the¦122794 \add ≈Israelis¦122796 assembled\add* and¦122797 wept¦122797 before¦122798 Yahweh¦122800 until¦122801 evening¦122803. They¦122804 asked¦122804 \add *him¦122805\add*, “Should \add #we\add* continue¦122807 to¦122808 attack and battle¦122809 against \add #our\add* \add ≈cousins the¦122812 Benyamites\add*?”
 \p “Go¦122817 \add ≈back\add* against \add #them\add*,” Yahweh¦122816 \add ≈replied¦122815\add*.
-\v 24 \add ≈So¦122821 the¦122822 Israelis¦122824 went back to¦122825 battle against the¦122827 Benyamites\add* \add again\add* on the¦122830 second¦122830 day¦122829.
+\v 24 \add ≈So¦122821 the Israelis¦122822+122824 went back to¦122825 battle against the¦122827 Benyamites\add* \add again\add* on the¦122830 second¦122830 day¦122829.
 \v 25 \add Again\add* the Benyamites came¦122832 out¦122832 from¦122837 Giveah¦122839, and¦122842 \add this time\add* they¦122842 killed¦122842 eighteen thousand¦122848 \add ≈Israeli¦122844 swordsmen¦122855\add*.
 \v 26 Then¦122857 the¦122860 \add ≈Israeli¦122861 warriors\add* and¦122862 all¦122862 the¦122864 people¦122864 went¦122865 \add ≈back\add* to Beyt¦122866-El¦122868 \add !(Bethel¦122866)\add*. They¦122869 wept¦122869, and¦122870 they¦122870 sat¦122870 there¦122871 before¦122872 Yahweh¦122873. They¦122874 fasted¦122874 that¦122877 day¦122875 until¦122878 the¦122880 evening¦122880, then¦122881 they¦122881 offered¦122881 burnt¦122882 offerings¦122882 and¦122883 peace¦122883 offerings¦122883 to¦122884 Yahweh¦122885.
 \v 27 \add *They¦122890\add* asked¦122887 Yahweh¦122891 (because the¦122893 box¦122893 containing the¦122894 agreement¦122894 with the¦122895 true God was there¦122892 in¦122896 those¦122897 days¦122896
@@ -1071,7 +1071,7 @@
 \p
 \v 4 The next¦123367 day¦123367, the¦123369 people¦123369 got up early¦123368 and¦123370 built¦123370 an¦123373 altar¦123373 there¦123372, and¦123374 they¦123374 offered¦123374 up¦123374 burnt¦123375 offerings¦123375 and¦123376 peace¦123376 offerings¦123376.
 \v 5 Then¦123379 the¦123380 \add ≈Israelis¦123381 asked¦123379\add*, “Among all¦123388 the¦123390 Israeli tribes¦123390 serving Yahweh¦123394, \add ≈was¦123398 there any group¦123387 who didn't join the battle\add*?” (\add They asked that\add* because¦123395 they had \add ≈previously decided that anyone¦123383 who¦123399 didn't¦123400 go¦123402 to¦123403 Mitspah¦123406 to¦123407 fight for Yahweh would¦123409\add* be¦123409 put¦123409 to¦123409 death¦123409.)
-\v 6 \add ≈Now the¦123412 Israelis¦123413 felt sorry¦123411 for their Benyamite cousins\add*, saying¦123418, “An \add entire\add* tribe¦123421 has¦123419 been¦123419 \add ≈hacked¦123419 off¦123419\add* Yisrael¦123423 today.
+\v 6 \add ≈Now the Israelis¦123412+123413 felt sorry¦123411 for their Benyamite cousins\add*, saying¦123418, “An \add entire\add* tribe¦123421 has¦123419 been¦123419 \add ≈hacked¦123419 off¦123419\add* Yisrael¦123423 today.
 \v 7 \add ≈How can we¦123427 find wives¦123430 for¦123437 any¦123438\add* \add Benyamite\add* men that are left¦123429 because¦123430 we've¦123432 promised¦123432 to Yahweh¦123433 not¦123434 to¦123435 give¦123435 our¦123438 daughters¦123438 to¦123439 them \add ≈to marry\add*?
 \p
 \v 8 \add ≈So¦123441\add* they¦123441 \add ≈asked¦123441\add*, “Is there any \add ≈from our tribes¦123444\add* who¦123442 didn't¦123447 \add ≈show up¦123449 for\add* Yahweh¦123452 at Mitspah¦123453?” Then¦123454 listen¦123454, no one¦123443 from¦123462 Yavesh¦123462-Gilead had \add ≈joined their assembly¦123466\add* \add there\add*.

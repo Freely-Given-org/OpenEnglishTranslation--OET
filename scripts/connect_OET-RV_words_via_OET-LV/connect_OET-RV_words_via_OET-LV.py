@@ -1339,7 +1339,7 @@ def iterAlignmentVerseEntries(BBB, lv, rv):
         yield c, v, (), passage.lv_entries
 
 
-wordLinkRegex = re.compile('¦[1-9][0-9]{0,5}')
+wordLinkRegex = re.compile('¦[1-9][0-9]{0,5}(?:\\+[1-9][0-9]{0,5})*') # Includes '+'-joined numbers, e.g., 'Israelis¦25551+25552'
 def check_OET_RV_Verse(BBB:str, c:int, v:int, rvEntryList, lvEntryList) -> None:
     """Require existing links to occur in the complete mapped LV passage.
 
@@ -1349,9 +1349,9 @@ def check_OET_RV_Verse(BBB:str, c:int, v:int, rvEntryList, lvEntryList) -> None:
     """
     allowed = {int(match[1:]) for entry in lvEntryList if entry.getMarker() in ('v~', 'd')
                for match in wordLinkRegex.findall(entry.getCleanText())}
-    invalid = {token.number for token in getLiveRVTokens(BBB, c, v)
+    invalid = {number for token in getLiveRVTokens(BBB, c, v)
                if token.number is not None and token.code not in UNLINKED_ADD_CODES
-               and token.number not in allowed}
+               for number in (token.number, *token.extra_numbers) if number not in allowed}
     if invalid:
         raise ValueError(f'OET-RV {BBB} {c}:{v} word numbers {sorted(invalid)} '
                          'do not belong to its mapped OET-LV passage')

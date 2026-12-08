@@ -26,6 +26,9 @@ class Token:
     boundary_before: bool = False
     boundary_after: bool = False
     word_fragment: bool = False
+    # Further source numbers of one RV word that translates several source
+    #  words, e.g., (25552,) for 'Israelis¦25551+25552' (number is 25551)
+    extra_numbers: tuple[int, ...] = ()
 
     @property
     def match_text(self):
@@ -162,7 +165,7 @@ def _add_code_at(text, start):
 
 def _after_word_markers(text, end):
     """Skip a number and adjacent field syntax, retaining real whitespace."""
-    number = re.match(r'¦\d+', text[end:])
+    number = re.match(r'¦\d+(?:\+\d+)*', text[end:])
     pos = end + len(number[0]) if number else end
     while (marker := MARKER.match(text, pos)) is not None:
         if marker['close']:
@@ -226,7 +229,7 @@ def tokenize(text, line=0, offset=0, split_names=True):
     masked = NOTE.sub(lambda m: ' ' * len(m[0]), text)
     # Mask numbers before scanning words, so ¦123-El cannot be consumed as a
     # single word and accidentally hide the second half of a linked place name.
-    word_scan = re.sub(r'¦\d+', lambda m: ' ' * len(m[0]), masked)
+    word_scan = re.sub(r'¦\d+(?:\+\d+)*', lambda m: ' ' * len(m[0]), masked)
     tokens, add_stack = [], []
     cursor = 0
     for marker in list(MARKER.finditer(masked)) + [None]:
@@ -235,8 +238,9 @@ def tokenize(text, line=0, offset=0, split_names=True):
         # An inner specialist span cannot make an excluded outer span linkable.
         code, span = next((entry for entry in add_stack if entry[0] in UNLINKED_ADD_CODES), (code, span))
         for word in WORD.finditer(word_scan, cursor, end):
-            number_match = re.match(r'¦(\d+)', masked[word.end():end])
+            number_match = re.match(r'¦(\d+)((?:\+\d+)*)', masked[word.end():end])
             number = int(number_match[1]) if number_match else None
+            extra_numbers = tuple(int(n) for n in number_match[2].split('+')[1:]) if number_match else ()
             # Capitalised components may have separate source numbers (Beyt-Lehem).
             # Keep traditional-name alternatives whole for their dedicated matcher.
             parts = re.split(r'-(?=[A-Z])', word[0]) if split_names and code != '!' else [word[0]]
@@ -245,7 +249,8 @@ def tokenize(text, line=0, offset=0, split_names=True):
                 part_end = start + len(part)
                 tokens.append(Token(part, line, offset+start, offset+part_end,
                                     number if part_end == word.end() else None, code, span,
-                                    word_fragment=is_word_fragment(masked, start, part_end)))
+                                    word_fragment=is_word_fragment(masked, start, part_end),
+                                    extra_numbers=extra_numbers if part_end == word.end() else ()))
                 start = part_end + 1
         if marker is None:
             break

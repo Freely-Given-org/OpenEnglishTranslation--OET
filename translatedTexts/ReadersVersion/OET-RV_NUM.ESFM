@@ -1,7 +1,7 @@
 \id NUM - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.3.1
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 NUM
+\rem ESFM v0.7 NUM
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \h Census
 \toc1 Census
@@ -95,11 +95,11 @@
 \v 46 603,550 of them in total¦61626.
 \v 47 \add ≈However,\add* the¦61639 Levites¦61639 \add ≈weren't listed¦61643 along with the¦61640 other tribes¦61640\add*
 \v 48 \add ≈because\add* Yahweh¦61648 had told¦61647 Mosheh¦61651,
-\v 49 “Don't list the¦61657 Levites¦61658 \add ≈or count¦61660 them with the other Israelis¦61668\add*.
+\v 49 “Don't list the¦61657 Levites¦61658 \add ≈or count¦61660 them with the other Israelis¦61667+61668\add*.
 \v 50 \add ≈Instead,\add* appoint¦61671 \add *them\add* to manage the tent \add ≈where the copy of the agreement is kept\add*, along with all its equipment. They must¦61700 serve¦61700 inside it¦61700 as \add required\add*, and¦61701 they should \add ≈set their tents up around¦61701 it\add*.
 \v 51 \add ≈When¦61705 it's¦61708 time to leave that place¦61717\add*, the¦61706 Levites¦61709 must¦61707 take¦61707 \add @the tent\add* down¦61707 and¦61710 when¦61710 camp \add ≈is set¦61705 up¦61712\add*, they¦61712 must¦61712 erect it¦61713 \add again\add*, \add ≈but¦61715\add* any stranger¦61715 who approaches¦61716 it must¦61717 be¦61717 \add ≈executed¦61717\add*.
 \v 52 \add When\add* the¦61720 \add other\add* \add ≈Israelis¦61721\add* set up camp¦61725, each man must set up with his army division¦61730 by their¦61730 banner,
-\v 53 \add ≈but¦61732\add* the¦61732 Levites¦61732 will¦61733 camp¦61733 there around¦61734 the¦61735 \add ≈sacred¦61735 tent¦61735\add* and \add ≈look after\add* it¦61739. \add ≈That way,\add* the¦61744 Israeli¦61745 community¦61743 won't¦61737 make \add Yahweh\add* \add ≈angry¦61740\add*.
+\v 53 \add ≈but¦61732\add* the¦61732 Levites¦61732 will¦61733 camp¦61733 there around¦61734 the¦61735 \add ≈sacred¦61735 tent¦61735\add* and \add ≈look after\add* it¦61739. \add ≈That way,\add* the Israeli¦61744+61745 community¦61743 won't¦61737 make \add Yahweh\add* \add ≈angry¦61740\add*.
 \v 54 \add ≈So¦61754 the¦61755 Israelis¦61755 did¦61754 everything\add* that¦61758 Yahweh¦61760 had¦61759 instructed¦61759 Mosheh¦61763.
 \c 2
 \s1 Camp layout by tribe
@@ -213,11 +213,11 @@
 \p
 \v 44 Then¦62813 Yahweh¦62814 spoke¦62813 to¦62815 Mosheh¦62817,
 \v 45 “Take¦62820 the¦62823 Levites¦62823 instead of¦62824 every¦62825 firstborn¦62827 male Israeli¦62829, and¦62830 the Levites'¦62833 animals¦62835 instead of¦62835 their¦62835 animals, and¦62836 the¦62839 Levites¦62839 will be mine—I¦62840 am Yahweh¦62841.
-\v 46 To¦62849 redeem the¦62852 273 firstborn¦62852 Israelis¦62854 who¦62848 outnumber¦62848 the¦62851 Levites¦62851,
+\v 46 To¦62849 redeem the¦62852 273 firstborn¦62852 Israelis¦62853+62854 who¦62848 outnumber¦62848 the¦62851 Levites¦62851,
 \v 47 collect five silver coins for¦62860 each one of them. (Use the same silver coins weighing eleven grams, that the priests use in the \add ≈sacred¦62862 tent\add*.)
 \v 48 Give¦62868 that \add ≈money¦62869\add* to¦62870 Aharon¦62870 \add !(Aaron¦62870)\add* and¦62871 his¦62871 sons¦62871 as payment of¦62871 the¦62872 ransom¦62872 for those¦62873 excess¦62873 273 males.”
 \v 49 \add ≈So¦62876\add* Mosheh¦62877 collected that ransom money¦62879 to¦62883 cover the¦62884 ransom¦62884 of¦62884 the¦62885 excess¦62882 \add not covered by the number of\add* Levites¦62885.
-\v 50 He collected 1,365 silver coins from¦62887 the¦62888 firstborn¦62888 Israeli¦62890 males (using the standard weight of¦62900 silver from the¦62901 sanctuary¦62901)
+\v 50 He collected 1,365 silver coins from¦62887 the¦62888 firstborn¦62888 Israeli¦62889+62890 males (using the standard weight of¦62900 silver from the¦62901 sanctuary¦62901)
 \v 51 and¦62903 gave¦62903 \add *it\add* to¦62909 Aharon¦62909 and¦62910 his¦62910 sons¦62910 just¦62915 as¦62915 Yahweh¦62917 had¦62916 commanded¦62916.
 \c 4
 \s1 Kohat's descendants' duties
@@ -431,12 +431,12 @@
 \rem /s1 Consecration and Service of the Levites; The Setting Apart of the Levites; The Purification and Dedication of the Levites; The Levites Dedicated
 \p
 \v 5 Then¦66167 Yahweh¦66168 told¦66167 Mosheh¦66171 \add !(Moses¦66171)\add*,
-\v 6 “\add ≈Out of¦66178 all the¦66179 Israelis¦66180\add*, take¦66174 the¦66177 Levites¦66177 and¦66181 purify¦66181 them¦66182.
+\v 6 “\add ≈Out of¦66178 all the Israelis¦66179+66180\add*, take¦66174 the¦66177 Levites¦66177 and¦66181 purify¦66181 them¦66182.
 \v 7 This is how to make¦66193 them pure: sprinkle¦66189 the sin¦66192 offering¦66192 water¦66191 on them, then¦66193 they¦66193 must¦66193 shave their \add ≈entire¦66197 bodies¦66199\add* and¦66200 wash¦66200 themselves and their¦66201 clothes¦66201.
 \v 8 They¦66204 must¦66204 take¦66204 a¦66205 \add ≈young¦66205\add* bull¦66205 along with its¦66209 grain¦66209 offering of flour¦66210 mixed¦66211 with¦66212 oil¦66212, plus¦66213 a¦66213 \add ≈second¦66215 young¦66216\add* bull for a¦66220 sin¦66220 offering¦66220.
 \v 9 You¦66222 must¦66222 have the¦66225 Levites¦66225 stand at the¦66226 front¦66226 of¦66226 the¦66227 \add ≈sacred tent¦66227\add* and¦66229 summon the¦66234 rest of¦66234 the¦66235 \add ≈Israelis¦66236\add* \add there too\add*.
 \v 10 Then¦66238 you¦66238 must¦66238 present¦66238 the¦66241 Levites¦66241 \add ≈in¦66242 front¦66242 of¦66242\add* Yahweh¦66243 and¦66244 the¦66245 \add ≈Israeli¦66247 men¦66245\add* must¦66244 place¦66244 their¦66250 hands¦66250 on¦66251 them.
-\v 11 \add ≈Out of all the Israelis¦66265,\add* Aharon¦66256 \add !(Aaron¦66256)\add* must¦66255 present the¦66259 Levites¦66259 as a¦66260 raised offering to¦66261 Yahweh¦66262 \add ≈so¦66266 they¦66266 can serve¦66267 Yahweh¦66271\add* \add with their assigned duties\add*.
+\v 11 \add ≈Out of all the Israelis¦66264+66265,\add* Aharon¦66256 \add !(Aaron¦66256)\add* must¦66255 present the¦66259 Levites¦66259 as a¦66260 raised offering to¦66261 Yahweh¦66262 \add ≈so¦66266 they¦66266 can serve¦66267 Yahweh¦66271\add* \add with their assigned duties\add*.
 \v 12 Then¦66273 the¦66273 Levites¦66273 must¦66274 place¦66274 their¦66277 hands¦66277 on¦66278 the¦66280 bulls'¦66280 \add #heads¦66279\add*, and¦66281 one¦66284 must be given as a¦66285 sin¦66285 offering¦66285 and¦66286 the¦66288 other as a¦66289 burnt¦66289 offering¦66289 to¦66290 Yahweh¦66290, to¦66291 make¦66291 the¦66294 Levites¦66294 \add ≈innocent in Yahweh's eyes\add*.
 \p
 \v 13 “The¦66299 Levites¦66299 must stand¦66296 in¦66300 front¦66300 of¦66300 Aharon¦66301 and¦66302 his¦66303 sons¦66303, then¦66304 they can be offered as a¦66306 raised offering to¦66307 Yahweh¦66307.
@@ -445,9 +445,9 @@
 \v 16 because¦66336 they're¦66339 given to¦66340 me¦66340 by all¦66350 the¦66342 Israeli¦66352 people¦66342—I've¦66353 taken¦66353 them for myself in¦66344 place¦66344 of¦66344 their firstborn male sons¦66351,
 \v 17 because¦66357 every¦66359 firstborn¦66361 Israeli¦66363 male person¦66364 and¦66365 animal¦66365 belongs to me. I¦66373 set¦66373 them apart¦66373 for myself when I killed¦66367 every¦66368 \add other\add* firstborn¦66370 in¦66371 Mitsrayim¦66372 \add !(Egypt¦66372)\add*,
 \v 18 \add ≈so¦66377\add* I've¦66377 \add now\add* taken¦66377 the¦66380 Levites¦66380 instead of the firstborn¦66384 Israeli¦66386 sons.
-\v 19 Then¦66388 I've¦66388 given¦66388 the¦66391 Levites¦66391 out of all the Israelis, to¦66394 Aharon¦66394 and¦66395 his¦66395 sons¦66395 to¦66399 serve¦66399 \add ≈the¦66402 whole country\add* by serving¦66402 in¦66406 the¦66406 \add ≈sacred tent¦66406\add* and¦66408 making¦66408 \add ≈the¦66411 Israelis¦66412 innocent in Yahweh's eyes\add*. That way, a¦66417 \add ≈deadly disease¦66417\add* won't¦66413 strike the¦66415 Israelis¦66416 when¦66418 they approach¦66418 the¦66424 \add ≈sacred¦66424 tent\add*.”
+\v 19 Then¦66388 I've¦66388 given¦66388 the¦66391 Levites¦66391 out of all the Israelis, to¦66394 Aharon¦66394 and¦66395 his¦66395 sons¦66395 to¦66399 serve¦66399 \add ≈the¦66402 whole country\add* by serving¦66402 in¦66406 the¦66406 \add ≈sacred tent¦66406\add* and¦66408 making¦66408 \add ≈the Israelis¦66411+66412 innocent in Yahweh's eyes\add*. That way, a¦66417 \add ≈deadly disease¦66417\add* won't¦66413 strike the¦66415 Israelis¦66416 when¦66418 they approach¦66418 the¦66424 \add ≈sacred¦66424 tent\add*.”
 \p
-\v 20 \add ≈So¦66426\add* Mosheh¦66427 \add !(Moses¦66427)\add* and¦66428 Aharon¦66428 and¦66429 all¦66429 the¦66431 \add ≈Israelis¦66434\add* did to¦66435 the Levites¦66435 \add just\add* what Yahweh¦66440 had¦66439 instructed¦66439 Mosheh¦66443.
+\v 20 \add ≈So¦66426\add* Mosheh¦66427 \add !(Moses¦66427)\add* and¦66428 Aharon¦66428 and¦66429 all¦66429 the¦66431 \add ≈Israelis¦66432+66434\add* did to¦66435 the Levites¦66435 \add just\add* what Yahweh¦66440 had¦66439 instructed¦66439 Mosheh¦66443.
 \v 21 The¦66453 Levites¦66453 purified¦66452 themselves¦66452 and¦66454 washed¦66454 their¦66455 clothes¦66455, and¦66456 Aharon¦66457 offered them¦66458 to¦66460 Yahweh¦66461 as a raised offering, and¦66462 Aharon¦66464 offered a sacrifice to¦66465 \add ≈make¦66462 them¦66465 innocent in Yahweh's eyes\add*.
 \v 22 After¦66467 that, the¦66471 Levites¦66471 went¦66470 to¦66472 do their¦66475 \add assigned\add* duties at the¦66476 \add ≈sacred tent¦66476\add* \add ≈working under\add* Aharon¦66479 and¦66480 his¦66481 sons¦66481. \add ≈The Israelis did exactly what Yahweh¦66484 told¦66483 Mosheh¦66487 to do with\add* the¦66490 Levites¦66490.
 \p
@@ -466,7 +466,7 @@
 \v 5 and¦66601 they¦66601 \add ≈celebrated¦66601\add* it in the Sinay¦66613 wilderness¦66612 \add ≈starting\add* on¦66606 the¦66611 \add #evening¦66611\add* of¦66609 the¦66612 14th of¦66612 that first month, \add ≈following all¦66614 the instructions¦66616 that¦66615 Yahweh¦66617 had¦66616 given\add* Mosheh¦66620.
 \p
 \v 6 \add ≈However,\add* there were¦66626 some men who¦66628 were¦66629 ‘unclean¦66630’ (because they'd touched a¦66632 dead body) and¦66633 hence they¦66635 weren't able¦66635 to¦66636 \add ≈celebrate¦66636\add* the¦66638 ‘pass-over¦66638’ that day, \add ≈so¦66641\add* they¦66641 \add ≈approached¦66641\add* Mosheh¦66643 and¦66644 Aharon¦66645 \add !(Aaron¦66645)\add*
-\v 7 and¦66649 \add ≈asked¦66649\add* them¦66651, “We¦66653 were¦66654 ‘unclean¦66654’ because¦66657 we'd¦66658 touched¦66658 a dead body, \add but\add* \add ≈how come¦66660 we're excluded\add* from presenting an offering¦66663 to Yahweh¦66664 \add ≈along with the other Israelis¦66668\add*?”
+\v 7 and¦66649 \add ≈asked¦66649\add* them¦66651, “We¦66653 were¦66654 ‘unclean¦66654’ because¦66657 we'd¦66658 touched¦66658 a dead body, \add but\add* \add ≈how come¦66660 we're excluded\add* from presenting an offering¦66663 to Yahweh¦66664 \add ≈along with the other Israelis¦66667+66668\add*?”
 \p
 \v 8 “\add ≈Wait here\add*,” Mosheh¦66672 \add ≈answered¦66670\add*, “and I'll¦66674 \add ask\add* Yahweh¦66678 \add ≈what¦66675 he¦66677 wants you¦66679 all to do\add*.”
 \p
@@ -482,8 +482,8 @@
 \p
 \v 15 \add ≈When¦66799 the sacred¦66803 tent¦66803 was dedicated\add*, the¦66805 cloud¦66805 covered¦66804 the¦66808 \add ≈inner room of¦66809 the¦66809 tent¦66809\add*, and¦66811 \add ≈every evening¦66811 it¦66812 would look like¦66816 fire¦66818 above¦66813\add* the¦66815 residence¦66815, until¦66819 morning¦66821 \add came\add*.
 \v 16 \add ≈It¦66824 remained like that\add* continually¦66825—the¦66826 cloud¦66826 would cover¦66827 it¦66827 \add during the day\add*, and then¦66828 at night¦66831, it \add ≈would appear¦66828 like\add* fire¦66830.
-\v 17 \add ≈Whenever\add* the¦66835 cloud¦66835 \add ≈would be lifted up¦66834\add* from¦66836 the¦66837 tent¦66837, \add ≈then¦66838 the¦66842 Israelis¦66843\add* would \add ≈leave that place¦66844\add*. \add Then\add* wherever¦66845 the¦66849 cloud¦66849 settled¦66846 down¦66846, \add ≈that's where¦66845 the¦66852 Israelis¦66853 would set¦66841 up camp¦66851\add*,
-\v 18 \add so in that way,\add* the \add ≈Israelis¦66861 would leave a place whenever Yahweh¦66865 told them, and would set¦66859 up camp¦66866 whenever he told them\add*. As long as the¦66872 cloud¦66872 stayed above¦66873 the¦66875 residence¦66875, they¦66876 would \add stay\add* camped¦66876 \add in that place\add*.
+\v 17 \add ≈Whenever\add* the¦66835 cloud¦66835 \add ≈would be lifted up¦66834\add* from¦66836 the¦66837 tent¦66837, \add ≈then¦66838 the Israelis¦66842+66843\add* would \add ≈leave that place¦66844\add*. \add Then\add* wherever¦66845 the¦66849 cloud¦66849 settled¦66846 down¦66846, \add ≈that's where¦66845 the Israelis¦66852+66853 would set¦66841 up camp¦66851\add*,
+\v 18 \add so in that way,\add* the \add ≈Israelis¦66860+66861 would leave a place whenever Yahweh¦66865 told them, and would set¦66859 up camp¦66866 whenever he told them\add*. As long as the¦66872 cloud¦66872 stayed above¦66873 the¦66875 residence¦66875, they¦66876 would \add stay\add* camped¦66876 \add in that place\add*.
 \v 19 Whenever¦66878 the¦66879 cloud¦66879 remained above¦66880 the¦66882 residence¦66882 for a \add ≈long¦66878 time¦66883\add*, then¦66885 the¦66886 \add ≈Israelis¦66888\add* would \add ≈follow\add* Yahweh's¦66892 \add ≈guidance\add* and¦66893 wouldn't \add ≈pack up camp\add*.
 \v 20 Sometimes the¦66899 cloud¦66899 would only remain above¦66902 the¦66904 residence¦66904 for a few days¦66900, in which case they'd \add ≈leave where they'd just camped¦66909, and¦66910 move on¦66910 as Yahweh¦66913 commanded\add*.
 \v 21 If the¦66922 cloud¦66922 was¦66927 lifted up¦66927 the¦66928 next morning¦66929, then¦66930 they'd¦66930 \add ≈move on\add*—\add in fact\add* whether day¦66932 or night¦66933 if the¦66935 cloud¦66935 was¦66934 lifted up¦66934, then¦66936 they¦66936 would \add ≈move on\add*.
@@ -564,7 +564,7 @@
 \v 8 \add Each morning\add* the¦67584 people¦67584 went¦67583 around¦67583 gathering¦67585 it, then¦67586 ground¦67586 it with a \add stone\add* mill or¦67588 pounded¦67589 it in¦67590 a mortar¦67590, then¦67591 they¦67591 boiled¦67591 it and¦67593 made¦67593 \add ≈something like bread¦67595 rolls with\add* it¦67596. They tasted¦67597 like¦67598 fresh \add olive\add* oil¦67600.
 \v 9 The ‘stuff’ \add actually\add* descended¦67602 on¦67604 the¦67606 camp¦67606 during the night¦67607 with the¦67609 dew¦67603.)\x + \xo 11:9: \xt Exo 16:13-15.\x*
 \p
-\v 10 Mosheh¦67613 \add !(Moses¦67613)\add* heard¦67612 the¦67616 people¦67616 weeping¦67617 in their \add #tents¦67621\add* (set up by tribe and \add #clan¦67618\add*). \add *He\add* thought it¦67629 was wrong, and \add it made\add* Yahweh¦67625 \add ≈very¦67626 angry¦67624\add*.
+\v 10 Mosheh¦67613 \add !(Moses¦67613)\add* heard¦67612 the¦67616 people¦67616 weeping¦67617 in their \add #tents¦67621\add* (set up by tribe and \add #clan¦67618\add*). \add *He\add* thought it¦67629 was wrong, and \add it made\add* Yahweh¦67625 \add ≈very¦67626 angry¦67622+67624\add*.
 \v 11 \add ≈So¦67631\add* Mosheh¦67632 \add ≈asked¦67631\add* Yahweh¦67635, “Why¦67636 \add ≈have¦67637 you¦67637 caused¦67637 me, your servant¦67638, to be in¦67644 trouble¦67637\add* \add like this\add*? \add ≈Don't¦67640 you approve of¦67644 me?\add*. \add ≈Why\add* has the¦67648 burden¦67648 of¦67648 all¦67649 this¦67652 people¦67651 group \add landed\add* on¦67653 me¦67653?
 \v 12 \add ≈Was it me who\add* conceived¦67656 \add *it\add*? \add ≈Did¦67665 I¦67665 carry¦67670 it¦67670 to the land¦67679 promised¦67681 to¦67682 their ancestors¦67682, like I was a wet-nurse\add*?
 \v 13 All¦67688 these people¦67690 come to¦67695 me¦67695 to¦67696 ask¦67696 me to give¦67697 them meat to¦67699 eat¦67701. Where¦67684 would¦67686 I get \add enough\add* meat¦67700 \add to feed all\add* them?
@@ -632,7 +632,7 @@
 \p
 \v 1 Then¦68383 Yahweh¦68384 told¦68383 Mosheh¦68387 \add !(Moses¦68387)\add*,
 \v 2 “Send¦68390 some men¦68393 in to explore¦68394 Kena'an¦68398 \add !(Canaan¦68398)\add*—the¦68397 land¦68397 that¦68399 I'm¦68401 giving¦68402 to¦68403 the¦68403 \add ≈Israelis¦68404\add*. Send one¦68406 man¦68407 from each \add ≈ancestral¦68410\add* tribe¦68409—a¦68413 leader¦68413 within that tribe.”
-\v 3 Then¦68416 \add ≈at Yahweh's¦68424 command\add*, Mosheh¦68418 sent¦68416 them¦68417 off from¦68419 the¦68419 Paran¦68420 wilderness¦68419. They were all¦68425 \add ≈Israeli¦68430\add* leaders
+\v 3 Then¦68416 \add ≈at Yahweh's¦68424 command\add*, Mosheh¦68418 sent¦68416 them¦68417 off from¦68419 the¦68419 Paran¦68420 wilderness¦68419. They were all¦68425 \add ≈Israeli¦68428+68430\add* leaders
 \v 4 and¦68433 their¦68434 names¦68434 were¦68434:
 \li1 Shamua¦68437 (Zakur's¦68440 son¦68438) from Re'uven¦68436 tribe¦68435,
 \li1
@@ -693,9 +693,9 @@
 \v 3 Why¦68917 did Yahweh¦68918 bring¦68919 us¦68920 to¦68921 this¦68924 \add ≈place¦68923 only to¦68925 be slaughtered in battle with our wives¦68927 and¦68928 children being taken as\add* plunder¦68930? Wouldn't it be¦68931 better¦68932 for¦68933 us¦68933 to¦68934 return¦68934 to Mitsrayim¦68935?”
 \v 4 \add ≈So¦68937 they¦68937 said¦68937 to each¦68938 other\add*, “Let's¦68942 \add ≈choose a¦68943 new leader¦68943\add* to take us¦68944 back to Mitsrayim¦68945.”
 \p
-\v 5 Then¦68947 Mosheh¦68948 and¦68949 Aharon¦68949 fell¦68947 \add ≈to¦68953 their knees with their faces¦68953 bowed in¦68953 front¦68953 of¦68953 all¦68954 the¦68956 assembled¦68956 Israelis¦68959\add*.
+\v 5 Then¦68947 Mosheh¦68948 and¦68949 Aharon¦68949 fell¦68947 \add ≈to¦68953 their knees with their faces¦68953 bowed in¦68953 front¦68953 of¦68953 all¦68954 the¦68956 assembled¦68956 Israelis¦68958+68959\add*.
 \v 6 Then¦68961 Nun's¦68964 son Yehoshua¦68961 \add !(Joshua¦68961)\add* and Yefuneh's¦68968 son Kalev¦68965 \add !(Caleb¦68965)\add*, two of¦68969 those¦68971 who'd¦68971 explored¦68971 that land¦68974, tore¦68975 their¦68976 clothes¦68976 \add in grief\add*
-\v 7 and¦68978 spoke¦68978 to¦68979 all¦68981 \add ≈those Israelis¦68986 gathered there\add*, “The¦68988 land¦68988 that¦68989 we¦68990 passed¦68990 throughout and explored¦68992 is a very¦68996, very¦68997 good¦68994 \add ≈place¦68995\add*.
+\v 7 and¦68978 spoke¦68978 to¦68979 all¦68981 \add ≈those Israelis¦68984+68986 gathered there\add*, “The¦68988 land¦68988 that¦68989 we¦68990 passed¦68990 throughout and explored¦68992 is a very¦68996, very¦68997 good¦68994 \add ≈place¦68995\add*.
 \v 8 If¦68999 Yahweh¦69003 \add ≈is pleased¦69001 with\add* us¦69002, then¦69004 he'll¦69004 take¦69004 us¦69005 into¦69006 \add *it\add* and¦69010 give¦69010 it¦69010 to¦69011 us¦69011—that¦69013 land¦69012 \add ≈that's¦69013 very fertile\add*.
 \v 9 However, you all mustn't rebel¦69024 against¦69021 Yahweh¦69021, and¦69025 you¦69025 mustn't be scared¦69028 of the¦69031 people¦69031 in that \add ≈area\add* because¦69033 they'll \add be like\add* bread¦69034 for us. \add ≈There's nothing left¦69036 to protect¦69037 them¦69038 as\add* Yahweh¦69039 is with¦69040 us¦69040, \add so\add* don't¦69041 be afraid¦69043.”
 \v 10 Then¦69045 the \add ≈mass of people¦69048 talked about killing them by throwing rocks at them, but¦69052\add* Yahweh's¦69053 \add ≈brilliant light\add* \add suddenly\add* appeared¦69054 to¦69057 all¦69059 the¦69061 \add ≈Israelis¦69062 from the sacred\add* tent¦69055.
@@ -724,7 +724,7 @@
 \rem /s1 An Attempted Invasion is Repulsed; The Lord Punishes the Israelites; The Lord Punishes the People for Complaining
 \p
 \v 26 Then¦69333 Yahweh¦69334 said¦69333 to¦69335 Mosheh¦69337 \add !(Moses¦69337)\add* and¦69338 Aharon¦69340 \add !(Aaron¦69340)\add*,
-\v 27 “\add ≈How much longer\add* \add do I have to put up with\add* this¦69348 evil¦69347 gathering that¦69349 grumble¦69351 against me¦69352? I've¦69362 heard¦69362 the¦69355 \add ≈complaints that the¦69356 Israelis¦69357 are making\add* against me¦69361.
+\v 27 “\add ≈How much longer\add* \add do I have to put up with\add* this¦69348 evil¦69347 gathering that¦69349 grumble¦69351 against me¦69352? I've¦69362 heard¦69362 the¦69355 \add ≈complaints that the Israelis¦69356+69357 are making\add* against me¦69361.
 \v 28 Tell¦69364 them¦69365 \add this\add*, ‘Yahweh¦69371 \add ≈declares\add* that as¦69375 I \add ≈live¦69366\add*, \add ≈your own words¦69369 that I heard are exactly what\add* I'll¦69379 do¦69379 to¦69380 you¦69380 all.
 \v 29 \add Indeed\add* you'll \add ≈die there\add* in¦69382 the wilderness¦69382—all¦69386 those \add >men who were\add* listed¦69388 as being twenty¦69393 years¦69394 old and¦69395 older that¦69396 complained against me¦69398.
 \v 30 You all won't enter¦69403 that land¦69406 that¦69407 I¦69408 \add would have\add* \add ≈used my¦69411 power\add* to¦69412 settle¦69412 you¦69413 into¦69414. \add The only exceptions are\add* Yefuneh's¦69421 son Kalev¦69418 \add !(Caleb¦69418)\add* and¦69422 Nun's¦69425 son Yehoshua¦69422 \add !(Joshua¦69422)\add*.
@@ -741,7 +741,7 @@
 \rem /s1 The First Attempt to Invade the Land
 \r (Deu. 1:41-46)
 \p
-\v 39 \add ≈So¦69565\add* Mosheh¦69566 \add !(Moses¦69566)\add* \add ≈passed on to¦69571 the¦69575 Israelis¦69576 what Yahweh had said¦69565\add*, and¦69577 the¦69578 people¦69578 \add ≈were extremely¦69579 sad\add*.
+\v 39 \add ≈So¦69565\add* Mosheh¦69566 \add !(Moses¦69566)\add* \add ≈passed on to¦69571 the Israelis¦69575+69576 what Yahweh had said¦69565\add*, and¦69577 the¦69578 people¦69578 \add ≈were extremely¦69579 sad\add*.
 \v 40 Early¦69581 the \add next\add* morning¦69582, they¦69583 went¦69583 up¦69583 towards the hilltops, saying¦69589, “Look at us all here¦69590! \add ≈Yes,\add* we¦69590 sinned¦69600 \add yesterday, but today\add* we'll¦69591 go¦69591 up¦69591 to¦69592 the¦69594 place¦69594 that¦69595 Yahweh¦69598 said¦69597.”
 \p
 \v 41 “What's¦69604 that¦69605?” Mosheh¦69603 \add ≈responded¦69602\add*. “\add ≈Don't go¦69607 against Yahweh's¦69611 instructions because\add* \add @your¦69612 plan¦69612\add* won't¦69613 succeed¦69614.
@@ -785,7 +785,7 @@
 \v 23 i.e., \add ≡don't follow\add* everything that¦69977 Yahweh¦69979 has¦69978 commanded¦69978 through¦69981 Mosheh¦69983 from¦69984 when¦69987 the commands¦69988 were given \add right\add* through to¦69991 \add ≈future\add* generations¦69991,
 \v 24 then¦69993 \add ≈assuming that it¦69993 was¦69993 an accident¦69998\add*, the community¦69996 must¦69999 offer¦69999 a¦70003 young¦70003 bull¦70003 for a¦70008 burnt¦70008 offering¦70008 to¦70009 make a pleasing¦70010 aroma¦70009 for¦70011 Yahweh¦70011, along with its¦70012 grain¦70012 offering¦70012 and¦70013 drink¦70013 offering¦70013 as per the¦70014 instructions, plus¦70015 a¦70015 male¦70015 goat¦70015 as a¦70019 sin¦70019 offering¦70019.
 \v 25 \add That way\add* the¦70022 priest¦70022 will¦70021 make¦70021 atonement¦70021 for the¦70028 \add ≈Israeli¦70029 community¦70027\add* and¦70030 they'll be¦70030 forgiven¦70030 because¦70032 it¦70035 was a mistake and¦70036 they'd brought¦70037 their¦70040 gift as an offering¦70041 to¦70042 Yahweh¦70042 plus¦70043 their¦70043 sin¦70043 offering¦70043 because of their¦70048 mistake.
-\v 26 The \add ≈Israeli¦70055 community\add* will¦70050 be¦70050 forgiven¦70050 along with \add ≈any¦70051 foreigner¦70056 living¦70057 among¦70058 them¦70058\add* because¦70059 it \add ≈accidentally¦70063\add* affected the¦70062 entire community.
+\v 26 The \add ≈Israeli¦70054+70055 community\add* will¦70050 be¦70050 forgiven¦70050 along with \add ≈any¦70051 foreigner¦70056 living¦70057 among¦70058 them¦70058\add* because¦70059 it \add ≈accidentally¦70063\add* affected the¦70062 entire community.
 \p
 \v 27 “\add ≈Now\add* if¦70066 a¦70068 single¦70069 person¦70068 disobeys by¦70071 mistake, then¦70072 that person must¦70072 present¦70072 a¦70073 one-year-old female¦70073 goat¦70073 as a¦70077 sin¦70077 offering¦70077,
 \v 28 and¦70079 the¦70080 priest¦70080 will¦70079 make¦70079 atonement¦70079 for that¦70084 person. \add In that way,\add* the¦70087 one making a mistake in¦70087 front¦70087 of¦70087 Yahweh¦70088 will¦70091 be¦70091 forgiven¦70091.
@@ -889,7 +889,7 @@
 \v 4 Put them¦71271 \add all\add* in¦71272 the¦71272 \add ≈sacred\add* tent¦71272 in¦71274 front¦71274 of¦71274 the¦71275 \add ≈sacred box\add* where¦71276 I¦71277 meet¦71277 with you¦71278,
 \v 5 and¦71282 then the staff¦71288 of the¦71283 man¦71283 that¦71297 I¦71285 choose¦71285 \add to be the priest\add* will¦71289 sprout. Then¦71290 the \add ≈people¦71295\add* can stop¦71290 complaining to¦71290 me¦71291 about you¦71300.”
 \p
-\v 6 \add ≈So¦71303 Mosheh¦71304 passed the message on to¦71305 the¦71307 Israeli¦71308\add* leaders¦71314 and¦71309 they¦71309 gave¦71309 him¦71310 one staff for each leader—\add ≈a total of twelve including¦71326 Aharon's¦71327 one\add*,
+\v 6 \add ≈So¦71303 Mosheh¦71304 passed the message on to¦71305 the Israeli¦71307+71308\add* leaders¦71314 and¦71309 they¦71309 gave¦71309 him¦71310 one staff for each leader—\add ≈a total of twelve including¦71326 Aharon's¦71327 one\add*,
 \v 7 and¦71332 Mosheh¦71333 \add ≈laid\add* them \add ≈in¦71337 front¦71337\add* of¦71337 Yahweh¦71338 in¦71339 the¦71339 \add ≈sacred\add* tent¦71339.
 \p
 \v 8 Then¦71343 the next¦71344 day¦71344 when¦71345 Mosheh¦71346 went¦71345 to¦71347 the¦71349 \add ≈sacred\add* tent¦71349, wow, he saw¦71351 that Aharon's¦71355 staff¦71353 (\add ≈representing\add* Levi¦71357 tribe) had¦71358 sprouted, plus¦71360 it¦71360 had¦71360 blossomed¦71360 and produced a flower¦71361 and¦71362 ripened¦71362 almonds¦71363!\x + \xo 17:8-10: \xt Heb 9:4.\x*
@@ -908,7 +908,7 @@
 \v 3 They¦71496 must¦71496 \add ≈look¦71496 after¦71496\add* the¦71501 tent¦71501, however, they¦71511 mustn't approach¦71511 the \add ≈furnishings or utensils\add*, or the¦71509 altar¦71509, so that both¦71515 you and¦71512 they¦71514 won't die¦71514.
 \v 4 Then¦71522 must¦71522 \add ≈work¦71531 closely with\add* you¦71523 and¦71524 \add ≈take care\add* of¦71528 \add ≈all¦71530 the duties¦71527 to do with\add* the¦71532 \add ≈sacred\add* tent¦71532, \add ≈but¦71533\add* no \add ≈outsider¦71533\add* \add ≈is allowed to¦71537 approach¦71536\add*.
 \v 5 You¦71539 \add priests\add* will¦71539 \add ≈take care\add* of¦71541 the¦71542 sacred¦71542 place¦71542 and¦71543 the¦71545 altar¦71545, and¦71546 then there won't¦71546 be¦71548 anymore fury¦71550 against¦71551 the¦71553 \add ≈Israeli¦71554 people¦71553\add*.
-\v 6 \add ≈Now listen\add*, I've¦71558 taken¦71558 your¦71561 brothers¦71561 the¦71562 Levites¦71562 \add ≈out from¦71563 the rest of the Israelis¦71565\add* as a¦71567 gift¦71567 for¦71569 you—they're¦71568 given¦71568 to¦71570 \add ≈do the¦71573 duties\add* at the¦71574 \add ≈sacred\add* tent¦71574.
+\v 6 \add ≈Now listen\add*, I've¦71558 taken¦71558 your¦71561 brothers¦71561 the¦71562 Levites¦71562 \add ≈out from¦71563 the rest of the Israelis¦71564+71565\add* as a¦71567 gift¦71567 for¦71569 you—they're¦71568 given¦71568 to¦71570 \add ≈do the¦71573 duties\add* at the¦71574 \add ≈sacred\add* tent¦71574.
 \v 7 \add ≈However,\add* it's you¦71577 and¦71578 your¦71578 sons¦71578 who \add ≈are the¦71586 priests\add* who must¦71590 serve¦71590 for things to do with the¦71587 altar¦71587 and¦71588 inside¦71588 the curtain¦71589. Your priesthood is a¦71592 gift¦71592 of¦71596 service¦71591, and¦71597 any¦71584 \add ≈outsider¦71597\add* who approaches¦71598 must¦71599 be¦71599 executed¦71599.”
 \rem /s1 Offerings for Priests and Levites; Support for the Priests and Levites; The Priests' Portion; The Share of the Priests
 \p
@@ -930,7 +930,7 @@
 \v 19 All¦71826 sacred¦71829 donations¦71828 by the¦71832 \add ≈Israelis¦71834\add*, I've¦71836 \add ≈permanently\add* given¦71836 to you and your \add ≈children\add* to eat—it's¦71847 an \add ≈irrevocable agreement¦71844 with\add* Yahweh¦71849 for¦71850 you and¦71851 your¦71851 \add future\add* ancestors.”
 \s1 The Levites' share
 \p
-\v 20 Yahweh¦71855 \add also\add* told¦71854 Aharon¦71858 \add !(Aaron¦71858)\add*, “You¦71861 \add priests\add* \add ≈won't inherit\add* \add ≈any land¦71859 or property\add*—I¦71868 am your¦71869 share and¦71870 your inheritance \add ≈among¦71867 the Israelis¦71873\add*.
+\v 20 Yahweh¦71855 \add also\add* told¦71854 Aharon¦71858 \add !(Aaron¦71858)\add*, “You¦71861 \add priests\add* \add ≈won't inherit\add* \add ≈any land¦71859 or property\add*—I¦71868 am your¦71869 share and¦71870 your inheritance \add ≈among¦71867 the Israelis¦71872+71873\add*.
 \rem /s1 The Share of the Levites
 \p
 \v 21 For an inheritance for the¦71876 \add ≈Levites¦71877\add*, I've¦71879 given¦71879 them all¦71880 the tenths \add ≈given by the Israelis¦71883\add* as their inheritance¦71884 in¦71885 exchange for¦71885 their¦71886 service¦71893 at the¦71894 \add ≈sacred\add* tent¦71894.
@@ -960,7 +960,7 @@
 \v 6 \add ≈Meanwhile,\add* the¦72194 priest¦72194 must¦72193 take¦72193 some cedar¦72196 wood¦72195, hyssop¦72197, and¦72198 scarlet wool, and¦72200 throw¦72200 them¦72200 into¦72201 \add the fire\add* where the cow is burning¦72204.
 \v 7 Then¦72207 the¦72209 priest¦72209 must¦72210 wash¦72210 his¦72211 clothes¦72208 and¦72213 bathe. After¦72213 that, he¦72214 can return¦72214 to¦72215 the¦72217 camp¦72217, \add ≈but¦72218\add* \add *he'll\add* be¦72218 ‘unclean¦72218’ until¦72220 that evening¦72222.
 \v 8 The¦72224 \add man\add* who¦72224 burnt¦72224 \add @the cow\add* must¦72226 \add also\add* wash¦72226 his¦72227 clothes¦72227 and¦72229 bathe, and¦72232 he¦72232 will¦72232 \add also\add* be¦72232 ‘unclean¦72232’ until¦72233 that evening¦72235.
-\v 9 A¦72239 ‘clean’ man¦72239 must collect¦72237 the¦72242 cow's ashes¦72242 and¦72244 place them¦72244 in¦72247 a¦72247 \add ≈sacred\add* place¦72247 outside¦72245 the camp¦72246 where they can be used for¦72250 water¦72255 for purification for the \add ≈Israelis¦72253\add* to¦72255 purify from \add ≈disobedience\add*.
+\v 9 A¦72239 ‘clean’ man¦72239 must collect¦72237 the¦72242 cow's ashes¦72242 and¦72244 place them¦72244 in¦72247 a¦72247 \add ≈sacred\add* place¦72247 outside¦72245 the camp¦72246 where they can be used for¦72250 water¦72255 for purification for the \add ≈Israelis¦72251+72253\add* to¦72255 purify from \add ≈disobedience\add*.
 \v 10 Then¦72260 that man¦72261 who¦72261 collected¦72261 the¦72264 ashes¦72264 must¦72260 \add also\add* wash¦72260 his¦72268 clothes¦72268 and¦72269 be¦72269 ‘unclean¦72269’ until¦72270 that evening¦72272. Those \add #regulations¦72279\add* will¦72273 permanently apply both to \add ≈Israelis¦72275\add* and¦72276 to foreigners¦72276 living¦72277 among¦72278 them¦72278.
 \s1 Contact with a corpse
 \rem /s1 Contact with a Corpse
@@ -1142,12 +1142,12 @@
 \s1 The donkey talks
 \rem /s1 Balaam and His Donkey; Balaam, the Donkey, and the Angel
 \p
-\v 22 \add ≈However,\add* God¦74047 \add ≈got angry¦74046\add* because¦74048 he'd¦74051 gone¦74050, and¦74052 Yahweh's¦74054 messenger¦74053 \add ≈stood¦74052 in¦74055 the middle of the road¦74055 to block them\add*. \add ≈As\add* \add @Bil'am\add* \add !(Balaam)\add* rode¦74059 on¦74060 his donkey¦74062, accompanied by his¦74062 two¦74063 servants¦74064,
+\v 22 \add ≈However,\add* God¦74047 \add ≈got angry¦74044+74046\add* because¦74048 he'd¦74051 gone¦74050, and¦74052 Yahweh's¦74054 messenger¦74053 \add ≈stood¦74052 in¦74055 the middle of the road¦74055 to block them\add*. \add ≈As\add* \add @Bil'am\add* \add !(Balaam)\add* rode¦74059 on¦74060 his donkey¦74062, accompanied by his¦74062 two¦74063 servants¦74064,
 \v 23 the¦74068 donkey¦74068 saw¦74067 Yahweh's¦74072 messenger¦74071 \add ≈standing¦74073 there holding a sword¦74075 in the middle of the road\add* and¦74078 turned¦74078 off the¦74082 road¦74082 and¦74083 went¦74083 into¦74084 a field¦74084. \add ≈So¦74085\add* Bil'am¦74086 whacked the¦74089 donkey¦74089 and forced it¦74090 back onto the¦74091 road¦74091.
 \v 24 Then¦74093 Yahweh's¦74095 messenger¦74094 moved to a place where the¦74096 road was very narrow¦74096, with vineyard¦74097 walls on each side of the¦74097 road.
 \v 25 \add ≈When¦74103\add* the¦74104 donkey¦74104 saw¦74103 Yahweh's¦74108 messenger¦74107, it¦74109 \add ≈squeezed¦74109\add* close by the¦74112 wall¦74112, and¦74113 \add in doing so\add*, \add ≈squashed\add* Bil'am's¦74117 foot¦74116 against the¦74120 wall¦74120, \add ≈so¦74121\add* he¦74121 whacked it¦74122 again.
 \v 26 Then¦74124 Yahweh's¦74127 messenger¦74125 went¦74128 past again and¦74129 stood¦74129 in¦74130 a¦74130 narrow¦74131 place¦74130 on the road¦74135 where¦74132 there¦74133 was no \add room\add* to¦74136 \add ≈get past on either side\add*.
-\v 27 \add This time, when\add* the¦74141 donkey¦74141 saw¦74140 the¦74144 messenger¦74144, it¦74146 lay¦74146 down¦74146 on the ground with Bil'am¦74148 sitting on top of¦74152 it. Bil'am¦74152 \add ≈got very angry¦74151\add* and¦74153 whacked the¦74156 donkey¦74156 \add again\add* with¦74157 his staff.
+\v 27 \add This time, when\add* the¦74141 donkey¦74141 saw¦74140 the¦74144 messenger¦74144, it¦74146 lay¦74146 down¦74146 on the ground with Bil'am¦74148 sitting on top of¦74152 it. Bil'am¦74152 \add ≈got very angry¦74149+74151\add* and¦74153 whacked the¦74156 donkey¦74156 \add again\add* with¦74157 his staff.
 \v 28 Then¦74159 Yahweh¦74160 \add ≈enabled the¦74164 donkey¦74164 to speak¦74163, and¦74165 it¦74165 asked¦74165\add* Bil'am¦74166, “What¦74167 did I¦74169 do¦74169 to¦74170 you that¦74173 you beat¦74172 me¦74172 these three¦74174 times?”
 \p
 \v 29 “Because¦74180 \add ≈you've¦74181 been messing me¦74182 around\add*!” Bil'am¦74178 \add ≈shouted\add*. “If¦74183 only \add ≈I'd been¦74184 carrying a¦74186 sword¦74186, then¦74177 I¦74190 would have killed¦74190\add* you¦74190!”
@@ -1364,7 +1364,7 @@
 \v 9 \add ≈However\add*, twenty-four thousand¦75404 people had \add already\add* died¦75400 from that plague¦75401.
 \p
 \v 10 Then¦75407 Yahweh¦75408 spoke¦75407 to¦75409 Mosheh¦75411,
-\v 11 “Aharon's¦75420 grandson Pinhas¦75414 has¦75422 \add ≈deflected my¦75425 anger¦75425\add* from¦75426 the¦75427 \add ≈Israelis¦75429\add* by \add ≈demonstrating my¦75433 seriousness about their behaviour\add*, \add ≈so¦75435 now\add* in my zeal, I¦75437 won't¦75435 \add ≈eliminate the¦75440 Israelis¦75442\add*.
+\v 11 “Aharon's¦75420 grandson Pinhas¦75414 has¦75422 \add ≈deflected my¦75425 anger¦75425\add* from¦75426 the¦75427 \add ≈Israelis¦75429\add* by \add ≈demonstrating my¦75433 seriousness about their behaviour\add*, \add ≈so¦75435 now\add* in my zeal, I¦75437 won't¦75435 \add ≈eliminate the Israelis¦75440+75442\add*.
 \v 12 \add ≈So¦75445\add* tell¦75446 him¦75449 that I'm \add ≈making\add* a peace¦75453 agreement¦75452 with him.
 \v 13 It's¦75455 an agreement¦75459 that¦75463 gives him¦75456 and¦75457 his \add ≈descendants¦75457\add* \add ≈the rights to be priests¦75460\add* because¦75462 he¦75464 was¦75464 zealous¦75464 \add ≈on his god's¦75465 behalf\add* and¦75466 he¦75466 \add ≈worked towards removing the guilt\add* of the \add ≈people¦75469\add*.”
 \p
@@ -1664,7 +1664,7 @@
 \rem /s1 Vengeance on the Midianites; Conquest of the Midianites; The Holy War against Midian; War against Midian
 \p
 \v 1 Then¦78041 Yahweh¦78042 told¦78041 Mosheh¦78045 \add !(Moses¦78045)\add*,
-\v 2 “Avenge¦78048 the Midyanites¦78053 for what they did to \add you\add* \add ≈Israelis¦78051\add*. After¦78054 that, you'll¦78055 \add ≈go to¦78056 join your¦78058 ancestors\add*.”
+\v 2 “Avenge¦78048 the Midyanites¦78053 for what they did to \add you\add* \add ≈Israelis¦78050+78051\add*. After¦78054 that, you'll¦78055 \add ≈go to¦78056 join your¦78058 ancestors\add*.”
 \p
 \v 3 \add ≈So¦78060\add* Mosheh¦78061 told¦78060 the¦78064 people¦78064, “Equip¦78066 some of your men¦78068 to battle¦78069 against Midyan¦78073 to¦78074 \add ≈execute\add* Yahweh's¦78077 vengeance¦78075 on¦78078 \add *them¦78078\add*—
 \v 4 one thousand men from each¦78084 tribe¦78085 to go¦78087 to¦78088 war¦78088.”
@@ -1677,7 +1677,7 @@
 \v 9 The¦78173 \add ≈Israelis¦78173\add* took¦78172 the¦78178 Midyan¦78179 women¦78178 and¦78180 children captive¦78172, and¦78183 took all¦78184 their¦78186 cattle¦78186, \add ≈sheep and¦78187 goats\add*, and¦78192 all¦78194 their¦78196 \add ≈possessions as plunder¦78197\add*,
 \v 10 then¦78199 they¦78208 burnt¦78208 down all¦78200 their¦78202 cities¦78202 and houses and camps¦78207.
 \v 11 They¦78211 took¦78211 all¦78214 the¦78216 spoil and plunder¦78216 including¦78217 the¦78220 people¦78221 and¦78222 animals¦78222 back,
-\v 12 and¦78224 brought¦78224 it to¦78225 Mosheh¦78227 and¦78228 the¦78231 priest¦78231 Eleazar¦78230, and¦78232 to¦78232 the \add ≈assembled Israelis¦78237\add* who were \add all still\add* camped¦78249 on the¦78252 Moav¦78253 \add !(Moab¦78253)\add* plains¦78252 beside the¦78257 Yarden¦78257 \add !(Jordan¦78257)\add* \add river\add* opposite Yeriho¦78258 \add !(Jericho¦78258)\add*.
+\v 12 and¦78224 brought¦78224 it to¦78225 Mosheh¦78227 and¦78228 the¦78231 priest¦78231 Eleazar¦78230, and¦78232 to¦78232 the \add ≈assembled Israelis¦78235+78237\add* who were \add all still\add* camped¦78249 on the¦78252 Moav¦78253 \add !(Moab¦78253)\add* plains¦78252 beside the¦78257 Yarden¦78257 \add !(Jordan¦78257)\add* \add river\add* opposite Yeriho¦78258 \add !(Jericho¦78258)\add*.
 \s1 Purifying the returning warriors
 \rem /s1 The Army Returns; Return from the War
 \p
@@ -1743,10 +1743,10 @@
 \v 5 If¦78966 we've¦78968 \add ≈earnt¦78968\add* your favour¦78969, let¦78971 this¦78975 land¦78974 be¦78971 given¦78971 to¦78976 your¦78976 servants¦78976 for \add ≈us to¦78977 own¦78977\add*, \add rather than forcing us\add* to cross¦78980 over¦78980 the¦78983 Yarden¦78983 \add !(Jordan¦78983)\add* \add river with all the other tribes\add*.”
 \p
 \v 6 “It wouldn't be right for your¦78992 \add ≈fellow Israelis\add* to go¦78993 to¦78994 war \add ≈while\add* you all \add just\add* stay¦78996 here¦78997,” Mosheh¦78986 told¦78985 \add *them\add*.
-\v 7 “\add ≈So¦78999\add* why do¦79000 you¦79000 discourage¦79000 \add ≈Israeli¦79006 enthusiasm\add* for crossing¦79007 over¦79007 into¦79008 the¦79010 land¦79010 that¦79011 Yahweh¦79015 has¦79013 given¦79013 them¦79014?
+\v 7 “\add ≈So¦78999\add* why do¦79000 you¦79000 discourage¦79000 \add ≈Israeli¦79005+79006 enthusiasm\add* for crossing¦79007 over¦79007 into¦79008 the¦79010 land¦79010 that¦79011 Yahweh¦79015 has¦79013 given¦79013 them¦79014?
 \v 8 Your¦79019 parents did¦79018 that at Kadesh¦79022-Barnea¦79023 when¦79020 I¦79020 sent¦79020 them¦79021 \add in\add* to¦79024 \add ≈survey\add* the¦79027 land¦79027.\x + \xo 32:8-9: \xt Num 13:17-33.\x*
 \v 9 They¦79029 went¦79029 as far as the¦79032 Eshkol¦79033 \add ≈valley¦79032\add* and¦79034 they¦79034 saw¦79034 the¦79037 land¦79037, \add ≈yet\add* they¦79038 discouraged¦79038 the¦79041 \add ≈people¦79042 from\add* entering the¦79049 land¦79049 that¦79050 Yahweh¦79054 had¦79052 given¦79052 them¦79053.
-\v 10 Yahweh¦79059 \add ≈got very angry¦79058\add* that¦79061 day¦79060, and¦79062 \add ≈promised¦79062\add*,
+\v 10 Yahweh¦79059 \add ≈got very angry¦79056+79058\add* that¦79061 day¦79060, and¦79062 \add ≈promised¦79062\add*,
 \v 11 ‘From the¦79068 men¦79068 who¦79069 came¦79069 out of Mitsrayim¦79070 \add !(Egypt¦79070)\add*, no man who's twenty¦79072 or older will¦79067 see¦79067 the¦79076 land¦79076 which¦79077 I¦79078 promised¦79078 to¦79079 Avraham¦79079, Yitshak¦79080 \add !(Isaac¦79080)\add*, and¦79081 Ya'akov¦79081 \add !(Jacob¦79081)\add*, because¦79082 they're not¦79083 \add ≈fully with\add* me¦79086.
 \v 12 \add ≈Only¦79088\add* Yefuneh's¦79092 son Kalev¦79089 \add !(Caleb¦79089)\add* and¦79094 Nun's¦79097 son Yehoshua¦79094 \add !(Joshua¦79094)\add* \add ≡will enter\add* because¦79098 they¦79099 \add ≈have¦79099 believed\add* \add *me¦79101\add*.’
 \v 13 \add ≈So¦79103\add* Yahweh¦79106 \add ≈got angry¦79105 with\add* Yisrael¦79107 \add !(Israel¦79107)\add*, and¦79108 made¦79108 \add ≈us\add* wander¦79108 in¦79109 the wilderness¦79109 for forty¦79110 years¦79111 until¦79112 that¦79118 generation¦79117 was \add ≈eliminated\add* who had¦79118 \add ≈been evil¦79119 as per Yahweh's¦79121 judgement\add*.
@@ -1755,7 +1755,7 @@
 \p
 \v 16 \add ≈However, they¦79155 stepped\add* closer to¦79156 him¦79156 and¦79157 said¦79157, “\add First\add* we'll¦79160 build¦79160 pens¦79158 for¦79161 our¦79161 animals¦79161, and¦79163 \add ≡build¦79160\add* cities¦79163 for¦79164 our¦79164 \add ≈families\add* \add here\add*.
 \v 17 Then¦79166 we'll¦79167 equip¦79167 ourselves¦79167 for war, \add ≈to¦79169 go ahead of¦79169 the¦79170 rest\add* of¦79170 Yisrael¦79171 until¦79172 we've¦79176 brought¦79176 them¦79176 into¦79177 their¦79179 place¦79179. \add ≈Meanwhile\add* our¦79181 \add ≈families\add* will¦79180 live¦79180 in¦79182 those \add ≈fortified¦79183\add* cities¦79182 because \add ≈there'll still be threats from¦79184\add* those who live in¦79184 \add ≈this region¦79186\add*.
-\v 18 We¦79189 won't¦79188 return¦79189 to¦79190 our¦79192 \add ≈homes¦79192\add* until¦79193 every \add ≈Israeli¦79196\add* is in possession of¦79198 his¦79198 inheritance¦79198.
+\v 18 We¦79189 won't¦79188 return¦79189 to¦79190 our¦79192 \add ≈homes¦79192\add* until¦79193 every \add ≈Israeli¦79195+79196\add* is in possession of¦79198 his¦79198 inheritance¦79198.
 \v 19 We¦79202 won't¦79201 take any land \add there\add* on the other¦79204 side¦79204 of¦79205 the Yarden¦79205 \add !(Jordan¦79205)\add* \add river\add* or beyond¦79206 because¦79207 this \add ≈will be\add* our¦79209 inheritance¦79209 here on the¦79211 eastern¦79213 side¦79211.”
 \p
 \v 20 “If¦79219 you're¦79221 \add ≈going to do¦79221 that¦79225\add*,” Mosheh¦79218 \add !(Moses¦79218)\add* \add ≈responded¦79216\add*, “then¦79216 you¦79228 all must¦79228 equip¦79228 yourselves¦79228 to¦79229 \add ≈fight battles¦79231 for\add* Yahweh¦79230,
@@ -1957,7 +1957,7 @@
 \v 31 That sentence \add ≈can't¦81038 be changed to a fine and/or a payment to¦81048 the deceased's family\add*—\add @the¦81052 murderer¦81052\add* \em must¦81052\em* be¦81052 executed¦81052.
 \v 32 \add ≈Similarly for the accidental killer who fled¦81058 to a¦81057 refuge¦81062 city¦81061\add*, they can't¦81054 \add ≈elect to pay a fine and/or pay compensation\add* in order to¦81059 be able to¦81063 return¦81063 \add ≈home\add* before the high priest's¦81069 death¦81068.
 \v 33 You¦81073 mustn't profane the¦81076 land¦81076 that¦81077 you're¦81078 all going to \add by tolerating murder\add*, because¦81080 \add human\add* blood¦81081 pollutes¦81083 the¦81086 ground¦81086, and¦81087 you all can't \add ≈restore the land¦81087 with any sacrifice\add*—only by¦81099 the¦81099 blood¦81099 of¦81099 the¦81100 one¦81100 who¦81100 shed¦81100 \add someone else's\add* blood.
-\v 34 You¦81103 mustn't profane¦81103 the¦81106 land¦81106 that¦81107 you'll¦81108 all be¦81109 living¦81109 in¦81110 because¦81115 I'll¦81112 also¦81102 be¦81113 living¦81113 in it, as I¦81116 will live¦81118 among¦81114 \add you\add* \add ≈Israelis¦81121\add*.”
+\v 34 You¦81103 mustn't profane¦81103 the¦81106 land¦81106 that¦81107 you'll¦81108 all be¦81109 living¦81109 in¦81110 because¦81115 I'll¦81112 also¦81102 be¦81113 living¦81113 in it, as I¦81116 will live¦81118 among¦81114 \add you\add* \add ≈Israelis¦81120+81121\add*.”
 \c 36
 \s1 Women inheriting property
 \rem /s1 Women Who Inherit Property; Marriage of Female Heirs; The Inheritance of Married Women; Inheritance of Zelophehad's Daughters

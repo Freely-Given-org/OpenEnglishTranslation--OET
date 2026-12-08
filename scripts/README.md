@@ -822,6 +822,28 @@ and [audit summary](connect_OET-RV_words_via_OET-LV/audits/2026-10-26-loyalty-su
 record the additions, remaining cases, and source hashes. Snapshots and
 production reports are in ignored `.cache/oet-loyalty-20261026/`.
 
+### 8 December 2026 one RV word for several source words
+
+ESFM now allows `word¦N+M`: one RV word translating several source words as a
+unit, e.g., `Israelis¦25551+25552` for בְּנֵי יִשְׂרָאֵל, `never¦116249+116250`
+for οὐ μή, `angry¦193977+193979` for וַיִּחַר אַף. The tokenizer keeps the first
+number in `Token.number` and the rest in `Token.extra_numbers`, so such words are
+never renumbered, and the mapped-passage check covers every number. The USFM
+exporter, RV HTML converter, vocabulary checker and spell checker accept the
+form too, as do BibleOrgSys `ESFMBible` and OpenBibleData (word links point to
+the first word and list all of them in the title; interlinear and RV-rendering
+tables credit every word).
+
+[join_OET-RV_multi_source_word_numbers.py](join_OET-RV_multi_source_word_numbers.py)
+converted **316 links in 33 books**: 110 numbers that had been parked on a
+preceding ‘the/of/a’ (mostly `the¦A Israelis¦B`) and 206 idioms whose other
+source word was untagged. It only uses a short allowlist and skips lines that seem
+to translate the other word separately; rerunning it is a no-op. The visible RV
+text is unchanged. The
+[ledger](connect_OET-RV_words_via_OET-LV/audits/2026-12-08-multi-source-word-numbers.tsv)
+lists every change. A heuristic scan suggests roughly 1,000–2,000 such cases
+in total, so more can be marked by hand as they're found.
+
 ### 13 October 2026 synonym review
 
 Matthew 23:23's `weightier` had no lexical evidence for LV `heavier`.
