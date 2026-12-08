@@ -1,4 +1,4 @@
-\id ISA - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.2.27
+\id ISA - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.2.28
 \usfm 3.0
 \ide UTF-8
 \rem ESFM v0.7 ISA
@@ -1331,7 +1331,7 @@
 \q1 ≈They'll stop \add ≈noticing\add* the¦288696 Asherah¦288696 poles¦288696 and¦288697 incense¦288697 altars¦288697 \add ≡crafted\add* with their own fingers¦288693.
 \p
 \v 9 \add ≈At that¦288700 time¦288699,\add* their \add ≈fortified\add* cities¦288703 will¦288701 be¦288701 abandoned like¦288705 a deserted¦288705 part of¦288705 the¦288706 forest¦288706,
-\q1 ≈and their summits will be abandoned and \add ≈desolate¦288714\add* as Yisrael¦288712 \add ≈advances\add*,
+\q1 ≈and their summits will be abandoned and \add ≈desolate¦288714\add* as Yisrael¦288711+288712 \add ≈advances\add*,
 \q1
 \v 10 because¦288716 you've¦288717 forgotten¦288717 the¦288718 god¦288718 \add ≈who saved you\add*,
 \q1 ≈and¦288720 you didn't¦288722 remember¦288723 the¦288720 rock¦288720 \add ≈that you¦288723 used for protection¦288721\add*.
@@ -1533,7 +1533,7 @@
 \p You'll all \add ≈overnight\add* in Arav's¦289647 forest, you¦289648 Dedani caravans¦289649.
 \q1
 \v 14 Bring¦289654 water¦289655 out to¦289652 meet¦289652 the thirsty¦289653.
-\q1 You who live¦289656 in Teyma¦289658 bring \add some\add* food¦289659 \add ≈for\add* the fugitives¦289661
+\q1 You who live¦289656 in Teyma¦289657+289658 bring \add some\add* food¦289659 \add ≈for\add* the fugitives¦289661
 \q1
 \v 15 because¦289663 they've¦289667 fled¦289667 from¦289668 \add ≈the approaching army\add* with their swords¦289666 held out in¦289668 front¦289668 of¦289668 them,
 \q1 ≈and¦289672 from¦289672 the \add ≈taut\add* \add #bows¦289673\add* and¦289675 from¦289675 the \add ≈stress\add* of¦289676 battle¦289677.
@@ -1626,7 +1626,7 @@
 \rem /s1 A Message about Phoenicia; An Oracle concerning Tyre; A Prophecy About Tyre; A Message about Tyre
 \p
 \v 1 A \add ≈message¦290088\add* for Tsor¦290089 \add !(Tyre¦290089)\add*:\x + \xo 23:1-18: \xt Eze 26:1–28:19; Yoel 3:4-8; Amos 1:9-10; Zech 9:1-4; Mat 11:21-22; Luk 10:13-14.\x*
-\p \add ≈Cry loudly\add*, \add ≈you\add* ships¦290092 from Tarshish¦290093 because¦290094 \add &your\add* home¦290097 \add port\add* has¦290096 been¦290096 destroyed¦290096. It's¦290101 been¦290101 \add ≈reported¦290101\add* to¦290103 them¦290103 from Kitim¦290100.
+\p \add ≈Cry loudly\add*, \add ≈you\add* ships¦290092 from Tarshish¦290093 because¦290094 \add &your\add* home¦290097 \add port\add* has¦290096 been¦290096 destroyed¦290096. It's¦290101 been¦290101 \add ≈reported¦290101\add* to¦290103 them¦290103 from Kitim¦290099+290100.
 \v 2 Be¦290105 silent¦290105 \add ≈you who live¦290106 along\add* the coast¦290107, you traders¦290108 from Tsidon¦290109 \add !(Sidon¦290109)\add* who¦290110 cross¦290110 the ocean¦290111 to be filled¦290112.
 \v 3 The¦290116 \add ≈grain¦290116\add* from Shihor¦290117 across the waters¦290114 \add and\add* the¦290118 harvest¦290118 from the¦290119 \add ≈Nile\add* became hers, and¦290121 it¦290121 became¦290121 the \add ≈commerce\add* of¦290122 the nations¦290123.
 \p
@@ -1956,7 +1956,7 @@
 \q1
 \v 13 Then¦291340 on that¦291343 \add same\add* day¦291342, a¦291345 \add ≈loud\add* trumpet¦291345 will¦291344 be¦291344 blown¦291344,
 \q1 and¦291347 those¦291348 who¦291348 are¦291348 perishing in¦291349 Ashur¦291350 \add !(Assyria¦291350)\add* will¦291347 come¦291347
-\q1 ≈along with those¦291351 who¦291351 were¦291351 banished¦291351 to Mitsrayim¦291353,
+\q1 ≈along with those¦291351 who¦291351 were¦291351 banished¦291351 to Mitsrayim¦291352+291353,
 \q1 and¦291354 they¦291354 will¦291354 bow¦291354 down¦291354 to¦291355 Yahweh¦291355 on¦291356 Yerushalem's¦291358 \add !(Jerusalem's¦291358)\add* \add ≈sacred¦291357\add* mountain¦291356.
 \c 28
 \s1 A warning for Shomron/Samaria
@@ -5394,7 +5394,7 @@
 \p
 \v 18 I¦303969 \add know\add* their¦303970 thoughts¦303971 and \add ≈what they've done\add*. \add The time\add* is coming¦303972 to¦303973 gather¦303973 all¦303976 the¦303978 nations¦303978 and¦303979 the¦303979 language¦303979 \add groups\add*, and¦303980 they'll¦303980 come¦303980 and¦303981 see¦303981 my¦303984 glory¦303984.
 \v 19 I'll¦303986 perform¦303986 a \add ≈miracle\add* among¦303987 them¦303987, and¦303989 will¦303989 send¦303989 survivors¦303992 from¦303990 them¦303990 to¦303993 the¦303995 nations¦303995: Tarshish¦303996, Put, Lud¦303998 (home of archers), Tuval¦304001, Yavan¦304002 \add !(Greece¦304002)\add*, and to the¦304004 distant¦304004 islands¦304003 where they¦304008 haven't heard¦304008 \add ≈about¦304011 me\add* or seen¦304014 my¦304017 \add ≈splendour\add*. They'll¦304018 tell¦304018 \add other\add* nations about¦304021 my¦304021 \add ≈greatness\add*.
-\v 20 Then¦304024 they'll¦304024 bring¦304024 all¦304027 your¦304029 relatives¦304029 back¦304024 from¦304030 all¦304030 the¦304032 nations¦304032 to¦304036 my¦304044 \add ≈sacred¦304044\add* mountain¦304043 Yerushalem¦304045 \add !(Jerusalem¦304045)\add*, on¦304037 horses¦304037, and¦304038 in¦304038 chariots¦304038 and¦304039 wagons, and¦304040 on¦304040 mules¦304040 and¦304041 camels¦304041, as an offering to¦304042 Yahweh¦304047 like¦304048 how the¦304050 \add ≈Israelis¦304051\add* bring¦304049 a grain¦304054 offering¦304054 in¦304055 a¦304055 clean¦304056 vessel¦304055 into the¦304057 house¦304057 of¦304057 Yahweh.
+\v 20 Then¦304024 they'll¦304024 bring¦304024 all¦304027 your¦304029 relatives¦304029 back¦304024 from¦304030 all¦304030 the¦304032 nations¦304032 to¦304036 my¦304044 \add ≈sacred¦304044\add* mountain¦304043 Yerushalem¦304045 \add !(Jerusalem¦304045)\add*, on¦304037 horses¦304037, and¦304038 in¦304038 chariots¦304038 and¦304039 wagons, and¦304040 on¦304040 mules¦304040 and¦304041 camels¦304041, as an offering to¦304042 Yahweh¦304047 like¦304048 how the \add ≈Israelis¦304050+304051\add* bring¦304049 a grain¦304054 offering¦304054 in¦304055 a¦304055 clean¦304056 vessel¦304055 into the¦304057 house¦304057 of¦304057 Yahweh.
 \m That's what Yahweh says¦304046.
 \p
 \v 21 Then¦304060 I'll¦304063 \add ≈choose¦304063\add* some of them¦304062 to¦304064 be priests¦304064 and \add ≈temple workers\add*.
