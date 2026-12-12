@@ -267,6 +267,9 @@ CHANGELOG:
         subject (e.g. 'they were gone'), give that number to the next unlinked content word in the clause
         (plus a phrasal particle, e.g. 'headed off'), and learn each verb lemma's existing OET-RV renderings
         (e.g. poreuō as 'travelled') as weak evidence for anchored gaps (see buildLearntVerbRenderings())
+    2026-12-12 Assert that OET-LV and OET-RV footnote '\\fr' and cross-reference '\\xo' origin references
+        match the chapter:verse where the note actually is (see assertNoteOriginsMatch()),
+        as BOS only logs these when loading (and they're easily missed when loading from pickles)
 
 """
 from gettext import gettext as _
@@ -295,14 +298,15 @@ from oet_phrase_tables import RV_SINGLE_WORDS_FROM_LV_WORD_STRINGS, LV_SINGLE_WO
 from BibleOrgSys import BibleOrgSysGlobals
 from BibleOrgSys.BibleOrgSysGlobals import vPrint, fnPrint, dPrint
 from BibleOrgSys.Formats.ESFMBible import ESFMBible
+from bible_organisational_system import checkNoteOrigins
 import bos_books_codes_py
 from bible_transliterations import transliterate_Hebrew, transliterate_Greek
 
 
-LAST_MODIFIED_DATE = '2026-11-25'
+LAST_MODIFIED_DATE = '2026-12-12'
 SHORT_PROGRAM_NAME = "connect_OET-RV_words_via_OET-LV"
 PROGRAM_NAME = "Connect OET-RV words to OET-LV word numbers"
-PROGRAM_VERSION = '2.3.0'
+PROGRAM_VERSION = '2.4.0'
 PROGRAM_NAME_VERSION = f'{SHORT_PROGRAM_NAME} v{PROGRAM_VERSION}'
 
 DEBUGGING_THIS_MODULE = False
@@ -411,6 +415,36 @@ def loadAlignmentBible(folder, abbreviation, versification):
     return bible
 
 
+def assertNoteOriginsMatch( bible ) -> None:
+    """
+    Assert that every footnote '\\fr' and cross-reference '\\xo' origin reference
+        matches the chapter:verse where the note actually is.
+
+    Uses the same (Rust) check as BOS does when processing the loaded lines,
+        so verse bridges and origin ranges are handled in either direction,
+        e.g., '\\v 4-5 …\\fr 1:5' and '\\v 5 …\\fr 1:4-6' are both fine,
+        and a note in a section heading can refer to the following verse.
+
+    Unlike other Bibles, the OET is under our control, so we fail on all problems
+        (including unparseable origins and passage-end notes whose origin should be a range)
+        and list them all at once so they can all be fixed in one pass.
+    """
+    fnPrint( DEBUGGING_THIS_MODULE, f"assertNoteOriginsMatch( {bible.abbreviation} )" )
+
+    problems = []
+    for BBB, bookObject in bible.books.items():
+        if not bookObject._processedFlag: bookObject.processLines()
+        for kind, originMarker, C, V, lineMarker, origin, noteText in checkNoteOrigins( bookObject._processedLines ):
+            noteType = 'cross-reference' if originMarker=='xo' else 'footnote'
+            problem = {'Mismatch': "doesn't match its location",
+                        'RangeInNoteText': "should be the range given at the start of the note text",
+                        'Unparseable': "can't be parsed",
+                        }.get( kind, kind )
+            problems.append( f"{bible.abbreviation} {BBB} {C}:{V} {noteType} origin '\\{originMarker} {origin}' {problem} (in '{lineMarker}' line): {noteText!r}" )
+    assert not problems, f"{len(problems)} note origin problem{'' if len(problems)==1 else 's'} in {bible.abbreviation}:\n  " + '\n  '.join( problems )
+# end of connect_OET-RV_words_via_OET-LV.assertNoteOriginsMatch
+
+
 # forList = []
 def main():
     """
@@ -433,8 +467,11 @@ def main():
         options.output_dir.mkdir(parents=True, exist_ok=True)
 
     rv = loadAlignmentBible(OET_RV_ESFM_FolderPath, 'OET-RV', 'OET-RV')
+    assertNoteOriginsMatch( rv )
     sources = [(segment, folder, loadAlignmentBible(folder, 'OET-LV', 'OET-LV'))
                for segment, folder in alignmentSources() if folder.is_dir()]
+    for _segment, _folder, lv in sources:
+        assertNoteOriginsMatch( lv )
 
     # Word numbers are independent row indices within each segment's table.
     state.wordTable, state.wordTableHeaderList = {}, {}

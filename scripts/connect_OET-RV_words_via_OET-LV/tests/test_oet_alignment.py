@@ -71,6 +71,8 @@ class MultipleNumberTokenTests(unittest.TestCase):
         self.assertEqual([(t.text, t.number, t.extra_numbers) for t in tokens],
                          [('the', None, ()), ('Israelis', 25551, (25552,)), ('and', None, ()),
                           ('Beyt', 4882, ()), ('El', 4884, ()), ('left', 7, ())])
+        token = tokenize('henceforth¦38141+38142+38143.')[0]
+        self.assertEqual((token.text, token.number, token.extra_numbers), ('henceforth', 38141, (38142, 38143)))
 
 
 class ApostropheTokenTests(unittest.TestCase):
