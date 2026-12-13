@@ -1,7 +1,7 @@
-\id PRO - Open English Translation—Readers’ Version (OET-RV) v0.3.0
+\id PRO - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.3.1
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 PRO
+\rem ESFM v0.7 PRO
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \h Proverbs
 \toc1 Proverbs
@@ -16,7 +16,7 @@
 \io1 Shelomoh’s/Solomon’s sayings \ior 10:1–29:27\ior*
 \io1 Agur’s sayings \ior 30:1-33\ior*
 \io1 Various other proverbs \ior 31:1-31\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \s1 The purpose of proverbs
@@ -144,7 +144,7 @@
 \q1 knowledge and understanding come from his mouth
 \q1
 \v 7 and he gives true wisdom to godly \add people\add*—
-\q1 a \add protective\add* shield for those walking with integrity.
+\q1 a \add protective\add* shield for those walking with integrity,
 \q1
 \v 8 to guard the paths of justice,
 \q1 and he will preserve the way of \add those who are faithful to him\add*.
@@ -512,7 +512,7 @@
 \q1 they’ll be instantly broken beyond healing.
 \q1
 \v 16 There are six \add things that\add* Yahweh hates,
-\q1 \add actually\add* seven that \add he finds\add* detestable.
+\q1 \add actually\add* seven that \add he finds\add* detestable:
 \q1
 \v 17 \add ₁\add* arrogant eyes,
 \q1 \add ₂\add* a lying tongue,
@@ -737,7 +737,7 @@
 \q1 when there weren’t yet any springs \add gushing\add* water.
 \q1
 \v 25 Before the mountains were \add set into place\add*,
-\q1 \add and\add* before the hills \add were seen\add*, I was \add revealed\add*.
+\q1 \add and\add* before the hills \add were seen\add*, I was \add revealed\add*,
 \q1
 \v 26 \add yes, even\add* before he made the earth and fields,
 \q1 or the first \add dust\add* \add on the ground\add*.
@@ -747,7 +747,7 @@
 \li1 when he inscribed the \add horizon\add* circle above the \add oceans\add*,
 \li1
 \v 28 when he \add pressed the clouds into shape\add*,
-\li1 when he established the springs \add way down in the oceans\add*.
+\li1 when he established the springs \add way down in the oceans\add*,
 \li1
 \v 29 when he determined the boundaries of the oceans so that the \add waters\add* wouldn’t \add go past his line\add*,
 \li1 when he marked out the earth’s foundations.
@@ -1128,7 +1128,7 @@
 \v 5 \add Godly\add* \add people\add* hate \add fake news\add*,
 \q1 \add but\add* the wicked \add person\add* causes a stink and disgrace.
 \q1
-\v 6 \add doing what’s right\add* preserves \add those who like to display\add* integrity,
+\v 6 \add Doing what’s right\add* preserves \add those who like to display\add* integrity,
 \q1 \add but\add* wickedness \add overcomes the sinner\add*.
 \q1
 \v 7 \add Some people pretend to be wealthy, but have very little\add*.
@@ -1211,7 +1211,7 @@
 \v 7 Go away from where a fool is,
 \q1 \add otherwise\add* you won’t find knowledgeable lips.
 \q1
-\v 8 a sensible \add person\add* has the wisdom to understand their \add direction\add*,
+\v 8 A sensible \add person\add* has the wisdom to understand their \add direction\add*,
 \q1 \add but\add* fools \add are deceived by their own foolishness\add*.
 \q1
 \v 9 Fools mock \add the idea of feeling guilty\add*,
@@ -2685,7 +2685,7 @@
 \v 26 Many \add people\add* \add want to plead to\add* the ruler,
 \q1 \add but\add* it’s Yahweh who gives a person justice.
 \q1
-\v 27 \add those who do what’s right\add* detest \add corrupt\add* people,
+\v 27 \add Those who do what’s right\add* detest \add corrupt\add* people,
 \q1 \add but\add* \add on the other hand\add*, the wicked detest \add good citizens\add*.
 \c 30
 \s1 Agur’s sayings
@@ -2786,7 +2786,7 @@
 \v 28 \add 4.\add* You can catch a lizard in your hands, yet they get into king’s palaces.
 \p
 \v 29 There are three \add things\add* that take fancy \add steps\add*—
-\q1 \add maybe\add* four that walk impressively.
+\q1 \add maybe\add* four that walk impressively:
 \li1
 \v 30 \add 1.\add* the lion who’s a powerful animal that doesn’t turn back from facing anything,
 \li1

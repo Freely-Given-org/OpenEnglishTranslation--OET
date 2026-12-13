@@ -1,7 +1,7 @@
-\id 1MA - Open English Translation—Readers’ Version (OET-RV) v0.4.21
+\id 1MA - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.4.23
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 MA1
+\rem ESFM v0.7 MA1
 \rem WORDTABLE OET-LV_DC_word_table.tsv
 \rem Adapted from the Public Domain WEBBE courtesy of https://eBible.org
 \h 1 Maccabees
@@ -23,7 +23,7 @@
 \io1 Yonatan’s leadership, negotiations, and capture \ior 9:23–12:53\ior*
 \io1 Shim’on’s leadership and Yisrael’s independence \ior 13:1–15:41\ior*
 \io1 The victory of Shim’on’s sons and the betrayal of the family \ior 16:1-24\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \s1 Alexandros’ conquests and divided kingdom
@@ -227,7 +227,7 @@
 \v 22 He himself will crush them before our face; but as for you, don’t be afraid of them.
 \p
 \v 23 Now when he’d finished speaking, he rushed suddenly against Seron and his army, and they were defeated before him.
-\v 24 They pursued them down the descent of Beyt-Horon to the plain, and about eight hundred men of them fell; but the rest fled into the land of the Pelishtim.
+\v 24 They pursued them down the descent of Beyt-Horon to the plain, and about eight hundred men of them fell; but the rest fled into the land of the Pelishtim \add (Philistines)\add*.
 \p
 \v 25 The fear of Yehudah and his kindred, and the dread of them, began to fall on the nations around them.
 \v 26 His fame reached the king, and every nation told of the battles of Yehudah.
@@ -248,7 +248,7 @@
 \v 38 Lusias chose Ptolemaios the son of Dorumenes, Nikanor, and Gorgias, mighty men of the king’s friends;\f + \fr 3:38 \ft See 1 Maccabees 2:18.\f*
 \v 39 and with them, he sent forty thousand infantry and seven thousand cavalry to go into Yehudah and to destroy it, according to the king’s word.
 \v 40 They set out with all their army, and came and encamped near Emmaous in the plain country.
-\v 41 The merchants of the country heard of their fame, and took silver and gold in large quantities, and fetters,\f + \fr 3:41 \ft Most of the authorities read \fqa servants.\f* and came into the camp to take the \add Israeli people\add* for slaves. Forces of Aram \add (Syria)\add* and of the land of the Pelishtim\f + \fr 3:41 \ft Grk. \fqa foreigners.\f* joined with them.
+\v 41 The merchants of the country heard of their fame, and took silver and gold in large quantities, and fetters,\f + \fr 3:41 \ft Most of the authorities read \fqa servants.\f* and came into the camp to take the \add Israeli people\add* for slaves. Forces of Aram \add (Syria)\add* and of the land of the Pelishtim \add (Philistines)\add*\f + \fr 3:41 \ft Grk. \fqa foreigners.\f* joined with them.
 \s1 The people pray and prepare for battle
 \p
 \v 42 Yehudah and his kindred saw that evils were multiplied, and that the forces were encamping in their borders. They learnt about the king’s words which he’d commanded, to destroy the people and make an end of them.
@@ -297,7 +297,7 @@
 \v 19 While Yehudah was finishing that speech, a part of them appeared looking out from the mountain.
 \v 20 They saw that their army had been put to flight, and that the Yehudim \add (Jews)\add* were burning the camp; for the smoke that was seen declared what was done.
 \v 21 But when they perceived those things, they were very afraid. Perceiving also Yehudah’s army in the plain ready for battle,
-\v 22 they all fled into the land of the\f + \fr 4:22 \ft Grk. \fqa foreigners.\f* Pelishtim.
+\v 22 they all fled into the land of the\f + \fr 4:22 \ft Grk. \fqa foreigners.\f* Pelishtim \add (Philistines)\add*.
 \v 23 Yehudah returned to plunder the camp, and they took much gold, silver, blue, sea purple, and great riches.
 \v 24 Then they returned home, and sang a song of thanksgiving, and gave praise to heaven, because he’s good, because his mercy endures forever.
 \v 25 Yisrael \add (Israel)\add* had a great deliverance that day.
@@ -308,7 +308,7 @@
 \p
 \v 28 In the next year, he gathered together sixty thousand chosen infantry and five thousand cavalry, that he might subdue them.
 \v 29 They came into Edom and encamped at Beyt-Tsur. Yehudah met them with ten thousand men.
-\v 30 He saw that the army was strong, and he prayed and said, “Blessed are you, Oh Saviour of Yisrael, who defeated the attack of the mighty warrior by the hand of your servant David, and delivered the army of the\f + \fr 4:30 \ft Grk. \fqa foreigners.\f* Pelishtim into the hands of Yonatan the son of Sha’ul \add (Saul)\add*, and of his armour bearer.
+\v 30 He saw that the army was strong, and he prayed and said, “Blessed are you, Oh Saviour of Yisrael, who defeated the attack of the mighty warrior by the hand of your servant David, and delivered the army of the\f + \fr 4:30 \ft Grk. \fqa foreigners.\f* Pelishtim \add (Philistines)\add* into the hands of Yonatan the son of Sha’ul \add (Saul)\add*, and of his armour bearer.
 \v 31 Hem in this army in the hand of your people Yisrael, and let them be ashamed for their army and their cavalry.
 \v 32 Give them faintness of heart. Cause the boldness of their strength to melt away, and let them quake at their destruction.
 \v 33 Strike them down with the sword of those who love you, and let all who know your name praise you with thanksgiving.”
@@ -366,7 +366,7 @@
 \v 12 Now therefore come and deliver us from their hand, for many of us have fallen.
 \v 13 All our kindred who were in the land of Toviyah\f + \fr 5:13 \ft Compare 2 Maccabees 12:17.\f* have been put to death. They’ve carried their wives, their children, and their stuff into captivity. They destroyed about a thousand men there.”
 \p
-\v 14 While the letters were still being read, look, other messengers came from Galil with their clothes torn, bringing a similar report,
+\v 14 While the letters were still being read, look, other messengers came from Galil \add (Galilee)\add* with their clothes torn, bringing a similar report,
 \v 15 saying, “People of Ptolemais, of Tsor \add (Tyre)\add*, of Tsidon \add (Sidon)\add*, and all Galil of the\f + \fr 5:15 \ft Grk. \fqa foreigners.\f* Gentiles have gathered together to destroy us.”
 \p
 \v 16 Now when Yehudah and the people heard those words, a great congregation assembled together to determine what they should do for their kindred who were in distress and under attack.
@@ -376,7 +376,7 @@
 \v 20 Then three thousand men were assigned to go into Galil with Shim’on, but eight thousand men were assigned to Yehudah to go into Gilead.
 \s1 Shim’on rescues the people in Galil
 \p
-\v 21 Shim’on went into Galil and fought many battles with the Gentiles, and the Gentiles were defeated before him.
+\v 21 Shim’on went into Galil \add (Galilee)\add* and fought many battles with the Gentiles, and the Gentiles were defeated before him.
 \v 22 He pursued them to Ptolemais’ gate. About three thousand men of the Gentiles fell, and he took their spoils.
 \v 23 They took to them those who were in Galil and in Arbatta, with their wives, their children, and all that they had, and brought them into Yehudah with great gladness.
 \s1 Yehudah rescues the people in Gilead
@@ -420,7 +420,7 @@
 \v 54 They went up to Mt. Tsiyon \add (Zion)\add* with gladness and joy, and offered whole burnt offerings, because not so much as one of them was slain until they returned in peace.
 \s1 Yosef and Azaryah’s failed attack
 \p
-\v 55 In the days when Yehudah and Yonatan were in Gilead, and Shim’on his brother in Galil before Ptolemais,
+\v 55 In the days when Yehudah and Yonatan were in Gilead, and Shim’on his brother in Galil \add (Galilee)\add* before Ptolemais,
 \v 56 Yosef the son of Zekaryah, and Azaryah, rulers of the army, heard of their exploits and of the war, and what things they’d done.
 \v 57 They said, “Let’s also get us a name, and let’s go fight against the Gentiles who are around us.”
 \v 58 So they gave orders to the men of the army that was with them, and went towards Yavneh.
@@ -434,7 +434,7 @@
 \s1 Yehudah’s victories in the south
 \p
 \v 65 Yehudah and his kindred went out and fought against the children of Esav \add (Esau)\add* in the land towards the south. He struck Hevron and its villages,\f + \fr 5:65 \ft Grk. \fqa daughters. \ft Compare Numbers 21:25.\f* pulled down its fortresses, and burnt its towers all around.
-\v 66 He marched to go into the land of the\f + \fr 5:66 \ft Grk. \fqa foreigners.\f* Pelishtim, and he went through\f + \fr 5:66 \ft Or, \fqa Marisa \ft See Josephus, Antiquities 12:8. 6, and 2 Maccabees 12:35.\f* Shomron \add (Samaria)\add*.
+\v 66 He marched to go into the land of the\f + \fr 5:66 \ft Grk. \fqa foreigners.\f* Pelishtim \add (Philistines)\add*, and he went through\f + \fr 5:66 \ft Or, \fqa Marisa \ft See Josephus, Antiquities 12:8. 6, and 2 Maccabees 12:35.\f* Shomron \add (Samaria)\add*.
 \v 67 In that day certain priests, desiring to do exploits there, were slain in battle, when they went out to battle unadvisedly.
 \v 68 But Yehudah turned towards Azotos, to the land of the\f + \fr 5:68 \ft Grk. \fqa foreigners.\f* Pelishtim, pulled down their altars, burnt the carved images of their gods with fire, took the plunder of their cities, and returned into Yehudah.
 \c 6
@@ -593,7 +593,7 @@
 \v 5 Filippos, and Perseus, king of Kitim, and those who lifted up themselves against them, they defeated in battle, and conquered them.
 \v 6 Antiokos also, the great king of Asia, came against them to battle, having one hundred and twenty elephants, with cavalry, chariots, and a very great army, and he was defeated by them.
 \v 7 They took him alive, and decreed that both he and those who reigned after him should give them a great tribute, and should give hostages, and a parcel of land from the best of their provinces:
-\v 8 the countries of Hodu, Maday \add (Media)\add*, and Ludia. They took them from him, and gave them to King Eumenes.
+\v 8 the countries of Hodu \add (India)\add*, Maday \add (Media)\add*, and Ludia. They took them from him, and gave them to King Eumenes.
 \v 9 Yehudah heard how the Hellains \add (Greeks)\add* planned to come and destroy them,
 \v 10 but that became known to them, and they sent against them a general who fought against them, and many of them fell down wounded to death, and they made captive their wives and their children, and plundered them, and conquered their land, and pulled down their fortresses, and plundered them, and brought them into bondage to this day.
 \v 11 The remaining kingdoms and islands, as many as rose up against them at any time, they destroyed and made them to be their servants;
@@ -762,7 +762,7 @@
 \v 28 We’ll grant you many immunities and give you gifts.
 \p
 \v 29 “Now I free you and release all the Yehudim from the tributes, from the salt tax, and from the crown levies.
-\v 30 Instead of the third part of the seed, and instead of half of the fruit of the trees, which falls to me to receive, I release it from this day and from now on, so that I won’t take it from Yehudah \add (Judah)\add*, and from the three districts which are added to it from Shomron \add (Samaria)\add* and Galil, from this day forth and for all time.
+\v 30 Instead of the third part of the seed, and instead of half of the fruit of the trees, which falls to me to receive, I release it from this day and from now on, so that I won’t take it from Yehudah \add (Judah)\add*, and from the three districts which are added to it from Shomron \add (Samaria)\add* and Galil \add (Galilee)\add*, from this day forth and for all time.
 \v 31 Let Yerushalem \add (Jerusalem)\add* be holy and free, with her borders, \add one-tenth contributions\add*, and taxes.
 \v 32 I yield up also my authority over the citadel which is at Yerushalem, and give it to the high priest, that he may appoint in it men whom he chooses to keep it.
 \v 33 Every soul of the Yehudim who’s been carried captive from Yehudah into any part of my kingdom, I set at liberty without payment. Let all officials also cancel the taxes on their livestock.
@@ -859,7 +859,7 @@
 \v 13 Ptolemaios entered into Antiokeia, and put on himself Asia’s crown. He put two crowns on his head, the crown of Mitsrayim \add (Egypt)\add* and that of Asia.
 \v 14 But King Alexandros was in Kilikia at that time, because the people of that region were in revolt.
 \v 15 When Alexandros heard of it, he came against him in war. Ptolemaios marched out and met him with a strong force, and put him to flight.
-\v 16 Alexandros fled into Arav, that he might be sheltered there; but King Ptolemaios was triumphant.
+\v 16 Alexandros fled into Arav \add (Arabia)\add*, that he might be sheltered there; but King Ptolemaios was triumphant.
 \v 17 Zavdiyel the Aravi took off Alexandros’s head, and sent it to Ptolemaios.
 \v 18 King Ptolemaios died the third day after, and those who were in his fortresses were slain by the inhabitants of the fortresses.
 \v 19 Demetrios became king in the one hundred and sixty-seventh year.\f + \fr 11:19 \ft circa B.C. 146.\f*
@@ -919,7 +919,7 @@
 \v 62 Azah’s people pleaded with Yonatan, and he gave them his right hand, and took the sons of their princes for hostages, and sent them away to Yerushalem \add (Jerusalem)\add*. Then he passed through the country as far as Damesek \add (Damascus)\add*.
 \s1 Yonatan defeats Demetrios’ army
 \p
-\v 63 Then Yonatan heard that Demetrios’ princes had come to Kedesh, which is in Galil, with a great army, intending to remove him from his office.
+\v 63 Then Yonatan heard that Demetrios’ princes had come to Kedesh, which is in Galil \add (Galilee)\add*, with a great army, intending to remove him from his office.
 \v 64 He went to meet them, but he left Shim’on his brother in the country.
 \v 65 Shim’on encamped against Beyt-Tsur, and fought against it many days, and hemmed it in.
 \v 66 They asked him to give them his right hand, and he gave it to them. He removed them from there, took possession of the city, and set a garrison over it.
@@ -991,7 +991,7 @@
 \v 45 Now send them away to their homes, but choose for yourself a few men who’ll be with you, and come with me to Ptolemais, and I’ll give it to you, and the rest of the fortresses and the rest of the forces, and all the king’s officers. Then I’ll turn around and depart; for that is why I came.”
 \p
 \v 46 He put his trust in him, and did even as he said, and sent away his forces, and they departed into Yehudah \add (Judah)\add*.
-\v 47 But he reserved to himself three thousand men, of whom he left two thousand in Galil, but one thousand went with him.
+\v 47 But he reserved to himself three thousand men, of whom he left two thousand in Galil \add (Galilee)\add*, but one thousand went with him.
 \v 48 Now as soon as Yonatan entered into Ptolemais, Ptolemais’ people shut the gates and seized him. They killed all those who came in with him with the sword.
 \p
 \v 49 Trufon sent troops and cavalry into Galil, and into the Great plain, to destroy all Yonatan’s men.

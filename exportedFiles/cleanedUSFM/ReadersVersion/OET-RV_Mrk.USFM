@@ -1,7 +1,7 @@
-\id MRK - Open English Translation—Readers’ Version (OET-RV) v0.5.17
+\id MRK - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.5.22
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 MRK
+\rem ESFM v0.7 MRK
 \rem WORDTABLE OET-LV_NT_word_table.tsv
 \h Markos
 \toc1 Markos (Mark)
@@ -24,7 +24,7 @@
 \io1 The transition from Galil to Yerushalem \ior 10:1-52\ior*
 \io1 The final week in Yerushalem \ior 11:1–15:47\ior*
 \io1 Yeshua comes back to life \ior 16:1-20\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \m
@@ -49,7 +49,7 @@
 \s1 Yeshua gets immersed and then tempted
 \r (Mat. 3:13–4:11; Luke 3:21-22; 4:1-13)
 \p
-\v 9 \fig Yeshua was immersed by Yohan.|src="images/41_Mk_01_06_RG.jpg" size="col" loc="1:9" copy="© Sweet Publishing" ref="1:9"\fig*\add Then one day\add* \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* came from Nazaret \add (Nazareth)\add* in the Galil \add region\add*, and he got immersed in the Yarden \add (Jordan)\add* \add river\add* by Yohan \add (John; Grk. Yoannes)\add*.
+\v 9 \fig Yeshua was immersed by Yohan.|src="images/41_Mk_01_06_RG.jpg" size="col" loc="1:9" copy="© Sweet Publishing" ref="1:9"\fig*\add Then one day\add* \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* came from Nazaret \add (Nazareth)\add* in the Galil \add (Galilee)\add* \add region\add*, and he got immersed in the Yarden \add (Jordan)\add* \add river\add* by Yohan \add (John; Grk. Yoannes)\add*.
 \v 10 \add As\add* \add Yeshua\add* came up out of the water, he saw the sky being \add opened up\add*, and \add God’s\add* \nd spirit\nd* coming down on him like a dove.
 \v 11 And a voice came from the sky \add saying\add*, “You’re my son who I love \add and\add* \add am pleased with\add*.”\x + \xo 1:11: \xt Gen 22:2; Psa 2:7; Isa 42:1; Mat 3:17; 12:18; Mrk 9:7; Luk 3:22.\x*
 \p
@@ -58,7 +58,7 @@
 \s1 The selection of the first followers/apprentices
 \r (Mat. 4:12-22; Luke 4:14-15; 5:1-11)
 \p
-\v 14 After Yohan \add (John; Grk. Yoannes)\add* had been \add arrested\add*, \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* went back up \add north\add* to Galil, announcing the good news from \nd God\nd*
+\v 14 After Yohan \add (John; Grk. Yoannes)\add* had been \add arrested\add*, \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* went back up \add north\add* to Galil \add (Galilee)\add*, announcing the good news from \nd God\nd*
 \v 15 saying, “\wj The \+add promised time is here\+add*, and \+nd God’s\+nd* kingdom is \+add now\+add* near. \+add Turn from your sins\+add* and believe this good news.\wj*”\x + \xo 1:15: \xt Mat 3:2.\x*
 \p
 \v 16 As he went around Galil lake, \add Yeshua\add* saw \add two\add* fishermen, Shim’on \add (Simon)\add* and \add his\add* brother Andreas, throwing a net into the lake
@@ -80,7 +80,7 @@
 \p
 \v 26 Then the demon \add threw the man into a convulsion\add*, cried out \add loudly\add*, and \add left\add* him.
 \v 27 Everyone was astounded \add and asked each other\add*, “What \add just happened\add*? \add We\add* \add haven’t heard anything like this before\add*\add —he has authority to command demons, and they obey\add* him!”
-\v 28 \add So then\add* the news about \add Yeshua\add* spread all over \add that entire\add* Galil region.
+\v 28 \add So then\add* the news about \add Yeshua\add* spread all over \add that entire\add* Galil \add (Galilee)\add* region.
 \s1 Yeshua heals many others
 \r (Mat. 8:14-17; Luke 4:38-41)
 \p
@@ -99,7 +99,7 @@
 \v 37 and \add when\add* they found him they said, “Everyone’s \add looking for\add* you!”
 \p
 \v 38 “\wj \+add Well,\+add*\wj*” \add Yeshua\add* answered, “\wj we’ll be going into the \+add other villages around here\+add*, so that I can also tell \+add them\+add*. \+add That’s what I came here for\+add*.\wj*”
-\v 39 Then he went preaching in all their \add meeting halls\add* in Galil, and \add driving\add* out demons.\x + \xo 1:39: \xt Mat 4:23; 9:35.\x*
+\v 39 Then he went preaching in all their \add meeting halls\add* in Galil \add (Galilee)\add*, and \add driving\add* out demons.\x + \xo 1:39: \xt Mat 4:23; 9:35.\x*
 \s1 Yeshua heals a man with leprosy
 \r (Mat. 8:1-4; Luke 5:12-16)
 \p
@@ -157,8 +157,8 @@
 \v 24 and \add some of\add* the \add Pharisee party members\add* said, “\add Hey, it’s breaking the law to harvest grain\add* on a rest \add day\add*!”
 \p
 \v 25 “\wj You’ve read \+add yourselves\+add*,\wj*” \add Yeshua\add* \add replied\add*, “\wj what David did when he and his men were hungry.\wj*
-\v 26 \wj \+add They\+add* went into \+nd God’s\+nd* \+add tent\+add* and ate the \+add sacred\+add* bread \+add representing\+add* \+add God’s\+add* presence. Only the priests \+add were allowed to eat that\+add*,\x + \xo 2:26: \xt Lev 24:9.\x* and yet \+add David\+add* even gave some to his \+add companions\+add*!\wj*”
-\v 27 Then he told the \add Pharisee party\add*, “\wj The \+add days\+add* of rest \+add were created for people\+add*, not \+add people\+add* for the rest \+add days\+add*.\wj*
+\v 26 \wj \+add They\+add* went into \+nd God’s\+nd* \+add tent\+add* and ate the \+add sacred\+add* bread \+add representing\+add* \+add God’s\+add* presence. Evyatar was the chief priest \+add at the time\+add*, and only the priests \+add were allowed to eat\+add* \+add that bread\+add*,\x + \xo 2:26: \xt Lev 24:9.\x* and yet \+add David\+add* even gave some to his \+add companions\+add*!\wj*”
+\v 27 Then he told the \add Pharisee party members\add*, “\wj The \+add days\+add* of rest \+add were created for people\+add*, not \+add people\+add* for the rest \+add days\+add*.\wj*
 \v 28 \wj So \+add I\+add*, the son of humanity, \+add have authority also over\+add* the day of rest.\wj*”
 \c 3
 \s1 The man with the curled-up hand
@@ -173,7 +173,7 @@
 \v 6 \add But\add* the \add Pharisee party\add* \add quickly left\add*, and \add meeting\add* with \add King\add* Herodes’s \add (Herod’s)\add* supporters, they \add conspired to kill\add* \add Yeshua\add*.
 \s1 Big crowds press against Yeshua
 \p
-\v 7 \add After that,\add* \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* withdrew towards the lake with his apprentices \add as well as\add* a huge crowd \add of people\add* from the \add regions of both\add* Galil and \add down in\add* Yehudah \add (Judea)\add*,
+\v 7 \add After that,\add* \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* withdrew towards the lake with his apprentices \add as well as\add* a huge crowd \add of people\add* from the \add regions of both\add* Galil \add (Galilee)\add* and \add down in\add* Yehudah \add (Judea)\add*,
 \v 8 \add along with others\add* from Yerushalem \add (Jerusalem)\add*, Idoumaia, from across the Yarden \add (Jordan)\add* \add river\add*, and from \add up\add* near Tsor \add (Tyre)\add* and Tsidon \add (Sidon)\add*. That huge crowd came \add because\add* they had heard about the \add amazing\add* things he had done.
 \v 9 \add So\add* \add Yeshua\add* asked his apprentices \add to organise\add* a small boat to be there for him so he wouldn’t be cramped by \add the press of\add* the crowd.\x + \xo 3:9-10: \xt Mrk 4:1; Luk 5:1-3.\x*
 \v 10 \add Virtually anyone who had any physical issues\add* was pressing towards him to touch him, because he had \add already\add* healed so many.
@@ -388,7 +388,7 @@
 \v 19 and \add so\add* Herodias resented him \add enough to\add* want to kill him, but \add Herodes\add* hadn’t be able to
 \v 20 because \add he\add* respected Yohan as a righteous and holy \add teacher\add* and \add so\add* \add he kept him alive\add*. He \add often\add* enjoyed hearing from \add Yohan\add* and \add thought a lot\add* \add about what he said\add*.
 \p
-\v 21 \add However,\add* an \add opportunity\add* came at Herodes’s birthday \add celebration\add*, when he \add threw a feast\add* for his \add top officials\add* and generals, and for the leaders in Galil.
+\v 21 \add However,\add* an \add opportunity\add* came at Herodes’s birthday \add celebration\add*, when he \add threw a feast\add* for his \add top officials\add* and generals, and for the leaders in Galil \add (Galilee)\add*.
 \v 22 The daughter of Herodias came in and danced \add for them\add*, and the king and \add his party guests all enjoyed it\add*. \add So\add* the king said to the young woman, “\add Just\add* ask me \add for anything\add* and I’ll give it to you.”
 \v 23 Then he promised her, “\add Even if you asked for\add* half of my kingdom, I’d give it to you!”
 \p
@@ -491,7 +491,7 @@
 \p
 \v 24 \add Yeshua\add* \add (Jesus; Grk. Yesus)\add* left \add that place\add* and went \add up north\add* into the regions of Tsor \add (Tyre)\add* and Tsidon \add (Sidon)\add*. He \add tried\add* to enter a house \add without being noticed\add* but \add didn’t succeed\add*,
 \v 25 and straight away a woman who had heard about him \add turned up\add*. \add She knelt in front of\add* him because she had a \add young\add* daughter who was \add demon-possessed\add*.
-\v 26 The woman was Greek from Foinikai in Aram \add (Syria)\add*, and she begged \add Yeshua\add* to \add command\add* the demon \add to leave\add* her daughter.
+\v 26 The woman was Greek from Foinikai \add (Phoenicia)\add* in Aram \add (Syria)\add*, and she begged \add Yeshua\add* to \add command\add* the demon \add to leave\add* her daughter.
 \v 27 “\wj Let the \+add Jewish\+add* children be \+add treated\+add* first,\wj*” he told her, “\wj because it’s not good to take the children’s food and \+add give\+add* it to the \+add household\+add* dogs.\wj*”
 \p
 \v 28 “Yes, \nd master\nd*,” she responded, “but the \add puppies\add* under the table \em do\em* get to eat the little crumbs that the children \add drop\add*.”
@@ -501,7 +501,7 @@
 \v 30 And when she \add got\add* home, the demon had \add indeed gone\add* and the \add young\add* girl was lying \add quietly\add* on \add her\add* bed.
 \s1 Yeshua heals a deaf man who couldn’t speak
 \p
-\v 31 \add Yeshua\add* \add (Jesus; Grk. Yesus)\add* left the Tsor \add (Tyre)\add* \add region\add*, passed through Tsidon \add (Sidon)\add*, and came down the \add eastern\add* side of Galil lake to the Dekapolis \add region\add*.
+\v 31 \add Yeshua\add* \add (Jesus; Grk. Yesus)\add* left the Tsor \add (Tyre)\add* \add region\add*, passed through Tsidon \add (Sidon)\add*, and came down the \add eastern\add* side of Galil \add (Galilee)\add* lake to the Dekapolis \add region\add*.
 \v 32 \add The people there\add* brought a man to him \add who couldn’t hear or speak\add*, and asked \add Yeshua\add* \add to heal\add* him.
 \v 33 \add So\add* \add Yeshua\add* took \add the man\add* back \add away\add* from the crowd, put his fingers in \add the man’s\add* ears, then he spat and touched the man’s tongue.
 \v 34 Looking up to the sky, he sighed and said, “\wj Open up!\wj*”
@@ -562,7 +562,7 @@
 \s1 Yeshua asks who they think he is
 \r (Mat. 16:13-20; Luke 9:18-21)
 \p
-\v 27 Then \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* and his apprentices \add moved around\add* the \add various\add* villages of Kaisareia-Filippi \add (Caesarea Philippi)\add*. On the way, he asked \add them\add*, “\wj Who \+add does everyone think I am\+add*?\wj*”
+\v 27 Then \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* and his apprentices \add moved around\add* the \add various\add* villages of Kaisareia \add (Caesarea)\add*-Filippi \add (Caesarea Philippi)\add*. On the way, he asked \add them\add*, “\wj Who \+add does everyone think I am\+add*?\wj*”
 \p
 \v 28 “\add Some say\add* Yohan-the-immerser,” they said, “some \add say\add* Eliyah \add (Elijah)\add*, \add and some\add* \add say\add* one of the prophets.”\x + \xo 8:28: \xt Mrk 6:14-15; Luk 9:7-8.\x*
 \p
@@ -636,7 +636,7 @@
 \s1 Yeshua talks again about being executed
 \r (Mat. 17:22-23; Luke 9:43b-45)
 \p
-\v 30 \add Then they left that place and were moving around\add* Galil, because \add Yeshua\add* \add (Jesus; Grk. Yesus)\add* didn’t want \add people\add* to know where he was
+\v 30 \add Then they left that place and were moving around\add* Galil \add (Galilee)\add*, because \add Yeshua\add* \add (Jesus; Grk. Yesus)\add* didn’t want \add people\add* to know where he was
 \v 31 \add while\add* he was teaching his apprentices. He told them, “\wj The son of humanity will be arrested and \+add executed\+add*, \+add but\+add* after three days he’ll \+add come back to life\+add*.\wj*”
 \p
 \v 32 \add But\add* they didn’t know \add what that meant\add*, and they were \add too scared\add* to ask him.
@@ -773,7 +773,7 @@
 \s1 Yeshua is treated like a king entering Yerushalem
 \r (Yhn 12:12-19; Mat. 21:1-11; Luke 19:28-40)
 \p
-\v 1 As they got close to Yerushalem \add (Jerusalem)\add* and were passing Beyt-Fagey \add (Bethphage)\add* and Beyt-Ania \add (Bethany)\add* on the Mt. of Olives, \add Yeshua\add* \add (Jesus; Grk. Yesus)\add* sent two of his apprentices \add ahead\add*.
+\v 1 As they got close to Yerushalem \add (Jerusalem)\add* and were passing Beyt-Fagey \add (Bethphage)\add* and Beyt-Ania \add (Bethany)\add* on the Mt. of Olives, \add Yeshua\add* \add (Jesus; Grk. Yesus)\add* sent two of his apprentices \add ahead\add*,
 \v 2 telling them, “\wj Go on to the \+add next\+add* village and \+add as\+add* you enter it, you’ll \+add see\+add* a \+add young donkey\+add* that \+add hasn’t ever been ridden yet\+add*. Untie it and bring it \+add back here\+add*.\wj*
 \v 3 \wj If anyone \+add asks\+add* what you’re doing, tell \+add them\+add* that the \+nd master\+nd* needs it and he’ll \+add return it later\+add*.\wj*”
 \p
@@ -1029,7 +1029,7 @@
 \r (Yhn 13:36-38; Mat. 26:31-35; Luke 22:31-34)
 \p
 \v 27 Then \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* \add continued\add* his \add teaching\add*, “\wj All of you will stumble because it’s written \+add in the scriptures\+add*: ‘I’ll strike \+add down\+add* the shepherd and the sheep will get scattered.’\wj*\x + \xo 14:27: \xt Zech 13:7.\x*
-\v 28 \wj But after \+add I come back to life\+add*, I’ll go on ahead of you all \+add back\+add* to Galil.\wj*”\x + \xo 14:28: \xt Mat 28:16.\x*
+\v 28 \wj But after \+add I come back to life\+add*, I’ll go on ahead of you all \+add back\+add* to Galil \+add (Galilee)\+add*.\wj*”\x + \xo 14:28: \xt Mat 28:16.\x*
 \p
 \v 29 \add But\add* Kefa \add (Peter; Grk. Petros)\add* \add contradicted\add* him, “Even if everyone \add else\add* stumbles, I won’t!”
 \p
@@ -1040,7 +1040,7 @@
 \s1 Yeshua, in distress, prays at Gethsaimanai
 \r (Mat. 26:36-46; Luke 22:39-46)
 \p
-\v 32 They \add walked along until\add* they came to a \add piece of land called\add* Gethsaimanai where \add Yeshua\add* \add (Jesus; Grk. Yesus)\add* told his apprentices to sit down while \add he\add* prayed.
+\v 32 They \add walked along until\add* they came to a \add piece of land called\add* Gethsaimanai \add (Gethsemane)\add* where \add Yeshua\add* \add (Jesus; Grk. Yesus)\add* told his apprentices to sit down while \add he\add* prayed.
 \v 33 He took Kefa \add (Peter; Grk. Petros)\add* and Ya’akov \add (James; Grk. Yakobos)\add* and Yohan \add (John; Grk. Yoannes)\add* \add further in\add* with him where he \add stared off in a daze\add* \add but\add* was \add obviously very\add* distressed.
 \v 34 He told \add the three of\add* them, “\wj My soul is \+add deathly sad\+add*! \+add You guys just\+add* stay here and \+add keep alert\+add*.\wj*”
 \p
@@ -1104,7 +1104,7 @@
 \v 69 \add But\add* the girl that had seen him said to \add some of the others\add* standing around, “That guy’s \add one\add* of them.”
 \p
 \v 70 But again \add Kefa\add* denied it.
-\p A little while later, some of those standing there said \add the same thing\add* to \add him\add*, “You must \add be one of\add* them because you’re from Galil.”
+\p A little while later, some of those standing there said \add the same thing\add* to \add him\add*, “You must \add be one of\add* them because you’re from Galil \add (Galilee)\add*.”
 \p
 \v 71 \add Now\add* \add Kefa\add* started swearing and cursing \add and said\add*, “I’ve \add never even met that fellow\add* that you’re all talking about!”
 \p
@@ -1179,7 +1179,7 @@
 \v 39 \add When\add* \add Yeshua\add* \add died\add*, the \add Roman\add* \add commander\add* who had been standing \add back watching everything\add* said, “That man was \add definitely\add* \nd God’s\nd* son.”
 \p
 \v 40 \add Further back\add*, there was also \add a group of\add* women observing \add everything\add*. \add They\add* \add included\add* Miryam \add (Grk. Maria/Mariam)\add* from Magdala, Miryam the mother of \add young\add* Ya’akov and Yoseh, and Salome,\x + \xo 15:40-41: \xt Luk 8:2-3.\x*
-\v 41 and others who had followed \add Yeshua\add* around Galil and \add helped look after\add* him, along with many others who had come \add down\add* to Yerushalem \add (Jerusalem)\add* with him.
+\v 41 and others who had followed \add Yeshua\add* around Galil \add (Galilee)\add* and \add helped look after\add* him, along with many others who had come \add down\add* to Yerushalem \add (Jerusalem)\add* with him.
 \s1 Yosef boldly lays the body in a burial chamber
 \r (Yhn 19:38-42; Mat. 27:57-61; Luke 23:50-56)
 \p
@@ -1200,7 +1200,7 @@
 \v 5 \add so\add* they went on into the \add burial chamber\add* and were totally stunned to find a young man dressed in white, sitting \add in there\add* \add at the side\add*.
 \p
 \v 6 He assured them, “Don’t be surprised. \add I know\add* you’re \add looking for\add* \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* from Nazaret \add (Nazareth)\add*, the one who was executed on a post. \add But\add* see \add there\add* where his body was—he’s not there, because he \add came back to life\add*.
-\v 7 \add So\add* \add you three\add* should go and tell his apprentices, and Kefa \add (Peter; Grk. Petros)\add* \add in particular\add*, that he’s going to go \add up\add* ahead of you all to Galil and you’ll see him \add up there\add*, \add just\add* as he already told you all.”\x + \xo 16:7: \xt Mat 26:32; Mrk 14:28.\x*
+\v 7 \add So\add* \add you three\add* should go and tell his apprentices, and Kefa \add (Peter; Grk. Petros)\add* \add in particular\add*, that he’s going to go \add up\add* ahead of you all to Galil \add (Galilee)\add* and you’ll see him \add up there\add*, \add just\add* as he already told you all.”\x + \xo 16:7: \xt Mat 26:32; Mrk 14:28.\x*
 \p
 \v 8 \add So\add* they left the chamber and \add took off running\add*, \add still\add* \add stunned\add* and shaking, and too scared \add to stop and\add* talk to anyone.
 \rem It’s not certain whether or not the following longer ending of this document was actually penned by the same author (Markos/Mark), or whether it was appended slightly later. Expert scholars are divided on this, and hence it’s included here for your consideration:

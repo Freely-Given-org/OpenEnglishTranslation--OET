@@ -1,7 +1,7 @@
-\id EZK - Open English Translation—Readers’ Version (OET-RV) v0.3.24
+\id EZK - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.3.29
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 EZE
+\rem ESFM v0.7 EZE
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \h Yehezkel
 \toc1 Yehezkel (Ezekiel)
@@ -19,7 +19,7 @@
 \io1 God’s promise to his people \ior 33:1–37:27\ior*
 \io1 The bad prophecies concerning Gog \ior 38:1–39:29\ior*
 \io1 The revelation concerning the coming temple and nation \ior 40:1–48:35\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \ms1 Yehezkel’s calling to be a prophet
@@ -500,7 +500,7 @@
 \v 25 You built your raised platform at the top of every street and made your beauty a disgrace, and you spread your legs for anyone who passed by, and you multiplied your acts of prostitution.
 \v 26 You’ve acted like a prostitute with your lusty neighbours the Mitsrim \add (Egyptians)\add*, and you committed many more acts of prostitution, provoking me to anger.
 \p
-\v 27 Listen, I’ll hit you with my hand and cut off your food \add supply\add*. I’ll hand your life over to your enemies, the daughters of the Pelishtim, who were ashamed of your obscene behaviour.
+\v 27 Listen, I’ll hit you with my hand and cut off your food \add supply\add*. I’ll hand your life over to your enemies, the daughters of the Pelishtim \add (Philistines)\add*, who were ashamed of your obscene behaviour.
 \p
 \v 28 You’ve acted like a prostitute with the Assyrians because you couldn’t be satisfied. You acted like a prostitute and still you weren’t satisfied.
 \v 29 \add So\add* you performed many more acts of prostitution in \add Bavel\add* \add (Babylon,\add* the \add country\add* of the Chaldean merchants), and even that didn’t satisfy you.
@@ -528,7 +528,7 @@
 \v 44 Listen, everyone who speaks proverbs about you will say, “Like mother, like daughter.”
 \v 45 You are the daughter of your mother, who detested her husband and her children, and you are the sister of your sisters, who detested their husbands and their children. Your mother was a Hiti, and your father was an Amori.
 \p
-\v 46 Your older sister was Shomron \add (Samaria)\add*, and her daughters were the ones living in the north, while your younger sister was the one living south of you, that is, Sedom and her daughters.
+\v 46 Your older sister was Shomron \add (Samaria)\add*, and her daughters were the ones living in the north, while your younger sister was the one living south of you, that is, Sedom \add (Sodom)\add* and her daughters.
 \v 47 \add Not only did you follow\add* their customs and copy their behaviour and practices, but in \add everything you did\add*, you’ve been \em worse\em* than they were.
 \p
 \v 48 This is the master Yahweh’s declaration: As I \add live\add*, your sister Sedom and her daughters didn’t do as much evil as you and your daughters have done.
@@ -542,7 +542,7 @@
 \v 54 so that you’ll display your shame. You’ll be humiliated because of everything you’ve done, and in that way you’ll be a consolation to \add Sedom and Shomron\add*.
 \v 55 Your sister Sedom and her daughters will be restored to their former condition, and Shomron and her daughters will be restored \add similarly\add*. Then you and your daughters will be restored to your former condition.
 \v 56 \add You never even mentioned your sister Sedom in the period when you were proud\add*,
-\v 57 before your wickedness was revealed. But now you’re an object of scorn to the daughters of Aram \add (Syria)\add* and to all the daughters of the Pelishtim around her. People all around despise you.
+\v 57 before your wickedness was revealed. But now you’re an object of scorn to the daughters of Aram \add (Syria)\add* and to all the daughters of the Pelishtim \add (Philistines)\add* around her. People all around despise you.
 \v 58 You’ll display your shame and your disgusting actions. That’s Yahweh’s declaration.
 \s1 The permanent agreement
 \p
@@ -1006,7 +1006,7 @@
 \v 14 I’ll \add use\add* my people Yisrael \add (Israel)\add* to place my vengeance on Edom, and they’ll \add apply\add* my anger and fury to Edom \add so\add* they’ll know my vengeance. That’s the master Yahweh’s declaration.’
 \s1 Peleshet’s punishment
 \p
-\v 15 The master Yahweh says this, ‘The Pelishtim have \add chosen\add* hateful vengeance and \add have put much effort into trying\add* to \add destroy\add* \add Yehudah\add* \add (Judah)\add*.\x + \xo 25:15-17: \xt Yoel 3:4-8; Amos 1:6-8; Jdg 13:1; 1Sam 4:1.\x*
+\v 15 The master Yahweh says this, ‘The Pelishtim \add (Philistines)\add* have \add chosen\add* hateful vengeance and \add have put much effort into trying\add* to \add destroy\add* \add Yehudah\add* \add (Judah)\add*.\x + \xo 25:15-17: \xt Yoel 3:4-8; Amos 1:6-8; Jdg 13:1; 1Sam 4:1.\x*
 \v 16 So this is what the master Yahweh says: Listen, I’ll \add take action\add* against the Pelishtim, and I’ll cut off the Kereti and destroy the remnant along the coast.
 \v 17 I’ll take severe vengeance against them with furious acts to punish them—they’ll know that I am Yahweh, when I take my vengeance on them.’ ”
 \c 26
@@ -1086,7 +1086,7 @@
 \v 18 Damesek \add (Damascus)\add* was a trader of all your products, of all \add your\add* enormous wealth, and of the wine from Helbon and the wool from Tsahar.\f + \fr 27:18 \ft Possibly, Tsahar (used only once in the Hebrew scriptures) could refer to the white colour of the wool.\f*
 \v 19 Dan and Yavan from Uzal \add provided you with\add* merchandise of wrought iron, cinnamon, and \add fragrant\add* calamus \add seeds\add* which became your merchandise.
 \v 20 Dedan was your dealer in woven saddle blankets.
-\v 21 Arav and all of Kedar’s leaders were traders with you—they provided you with lambs, rams, and goats.
+\v 21 Arav \add (Arabia)\add* and all of Kedar’s leaders were traders with you—they provided you with lambs, rams, and goats.
 \v 22 Traders from Sheva and Ramah came to sell you the best of every spice and all kinds of precious gems—they traded gold for your goods.
 \v 23 Haran, Kaneh, and Eden were traders with you, along with Sheva, Ashur \add (Assyria)\add*, and Kilmad.
 \v 24 Those were your traders in fancy robes made of violet cloth with woven colours, and in blankets of multicoloured, embroidered, and well-woven cloth \add in your marketplaces\add*.
@@ -1111,7 +1111,7 @@
 \v 30 then they’ll raise their \add voices\add* towards you and will wail bitterly.
 \q1 They’ll throw dust up onto their heads. They’ll roll around \add to get covered\add* in ashes.
 \q1
-\v 31 They’ll shave their heads bald for you and \add dress in\add* \add coarse, abrasive\add* sackcloth,\f + \fr 27:30 \ft All of these (dust, ashes, shaving, sackcloth) are traditional signs of mourning.\f*
+\v 31 They’ll shave their heads bald for you and \add dress in\add* \add coarse, abrasive\add* sackcloth,\f + \fr 27:30-31 \ft All of those (dust, ashes, shaving, sackcloth) are traditional signs of mourning.\f*
 \q1 and they’ll weep \add bitterly\add* over you and they will cry out \add with loud moans\add*.
 \q1
 \v 32 They will wail \add loudly\add* for you and sing \add funeral songs\add* about you.
@@ -1241,7 +1241,7 @@
 \q1 when they take its wealth,
 \q1 and when its foundations get torn apart.
 \p
-\v 5 Kush and Put, Ludia, all Arav, and Libya, together with the people belonging to the agreement—they’ll all be killed by the sword.
+\v 5 Kush and Put, Ludia, all Arav \add (Arabia)\add*, and Libya, together with the people belonging to the agreement—they’ll all be killed by the sword.
 \v 6 Yahweh says this: The ones who support Mitsrayim \add militarily\add* will fall, and the pride of \add Mitsrayim’s\add* strength will \add collapse\add*. From Migdol to Seveneh \add their combined warriors\add* will be killed by the sword. That’s the master Yahweh’s declaration.
 \v 7 \add Those allies\add* will be appalled there among the abandoned lands, and their cities will be among all the \add other\add* ruined cities.
 \v 8 Then they’ll know that I am Yahweh, when I set fire to Mitsrayim, and when all its helpers are destroyed.

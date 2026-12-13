@@ -5,44 +5,44 @@
   "version": "v0.2.0",
   "version_policy": "manual release; independent of the content fingerprint",
   "content": {
-    "sha256": "7743c9fe61231bb138007609b310b63e8a45ce29b9464e5e4d5ab789f5dd4188",
+    "sha256": "a4102b65415793aab138c8f6ed089fb14dd74abed10c466614f3d82d2c5f96c3",
     "files": {
-      "OET-LV_ACT.ESFM": "0a9b5031c4f7e43a5f47b91d0e0492da2d4d01b14497c8933acb96e2b149d850",
-      "OET-LV_CO1.ESFM": "8e514e5555caf1319e75bf9020994f644ddf3e2b0e460f6eebbcc324b9032085",
-      "OET-LV_CO2.ESFM": "e9e0eb939335244a87614848d076e38337eda1444f02cce7566e415dfc5cf1a0",
-      "OET-LV_COL.ESFM": "38130a6eb3b942e9cdb3cd32ee77f4d831425368397340e645312ed23f0f28a5",
-      "OET-LV_EPH.ESFM": "46bf1715a94b0afdfea1d1cd8b47f9ca6e43f29d599a0225bf4001077b9c0d45",
-      "OET-LV_GAL.ESFM": "db72ab3251264515f55b4087216a61e9d7a6000bdfc61e5154085970ba0be1c9",
-      "OET-LV_HEB.ESFM": "dc60d07d37940da846888ece6a316d0427e6d740827ba1845285a83d89733ae0",
-      "OET-LV_JAM.ESFM": "cf688683267d4811676c4e6a16367e70bf09595491901e2aa53a9731e011cb9f",
-      "OET-LV_JDE.ESFM": "39572167009ed1790ed4717b1f9e47aa80d6aad88da05470066efeecb5017ec0",
-      "OET-LV_JHN.ESFM": "36878d25c403e7ca2b3e808ebc38ab7ecf3512424a15fb892f00e134e54e2582",
-      "OET-LV_JN1.ESFM": "3b0e4790554a75b1f61975e8940a7bad8e7199ec9994b650980898f13e9890a3",
-      "OET-LV_JN2.ESFM": "eaa523b70f0e7a130b34c363503b04fc58216a6aec458d485cc754c0bc167fb5",
-      "OET-LV_JN3.ESFM": "141ad105ebccde6b5412705c8da209069f2fe1abc4ef3299d45c8c7cfe8fb6f7",
-      "OET-LV_LUK.ESFM": "d1444fbf5881187615e9eae10edf88e2f06ab77bbf9197b51304fb76b1fc822e",
-      "OET-LV_MAT.ESFM": "c496f99e3df6943679457aafe5e45d29591060681e696e5f8f8dc00bf0c61051",
-      "OET-LV_MRK.ESFM": "ca9060fdab6d66da8c5b5131033ef6bcca1bfc82e06c629aa20773d19724b878",
+      "OET-LV_ACT.ESFM": "102562d2284d1ef2dc0e9f2382e3e748d05b31d79bece1dc32a0c32b294d668f",
+      "OET-LV_CO1.ESFM": "ba40d1dd381b34735789509202eb501384e99d01d072621a6442bf98864f075f",
+      "OET-LV_CO2.ESFM": "7e3582c27e905e1d295b6c1cb1992c4793735183b52219ff6b5fdd210164c855",
+      "OET-LV_COL.ESFM": "aee0798de452d708629f2b925d6a03aa8ee438a4c873007ddd1586deced5bd4d",
+      "OET-LV_EPH.ESFM": "69935dfa35839061fdb85bcea518f82356737b82dad9ed13219498e46c40ef70",
+      "OET-LV_GAL.ESFM": "3d6a4433d6d9e6b9c40fa43d1f2687046cc5d60d6555f5bdd2ce627554925209",
+      "OET-LV_HEB.ESFM": "35dde9fb2cdc50fcd7e7dde2d5938f50e70620da4435ce24e92392df960ceac0",
+      "OET-LV_JAM.ESFM": "f8382318b57e475e751f2af5dff07b5672ca248a0294bab3e3fc3795a56ecd41",
+      "OET-LV_JDE.ESFM": "4a9045a61788fd92c77cb9026d060fb1ec70b98cd1b54397ab62423bcadcce93",
+      "OET-LV_JHN.ESFM": "b5d865c9fca42798fddbf595e1c54649bf56e8a4c17cca289002525da69413a0",
+      "OET-LV_JN1.ESFM": "50585c686c2b1b9fb0b4c246107b053f6d650645e5882e0da978afaadb899fec",
+      "OET-LV_JN2.ESFM": "8e26da392499de54091e7000c4ceb73011f2ba5292ef33d712b48050ec405ccf",
+      "OET-LV_JN3.ESFM": "97683551a26a422caec87f837751f505df5e80b66abdcefaa7e5dcc217066233",
+      "OET-LV_LUK.ESFM": "6640254d7475c26966174ea6cdd28a6042438d2ac731f69363d9b2cbf285dcc5",
+      "OET-LV_MAT.ESFM": "51e874f2c16cdb839e6769584402f66a0a571ec7e77043ea7ae1b0aea79deec3",
+      "OET-LV_MRK.ESFM": "8c90621a2ff2850fde2eddb64d59780022132aa0ad5c831bdcfa80e3336dff4f",
       "OET-LV_NT_word_table.tsv": "5bb12bf700a39dff86a6a2a0ea8b55a54e8b81fcab2e687848f579af46290d61",
-      "OET-LV_PE1.ESFM": "511a4091249bf4e1aab694feb0a898d517494e8059c23139abae7dd04c15e421",
-      "OET-LV_PE2.ESFM": "ce5b2d31c62ef1f8e7873e6eaec1c2a224b4f09a6094519bef147fa6fcd50383",
-      "OET-LV_PHM.ESFM": "3e9ff56d98ae18bbe2baf2ef1ab112971a95a75bdac68e1131c80c7c3ab6c341",
-      "OET-LV_PHP.ESFM": "ddb0367b5bc07b72092d9eb8c846e573c6958d77ac2a6e3c5e5d1c2081268ef9",
-      "OET-LV_REV.ESFM": "a287a909a472ecea23a9a2098214ecae24433efae154799591abb7bf8ac638ed",
-      "OET-LV_ROM.ESFM": "03c9a658a34e3376c6bdc3fdc318dfed5b8cf7c383feb8fe7bc6ddbc31810575",
-      "OET-LV_TH1.ESFM": "eac271d29d958f89d3218de946ac205481ec34eb278405844de8bcf745572d31",
-      "OET-LV_TH2.ESFM": "409f9ab15f0254e292ccf5b9e592b8c47a79732fd532411423ca148d319f3cd4",
-      "OET-LV_TI1.ESFM": "c4787121b8a17e2f4de186195bbe8a5d813ef5cd75c53e7a481264fbbff40065",
-      "OET-LV_TI2.ESFM": "5c0d04cfe4d0388bfacae99b20b292a05fcb68e4436e117d625b9a6abd0ac26d",
-      "OET-LV_TIT.ESFM": "655819adb98373aaeed9d990eac7bc83f169f6619cb955c9a28196f6e43cef6d"
+      "OET-LV_PE1.ESFM": "4db4a76d8496f195c937ad595ebc8c591d316fb05ab806127333187defacb520",
+      "OET-LV_PE2.ESFM": "6edc4458d5e6ba42bdfa7d59fb891bfa617afd91f1d5b4004c5c3e3384ce92db",
+      "OET-LV_PHM.ESFM": "26e4a6fd908131c6360dea99ccc8367f9958c2202f03c136fc75c85718a0fbe3",
+      "OET-LV_PHP.ESFM": "65c3f48cbcf401c6e5715341adb14507ea0287c2f60c2f9480523a25d70abcf4",
+      "OET-LV_REV.ESFM": "ab5c0026297f9545b8e85ec75025e0a422eadb1942f10b5f4489047b93047910",
+      "OET-LV_ROM.ESFM": "b060c6e589f8c56af62f5d3ad94a2d01c3a374584463fc04dfb548be614de5bc",
+      "OET-LV_TH1.ESFM": "0d0cf8c81d2878d580f346426aefa6ab34c427db0373d6fdefed1215849d8a21",
+      "OET-LV_TH2.ESFM": "5dff032bd28397a8237c32352a4e621a5cc880b3fd0a860b89b85b0966873e4c",
+      "OET-LV_TI1.ESFM": "8205d0bd0df2a33b289377d1d8f852f75ec4b7f8a10000ff4e5d936dffa5d792",
+      "OET-LV_TI2.ESFM": "630dd497e0495a3e79d38dab2e9989fb4ae1e57fb62dba7b352a192d5d0ffd83",
+      "OET-LV_TIT.ESFM": "789e7b243b072576df53874eafc7af05dc3bc2612c48f9f6147da2dad87e00c5"
     },
     "normalisation": "ESFM generated creation/editor header remarks excluded; all other bytes retained"
   },
   "build_inputs": {
     "scripts": {
       "extract_VLT_NT_to_ESFM.py": {
-        "sha256": "5409219988f92b8e65ac2013fff04969ffa28e395ae7dfcb91b233ff439b4746",
-        "version": "1.0.1"
+        "sha256": "f1242b74b1f0ab870867b572edec1cb75caceb8278964003af50b4f9adfb8648",
+        "version": "1.0.2"
       },
       "convert_BibTags_USFM_to_TSV.py": {
         "sha256": "1e326fb6a0beeeaa66e3b0b766c686da7fdb89a34d3115538c476ca385fd8ca2",
@@ -121,7 +121,7 @@
       },
       "ScriptedBibleEditor": {
         "version": "0.8.3",
-        "sha256": "9e27bd232e06d3392085f3a4944e775f09db5b365807d80a7b8288b36a3ce1eb"
+        "sha256": "e18e3e6aa2b30d5d51dffea41ce6e829ecc7deea657163497c25325a4a07d7f8"
       }
     },
     "files": {
@@ -144,7 +144,7 @@
         "sha256": "bae7fdb1cb535a97281925048e8663834278842a0c8c6ec3ce78aac143d26c05"
       },
       "scripts/ScriptedVLTUpdates/adjustCapitalisation.commandTable.tsv": {
-        "sha256": "dd6ed835a5cd9141bf3bcf6870749d80e36b2a62af98c988f7f5a6cf4d2b0e71"
+        "sha256": "98b9e30ff1840d8abe52fd746c3636372c58c8f3847754249e19f508fa31889c"
       },
       "scripts/ScriptedVLTUpdates/adjustPunctuation.commandTable.tsv": {
         "sha256": "b6c5b78459db8626be18ba761c79904ef7ff5ba7b102af6d5ab8504dbd9051c4"
@@ -171,7 +171,7 @@
         "sha256": "2b9424890d27ad8a7391326144a20fc8f84258d8aacfa76ba472e29ced7aba85"
       },
       "scripts/ScriptedVLTUpdates/wordingAdjustments.commandTable.tsv": {
-        "sha256": "dab712288adc9a0a6bbddb04ca0c1b5ea613f1edcc002f824521bd75a11b5827"
+        "sha256": "1af9392d41d3169708f8a3b4379224baa86af1360677b525a14a13dafe4c7970"
       }
     }
   },

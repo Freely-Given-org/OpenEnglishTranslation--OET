@@ -1,7 +1,7 @@
-\id JOS - Open English Translation—Readers’ Version (OET-RV) v0.2.21
+\id JOS - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.2.24
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 JOS
+\rem ESFM v0.7 JOS
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \h Yehoshua
 \toc1 Yehoshua (Joshua)
@@ -22,7 +22,7 @@
 \io1 The returning home of some tribes back to the east of the Yarden \ior 22:1-34\ior*
 \io1 Yehoshua’s final instructions \ior 23:1-16\ior*
 \io1 The renewal of the agreement there at Shekem \ior 24:1-33\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \s1 Yahweh encourages Yehoshua
@@ -414,7 +414,7 @@
 \s4 Promised land
 \p
 \v 1 \add Now when\add* King Yavin of Hatsor heard \add about all that\add*, he sent to King Yovav of Madon and the kings of Shimron and Akshaf,
-\v 2 as well as the kings from the hill country in the north and in \add the rift valley plains\add* south of Galil \add lake\add*, and in the lowlands and in the heights of Dor in the west,
+\v 2 as well as the kings from the hill country in the north and in \add the rift valley plains\add* south of Galil \add (Galilee)\add* \add lake\add*, and in the lowlands and in the heights of Dor in the west,
 \v 3 and \add the kings of\add* the Kena’anim \add (Canaanites)\add* both east and west, and the Amorim, Hitim, Perizim, and the Yevusim who lived in the hill country, and to the Hivim by \add Mt.\add* Hermon in the Mitspah region.
 \v 4 \add So\add* they \add all\add* came out with their warriors—so many people that they were as many as the \add grains of\add* sand on the seashore, along with many horses and chariots.
 \v 5 All those kings gathered together at the time they’d specified and took up positions at the Merom stream to fight against Yisrael \add (Israel)\add*.
@@ -450,7 +450,7 @@
 \p
 \v 1 These are the kings in the region who the \add Israelis defeated\add* on the eastern side of the Yarden \add (Jordan)\add* \add river\add* and took possession of their land from the Arnon riverbed \add in the south\add* to Mt. Hermon \add in the north\add*, including all of the eastern \add rift valley plains\add*:\x + \xo 12:1-5: \xt Num 21:21-35; Deu 2:26–3:11.\x*
 \v 2 King Sihon of the Amorim who lived in Heshbon and ruled \add over\add* Aroer (on the edge of the Arnon riverbed) and \add over\add* half of Gilead up to the Yabok riverbed \add which formed\add* the border with the Amonim,
-\v 3 as well as the \add eastern rift valley plains\add* down to Galil lake and to the Aravah sea (\add also called\add* the Salt \add (Dead)\add* sea), the road to Beyt-Hayeshimot and the area southward below the slopes of \add Mt.\add* Pisgah.
+\v 3 as well as the \add eastern rift valley plains\add* down to Galil \add (Galilee)\add* lake and to the Aravah sea (\add also called\add* the Salt \add (Dead)\add* sea), the road to Beyt-Hayeshimot and the area southward below the slopes of \add Mt.\add* Pisgah.
 \p
 \v 4 \add The Israelis also defeated\add* King Og from Bashan, \add one of the few remaining\add* Refaim, who lived in Ashtarot and at Edre’i,
 \v 5 and ruled over Mt. Hermon, Salkah, all of Bashan to the border of the Geshurim and Ma’akatim, as well as half of Gilead to the border with King Sihon from Heshbon.
@@ -482,7 +482,7 @@
 \s4 Promised land
 \p
 \v 1 Now the years had passed and Yehoshua \add (Joshua)\add* had grown old, and Yahweh said to him, “You’re old \add now\add* and \add there’s still a lot of land that needs to be captured\add*.
-\v 2 This is the remaining land: all the territories of the Pelishtim, and all of the Geshurim,
+\v 2 This is the remaining land: all the territories of the Pelishtim \add (Philistines)\add*, and all of the Geshurim,
 \v 3 from Shihor (\add east\add* of Mitsrayim \add (Egypt)\add*) and as far as the border of Ekron to the north (it’s considered to be Kena’ani \add (Canaanite)\add*), the five rulers of the Pelishtim (in Azah \add (Gaza)\add*, Ashdod, Ashkelon, Gat, and Ekron), and the Avim.
 \v 4 In the south: all the land of the Kena’anim \add (Canaanites)\add*, and a Me’arah that \add belongs to\add* the Tsidonim \add (Sidonians)\add*, as far as Afek, as far as the border of the Amorim,
 \v 5 plus the land of the Givlim, all Levanon towards the east, from Ba’al-Gad below Mt. Hermon as far as Levo-Hamat.
@@ -517,7 +517,7 @@
 \v 24 This was the land that Mosheh \add (Moses)\add* gave to the Gad tribe, according to their clans:
 \v 25 It included Yazer and all the cities of Gilead and half of the land \add where the Amonim had lived\add* as far as Aroer \add opposite\add* Rabah,
 \v 26 then from Heshbon to Ramat-Hamitspeh and Betonim, and from Mahanayim to the Devir border.
-\v 27 \add Also\add* in the valley, Beyt-Haram, Beyt-Nimrah, Sukot, Tsafon, and the rest of the kingdom of Sihon (the king of Heshbon), with the Yarden \add (Jordan)\add* and the border, as far as the end of Galil lake, eastward beyond the Yarden \add river\add*.
+\v 27 \add Also\add* in the valley, Beyt-Haram, Beyt-Nimrah, Sukot, Tsafon, and the rest of the kingdom of Sihon (the king of Heshbon), with the Yarden \add (Jordan)\add* and the border, as far as the end of Galil \add (Galilee)\add* lake, eastward beyond the Yarden \add river\add*.
 \v 28 So that was the inheritance of Gad’s descendants—all the cities and their villages allocated to their clans.
 \s1 The area assigned to Menasheh’s descendants
 \s4 Promised land
@@ -812,7 +812,7 @@
 \v 5 \add Now\add* if a relative of the deceased comes to avenge the death, \add the city elders\add* won’t hand over the killer because \add the death was accidental and didn’t happen because of hate or premeditation\add*.
 \v 6 \add So then that person\add* must stay in the city until they’re brought before \add the panel of judges\add*. \add If they decide that the death wasn’t deliberate,\add* the person must remain in that city until the death of the high priest, then they can \add freely\add* return to their own city and own home.”
 \p
-\v 7 \add So\add* \add the Israelis\add* chose Kedesh (in the Galil region in the Naftali \add (Naphtali)\add* hill country) and Shekem (in the Efrayim \add (Ephraim)\add* hill country) and Kiryat-Arba (\add now called\add* Hevron, in the Yehudah \add (Judah)\add* hill country).
+\v 7 \add So\add* \add the Israelis\add* chose Kedesh (in the Galil \add (Galilee)\add* region in the Naftali \add (Naphtali)\add* hill country) and Shekem (in the Efrayim \add (Ephraim)\add* hill country) and Kiryat-Arba (\add now called\add* Hevron, in the Yehudah \add (Judah)\add* hill country).
 \v 8 On the other side of the Yarden \add (Jordan)\add* \add river\add*, they chose Betser (in the wilderness on the plateau from the Re’uven tribe), Ramot (in the Gilead from the Gad tribe), and Golan (in the Bashan from the Menasheh \add (Manasseh)\add* tribe).
 \v 9 Those were the \add appointed\add* cities for \add both Israelis and foreigners living among\add* them, so that anyone who \add accidentally\add* killed someone could flee there and \add be safe from being avenged by the deceased’s relatives\add* until \add they could receive a proper trial\add*.
 \c 21
@@ -857,7 +857,7 @@
 \v 29 Yarmut, and Eyn-Ganim—four cities with their surrounding fields.
 \v 30 From Asher’s \add territory\add*, they were allocated Mish’al, Avdon,
 \v 31 Helkat, and Rehov—four cities with their surrounding fields.
-\v 32 From Naftali’s \add (Naphtali’s)\add* \add territory\add*, they were allocated Kedesh in the Galil (which was assigned as a refuge city for anyone who \add accidentally\add* kills someone), Hamot-Dor, and Kartan—three cities with their surrounding fields.
+\v 32 From Naftali’s \add (Naphtali’s)\add* \add territory\add*, they were allocated Kedesh in the Galil \add (Galilee)\add* (which was assigned as a refuge city for anyone who \add accidentally\add* kills someone), Hamot-Dor, and Kartan—three cities with their surrounding fields.
 \v 33 \add Thus\add* the Levite Gereshon \add clan\add* \add received\add* thirteen cities with their surrounding fields.
 \p
 \v 34 The remaining Levite Merari clans were allocated \add cities\add* from \add within Zevulun’s territory\add*: Yakeneam, Kartah,

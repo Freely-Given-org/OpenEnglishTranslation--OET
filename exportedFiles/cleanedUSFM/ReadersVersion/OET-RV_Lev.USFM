@@ -1,7 +1,7 @@
-\id LEV - Open English Translation—Readers’ Version (OET-RV) v0.2.12
+\id LEV - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.2.15
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 LEV
+\rem ESFM v0.7 LEV
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \h Leviticus
 \toc1 Leviticus
@@ -22,7 +22,7 @@
 \io1 Instructions about ‘clean’ and ‘unclean’ \ior 11:1–15:33\ior*
 \io1 The day for getting right with Yahweh \ior 16:1-34\ior*
 \io1 Instructions for living and worshipping as a sacred people \ior 17:1–27:34\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \s1 Procedures for burnt sacrifices
@@ -285,10 +285,10 @@
 \v 18 Then \add Mosheh\add* presented the ram for the burnt offering, and Aharon and his sons placed their hands on its head.
 \v 19 Then \add Aharon\add*\f + \fr 8:19 \ft It’s not 100% clear from the Hebrew if the pronoun here refers to Aharon or to Mosheh, but as Mosheh’s name is specifically mentioned in the next clause, we assume that ‘he’ was still referring to Aharon here.\f* slaughtered it, and Mosheh splashed the blood on \add each side of\add* the altar.
 \v 20 Then \add Aharon\add*\f + \fr 8:20 \ft Again it’s not 100% clear from the Hebrew if the pronoun here refers to Aharon or to Mosheh, but as Mosheh’s name is specifically mentioned in the next clause, we assume that ‘he’ was referring to Aharon (and possibly including his sons) here.\f* cut the ram into pieces, and Mosheh burnt up the head, and the pieces and the fat.
-\v 21 \add However,\add* \add Aharon\add*\f + \fr 8:20 \ft Again it’s not 100% clear from the Hebrew if the pronoun here refers to Aharon or to Mosheh, but as Mosheh’s name is specifically mentioned in the next clause, we assume that ‘he’ was referring to Aharon here.\f* washed the innards and the legs, then Mosheh \add also\add* burnt \add those\add* up on the altar as a burnt offering that was pleasing aroma for Yahweh, just as Yahweh had \add instructed\add* Mosheh.
+\v 21 \add However,\add* \add Aharon\add*\f + \fr 8:21 \ft Again it’s not 100% clear from the Hebrew if the pronoun here refers to Aharon or to Mosheh, but as Mosheh’s name is specifically mentioned in the next clause, we assume that ‘he’ was referring to Aharon here.\f* washed the innards and the legs, then Mosheh \add also\add* burnt \add those\add* up on the altar as a burnt offering that was pleasing aroma for Yahweh, just as Yahweh had \add instructed\add* Mosheh.
 \p
 \v 22 Then \add Mosheh\add* presented the second ram for the ordination offering, and Aharon and his sons placed their hands on the ram’s head.
-\v 23 Then \add Aharon\add*\f + \fr 8:19 \ft It’s not 100% clear from the Hebrew if the pronoun here refers to Aharon or to Mosheh, but as Mosheh’s name is specifically mentioned in the next clause, we assume that ‘he’ was still referring to Aharon here.\f* slaughtered it, and Mosheh took some of its blood and put it on the lobe of Aharon’s right ear, on his right thumb, and on his right big toe.
+\v 23 Then \add Aharon\add*\f + \fr 8:23 \ft It’s not 100% clear from the Hebrew if the pronoun here refers to Aharon or to Mosheh, but as Mosheh’s name is specifically mentioned in the next clause, we assume that ‘he’ was still referring to Aharon here.\f* slaughtered it, and Mosheh took some of its blood and put it on the lobe of Aharon’s right ear, on his right thumb, and on his right big toe.
 \v 24 Then \add he\add* presented Aharon’s sons and put some of the blood on their right earlobes, and their right \add thumbs\add*, and their right big \add toes\add*. Then Mosheh splashed the blood on \add each side of\add* the altar.
 \v 25 He \add collected\add* the fat and the fatty tail, and all the fat that was on the innards and the lobe of the liver, and the two kidneys with their fat, and the right thigh,
 \v 26 Then from the basket of unleavened bread that was there \add in front\add* of Yahweh, he took one flat bread bun, and one flat bread that had been smeared with oil, and one flat biscuit, and placed them on \add top of\add* the fat and the right thigh.
@@ -352,7 +352,7 @@
 \p
 \v 8 Then Yahweh told Aharon \add (Aaron)\add*,
 \v 9 “\add Neither\add* you or your sons should drink wine or strong drink when you’re \add going to\add* go into the \add sacred\add* tent so that you won’t die. This regulation is permanent \add and for future\add* generations.
-\v 10 You must \add carefully\add* \add distinguish\add* between what’s sacred and what’s common, and what’s ‘unclean’ and ‘clean’.
+\v 10 You must \add carefully\add* \add distinguish\add* between what’s sacred and what’s common, and what’s ‘unclean’ and ‘clean’,
 \v 11 and you must teach the \add Israelis\add* all the instructions that Yahweh has \add given\add* them \add via\add* Mosheh \add (Moses)\add*.”
 \p
 \v 12 Then Mosheh told Aharon and his \add remaining\add* sons Eleazar and Itamar, “Take the remainder of the grain offering after \add the memorial portion has been given\add* to Yahweh, and eat that \add flat bread\add* \add there\add* beside the altar, because it’s \add very sacred\add*.\x + \xo 10:12-13: \xt Lev 6:14-18.\x*
@@ -782,7 +782,7 @@
 \v 27 Don’t \add have haircuts that\add* round off your hair at the sides, and \add men\add*, don’t trim the edges of your \add beards\add*.\x + \xo 19:27-28: \xt Lev 21:5; Deu 14:1.\x*
 \v 28 Don’t make cuts on your bodies \add when someone dies\add*, and don’t \add tattoo\add* yourselves. I am Yahweh.
 \p
-\v 29 don’t defile your daughter by making her prostitute herself,\x + \xo 19:29: \xt Deu 23:17.\x* \add so the country\add* doesn’t prostitute itself and become full of wickedness.
+\v 29 Don’t defile your daughter by making her prostitute herself,\x + \xo 19:29: \xt Deu 23:17.\x* \add so the country\add* doesn’t prostitute itself and become full of wickedness.
 \v 30 Keep my rest days, and \add respect\add* my sanctuary.\x + \xo 19:30: \xt Lev 26:2.\x* I am Yahweh.
 \p
 \v 31 Don’t turn to mediums and diviners\x + \xo 19:31: \xt Deu 18:11; 1Sam 28:3; 2Ki 23:24; Isa 8:19.\x*—don’t make yourselves ‘unclean’ by means of them. I am your god Yahweh.
@@ -1061,7 +1061,7 @@
 \v 22 \add so\add* you all can still eat that \add stored\add* food while you \add plant crops\add* in the eighth year \add to feed you all through\add* the ninth year.
 \s1 Returning property to the clan
 \p
-\v 23 The land can not be \add irrevocably\add* sold, because it belongs to me and you all are foreigners and temporary \add residents\add* \add on my\add* \add land\add*.
+\v 23 The land can not be \add irrevocably\add* sold, because it belongs to me and you all are foreigners and temporary \add residents\add* \add on my\add* \add land\add*,
 \v 24 \add so\add* for all the land \add that you take possession of\add*, \add there must be a way to get back the family\add* land.
 \v 25 \add For example,\add* if an \add Israeli man\add* becomes poor and sells off some of his \add inherited land\add*, then a close relative \add must have the right to\add* go and \add buy back\add* that land.
 \v 26 Even if he didn’t have \add a relative who could do that\add*, and he prospers \add again\add* \add in the future\add* and is \add able to raise enough money\add*,

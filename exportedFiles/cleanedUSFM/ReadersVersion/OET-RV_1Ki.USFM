@@ -1,7 +1,7 @@
-\id 1KI - Open English Translation—Readers’ Version (OET-RV) v0.2.25
+\id 1KI - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.2.28
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 KI1
+\rem ESFM v0.7 KI1
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \h 1 Kings
 \toc1 1 Kings
@@ -26,7 +26,7 @@
 \io2 c. The prophet Eliyah \ior 17:1–19:21\ior*
 \io2 d. Yisrael’s king Ahav \ior 20:1–22:40\ior*
 \io2 e. Yehudah’s King Yehoshafat/Jehoshaphat and Yisrael’s King Ahazyah \ior 22:41-53\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \s1 David in his old age
@@ -285,7 +285,7 @@
 \s4 Full kingdom
 \p
 \v 20 \add Now\add* Yehudah \add (Judah)\add* and Yisrael \add (Israel)\add* had become as numerous as the sand on the seashore. They \add had plenty\add* to eat and drink and they were contented.
-\v 21 Shelomoh \add (Solomon)\add* \add controlled\add* all the kingdoms from the \add Perat\add* \add (Euphrates)\add* river to the land of the Pelishtim and as far as the Mitsri \add (Egyptian)\add* border,\x + \xo 4:21: \xt Gen 15:18; 2Ch 9:26.\x* \add so they\add* brought tribute to \add him\add* and \add followed his orders\add* \add during his lifetime\add*.
+\v 21 Shelomoh \add (Solomon)\add* \add controlled\add* all the kingdoms from the \add Perat\add* \add (Euphrates)\add* river to the land of the Pelishtim \add (Philistines)\add* and as far as the Mitsri \add (Egyptian)\add* border,\x + \xo 4:21: \xt Gen 15:18; 2Ch 9:26.\x* \add so they\add* brought tribute to \add him\add* and \add followed his orders\add* \add during his lifetime\add*.
 \p
 \v 22 The \add daily requirements for the palace included\add* five tonnes of fine flour and eleven tonnes of coarse flour,
 \v 23 ten fattened cattle, twenty pasture cattle, one hundred sheep, \add wild game including\add* deer, gazelle, and roebuck, and fattened fowls.
@@ -587,7 +587,7 @@
 \r (2 Chr. 8:1-2)
 \p
 \v 10 \add It took\add* twenty years for Shelomoh \add (Solomon)\add* to construct \add the temple for Yahweh and the palace for himself\add*.
-\v 11 King Hiram from Tsor \add (Tyre)\add*, had supported Shelomoh with cedar and cypress \add logs\add*, and with gold—\add as much as he’d needed. So\add* King Shelomoh gave \add him\add* twenty cities in the Galil \add region\add*,
+\v 11 King Hiram from Tsor \add (Tyre)\add*, had supported Shelomoh with cedar and cypress \add logs\add*, and with gold—\add as much as he’d needed. So\add* King Shelomoh gave \add him\add* twenty cities in the Galil \add (Galilee)\add* \add region\add*,
 \v 12 \add but when\add* Hiram came \add down\add* from Tsor to see the cities that Shelomoh had given him, \add he wasn’t very happy about them\add*
 \v 13 and \add asked\add*, “My friend, what \add sort of\add* cities are these that you’ve given me?” and he called the area ‘Kavul’ \add (meaning ‘Worthless’), which it’s still called\add* to this day.
 \v 14 Hiram \add had\add* sent four tonnes of gold to Shelomoh.
@@ -929,7 +929,7 @@
 \v 25 In the second year of Asa’s \add reign over Yehudah\add* \add (Judah)\add*, Yarov’am’s \add (Jeroboam’s)\add* son Nadav became king of Yisrael \add (Israel)\add* where he reigned for two years.
 \v 26 He did \add what Yahweh had said was\add* evil, \add following his father’s behaviour\add* and his sin that \add in turn\add*, caused Yisrael to sin.
 \p
-\v 27 \add A man named\add* Baesha (from the Yisakar \add (Issachar)\add* tribe) plotted against \add King Nadav\add* and \add killed him at the Pelishti city of Gibton\add* when Nadav and all Yisrael were besieging \add the city\add*.
+\v 27 \add A man named\add* Baesha (from the Yisakar \add (Issachar)\add* tribe) plotted against \add King Nadav\add* and \add killed him at the Pelishti\add* \add (Philistine)\add* \add city of Gibton\add* when Nadav and all Yisrael were besieging \add the city\add*.
 \v 28 It was the third year of \add King\add* Asa’s reign in Yehudah when Baesha killed \add King Nadav\add*, then \add Baesha\add* \add took over as\add* king \add of Yisrael\add*.
 \v 29 As soon as he \add took over\add*, he \add had Yarov’am’s entire family executed—not leaving a single one of them alive. That fulfilled what Yahweh had said through\add* his servant Ahiyah the Shiloni,\x + \xo 15:29: \xt 1Ki 14:10.\x*
 \v 30 because Yarov’am’s \add own\add* sins, as well as his causing Yisrael to sin, had provoked Yahweh into getting angry.
@@ -966,7 +966,7 @@
 \s1 Zimri’s reign over Yisrael
 \s4 Northern kingdom
 \p
-\v 15 Zimri reigned from Tirtsah for seven days in the twenty-seventh year of King Asa’s \add reign\add* over Yehudah \add (Judah)\add*. \add At the time,\add* \add the Israeli army were besieging the Pelishti city of\add* Gibton,
+\v 15 Zimri reigned from Tirtsah for seven days in the twenty-seventh year of King Asa’s \add reign\add* over Yehudah \add (Judah)\add*. \add At the time,\add* \add the Israeli army were besieging the Pelishti\add* \add (Philistine)\add* \add city of\add* Gibton,
 \v 16 and \add when the army\add* camped \add around the city\add* heard \add that Zimri had rebelled and assassinated\add* the king, that day all the people in the camp \add installed\add* the army commander Omri \add as king\add* to reign over Yisrael \add (Israel)\add*.
 \v 17 \add So\add* Omri \add took all his warriors\add* from Gibton and besieged Tirtsah.
 \v 18 \add As soon as\add* Zimri \add realised that the city was surrounded\add*, he went into the \add saferoom in the palace\add* and \add set fire to the building and died in the flames\add*

@@ -1,7 +1,7 @@
-\id JER - Open English Translation—Readers’ Version (OET-RV) v0.2.28
+\id JER - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.2.31
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 JER
+\rem ESFM v0.7 JER
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \h Yirmiyah
 \toc1 Yirmiyah (Jeremiah)
@@ -20,7 +20,7 @@
 \io1 Yirmiyah’s persecution \ior 26:1–45:5\ior*
 \io1 The prophecies for nations \ior 46:1–51:64\ior*
 \io1 Yerushalem’s destruction \ior 52:1-34\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \s1 Introduction
@@ -39,7 +39,7 @@
 \p
 \v 6 \add But\add* I said, “Oh no, Yahweh, my master. Listen, I don’t know how to speak, because I’m \add just\add* a young lad.”
 \p
-\v 7 \add but\add* Yahweh told me, “Don’t say that you’re only a child, because you must go to everyone I send you to and you must tell them everything that I command you to say.
+\v 7 \add But\add* Yahweh told me, “Don’t say that you’re only a child, because you must go to everyone I send you to and you must tell them everything that I command you to say.
 \v 8 Don’t be afraid of them, because I’ll be with you to rescue you.”
 \m That’s Yahweh’s message.
 \p
@@ -1170,7 +1170,7 @@
 \q1 \add They’re full of talk about\add* you,
 \q1 \add but they’re really far from you\add*.
 \q1
-\v 3 \add but\add* Yahweh, you know me.
+\v 3 \add But\add* Yahweh, you know me.
 \q1 You see me, and test my heart toward you.
 \q1 Drag them away like sheep \add doing\add* to slaughter,
 \q1 and \add reserve a time for them to be slaughtered\add*.
@@ -1689,7 +1689,7 @@
 \p
 \v 5 Then Yahweh \add gave me this message\add*:
 \v 6 Like that potter, shouldn’t I be able to do what I want with you \add Israelis\add*? Yahweh \add declares\add* that you \add Israelis\add* are in my hand like that clay in the potter’s hand.
-\v 7 \add One time\add*, I might declare to a nation or a kingdom that it will be uprooted, torn down, and destroyed.
+\v 7 \add One time\add*, I might declare to a nation or a kingdom that it will be uprooted, torn down, and destroyed,
 \v 8 and \add later on,\add* that nation that I spoke to might turn away from its evil, and then I’ll \add cancel\add* the destruction that I’d planned for them.
 \v 9 \add Another time,\add* I might declare that a nation or kingdom will be \add established\add*, or strengthened,
 \v 10 \add however\add* if \add I see it\add* doing evil and not listening to my voice, then I’ll \add cancel\add* the good that I’d said I’d do to it.
@@ -2047,7 +2047,7 @@
 \q1 They commit adultery and walk in lies.
 \q1 They \add empower those who do evil\add*,
 \q1 so that no one \add turns their back on\add* wickedness.
-\q1 They’re all like Sedom to me.
+\q1 They’re all like Sedom \add (Sodom)\add* to me.
 \q1 The people in \add Yerushalem\add* are like Amorah \add (Gomorrah)\add*,\x + \xo 23:14: \xt Gen 18:20; Eze 16:49.\x*
 \q1
 \v 15 therefore this is what Commander-in-chief Yahweh says about the prophets:
@@ -2157,7 +2157,7 @@
 \li1 Mitsrayim’s \add (Egypt’s)\add* King Par’oh \add (Pharaoh)\add*, his officials, his leaders, and all his people,
 \li1
 \v 20 all people of mixed heritage and all the kings of Uts \add (Uz)\add*,
-\li1 all the kings of Peleshet: Ashkelon, Azah \add (Gaza)\add*, Ekron, and the remnant from Ashdod,
+\li1 all the kings of Peleshet \add (Philistia)\add*: Ashkelon, Azah \add (Gaza)\add*, Ekron, and the remnant from Ashdod,
 \li1
 \v 21 Edom, Moav \add (Moab)\add*, and the Amonim,
 \li1
@@ -2609,7 +2609,7 @@
 \q1
 \v 29 \add Then at that time\add*, they’ll no longer say:
 \q1 ‘The parents ate sour grapes,
-\q1 \add but it’s\add* the teeth of the children that are \add set on edge\add*.’\x + \xo 31:29: \xt Eze 18:2.\x*
+\q1 \add but it’s\add* the teeth of the children that are \add set on edge\add*,’\x + \xo 31:29: \xt Eze 18:2.\x*
 \q1
 \v 30 because everyone will die for their own \add disobedience\add*,
 \q1 i.e., whoever eats sour grapes will have their own teeth \add set on edge\add*.
@@ -3235,7 +3235,7 @@
 \c 47
 \s1 Yahweh’s message to the Pelishtim
 \p
-\v 1 This is Yahweh’s message that \add he gave\add* to the prophet Yirmiyah \add (Jeremiah)\add* concerning the Pelishtim before \add Par’oh\add* \add (Pharaoh)\add* attacked Azah \add (Gaza)\add*.\x + \xo 47:1-7: \xt Isa 14:29-31; Eze 25:15-17; Yoel 3:4-8; Amos 1:6-8; Zeph 2:4-7; Zech 9:5-7.\x*
+\v 1 This is Yahweh’s message that \add he gave\add* to the prophet Yirmiyah \add (Jeremiah)\add* concerning the Pelishtim \add (Philistines)\add* before \add Par’oh\add* \add (Pharaoh)\add* attacked Azah \add (Gaza)\add*.\x + \xo 47:1-7: \xt Isa 14:29-31; Eze 25:15-17; Yoel 3:4-8; Amos 1:6-8; Zeph 2:4-7; Zech 9:5-7.\x*
 \v 2 Yahweh says this:
 \q1 Listen, \add armies\add* are rising in the north \add like\add* floods of water.
 \q1 They’ll be like an overflowing river.
@@ -3248,7 +3248,7 @@
 \q1 at the clattering of their chariots and the noise of their wheels,
 \q1 fathers won’t help \add their\add* children because of their own helplessness.
 \q1
-\v 4 The day is coming that will devastate all of the Pelishtim—
+\v 4 The day is coming that will devastate all of the Pelishtim \add (Philistines)\add*—
 \q1 to cut every survivor off from Tsor \add (Tyre)\add* and Tsidon \add (Sidon)\add* who wants to help them,
 \q1 because Yahweh is devastating the Pelishtim—
 \q1 the remnant who \add originally\add* came from Kaftor island.
@@ -3484,7 +3484,7 @@
 \v 17 Edom will become a horror to everyone passing by it.
 \q1 \add Those who do\add* will be appalled and hiss about all its \add disasters\add*.
 \q1
-\v 18 Yahweh says that just like the overthrow of Sedom and Amorah \add (Gomorrah)\add* and their neighbours,\x + \xo 49:18: \xt Gen 19:24-25.\x*
+\v 18 Yahweh says that just like the overthrow of Sedom \add (Sodom)\add* and Amorah \add (Gomorrah)\add* and their neighbours,\x + \xo 49:18: \xt Gen 19:24-25.\x*
 \q1 no one will live there—no human would want to stay there.
 \q1
 \v 19 Listen, he’ll go up like a lion from the forests along the Yarden \add (Jordan)\add* \add river\add* to the green \add pasturelands\add*,
@@ -3742,7 +3742,7 @@
 \q1 \add People will never live there again\add*—
 \q1 \add future generations won’t live there\add*.
 \q1
-\v 40 Just like the overthrow of Sedom and Amorah \add (Gomorrah)\add* and its neighbours,\x + \xo 50:40: \xt Gen 19:24-25.\x*
+\v 40 Just like the overthrow of Sedom \add (Sodom)\add* and Amorah \add (Gomorrah)\add* and its neighbours,\x + \xo 50:40: \xt Gen 19:24-25.\x*
 \q1 Yahweh \add declares\add* that no one will live there—no human would want to stay there.
 \q1
 \v 41 Listen, a people \add group\add* is coming from the north—

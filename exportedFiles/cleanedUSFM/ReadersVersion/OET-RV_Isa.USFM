@@ -1,7 +1,7 @@
-\id ISA - Open English Translation—Readers’ Version (OET-RV) v0.2.25
+\id ISA - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.2.28
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 ISA
+\rem ESFM v0.7 ISA
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \h Yeshayah
 \toc1 Yeshayah (Isaiah)
@@ -22,7 +22,7 @@
 \io1 Yehudah’s king Hizkiyah/Hezekiah and the Assyrians \ior 36:1–39:8\ior*
 \io1 The speeches about promise and hope \ior 40:1–55:13\ior*
 \io1 Warnings and promises \ior 56:1–66:24\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \p
@@ -68,7 +68,7 @@
 \q1 like a besieged city.
 \q1
 \v 9 If it wasn’t for the fact that Commander-in-chief Yahweh left a few survivors \add behind\add*,
-\q1 we would have been \add wiped out\add* like \add both\add* Sedom and Amorah \add (Gomorrah)\add*.\x + \xo 1:9: \xt Gen 19:24; Rom 9:29.\x*
+\q1 we would have been \add wiped out\add* like \add both\add* Sedom \add (Sodom)\add* and Amorah \add (Gomorrah)\add*.\x + \xo 1:9: \xt Gen 19:24; Rom 9:29.\x*
 \b
 \q1
 \v 10 Hear \add what Yahweh has to say\add*, \add you who are like\add* Sedom’s rulers.
@@ -190,7 +190,7 @@
 \q1
 \v 6 \add Yes,\add* you’ve abandoned your people, Ya’akov’s \add (Jacob’s)\add* \add descendants\add*,
 \q1 because they’re \add too influenced by eastern ideas\add*
-\q1 and they practice divination like the Pelishtim,
+\q1 and they practice divination like the Pelishtim \add (Philistines)\add*,
 \q1 and they \add make deals\add* with sons of foreigners.
 \q1
 \v 7 \add Their\add* land is full of silver and gold,
@@ -213,7 +213,7 @@
 \q1
 \v 11 \add Proud people will be humbled\add*,
 \q1 and the arrogant will be \add take a lesson\add*,
-\q1 and Yahweh alone will be \add honoured\add* on that day.
+\q1 and Yahweh alone will be \add honoured\add* on that day,
 \q1
 \v 12 because Commander-in-chief Yahweh \add has chosen\add* a day
 \q1 \add for judgement against\add* \add those who are\add* proud and aloof,
@@ -296,7 +296,7 @@
 \q1 defying his \add royal authority\add*.
 \q1
 \v 9 \add You can tell their intentions\add* by the look on their faces,
-\q1 and they \add talk about their disobedience like the people in Sedom did\add*.
+\q1 and they \add talk about their disobedience like the people in Sedom\add* \add (Sodom)\add* \add did\add*.
 \q1 They don’t \add try to\add* hide it.
 \q1 \add Their lives won’t end well\add* because they’ve \add brought suffering on themselves\add*.
 \b
@@ -653,7 +653,7 @@
 \v 22 They’ll look \add back\add* to the ground, and wow, \add only\add* see trouble and darkness—gloom, distress, and thick darkness thrusting out \add at them\add*.
 \c 9
 \p
-\v 1 \add However,\add* it won’t not cover over those who are distressed. Previously he humiliated the Zevulun and Naftali \add (Naphtali)\add* \add regions\add*, but later, he’ll \add honour\add* the way of the sea—beyond the Yarden \add (Jordan)\add* \add river\add*—Galil of the nations.\x + \xo 9:1: \xt Mat 4:15.\x*
+\v 1 \add However,\add* it won’t not cover over those who are distressed. Previously he humiliated the Zevulun and Naftali \add (Naphtali)\add* \add regions\add*, but later, he’ll \add honour\add* the way of the sea—beyond the Yarden \add (Jordan)\add* \add river\add*—Galil \add (Galilee)\add* of the nations.\x + \xo 9:1: \xt Mat 4:15.\x*
 \s1 The coming king
 \q1
 \v 2 The people who walked in darkness have seen a \add powerful\add* light.
@@ -699,7 +699,7 @@
 \v 11 \add But\add* Yahweh will \add send\add* \add King\add* Retsin against them as an adversary,
 \q1 and will stir up their enemies—
 \q1
-\v 12 the Arameans on the east and the Pelishtim on the west,
+\v 12 the Arameans on the east and the Pelishtim \add (Philistines)\add* on the west,
 \q1 and they’ll \add be a big mouth that’ll gobble\add* Yisrael \add (Israel)\add* up.
 \q1 Even then, \add Yahweh’s\add* \add anger won’t subside\add*.
 \q1 He’ll \add still be taking action against them\add*.
@@ -907,7 +907,7 @@
 \v 13 \add Yisrael’s\add* \add (Israel’s; Heb. Efrayim)\add* jealousy will go, and Yehudah’s \add (Judah’s)\add* enemies will be \add eliminated\add*.
 \q1 \add Yisrael\add* will no longer be jealous of Yehudah, and Yehudah will no longer treat \add Yisrael\add* as enemies.
 \q1
-\v 14 They will swoop down the slopes to attack the Pelishtim on the west.
+\v 14 They will swoop down the slopes to attack the Pelishtim \add (Philistines)\add* on the west.
 \q1 Together they’ll plunder the peoples in the east.
 \q1 They’ll \add take over\add* Edom and Moav \add (Moab)\add*,
 \q1 and the Amonim will become their subjects.
@@ -1021,7 +1021,7 @@
 \q1
 \v 19 \add Yes,\add* that admirable Bavel \add (Babylon)\add* kingdom,
 \q1 the pride of the Kasdim \add (Chaldeans)\add*,
-\q1 will be destroyed by God like Sedom and Amorah \add (Gomorrah)\add* \add were\add*.\x + \xo 13:19: \xt Gen 19:24.\x*
+\q1 will be destroyed by God like Sedom \add (Sodom)\add* and Amorah \add (Gomorrah)\add* \add were\add*.\x + \xo 13:19: \xt Gen 19:24.\x*
 \q1
 \v 20 It’ll never be inhabited again,
 \q1 or lived in from \add one generation to the next\add*.
@@ -1148,7 +1148,7 @@
 \p
 \v 28 In the year that King Ahaz \add died\add*,\x + \xo 14:28: \xt 2Ki 16:20; 2Ch 28:27.\x* this \add message\add* came:
 \p
-\v 29 All you Pelishtim, don’t celebrate that the rod that struck you is \add now\add* broken,
+\v 29 All you Pelishtim \add (Philistines)\add*, don’t celebrate that the rod that struck you is \add now\add* broken,
 \q1 because out of the root of that snake, a viper will grow,
 \q1 and its \add result\add* will be a \add darting adder\add*.\x + \xo 14:29-31: \xt Jer 47:1-7; Eze 25:15-17; Yoel 3:4-8; Amos 1:6-8; Zeph 2:4-7; Zech 9:5-7.\x*
 \q1
@@ -1158,7 +1158,7 @@
 \q1 and it will kill your survivors.
 \p
 \v 31 Wail, \add you\add* gate. Cry out, \add you\add* city.
-\q1 Peleshet, all of you will melt away,
+\q1 Peleshet \add (Philistia)\add*, all of you will melt away,
 \q1 because smoke comes from the north,
 \q1 and no \add soldier\add* is alone in his ranks.
 \p
@@ -1480,7 +1480,7 @@
 \v 12 “The morning’s coming \add but\add* also the \add next\add* night. If you all want to ask, ask \add now\add*, \add then\add* come back \add again later\add*.”
 \s1 A message about Arav
 \p
-\v 13 A \add message\add* for Arav:
+\v 13 A \add message\add* for Arav \add (Arabia)\add*:
 \p You’ll all \add overnight\add* in Arav’s forest, you Dedani caravans.
 \q1
 \v 14 Bring water out to meet the thirsty.
@@ -1491,7 +1491,7 @@
 \p
 \v 16 Yahweh told me \add that\add* in exactly one year from now,
 \q1 like the end of the labourer’s \add contract\add*,
-\q1 all the greatness of Kedar \add in Arav\add* will \add come to an end\add*.
+\q1 all the greatness of Kedar \add in Arav\add* \add (Arabia)\add* will \add come to an end\add*.
 \q1
 \v 17 \add Only a few\add* of Kedar’s archers will remain from their warriors,
 \q1 because Yisrael’s \add (Israel’s)\add* god Yahweh has spoken.

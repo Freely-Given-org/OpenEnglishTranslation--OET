@@ -1,7 +1,7 @@
-\id DAN - Open English Translation—Readers’ Version (OET-RV) v0.2.22
+\id DAN - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.2.26
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 DAN
+\rem ESFM v0.7 DAN
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \h Daniyel
 \toc1 Daniyel (Daniel)
@@ -10,10 +10,12 @@
 \mt1 Daniyel
 \mt2 (Daniel)
 \is1 Introduction
-\ip This document is about \bk Daniyel\bk* (originally spelt as ‘Daniyyel’). He was captured as a young man in Yehudah/Judah and taken to serve in Bavel/Babylonia. He wrote this at a time when the Jewish people were suffering a lot of mocking and persecution by those who worshipped false gods. Daniyel became one of the highest officials in Bavel and we learn here about his obedience in serving God during the reigns of King Nevukadnetsar/Nebuchadnezzar, Belshatsar/Belshazzar, Dareyavesh/Darius, and Koresh/Cyrus. This document also has some brief but important sections telling about his three friends Hananyah, Mishael, and Azaryah (perhaps better known as Shadrak, Meyshak, and Aved-Nego).
+\ip This document is about \bk Daniyel\bk* (originally written in Hebrew as ‘Daniyyel’—also known by his Babylonian name Belteshatsar/Belteshazzar). He was captured as a young man in Yehudah/Judah and taken to serve in Bavel/Babylonia. He wrote this at a time when the Jewish people were suffering a lot of mocking and persecution by those who worshipped false gods. Daniyel became one of the highest officials in Bavel and we learn here about his obedience in serving God during the reigns of King Nevukadnetsar/Nebuchadnezzar, Belshatsar/Belshazzar, Dareyavesh/Darius, and Koresh/Cyrus. This document also has some brief but important sections telling about his three friends Hananyah, Mishael, and Azaryah (perhaps better known by their Babylonian names as Shadrak, Meyshak, and Aved-Nego).
 \ip God’s revelations which Daniyel prophesied are also included here, concerning the strengthening or destruction of other nations starting with Bavel. It’s also prophesied here about what would happen in the ‘end-times’.
 \ip One of the themes of this document is about how God determines everything that happens in this world. He’s the one who forms nations, and he’s the one who determines their end. He also looks after his people.
 \ip This document about Daniyel was written with around 44% written in Hebrew (1:1–2:4a; 8:1–12:13) and the middle 56% in Aramaic/Syrian (2:4b–7:28). (Modern Syria is in the former Aram region. Aramaic (Heb. Aramit) is most closely related to Hebrew, Syriac, and Phoenician, and was written in a script derived from the Phoenician alphabet.)
+\is1 Note about Kasdim/Chaldeans
+\ip Babylonians were the broader population of Babylonia centred around the city of Babylon, however the Kasdim/Chaldeans were originally West Semitic tribes who settled in the marshy far south of Babylonia (around the 11th–9th centuries BC). By the 600s BC, Kasdim/Chaldean rulers—like Nabopolassar and his son Nevukadnetsar/Nebuchadnezzar II—took the throne of Babylon and founded the Neo-Babylonian (or Kasdim/Chaldean) Empire. At that point, writers often used ‘Kasdim/Chaldean’ and ‘Babylonian’ interchangeably. By the time that this account about Daniyel was written (and also in later Greek/Roman writings), ‘Kasdim/Chaldeans’ also came to describe a class of scholars, astronomers, astrologers, and prophets.
 \iot Main components of this account
 \io1 God’s help for Daniyel and his friends \ior 1:1–6:28\ior*
 \io1 God’s revelations to Daniyel through visions \ior 7:1–12:13\ior*
@@ -21,7 +23,7 @@
 \io2 b. The ram and the goat \ior 8:1–9:27\ior*
 \io2 c. The heavenly messenger \ior 10:1–11:45\ior*
 \io2 d. The time of the end \ior 12:1-13\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \ms1 The account about Daniyel and his friends
@@ -31,7 +33,7 @@
 \v 1 In the third year of Yehudah’s \add (Judah’s)\add* King Yehoyakim’s reign, Bavel’s \add (Babylon’s)\add* King Nevukadnetsar \add (Nebuchadnezzar)\add* came to Yerushalem \add (Jerusalem)\add* and besieged \add the city\add*.\x + \xo 1:1: \xt 2Ki 24:1; 2Ch 36:5-7.\x*
 \v 2 \add After two years,\add* the master \add allowed King Yehoyakim to be defeated by\add* \add Nevukadnetsar\add* who then took some of the items out of the temple and took them to Shin’ar where he placed them in his god’s temple storerooms.\x + \xo 1:2-4: \xt 2Ki 20:17-18; 24:10-16; 2Ch 36:10; Isa 39:7-8.\x*
 \p
-\v 3 \add Some time later,\add* King \add Nevukadnetsar\add* commanded his chief official Ashpenaz to bring him some of the young Israeli men, from both their royal family and from \add some of the prominent families\add*.
+\v 3 \add Some time later,\add* King \add Nevukadnetsar\add* commanded his chief official Ashpenaz to bring \add in\add* some of the young Israeli men, from both \add their\add* royal family and from \add some of their prominent families\add*.
 \v 4 \add They had to be\add* good-looking young men without obvious defects, wise and well-educated, who would be competent for \add future\add* \add work\add* in the palace. They would be taught the language and literature of the Kasdim \add (Chaldeans)\add*,
 \v 5 and the king assigned a daily portion of food and wine for them \add from his own table\add*. They would be trained for three years \add before\add* \add entering the king’s service\add*.
 \v 6 Among the \add young men\add* from Yehudah \add who were chosen\add* were Daniyel, Hananyah, Mishael, and Azaryah,
@@ -54,22 +56,22 @@
 \v 18 At the end of \add the three years\add*\x + \xo 1:18: \xt 1:5.\x* when the king ordered them to be brought in, the chief official \add Ashpenaz\add* brought them in to King Nevukadnetsar \add (Nebuchadnezzar)\add*.
 \v 19 The king talked with \add each of\add* them and \add realised that\add* \add none of the others were as capable as\add* Daniyel, Hananyah, Mishael, and Azaryah, \add so they ended up in the king’s service\add*—
 \v 20 in every matter of wisdom and understanding which the king asked them about, he found them ten times better than all the magicians and astrologers \add from throughout\add* his entire kingdom.
-\v 21 Daniyel continued \add serving\add* there through to the first year of the reign of King Koresh \add (Cyrus)\add*.
+\v 21 (Daniyel continued \add serving\add* there through to the first year of the reign of King Koresh \add (Cyrus)\add*.)
 \c 2
 \s1 Nevukadnetsar’s dream
 \p
-\v 1 \add Back in\add* the second year of King Nevukadnetsar’s \add (Nebuchadnezzar’s)\add* reign, \add the king\add* had had some dreams that troubled him—leaving him unable to sleep.
+\v 1 In the second year of King Nevukadnetsar’s \add (Nebuchadnezzar’s)\add* reign, \add the king\add* had some dreams that troubled him—leaving him unable to sleep.
 \v 2 \add He\add* summoned the magicians, fortune-tellers, sorcerers, and \add astrologers\add* to \add explain\add* the dreams to \add him\add*, so they came in and stood in front of the king.
 \v 3 “I’ve had a dream,” the king told them, “and my spirit is \add anxious to understand\add* \add it\add*.”
-\v 4 The \add astrologers\add* spoke to the king in Aramaic \add (Syrian; Heb. Aramit)\add*,\f + \fr 8:1 \ft At this point, the original text switches from Hebrew to Aramaic/Syrian (right through until the end of chapter 7—around 56% of this document).\f* “Long live King Nevukadnetsar. Tell us what you dreamt, and then we’ll give you the interpretation.”
+\v 4 The \add astrologers\add* spoke to the king in Aramaic \add (Syrian; Heb. Aramit)\add*,\f + \fr 2:4b \ft At this point, the original text switches from Hebrew to Aramaic/Syrian (right through until the end of chapter 7—around 56% of this document).\f* “Long live King Nevukadnetsar. Tell us what you dreamt, and then we’ll give you the interpretation.”
 \p
-\v 5 “\add I’ve already made my decision\add*,” the king replied. “If you all can’t tell me the dream and \add then give\add* its interpretation, you’ll all be torn limb from limb and your houses made into a rubbish heap.
-\v 6 But if you all explain the dream and its interpretation, you’ll receive gifts from me, and a reward and great honour. So tell me the dream and its interpretation.”
+\v 5 “\add I’ve already made my decision\add*,” the king replied. “If none of you can tell me the dream and \add then give\add* its interpretation, you’ll all be torn limb from limb and your houses made into a rubbish heap.
+\v 6 But if you explain the dream and its interpretation, you’ll all receive gifts from me, and a reward and great honour. So tell me the dream and its interpretation.”
 \p
 \v 7 “Let the king tell his servants the dream,” they \add insisted\add*, “and we’ll give the interpretation.”
 \p
 \v 8 “I know for certain that you’re all trying to gain time,” the king answered. “\add However, I’ve made up my mind\add*
-\v 9 that if you all don’t \add tell me what my dream was\add*, \add then your fate is already clear\add* because you’ve \add obviously\add* agreed together to \add keep feeding me with lies and made-up stories until I give in\add*. So then, tell me what \add my\add* dream was, and then I’ll \add be confident\add* that you can give me its interpretation.”
+\v 9 that if you don’t \add tell me what my dream was\add*, \add then your fate is already clear\add* because you’ve all \add obviously\add* agreed together to \add keep feeding me with lies and made-up stories until I give in\add*. So then, tell me what \add my\add* dream was, and then I’ll \add be confident\add* that you can give me its interpretation.”
 \p
 \v 10 “There’s no one \add in the whole world who could tell\add* the king that,” the \add astrologers\add* answered the king. “No great and powerful king has asked any magician or enchanter or \add astrologer\add* to do that \add before\add*!
 \v 11 What you’re requesting, \add your majesty\add*, is difficult, and \add no human can tell you\add* \add what you dreamt\add*—only the gods.”
@@ -79,7 +81,7 @@
 \v 14 Areyok was the captain of the king’s guards who’d been sent to execute the Babylonian wise men, \add but\add* Daniyel spoke to him with \add wise and prudent\add* \add caution\add*.
 \p
 \v 15 He asked the king’s commander Areyok, “Why \add did the king come to that sudden decision\add*?” Areyok \add explained what had happened\add*,
-\v 16 \add so\add* Daniyel went to the king and requested some time so he would be able to give the interpretation to \add him\add*.
+\v 16 \add so\add* Daniyel went to the king and requested some time so he would be able to give \add him\add* the interpretation.
 \p
 \v 17 Then Daniyel went \add back\add* to his house and told his companions Hananyah, Mishael, and Azaryah
 \v 18 \add so\add* they \add might beg\add* for mercy from the god of the heavens concerning the mystery \add of the dream\add*, so that \add all of them\add* might not be executed along with the rest of the Babylonian wise men.
@@ -87,12 +89,12 @@
 \v 20 saying, “Let God’s name be blessed forever and ever, because \add all\add* wisdom and power belong to him.
 \v 21 He moves the times and seasons forwards. He removes \add some\add* kings and \add gives power to others\add*. It’s him who gives wisdom to the wise and knowledge to those who have understanding.
 \v 22 He reveals the deep and hidden things—he knows what is in the darkness, and the light lives with him.
-\v 23 Oh God of my ancestors, I thank you and praise you for the wisdom and power you have given to me. Now you’ve revealed to me what we asked you about because you’ve told us what the king is wanting to know.”
+\v 23 Oh God of my ancestors, I thank and praise you for the wisdom and power you’ve given to me. Now you’ve revealed to me what we asked you about, because you’ve told us what the king is wanting to know.”
 \s1 Daniyel explains the king’s dream
 \p
 \v 24 So Daniyel went to Areyok, the man that the king had appointed to execute Bavel’s \add (Babylon’s)\add* wise men, and told him, “Don’t hurt the wise men in Bavel. Take me in to the king and I’ll tell \add him\add* the \add dream and\add* \add its\add* interpretation.”
 \p
-\v 25 Areyok quickly took Daniyel in to the king and told him, “I’ve found a man among the exiles from Yehudah \add (Judah)\add* who will reveal the interpretation \add of your dream\add*.”
+\v 25 Areyok immediately took Daniyel in to the king and told him, “I’ve found a man among the exiles from Yehudah \add (Judah)\add* who’ll reveal the interpretation \add of your dream\add*.”
 \p
 \v 26 “Are you able to tell me the dream that I saw, and its interpretation?” the king \add asked\add* Daniyel (also called Belteshatsar \add (Belteshazzar)\add*).
 \p
@@ -105,49 +107,49 @@
 \v 32 The statue’s head was made of pure gold, its chest and arms were silver, its belly and thighs were bronze,
 \v 33 its legs were made of iron, and its feet were \add a combination\add* of iron and clay.
 \v 34 You continued looking until a stone was \add supernaturally\add* cut out \add from a mountain\add*, and it \add tumbled down and\add* struck the statue on its feet of iron and clay, and it smashed them to pieces.
-\v 35 Then the iron, the clay, the bronze, the silver, and the gold were crushed all at the same time and became like the \add small pieces of dry straw at harvest time in\add* the summer. Then the wind carried them away so that no trace of them could be found, \add but\add* the stone that struck the statue became a huge mountain that then filled the whole world.
+\v 35 Then the iron, the clay, the bronze, the silver, and the gold were all crushed at the same time and became like the \add small pieces of dry straw at harvest time in\add* the summer. Then the wind carried them away so that no trace of them could be found, \add but\add* the stone that struck the statue became a huge mountain that then filled the whole world.
 \p
 \v 36 “That was the dream, and \add now\add* we’ll tell the king its meaning:
-\v 37 You, \add your majesty\add*, are the king of kings who has been given the kingdom, the power, the strength, and the splendour by the god of the heavens.
+\v 37 You, \add your majesty\add*, are the king of kings who has been given the kingdom, power, strength, and splendour by the god of the heavens.
 \v 38 Wherever people live, he’s \add placed you in charge of\add* them, \add and\add* he’s \add even\add* put you over the animals in the countryside and the \add birds\add* in the skies, \add so\add* you’re the \add statue’s\add* gold head.
-\v 39 \add But another less prominent kingdom will follow yours\add*, then another kingdom of bronze to rule over all the earth \add after that\add*.
-\v 40 Then there’ll be a fourth kingdom that’s strong as iron—because iron crushes and shatters all things. Like an iron \add sledge-hammer\add* that smashes things into pieces, it will smash all those others into \add broken\add* pieces.
+\v 39 \add But another less prominent kingdom will follow yours\add*, then another kingdom of bronze to rule over the \add whole world\add* \add after that\add*.
+\v 40 Then there’ll be a fourth kingdom that’s as strong as iron, because iron crushes and shatters all things. Like an iron \add sledge-hammer\add* that smashes things into pieces, it will smash all those others into \add broken\add* pieces.
 \v 41 And as you saw the feet and toes, \add a mixture of iron and potter’s clay\add*, it will be a divided kingdom—some of the iron’s strength will be in it, just as you saw iron mixed with the soft clay.
-\v 42 As the feet were partly iron and partly clay, so that kingdom will be partly strong and partly \add weak\add*.
-\v 43 As you saw the iron mixed with soft clay, so \add various peoples will make alliances with each other\add*, but they won’t \add stick together\add* just as iron doesn’t \add integrate\add* with clay.
+\v 42 As the feet were partly iron and partly clay, so \add too\add* that kingdom will be partly strong and partly \add weak\add*.
+\v 43 As you saw the iron mixed with soft clay, so \add too\add* \add various peoples will make alliances with each other\add*, but they won’t \add stick together\add*, just as iron doesn’t \add integrate\add* with clay.
 \v 44 In the days of those kings, the god of the heavens will establish a kingdom that will never be destroyed or \add taken over by others\add*. It will crush all those kingdoms and put an end to them, \add but\add* it will stand forever.
 \v 45 Just as you saw that a stone was \add supernaturally\add* cut out of the mountain, and that it crushed the iron, the bronze, the clay, the silver, and the gold, the \add powerful\add* God has revealed to the king what will happen \add in the future\add*. The dream is true, and its interpretation is trustworthy.”
 \s1 Daniyel is rewarded by the king
 \p
 \v 46 Then King Nevukadnetsar \add (Nebuchadnezzar)\add* fell \add to his knees with his face to the ground to worship\add* Daniyel, and he commanded that a \add burnt\add* offering and incense be offered up to him.
 \v 47 The king said to Daniyel, “It’s true that your god is the god of gods and the master of masters, and the one who reveals mysteries, because you’ve been able to reveal this mystery.”
-\v 48 Then the king gave Daniyel high honours and gave him many great gifts, and he made him ruler over the whole Bavel \add (Babylon)\add* province and chief supervisor over all of Bavel’s wise men.
+\v 48 Then the king gave Daniyel high honours and many \add valuable\add* gifts, and he made him ruler over the whole Bavel \add (Babylonian)\add* province and chief supervisor over all of Bavel’s wise men.
 \v 49 Daniyel \add asked the king to appoint\add* Shadrak, Meyshak, and Aved-Nego over the administration of the Babylonian province, \add but\add* Daniyel remained at the king’s court.
 \c 3
 \s1 The command to worship the statue
 \p
-\v 1 King Nevukadnetsar \add (Nebuchadnezzar)\add* had a gold statue made that stood nearly thirty metres high and was almost three metres wide, and it was erected on the Dura plain in the Babylonian province.
+\v 1 \add Some time later,\add* King Nevukadnetsar \add (Nebuchadnezzar)\add* had a gold statue made that stood nearly thirty metres high and was almost three metres wide, and it was erected on the Dura plain in the Babylonian province.
 \v 2 Then King Nevukadnetsar sent for the \add various levels of\add* governors, the counsellors, the treasurers, the judges, the magistrates, and all the provincial officials, to all come to the dedication of the statue that \add he’d\add* erected.
 \v 3 \add So all those officials assembled in front of the statue that the king had set up, ready\add* for the dedication.
-\v 4 Then the herald loudly declared, “You peoples, nations, and languages are commanded
-\v 5 that any time you hear the sound of the horn, flute, lyre, \add harps\add*, \add pipes\add*, and \add other instruments\add*, you all must bow down and worship the gold statue that King Nevukadnetsar has erected.
+\v 4 Then the herald loudly declared, “You peoples, nations, and language \add groups\add* are commanded
+\v 5 that at any time you hear the sound of the horn, flute, lyre, \add harps\add*, \add pipes\add*, and \add other instruments\add*, you all must bow down and worship the gold statue that King Nevukadnetsar has erected.
 \v 6 \add Anyone who\add* \add refuses\add* to bow down and worship \add it\add* at that time, will be thrown into a blazing furnace.”
 \v 7 \add So when all those people who had gathered heard the sounds made by the musical instruments\add*, they all bowed down to worship the gold statue.
 \s1 Daniyel’s three friends get tattled on
 \p
 \v 8 \add But\add* some Chaldean \add astrologers\add* \add went to the king to make trouble for\add* the Yehudim \add (Jews)\add*.
 \v 9 They reported to King Nevukadnetsar \add (Nebuchadnezzar)\add*, “Long live the king.
-\v 10 Oh king, you’ve made a decree that every man who hears the sound of the \add musical instruments\add*, must bow down and worship the gold statue,
-\v 11 \add but\add* anyone who doesn’t bow and worship will be thrown into a fiery furnace.
+\v 10 Oh king, you’ve made a decree that everyone who hears the sound of the \add musical instruments\add*, must bow down and worship the gold statue,
+\v 11 and that anyone who doesn’t bow and worship will be thrown into a fiery furnace.
 \v 12 \add Now,\add* there are certain Yehudim who you’ve appointed over the administration of Bavel \add (Babylon)\add* province: Shadrak, Meyshak, and Aved-Nego. These men, \add your majesty\add*, \add don’t take any notice of\add* you: they don’t serve your \add gods\add*, or worship the gold statue that you’ve set up.”
 \p
 \v 13 Then Nevukadnetsar in a furious rage commanded that Shadrak, Meyshak, and Aved-Nego be \add arrested\add*. Then \add they\add* were brought to the king
 \v 14 \add who questioned\add* them, “Shadrak, Meyshak, and Aved-Nego, is it true that you won’t serve my gods or worship the gold statue that I set up?
-\v 15 Now if you’re ready, as soon as you hear the \add musical instruments\add* of music, if you all bow down and worship the statue I \add erected\add*, \add everything will be okay\add*. But if you don’t, you’ll immediately be thrown into a blazing hot furnace. \add Then what god could rescue you from my punishment\add*?”
+\v 15 Now if you’re ready, as soon as you hear the \add musical instruments\add*, if you all bow down and worship the statue I \add erected\add*, \add everything will be okay\add*. But if you don’t, you’ll immediately be thrown into a blazing hot furnace. \add Then what god could rescue you from my punishment\add*?”
 \p
 \v 16 “Oh Nevukadnetsar,” \add the three of them\add* answered the king, “we don’t need to answer \add that last question\add*.
-\v 17 \add If that’s what happens to us\add*, the god that we serve is able to rescue us from the blazing fire \add and from your punishment. He will save us,\add* \add your majesty\add*.
-\v 18 \add But just so it’s clear\add* \add your majesty\add*, even if he doesn’t, we won’t serve your gods or worship that gold statue.”
+\v 17 \add If that’s what happens to us\add*, the god that we serve is able to rescue us from the blazing fire \add and from your punishment. He’ll save us,\add* \add your majesty\add*.
+\v 18 \add But just so it’s clear\add*, \add your majesty\add*, even if he doesn’t, we won’t serve your gods or worship that gold statue.”
 \s1 Shadrak, Meyshak, and Aved-Nego thrown into the fire
 \p
 \v 19 \add That made Nevukadnetsar\add* \add (Nebuchadnezzar)\add* \add absolutely furious and it could be seen in his face\add*. He ordered that the furnace be made seven times hotter \add than usual\add*
@@ -156,18 +158,18 @@
 \v 22 \add Unfortunately\add*, because of the king’s insistent command, the furnace was extremely hot and the \add flames\add* killed the men who \add threw them in\add*,
 \v 23 \add but\add* Shadrak, Meyshak, and Aved-Nego fell into the \add roaring flames while still securely tied up\add*.
 \p
-\v 24 Then King Nevukadnetsar was startled and jumped up and asked his counsellors, “Wasn’t it three \add who were tied up\add* that were thrown \add there\add* into the middle of the fire?
+\v 24 Then King Nevukadnetsar was startled and jumped up and asked his counsellors, “Wasn’t \add there\add* three \add of them who were tied up\add* and thrown into the middle of the fire?
 \p “Certainly, \add your majesty\add*,” they replied.
 \p
 \v 25 “Look \add there, then\add*!” he responded. “I can see \em four\em* men walking in the middle of the fire, and they’re not tied up and they’re not hurt, and the fourth one looks like a \add young god\add*.”
 \p
-\v 26 Then Nevukadnetsar went over by the furnace door and \add called out\add*, “Shadrak, Meyshak, and Aved-Nego, servants of the Most High God, come out, and come over here!” Then \add the three men\add* walked out from the middle of the fire.
-\v 27 \add All the king’s officials\add* gathered \add around them\add* and saw that the fire \add hadn’t harmed them\add*—their hair wasn’t even singed, their cloaks weren’t damaged, and \add they didn’t even smell like smoke\add*.
+\v 26 Then Nevukadnetsar went over by the furnace door and \add called out\add*, “Shadrak, Meyshak, and Aved-Nego, servants of the most high god, come out, and come over here!” Then \add the three men\add* walked out from the middle of the fire.
+\v 27 \add All the king’s officials\add* gathered \add around them\add* and saw that the fire \add hadn’t harmed them\add*—their hair wasn’t even singed, their cloaks weren’t damaged, and \add they didn’t even smell of smoke\add*.
 \p
-\v 28 Nevukadnetsar \add spoke\add*, “\add Praise\add* the god of Shadrak, Meyshak, and Aved-Nego. He sent his angel and rescued his servants who \add had put their trust\add* in him. They \add took objection to\add* the king’s command \add at the cost of their own lives\add*, rather than serve or worship any god except their god.
-\v 29 I \add hereby\add* make a decree that any people, nation, or language that speaks anything offensive against the god of Shadrak, Meyshak, and Aved-Nego will have their \add houses\add* made into \add rubbish heaps\add* and they’ll \add be torn limb from limb\add*, because there’s no other god who’s able to save \add people\add* like that.”
+\v 28 Nevukadnetsar \add spoke\add*, “\add Praise\add* the god of Shadrak, Meyshak, and Aved-Nego. He sent his messenger and rescued his servants who \add had put their trust\add* in him. They \add took objection to\add* the king’s command \add at the cost of their own lives\add*, rather than serve or worship any god except their god.
+\v 29 I \add hereby\add* make a decree that any people, nation, or language \add group\add* that speaks anything offensive against the god of Shadrak, Meyshak, and Aved-Nego will have their \add houses\add* made into \add rubbish heaps\add* and they’ll \add be torn limb from limb\add*, because there’s no other god who’s able to save \add people\add* like that.”
 \p
-\v 30 Then the king \add gave\add* Shadrak, Meyshak, and Aved-Nego \add more important positions in Bavel\add* \add (Babylon)\add* \add province than they had before\add*.
+\v 30 Then the king \add gave\add* Shadrak, Meyshak, and Aved-Nego \add more important positions in Bavel\add* \add (Babylon)\add* \add province than they had had before\add*.
 \c 4
 \s1 Nevukadnetsar’s second dream
 \p
@@ -450,7 +452,7 @@
 \v 2 \add At that time\add*, I, Daniyel, had been mourning for three weeks.
 \v 3 I hadn’t eaten any tasty food or meat, \add and no wine had been near my lips\add*. I hadn’t even \add put any perfumed oil on\add* my hair or face during those three weeks.
 \p
-\v 4 Then on that day \add in late April\add*, I was \add standing\add* on the bank of the great river, i.e., the Hidekel.
+\v 4 Then on that day \add in late April\add*, I was \add standing\add* on the bank of the great river, i.e., the Hidekel \add (Tigris)\add*.
 \v 5 \add When\add* I looked \add up, to my surprise\add* there was a man \add there\add* dressed in linen with a belt of pure gold from Ufaz around his waist.\x + \xo 10:5-6: \xt Rev 1:13-15; 2:18; 19:12.\x*
 \v 6 His body \add sparkled\add* like \add a jewel\add*, his face was \add brilliant\add* like lightning, his eyes were like flaming torches, his arms and his feet were like the gleam of polished bronze, and his \add voice\add* was \add loud\add* like the sound of a \add huge crowd\add*.
 \p

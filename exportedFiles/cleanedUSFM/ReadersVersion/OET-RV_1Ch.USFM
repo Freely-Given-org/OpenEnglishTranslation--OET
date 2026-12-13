@@ -1,7 +1,7 @@
-\id 1CH - Open English Translation—Readers’ Version (OET-RV) v0.3.1
+\id 1CH - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.3.4
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 CH1
+\rem ESFM v0.7 CH1
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \h 1 Chronicles
 \toc1 1 Chronicles
@@ -21,7 +21,7 @@
 \io1 David’s kingdom \ior 11:1–29:30\ior*
 \io2 a. Wars and victories \ior 11:1–22:1\ior*
 \io2 b. Preparation for the temple construction \ior 22:2–29:30\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \s1 Adam’s descendants
@@ -40,7 +40,7 @@
 \v 9 Kush’s sons were Seva, Havilah, Savta, Raemah, and Savteka. Raemah’s sons were Sheva and Dedan.
 \v 10 Then Kush fathered Nimrod \add and\add* he became a mighty \add warrior\add*.
 \v 11 Mitsrayim was the ancestor of the Lud, the Anamim, the Lehavim, the Naftuhim,
-\v 12 the Patrusim, the Kasluhim, and the Kaftor people groups. (The Pelishtim descended from the Kasluhim people group.)
+\v 12 the Patrusim, the Kasluhim, and the Kaftor people groups. (The Pelishtim \add (Philistines)\add* descended from the Kasluhim people group.)
 \v 13 Kena’an’s first son was Tsidon, and then \add he was also the ancestor of the Hitim\add*,
 \v 14 the Yevusim, the Amorim, the Girgashim,
 \v 15 the Hivim, the Arkim, the Sinim,
@@ -436,7 +436,7 @@
 \v 74 From the Asher tribe \add they received these cities and\add* their nearby pastureland: Mashal, Avdon,
 \v 75 Hukok, and Rehov.
 \p
-\v 76 From the Naftali \add (Naphtali)\add* tribe \add they received these cities and\add* their nearby pastureland: Kedesh (in the Galil \add region\add*), Hamon, and Kiryatayim.
+\v 76 From the Naftali \add (Naphtali)\add* tribe \add they received these cities and\add* their nearby pastureland: Kedesh (in the Galil \add (Galilee)\add* \add region\add*), Hamon, and Kiryatayim.
 \p
 \v 77 Merari’s descendants \add received these cities and\add* their nearby pasturelands from the Zevulun tribe: Rimon and Tavor.
 \p
@@ -641,7 +641,7 @@
 \s4 Full kingdom
 \r (1 Sam. 31:1-13)
 \p
-\v 1 \add Now\add* the Pelishtim fought against Yisrael \add (Israel)\add*, and the Israeli \add men\add* fled \add away\add* from the Pelishtim, and \add many were killed\add* on Mt. Gilboa.
+\v 1 \add Now\add* the Pelishtim \add (Philistines)\add* fought against Yisrael \add (Israel)\add*, and the Israeli \add men\add* fled \add away\add* from the Pelishtim, and \add many were killed\add* on Mt. Gilboa.
 \v 2 Then the Pelishtim pursued Sha’ul \add (Saul)\add* and his sons, and \add they\add* \add killed\add* \add his\add* sons Yonatan \add (Jonathan)\add*, Avinadav, and Malkishua.
 \v 3 The battle against Sha’ul was very fierce, \add and then\add* the archers spotted him and wounded him.
 \v 4 Then Sha’ul said to his equipment carrier, “Draw your sword and pierce me with it, so those uncircumcised \add Pelishtim\add* \add can’t come here\add* and torture me.” But his equipment carrier was very scared and wasn’t willing to do it, so Sha’ul took \add his\add* sword and fell onto it.
@@ -650,7 +650,7 @@
 \v 7 \add When all the Israelis living\add* in the valley saw that \add the army\add* had fled, and that Sha’ul and his sons were dead, they abandoned their cities and fled. Then the Pelishtim came, and they lived there \add instead\add*.
 \p
 \v 8 The next day, \add when\add* the Pelishtim came to strip the dead, they found Sha’ul and his sons’ \add bodies\add* on Mt. Gilboa.
-\v 9 They stripped him and carried away his head and his armour. Then they sent \add messengers\add* all around the Pelishti \add regions\add* to take the news to their idols and the people.
+\v 9 They stripped him and carried away his head and his armour. Then they sent \add messengers\add* all around the Pelishti \add (Philistine)\add* \add regions\add* to take the news to their idols and the people.
 \v 10 They put his armour in the \add temple\add* of their gods, and they hung his head in \add their god\add* Dagon’s \add temple\add*.
 \v 11 \add When\add* everyone who lived \add back\add* in Yavesh in the Gilead \add region\add* heard about everything the Pelishtim had done to Sha’ul,
 \v 12 all the \add strong\add* \add men\add* \add took action\add* and \add retrieved\add* the corpses of Sha’ul and his sons, and brought them \add back\add* to Yavesh. Then they buried \add them\add* under the large tree in Yavesh, and they fasted for seven days.
@@ -677,11 +677,11 @@
 \v 10 The following were the leaders of David’s powerful warriors who, together with all of Yisrael \add (Israel)\add*, strengthened his kingdom and established him as king, \add just as\add* Yahweh had said.
 \v 11 \add So\add* these are David’s powerful warriors: Yashaveam (a Hakmoni \add and\add* the leader of the thirty), who once \add used\add* his spear against three hundred men in a single battle and killed them all.
 \v 12 Next was Eleazar (an Ahohi, son of Dodo) who was one of the \add top\add* three powerful warriors.
-\v 13 He was with David at Pas-Damim \add when\add* the Pelishtim had assembled there for battle \add near\add* a part of the countryside \add where barley was growing\add*. \add At first, the Israelis\add* fled from the Pelishtim,
+\v 13 He was with David at Pas-Damim \add when\add* the Pelishtim \add (Philistines)\add* had assembled there for battle \add near\add* a part of the countryside \add where barley was growing\add*. \add At first, the Israelis\add* fled from the Pelishtim,
 \v 14 \add but then\add* they took their stand in the middle of the \add barley\add* and \add proceeded to defeat\add* the Pelishtim \add as\add* Yahweh saved them through a stunning victory.
 \p
 \v 15 Then three of that top thirty went down to David, near the rock at Adulam’s cave. \add Meanwhile,\add* Pelishtim had encamped in the Refaim valley.
-\v 16 David was in that fortress then, and the Pelishti garrison was in Beyt-Lehem \add (Bethlehem)\add*,
+\v 16 David was in that fortress then, and the Pelishti \add (Philistine)\add* garrison was in Beyt-Lehem \add (Bethlehem)\add*,
 \v 17 and David \add was thirsty and asked\add*, “Who’ll get me water to drink from the well by the Beyt-Lehem gate?”
 \v 18 \add So those\add* three broke through the Pelishti camp, and they drew water from the well at the Beyt-Lehem gate, and they brought it back to David. \add But\add* David wasn’t willing to drink it, and he poured it out \add on the ground as an offering\add* to Yahweh.
 \v 19 “Far be it from me \add to drink this water\add* in front of my god,” he said. “Could I drink the blood of these men \add who risked\add* their lives to bring it?” \add So\add* he wasn’t \add prepared\add* to drink it. Those were \add some of the things\add* those three powerful warriors did.
@@ -743,7 +743,7 @@
 \p
 \v 18 Then \add the\add* spirit \add empowered\add* Amasay, the head of the thirty, \add and he said\add*: “To you, David, and with you, son of Yishay \add (Jesse)\add*: peace. Peace to you and peace to the one who helps you, because your god has helped you.” And David received them and appointed them as the heads of the troop.
 \p
-\v 19 \add Some men\add* from Menasheh \add (Manasseh)\add* \add joined\add* David when he \add accompanied\add* the Pelishtim to battle against \add King\add* Sha’ul \add (Saul)\add*. (\add But\add* \add David and his men\add* didn’t help \add the Pelishtim\add*, because the Pelishtim’ governors \add were advised\add* to send them away, \add as there was a worry that David would feel loyal to his former master, and hence turn on them\add*.)
+\v 19 \add Some men\add* from Menasheh \add (Manasseh)\add* \add joined\add* David when he \add accompanied\add* the Pelishtim \add (Philistines)\add* to battle against \add King\add* Sha’ul \add (Saul)\add*. (\add But\add* \add David and his men\add* didn’t help \add the Pelishtim\add*, because the Pelishtim’ governors \add were advised\add* to send them away, \add as there was a worry that David would feel loyal to his former master, and hence turn on them\add*.)
 \v 20 As \add David\add* was going to Tsiklag, \add the following men from Menasheh joined\add* him: Adnah, Yozavad, Yedieael, Mika’el, \add another\add* Yozavad, Elihu, and Tsiletay—the \add captains\add* of \add units of\add* thousands from Menasheh.
 \v 21 They helped David \add stand\add* against \add bands of raiders\add*, because they were all \add powerful warriors and military leaders\add*.
 \v 22 \add Every day more men joined\add* David to help him, until his army became very large, \add like the Israeli people group itself\add*.
@@ -820,7 +820,7 @@
 \s4 Full kingdom
 \r (2 Sam. 5:17-25)
 \p
-\v 8 \add When\add* the Pelishtim heard that David had been anointed as king over all of Yisrael \add (Israel)\add*, the entire Pelishti \add army\add* went up \add into the hill country\add* to \add eliminate\add* \add him\add*. David \add got that news and took his army out to meet them\add*.
+\v 8 \add When\add* the Pelishtim \add (Philistines)\add* heard that David had been anointed as king over all of Yisrael \add (Israel)\add*, the entire Pelishti \add (Philistine)\add* \add army\add* went up \add into the hill country\add* to \add eliminate\add* \add him\add*. David \add got that news and took his army out to meet them\add*.
 \v 9 \add Meanwhile,\add* the Pelishtim went and raided the Refaim valley,
 \v 10 and David asked God, “Should I \add take on\add* the Pelishtim, and will you give \add me victory over them\add*?”
 \p “Go \add ahead\add*,” Yahweh \add answered\add*, “and I’ll \add enable you to defeat them\add*.”
@@ -830,7 +830,7 @@
 \p
 \v 13 \add But\add* \add soon\add* the Pelishtim raided the valley again,
 \v 14 and David asked God’s \add advice\add* again. “Don’t go uphill after them,” God said, “\add but\add* circle around them and confront them in front of the balsam trees.
-\v 15 When you hear the sound of the marching in the tops of the balsam trees, \add that’s when you should attack\add*, because God will have gone out \add ahead of you\add* to strike down the Pelishti army.”
+\v 15 When you hear the sound of the marching in the tops of the balsam trees, \add that’s when you should attack\add*, because God will have gone out \add ahead of you\add* to strike down the Pelishti \add (Philistine)\add* army.”
 \v 16 \add So\add* David did just as God had told him, and he \add attacked\add* the Pelishtim from Giveon \add all the way to\add* Gezer.
 \v 17 \add So David’s reputation spread everywhere\add*, and Yahweh \add caused the other nations to be afraid of\add* him.
 \c 15
@@ -1046,7 +1046,7 @@
 \s4 Full kingdom
 \r (2 Sam. 8:1-18)
 \p
-\v 1 \add Sometime afterwards\add*, David \add attacked and defeated\add* the Pelishtim, \add subduing\add* them, and he \add captured the Pelishti city of Gat and its surrounding villages\add*.
+\v 1 \add Sometime afterwards\add*, David \add attacked and defeated\add* the Pelishtim \add (Philistines)\add*, \add subduing\add* them, and he \add captured the Pelishti\add* \add (Philistine)\add* \add city of Gat and its surrounding villages\add*.
 \v 2 Then he \add attacked and defeated\add* Moav \add (Moab)\add*, and the Moavim became servants to David—\add taking him\add* \add regular\add* tribute.
 \p
 \v 3 Next David \add attacked and defeated\add* King Hadadezer of Tsovah-Hamat, when \add that king had tried enforce his control\add* at the Perat \add (Euphrates)\add* \add river\add*.
@@ -1059,7 +1059,7 @@
 \p
 \v 9 When King Toeu from Hamat heard that David \add had defeated\add* King Hadadezer’s entire army from Tsovah,
 \v 10 he sent his son Hadoram to King David carrying various items of gold, silver, and bronze. \add Hadoram went\add* to ask \add David\add* for peace and to bless him because he’d fought against Hadadezer and struck him down, because Toeu had \add also\add* \add been at war\add* with Hadadezer.
-\v 11 King David set that apart as holy to Yahweh, along with the gold and silver that he’d brought back from \add other\add* nations: from Edom, from Moav \add (Moab)\add*, from the \add Amonim\add*, from the Pelishtim, and from \add the Amalekim\add*.
+\v 11 King David set that apart as holy to Yahweh, along with the gold and silver that he’d brought back from \add other\add* nations: from Edom, from Moav \add (Moab)\add*, from the \add Amonim\add*, from the Pelishtim \add (Philistines)\add*, and from \add the Amalekim\add*.
 \p
 \v 12 Avishay (whose \add mother\add* was Tseruyah) defeated Edom in the Salt valley, \add killing\add* eighteen thousand \add of them\add*.\x + \xo 18:12: \xt Psa 60 header.\x*
 \v 13 Then \add David\add* stationed garrisons in Edom, and all of Edom became his servants. And Yahweh saved David wherever he went.
@@ -1109,7 +1109,7 @@
 \s4 Full kingdom
 \r (2 Sam. 21:15-22)
 \p
-\v 4 \add Some time later,\add* war broke out with the Pelishtim at Gezer, then Sibkay the Hushati struck down Sipay, from the descendants of the Refaim, and they were subdued.
+\v 4 \add Some time later,\add* war broke out with the Pelishtim \add (Philistines)\add* at Gezer, then Sibkay the Hushati struck down Sipay, from the descendants of the Refaim, and they were subdued.
 \p
 \v 5 Then there was another battle with the Pelishtim, and Yair’s son Elhanan \add killed\add* Lahmi the brother of Galyat \add (Goliath)\add*\x + \xo 20:5: \xt 1Sam 17:4-7.\x* the Giti \add (that is, from Gat)\add*, even though his spear shaft was \add as thick\add* as the beam of a weaver’s \add loom\add*.
 \v 6 There was also war at Gat, where there was a \add very tall man with six fingers on each hand and six toes on each foot, who was also a descendant\add* of Rafa.
@@ -1278,7 +1278,7 @@
 \v 22 From the Yitshari: Shelomot.
 \li1 From Shelomot’s sons: Yahat.
 \li1
-\v 23 \add Hevron’s\add*\f + \fr 24:33 \ft Missing here in the Hebrew, but see \xt 1 Chr. 23:19\ft .\f* sons \add (in order)\add*: Yeriyah, Amaryah, Yahaziel, Yekameam
+\v 23 \add Hevron’s\add*\f + \fr 24:23 \ft Missing here in the Hebrew, but see \xt 1 Chr. 23:19\ft .\f* sons \add (in order)\add*: Yeriyah, Amaryah, Yahaziel, Yekameam
 \li1
 \v 24 From Uziel’s sons: Mikah.
 \li1 From Mikah’s sons: Shamir.

@@ -1,7 +1,7 @@
-\id MAT - Open English Translation—Readers’ Version (OET-RV) v0.6.31
+\id MAT - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.6.35
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 MAT
+\rem ESFM v0.7 MAT
 \rem WORDTABLE OET-LV_NT_word_table.tsv
 \h Matay
 \toc1 Matay (Matthew)
@@ -12,7 +12,7 @@
 \mt2 (Matthew)
 \is1 Introduction
 \is2 Author
-\ip The writer of this document was known in Greek as Matay, in Hebrew as Levi, and is most commonly known in English as Matthew. He was one of Yeshua’s twelve apprentices, and named by Halfay/Alphaeus his father. He was from Galil/Galilee but worked in Kafarnaoum/Capernaum as a tax-collector before he left that to follow Yeshua/Jesus. It’s possible that it was Yeshua who changed his name from Levi when he became a follower, and named him Matay which means ‘the gift of God’ in Hebrew.
+\ip The writer of this document was known in Greek as ‘Matay’, in Hebrew as ‘Levi’, and is most commonly known in English as ‘Matthew’. He was one of Yeshua’s twelve apprentices, and named by Halfay/Alphaeus his father. He was from Galil/Galilee but worked in Kafarnaoum/Capernaum as a tax-collector before he left that to follow Yeshua/Jesus. It’s possible that it was Yeshua who changed his name from Levi when he became a follower, and named him Matay which means ‘the gift of God’ in Hebrew.
 \is2 This account
 \ip Matay’s account starts by listing the ancestors of Yeshua, and then describes Yeshua’s birth, his immersion in water, and his temptation by the devil. He tells us about a lot of his preaching and teaching, and about how he healed many sick people in the Galil region. After that, Matay goes on to describe Yeshua’s trip down to Yerushalem/Jerusalem and what happened to him there. Then he explains what happened in Yeshua’s final week in Yerushalem, his execution on a stake, and his coming back to life.
 \ip This document tells how Yeshua is the messiah, promised by God to save the Yehudim/Jews, and all non-Jews who place their trust in him. So by means of him, God fulfills his promises to his people that were listed in the Old Testament.
@@ -25,7 +25,7 @@
 \io1 Yeshua’s trip from Galil to Yerushalem \ior 19:1–20:34\ior*
 \io1 Yeshua’s final week in Yerushalem \ior 21:1–27:66\ior*
 \io1 Yeshua comes back to life \ior 28:1-20\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \s1 The Jewish ancestors of the messiah
@@ -110,7 +110,7 @@
 \v 20 and said, “\add Get ready\add* and take the child and his mother \add back\add* to Yisrael \add (Israel)\add*, because the ones wanting \add to kill him\add* have died.”
 \v 21 \add So\add* \add Yosef\add* \add packed up\add* and took the child and his mother and went \add back\add* to Yisrael.
 \p
-\v 22 However, when he heard that Arkelaos was \add now\add* reigning over Yehudah \add (Judea,\add* instead of his father Herodes), and \add also\add* having been warned in a dream, he left \add Yehudah\add* and went \add north\add* to the Galil area.
+\v 22 However, when he heard that Arkelaos was \add now\add* reigning over Yehudah \add (Judea,\add* instead of his father Herodes), and \add also\add* having been warned in a dream, he left \add Yehudah\add* and went \add north\add* to the Galil \add (Galilee)\add* area.
 \v 23 \add Once he got there\add*, he settled into a town \add called\add* Nazaret \add (Nazareth)\add*, and so what had been spoken through the prophets would be fulfilled: “He’ll be called a person from Nazaret.”\f + \fr 2:23 \ft This is not a specific quote from the Hebrew Scriptures, but note that Matthew does say ‘the prophet\+bd s\+bd*’ (not ‘the prophet’). This could be: ¹A play on Hebrew ‘נצר’ from Yeshayah/Isaiah 11:1 where ‘branch/shoot’ (netser) is similar to ‘Natsaret’ (Nazaret/natsrat), ²a play on Shimshon/Samson the ‘Nazirite’ (נְזִיר) from Heroes/Judges 13:5,7, or ³just a slur on Yeshua being from insignificant Nazaret/Nazareth as per Yohan/John 1:46.\f*\x + \xo 2:23: \xt Mrk 1:24; Luk 2:39; Yhn 1:45.\x*
 \c 3
 \s1 Yohan-the-immerser’s preaching
@@ -136,7 +136,7 @@
 \s1 Yeshua gets immersed in the river
 \r (Mark 1:9-11; Luke 3:21-22)
 \p
-\v 13 Then \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* came \add down\add* from Galil to Yohan \add (John; Grk. Yoannes)\add* at the Yarden \add (Jordan)\add* \add river\add* to be immersed by him.
+\v 13 Then \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* came \add down\add* from Galil \add (Galilee)\add* to Yohan \add (John; Grk. Yoannes)\add* at the Yarden \add (Jordan)\add* \add river\add* to be immersed by him.
 \v 14 But \add Yohan\add* refused, saying, “It’s me who needs to be immersed by you, and \add yet\add* you’re coming to me?”
 \p
 \v 15 “\wj \+add Just\+add* allow it,\wj*” answered \nd Yeshua\nd*, “\wj because we need to do what righteousness requires.\wj*” \add So\add* \add Yohan\add* \add immersed\add* him.
@@ -167,7 +167,7 @@
 \s1 Yeshua begins his ministry
 \r (Mark 1:14-15; Luke 4:14-15)
 \p
-\v 12 When \add Yeshua\add* \add (Jesus; Grk. Yesus)\add* heard that Yohan \add (John; Grk. Yoannes)\add* had been \add arrested\add*,\x + \xo 4:12: \xt Mat 14:3; Mrk 6:17; Luk 3:19-20.\x* he withdrew \add up\add* to Galil.
+\v 12 When \add Yeshua\add* \add (Jesus; Grk. Yesus)\add* heard that Yohan \add (John; Grk. Yoannes)\add* had been \add arrested\add*,\x + \xo 4:12: \xt Mat 14:3; Mrk 6:17; Luk 3:19-20.\x* he withdrew \add up\add* to Galil \add (Galilee)\add*.
 \v 13 Then \add he moved from\add* Nazaret \add (Nazareth)\add* across to Kafarnaoum \add (Capernaum)\add* beside the lake,\x + \xo 4:13: \xt Yhn 2:12.\x* in the regions \add that had been given to the tribes\add* of Zevulun and Naftali \add (Naphtali)\add*,
 \v 14 so that what had been written by the prophet Yeshayah \add (Isaiah)\add* \add would come true\add*,
 \q1
@@ -184,7 +184,7 @@
 \s1 Yeshua calls his first four followers
 \r (Mark 1:16-20; Luke 5:1-11)
 \p
-\v 18 As \add Yeshua\add* \add (Jesus; Grk. Yesus)\add* walked beside Galil lake, he saw two brothers, Shim’on \add (Simon,\add* \add later\add* nicknamed ‘Rock’/Kefa \add (Peter; Grk. Petros)\add*) and Andreas, throwing a net into the \add water\add* because they were fishermen.
+\v 18 As \add Yeshua\add* \add (Jesus; Grk. Yesus)\add* walked beside Galil \add (Galilee)\add* lake, he saw two brothers, Shim’on \add (Simon,\add* \add later\add* nicknamed ‘Rock’/Kefa \add (Peter; Grk. Petros)\add*) and Andreas, throwing a net into the \add water\add* because they were fishermen.
 \v 19 “\wj Come \+add and follow\+add* me,\wj*” \add Yeshua\add* told them, “\wj and I’ll make you \+add into\+add* fishers of people.\wj*”
 \v 20 \add So\add* they left \add their\add* nets immediately and followed after him.
 \p
@@ -193,7 +193,7 @@
 \s1 Yeshua’s healing is very popular
 \r (Luke 6:17-19)
 \p
-\v 23 Then \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* went around all of Galil, teaching in their \add Jewish meeting halls\add* \add (Grk. synagogues)\add* and announcing the good message about the kingdom, and healing all the people’s \add diseases\add* and \add sicknesses\add*,\x + \xo 4:23: \xt Mat 9:35; Mrk 1:39.\x*
+\v 23 Then \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* went around all of Galil \add (Galilee)\add*, teaching in their \add Jewish meeting halls\add* \add (Grk. synagogues)\add* and announcing the good message about the kingdom, and healing all the people’s \add diseases\add* and \add sicknesses\add*,\x + \xo 4:23: \xt Mat 9:35; Mrk 1:39.\x*
 \v 24 and the news about that went all the way up to Aram \add (Syria)\add*. \add So\add* they brought all \add their\add* sick and diseased people to him, as well as those who were suffering or demon-possessed, along with those who had seizures or were paralysed, and \add Yeshua\add* healed them.
 \v 25 Large crowds from Galil and Dekapolis and Yerushalem \add (Jerusalem)\add*, and from all of Yehudah \add (Judea)\add* and even beyond the Yarden \add (Jordan)\add* \add river\add*, followed after \add Yeshua\add*.
 \c 5
@@ -558,7 +558,7 @@
 \v 12 \wj When you enter a home, bless it,\wj*
 \v 13 \wj and if the house is worthy of it, your peace is to come into it, but if not, your peace is to return to you.\wj*
 \v 14 \wj If there’s any that don’t accept you or don’t want to hear your messages, shake the dust off your feet as you leave that house or city,\x + \xo 10:14: \xt Acts 13:51.\x* \+add as a sign that you apprentices accept no responsibility for them\+add*.\wj*
-\v 15 \wj I can assure you that it’ll be more tolerable for the towns of Sedom and Amorah \+add (Gomorrah)\+add*\x + \xo 10:15: \xt Gen 19:24-28.\x* on the day of judgement than it will be for those places.\wj*\x + \xo 10:15: \xt Mat 11:24.\x*
+\v 15 \wj I can assure you that it’ll be more tolerable for the towns of Sedom \+add (Sodom)\+add* and Amorah \+add (Gomorrah)\+add*\x + \xo 10:15: \xt Gen 19:24-28.\x* on the day of judgement than it will be for those places.\wj*\x + \xo 10:15: \xt Mat 11:24.\x*
 \s1 The coming persecution
 \r (Mark 13:9-13; Luke 21:12-17)
 \p
@@ -637,7 +637,7 @@
 \v 20 Then \add Yeshua\add* \add (Jesus; Grk. Yesus)\add* began deriding the cities he’d done most of his miracles in, because they hadn’t turned away from their sins.
 \v 21 “\wj Korazin, you’re doomed. Beyt-Tsayda, you’re doomed. Because if the miracles that were done in you had been done in Tsor \+add (Tyre)\+add* and Tsidon \+add (Sidon)\+add*,\x + \xo 11:21: \xt Isa 23:1-18; Eze 26:1–28:26; Yoel 3:4-8; Amos 1:9-10; Zech 9:2-4.\x* they would have shown their turning away from their sins by wearing coarse cloth and showering themselves with ashes.\wj*
 \v 22 \wj However, I’m telling you \+add cities\+add* that it’ll be more tolerable for the people of Tsor and Tsidon on judgement day than it will be for you.\wj*
-\v 23 \wj Same with you, Kafarnaoum \+add (Capernaum)\+add*. You won’t be lifted up to heaven, but instead you’ll be sent down to hell,\x + \xo 11:23: \xt Isa 14:13-15.\x* because if the miracles which were done in you had been done in Sedom,\x + \xo 11:23: \xt Gen 19:24-28.\x* that city would still be here today.\wj*
+\v 23 \wj Same with you, Kafarnaoum \+add (Capernaum)\+add*. You won’t be lifted up to heaven, but instead you’ll be sent down to hell,\x + \xo 11:23: \xt Isa 14:13-15.\x* because if the miracles which were done in you had been done in Sedom \+add (Sodom)\+add*,\x + \xo 11:23: \xt Gen 19:24-28.\x* that city would still be here today.\wj*
 \v 24 \wj However, I’m telling you, \+add Kafarnaoum\+add*, that it’ll be more tolerable for the people of Sedom on judgement day than it will be for you.\wj*”\x + \xo 11:24: \xt Mat 10:15; Luk 10:12.\x*
 \s1 Yeshua’s load is light
 \r (Luke 10:21-22)
@@ -949,7 +949,7 @@
 \s1 The non-Jewish woman with amazing faith
 \r (Mark 7:24-30)
 \p
-\v 21 Then \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* left \add Galil\add* and went out to the districts of Tsor \add (Tyre)\add* and Tsidon \add (Sidon)\add*.
+\v 21 Then \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* left \add Galil\add* \add (Galilee)\add* and went out to the districts of Tsor \add (Tyre)\add* and Tsidon \add (Sidon)\add*.
 \v 22 Then, look, a woman from that area and of Kena’ani \add (Canaanite)\add* ancestry came to him and called out, “\nd Master\nd*, David’s descendant, my daughter is suffering from demon \add possession\add*.”
 \p
 \v 23 But \add Yeshua\add* didn’t even answer her. So his apprentices came up and suggested, “Send her away, because she’s still yelling out back there.”
@@ -965,7 +965,7 @@
 \v 28 “\wj Dear lady\wj*” \nd Yeshua\nd* answered, “\wj you have lots of faith, so what you asked for will become reality.\wj*” And so her daughter was healed that very hour.
 \s1 Yeshua heals many different afflictions
 \p
-\v 29 Then \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* left that place, and after walking along Galil lake, he climbed up a hill and sat down.
+\v 29 Then \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* left that place, and after walking along Galil \add (Galilee)\add* lake, he climbed up a hill and sat down.
 \v 30 Big crowds came up to him, bringing \add people who were\add* lame, maimed, blind, or mute, and many others, and they laid them down \add in front of\add* him, and he healed them.
 \v 31 The crowds marvelled, seeing people speaking who’d been mute, and maimed \add people\add* \add now\add* healthy, and lame \add people\add* walking, and blind \add people\add* \add now\add* seeing, and they praised Yisrael’s \add (Israel’s)\add* \nd God\nd*.
 \s1 The feeding of 4,000 families
@@ -1009,7 +1009,7 @@
 \s1 Kefa acknowledges Yeshua as God’s son
 \r (Mark 8:27-30; Luke 9:18-21)
 \p
-\v 13 When \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* arrived in the outskirts of Kaisareia-Filippi \add (Caesarea Philippi)\add*, he asked his apprentices, “\wj Who are people saying the son of humanity \+em is\+em*?\wj*”
+\v 13 When \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* arrived in the outskirts of Kaisareia \add (Caesarea)\add*-Filippi \add (Caesarea Philippi)\add*, he asked his apprentices, “\wj Who are people saying the son of humanity \+em is\+em*?\wj*”
 \p
 \v 14 “Some say Yohan-the-immerser \add come back to life\add*,” they answered, “but others say the \add promised prophet\add* Eliyah \add (Elijah)\add*, and others, Yirmiyah \add (Jeremiah)\add* or one of the other prophets.”\x + \xo 16:14: \xt Mat 14:1-2; Mrk 6:14-15; Luk 9:7-8.\x*
 \p
@@ -1076,7 +1076,7 @@
 \r (Mark 9:30-32; Luke 9:43b-45)
 \p
 \v 21 ◘
-\v 22 Another time when they were all together in Galil, \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* told them, “\wj The son of humanity is going to be handed over to the people,\wj*
+\v 22 Another time when they were all together in Galil \add (Galilee)\add*, \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* told them, “\wj The son of humanity is going to be handed over to the people,\wj*
 \v 23 \wj and they’re going to kill him, and then he’ll \+add come back to life\+add* on the third day.\wj*” \add Those listening\add* were very upset.
 \s1 Paying the temple tax
 \p
@@ -1149,7 +1149,7 @@
 \s1 Yeshua answers about divorce
 \r (Mark 10:1-12)
 \p
-\v 1 When \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* had finished \add saying those things\add*, he left Galil and went to the Yehudah \add (Judea)\add* regions on the other side of the Yarden \add (Jordan)\add* \add river\add*,
+\v 1 When \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* had finished \add saying those things\add*, he left Galil \add (Galilee)\add* and went to the Yehudah \add (Judea)\add* regions on the other side of the Yarden \add (Jordan)\add* \add river\add*,
 \v 2 and large crowds followed him, and he healed them.
 \p
 \v 3 Some \add people\add* from the \add Pharisee party\add* approached him to test him by asking, “Is there any cause for which a man can dismiss his wife?”
@@ -1284,7 +1284,7 @@
 \p
 \v 10 As they entered Yerushalem \add (Jerusalem)\add*, everyone in the city was stunned, asking, “Who is this?”
 \p
-\v 11 The crowds responded, “It’s the prophet \nd Yeshua\nd*—the prophet from Nazaret \add (Nazareth)\add* in Galil!”
+\v 11 The crowds responded, “It’s the prophet \nd Yeshua\nd*—the prophet from Nazaret \add (Nazareth)\add* in Galil \add (Galilee)\add*!”
 \s1 Anger aroused in the temple
 \r (Mark 11:15-19; Luke 19:45-48; Yhn 2:13-22)
 \p
@@ -1688,7 +1688,7 @@
 \r (Mark 14:27-31; Luke 22:31-34; Yhn 13:36-38)
 \p
 \v 31 Then \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* told them, “\wj All of you will flounder tonight concerning me, because it’s been written, ‘I’ll strike the shepherd and the flock will be scattered.’\wj*\x + \xo 26:31: \xt Zech 13:7.\x*
-\v 32 \wj But after I \+add come back to life\+add*, I’ll go to Galil ahead of you \+add apprentices\+add*.\wj*”\x + \xo 26:32: \xt Mat 28:16.\x*
+\v 32 \wj But after I \+add come back to life\+add*, I’ll go to Galil \+add (Galilee)\+add* ahead of you \+add apprentices\+add*.\wj*”\x + \xo 26:32: \xt Mat 28:16.\x*
 \p
 \v 33 “Even if all the others flounder,” answered Kefa \add (Peter; Grk. Petros)\add*, “I won’t.”
 \p
@@ -1698,7 +1698,7 @@
 \s1 Yeshua prays at Gethsaimanai
 \r (Mark 14:32-42; Luke 22:39-46)
 \p
-\v 36 Then they went together to a property named Gethsaimanai, where he told \add his\add* apprentices to sit down while \add he\add* went on a little further to pray.
+\v 36 Then they went together to a property named Gethsaimanai \add (Gethsemane)\add*, where he told \add his\add* apprentices to sit down while \add he\add* went on a little further to pray.
 \v 37 He took Kefa \add (Peter; Grk. Petros)\add*, Ya’akov \add (James)\add*, and Yohan \add (John; Grk. Yoannes)\add* with him, and then he was struck by feelings of sorrow and distress,
 \v 38 and told them, “\wj My soul is deathly sad. Stay here and look out for me.\wj*”
 \p
@@ -1753,7 +1753,7 @@
 \s1 Kefa disowns Yeshua
 \r (Mark 14:66-72; Luke 22:56-62; Yhn 18:15-18,25-27)
 \p
-\v 69 Meanwhile Kefa \add (Peter; Grk. Petros)\add* was sitting outside in the courtyard when a servant girl went up to him and said, “You were one of the \add people\add* with \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* from Galil.”
+\v 69 Meanwhile Kefa \add (Peter; Grk. Petros)\add* was sitting outside in the courtyard when a servant girl went up to him and said, “You were one of the \add people\add* with \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* from Galil \add (Galilee)\add*.”
 \p
 \v 70 But \add Kefa\add* disowned \add Yeshua\add* \add in front of\add* them all, saying, “I’ve got no idea what you’re talking about.”
 \v 71 Then he went out through the gate, but someone else saw him, and she told the others, “This man was with \nd Yeshua\nd* from Nazaret.”
@@ -1866,7 +1866,7 @@
 \p
 \v 54 The \add Roman\add* officer and his soldiers who were guarding \nd Yeshua\nd* were very frightened when they felt the earthquake and saw what happened, and said, “This man really was a son \nd of God\nd*!”
 \p
-\v 55 There were many women watching all that from a distance—they were the ones who’d followed \nd Yeshua\nd* from Galil and \add looked \+nd after\+nd*\add* him,\x + \xo 27:55-56: \xt Luk 8:2-3.\x*
+\v 55 There were many women watching all that from a distance—they were the ones who’d followed \nd Yeshua\nd* from Galil \add (Galilee)\add* and \add looked \+nd after\+nd*\add* him,\x + \xo 27:55-56: \xt Luk 8:2-3.\x*
 \v 56 including Miryam \add (Grk. Maria/Mariam)\add* from Magdala, Miryam the mother of Ya’akov and Yosef, and Zavday’s \add (Grk. Zebedaios’)\add* wife—the mother of Ya’akov and Yohan \add (John; Grk. Yoannes)\add*.
 \s1 Yeshua’s body is placed in a tomb
 \r (Mark 15:42-47; Luke 23:50-56; Yhn 19:38-42)
@@ -1896,7 +1896,7 @@
 \p
 \v 5 Then the messenger spoke to the women, “Don’t be scared, because I know you’re \add looking for\add* \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* who was executed on a tall post.
 \v 6 He isn’t here, because he \add came back to life\add*, just like he said he would. Go inside and see the place where his \add body\add* was lying,
-\v 7 and then leave straight away and go and tell his apprentices that he’s \add come back to life\add* and will go ahead of you all to Galil. You’ll see him when you get there. Listen, I’ve told you \add now\add*.”
+\v 7 and then leave straight away and go and tell his apprentices that he’s \add come back to life\add* and will go ahead of you all to Galil \add (Galilee)\add*. You’ll see him when you get there. Listen, I’ve told you \add now\add*.”
 \p
 \v 8 \add So\add* they went off quickly with a mixture of fear and incredible happiness, and ran \add back\add* to tell \add Yeshua’s\add* apprentices.
 \p
@@ -1913,7 +1913,7 @@
 \s1 Yeshua commissions his apprentices as missionaries
 \r (Mark 16:14-18; Luke 24:36-49; Yhn 20:19-23; Acts 1:6-8)
 \p
-\v 16 The eleven apprentices travelled up to Galil to the hill that \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* had \add previously\add* told them to go to,\x + \xo 28:16: \xt Mat 26:32; Mrk 14:28.\x*
+\v 16 The eleven apprentices travelled up to Galil \add (Galilee)\add* to the hill that \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* had \add previously\add* told them to go to,\x + \xo 28:16: \xt Mat 26:32; Mrk 14:28.\x*
 \v 17 and when they saw him there, they \add immediately\add* bowed down to the ground, even though their minds \add weren’t sure\add* \add that it was really him\add*.
 \v 18 Then \nd Yeshua\nd* \add came closer\add* and told them, “\wj I’ve been given authority over both heavenly and earthly affairs,\wj*
 \v 19 \wj so I want you to leave here and go and train apprentices in every country,\x + \xo 28:19: \xt Acts 1:8.\x* immersing them \+add in water\+add* with the \+add authority\+add* of the father and the son and the holy \+nd spirit\+nd*.\wj*

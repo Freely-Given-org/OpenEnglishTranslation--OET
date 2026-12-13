@@ -1,7 +1,7 @@
-\id EST - Open English Translation—Readers’ Version (OET-RV) v0.2.10
+\id EST - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.2.12
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 EST
+\rem ESFM v0.7 EST
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \h Ester
 \toc1 Ester (Esther)
@@ -17,12 +17,12 @@
 \io1 Haman’s threat to the Yehudim \ior 3:1–5:14\ior*
 \io1 Haman’s execution \ior 6:1–7:10\ior*
 \io1 The Jewish people destroy their enemies \ior 8:1–10:3\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \s1 Empress Vashti refuses Emperor Ahashverosh
 \p
-\v 1 The following events happened during the reign of \add Emperor\add* Ahashverosh \add (Ahasuerus/Xerxes)\add*.\x + \xo 1:1: \xt Ezr 4:6.\x* (\add Also known as King Ahashverosh,\add* \add he\add* ruled the 127 provinces \add of Paras\add* \add (Persia)\add* \add extending\add* from Hodu to Kush \add (Ethiopia)\add*.)
+\v 1 The following events happened during the reign of \add Emperor\add* Ahashverosh \add (Ahasuerus/Xerxes)\add*.\x + \xo 1:1: \xt Ezr 4:6.\x* (\add Also known as King Ahashverosh,\add* \add he\add* ruled the 127 provinces \add of Paras\add* \add (Persia)\add* \add extending\add* from Hodu \add (India)\add* to Kush \add (Ethiopia)\add*.)
 \v 2 In those days, \add he\add* ruled his empire from Shushan \add (Susa)\add*,\f + \fr 1:2 \ft Known as ‘Susa’ in many 20th century translations, even though earlier English translations often got it correct.\f* city.
 \p
 \v 3 In the third year of his reign, he hosted a celebration for all of his officials and for every important person who worked for him, the wealthy landowners, the officials of the provinces, as well as the officers who served in the army of the \add combined empire\add* of Paras and Maday \add (Media)\add*. He was present in person
@@ -219,7 +219,7 @@
 \v 7 Then king Ahashverosh said to Queen Ester and to Mordekai the Yehudi \add (Jew)\add*, “Listen, I’ve given the house of Haman to Ester, and they’ve executed him on the pole because he attempted to destroy the Yehudim.
 \v 8 But as you \add both\add* know, no one can revoke a letter that has my name and my official seal on it. So this is what you should do: write \add a new letter\add* to help the Yehudim, as you think best and put my name on it and seal the letter with my signet ring.”
 \p
-\v 9 It was now June, and the king sent for his scribes and they wrote a letter to the Yehudim containing everything that Mordekai dictated. It was also addressed to royal officials, and to the governors and leaders in each province. The empire had 127 provinces, extending all the way from Hodu \add in the east\add* to Kush \add (Ethiopia)\add* \add in the west\add*. \add The scribes wrote\add* to every province using its own alphabet and to each people group in its own language, and to the Yehudim in their language and using their alphabet.
+\v 9 It was now June, and the king sent for his scribes and they wrote a letter to the Yehudim containing everything that Mordekai dictated. It was also addressed to royal officials, and to the governors and leaders in each province. The empire had 127 provinces, extending all the way from Hodu \add (India)\add* \add in the east\add* to Kush \add (Ethiopia)\add* \add in the west\add*. \add The scribes wrote\add* to every province using its own alphabet and to each people group in its own language, and to the Yehudim in their language and using their alphabet.
 \v 10 The letters were written in King Ahashverosh’ name, and \add each one\add* was sealed with the king’s signet ring. Then the letters were distributed by mounted couriers riding on swift horses bred from the royal mares.
 \p
 \v 11 The letters stated that the king permitted the Yehudim in each and every city to get together and defend themselves, and what’s more to destroy, kill, and annihilate all the forces of any people or province hostile to them, including women and children, and \add then\add* to plunder their possessions.

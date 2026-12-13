@@ -1,7 +1,7 @@
-\id COL - Open English Translation—Readers’ Version (OET-RV) v0.2.4
+\id COL - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.2.7
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 COL
+\rem ESFM v0.7 COL
 \rem WORDTABLE OET-LV_NT_word_table.tsv
 \h Kolossai
 \toc1 Kolossai (Colossae)
@@ -20,7 +20,7 @@
 \io1 The work of the messiah \ior 1:15–2:19\ior*
 \io1 The new life in the messiah \ior 2:20–4:6\ior*
 \io1 Concluding remarks \ior 4:7-18\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \p
@@ -159,7 +159,7 @@
 \v 14 The dear doctor Lukas \add (Luke)\add*\x + \xo 4:14: \xt 2Tim 4:11; Phm 24.\x* greets you all, as does Demas.\x + \xo 4:14: \xt 2Tim 4:10; Phm 24.\x*
 \p
 \v 15 Give my greetings to the \add brothers and sisters\add* in Laodikeia, and to Numfa and the assembly \add that meets\add* in her house,
-\v 16 and whenever my letter gets read to you all, make sure that it’s also read to those from the assembly in Laodikeia, and that you all \add also\add* read \add their\add* letter.
+\v 16 and whenever my letter gets read to you all, make sure that it’s also read to those from the assembly in Laodikeia, and that you all \add also\add* read \add their\add* \jmp letter|link-href="https://freely-given.org/OBD/OET/byDoc/LAO.htm#bookIntro"\jmp*.\f + \fr 4:16 \ft Most scholars and translations understand the letter mentioned here as written \em to\em* the Laodiceans (by Paulos), even though literal wording can sound like it came \em from\em* Laodicea, because \jmp the letter states|link-href="https://Freely-Given.org/OBD/par/LAO/C1V20.htm#Top"\jmp* that it was meant to be shared with Colossae.\f*
 \v 17 Tell Arkippos\x + \xo 4:17: \xt Phm 2.\x* to make sure to fulfil the duties that \nd Yahweh\nd* gave him to do.
 \p
 \v 18 \sig I, Paulos, am writing this \+add final\+add* greeting in my own handwriting. Remember me \+add here\+add* in chains.\sig*

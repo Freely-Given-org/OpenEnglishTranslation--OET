@@ -1,7 +1,7 @@
-\id GEN - Open English Translation—Readers’ Version (OET-RV) v0.3.1
+\id GEN - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.3.5
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 GEN
+\rem ESFM v0.7 GEN
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \h Genesis
 \toc1 Genesis
@@ -27,7 +27,7 @@
 \io1 The descendants of Esav/Esau \ior 36:1-43\ior*
 \io1 Yosef and his brothers \ior 37:1–45:28\ior*
 \io1 The Ivrim in Mitsrayim \ior 46:1–50:26\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \s1 The six days of creation
@@ -39,7 +39,7 @@
 \v 5 God named the light \em daytime\em*, and the darkness he named \em nighttime\em*. Then evening came, and \add later\add* morning came, \add and that was the end of the\add* first day.
 \p
 \v 6 Then God said, “Let there be a \add large space\add*\f + \fr 1:6 \ft The Hebrew word here is sometimes translated ‘firmament’ (from the Latin Vulgate), or even ‘dome’, but God names it as ‘sky’ in v8 so it’s obviously not intended to be anything solid-like.\f* in the middle of the waters, and let it separate the two lots of waters.”\x + \xo 1:6-8: \xt 2Pe 3:5.\x*
-\v 7 \add So\add* God made the \add large space\add* and separated between the waters that were underneath from the waters that were above it.\f + \fr 1:6 \ft It’s not clear how large or wide this separation is: if the waters below are the oceans (as distinct from subterranean water), then the waters above could be anything from rain clouds in the atmosphere, to water in space or at the edge of the universe or somewhere??? (Song/Psalm 148:4 refers to ‘the waters that are above the heavens/skies’.)\f* Everything happened \add exactly\add* as he commanded,
+\v 7 \add So\add* God made the \add large space\add* and separated between the waters that were underneath from the waters that were above it.\f + \fr 1:7 \ft It’s not clear how large or wide this separation is: if the waters below are the oceans (as distinct from subterranean water), then the waters above could be anything from rain clouds in the atmosphere, to water in space or at the edge of the universe or somewhere??? (Song/Psalm 148:4 refers to ‘the waters that are above the heavens/skies’.)\f* Everything happened \add exactly\add* as he commanded,
 \v 8 and \add he\add* named the \add space\add* \em sky\em*. Then evening came, and \add later\add* morning came, \add and that was the end of\add* the second day.
 \p
 \v 9 Then God said, “Let the waters under the sky be gathered to one place, and let the dry ground appear.” Everything happened \add exactly\add* as he commanded,
@@ -90,7 +90,7 @@
 \v 11 The first \add river\add* was named Pishon, and it winds around through the entire region of Havilah, where there’s gold.
 \v 12 The gold from there is \add very pure\add*, and there’s also \add a type of fragrant resin\add* and onyx \add gemstones\add* there.
 \v 13 The second river was named Gihon, and it winds through the entire region of Kush \add (Ethiopia)\add*.
-\v 14 The third river was named Hidekel, and it flowed east of the Ashur \add (Assyria)\add* \add region\add*, and then the fourth river was \add named\add* Perat \add (Euphrates)\add*.
+\v 14 The third river was named Hidekel \add (Tigris)\add*, and it flowed east of the Ashur \add (Assyria)\add* \add region\add*, and then the fourth river was \add named\add* Perat \add (Euphrates)\add*.
 \p
 \v 15 Yahweh God took the man and put him in the garden at Eden to cultivate and maintain it
 \v 16 and instructed him, “You can eat as much \add fruit\add* as you want from any tree in the garden,
@@ -413,7 +413,7 @@
 \p
 \v 2 Yefet’s \add (Japheth’s)\add* sons were Gomer, Magog, Maday, Yavan, Tuval, Meshek, and Tiras.
 \v 3 Gomer’s sons were Ashkenaz, Rifat, and Togarmah.
-\v 4 Yavan’s sons were Elishah and Tarshish, and Kitim\f + \fr 10:1 \ft These names ending with ‘-im’ (the Hebrew plural) are possibly the names of the ensuing \+em tribes\+em* (e.g., ‘Kittites’) and not the individuals. (Similarly for v13-14.)\f* and Dodanim.
+\v 4 Yavan’s sons were Elishah and Tarshish, and Kitim\f + \fr 10:4 \ft These names ending with ‘-im’ (the Hebrew plural) are possibly the names of the ensuing \+em tribes\+em* (e.g., ‘Kittites’) and not the individuals. (Similarly for v13-14.)\f* and Dodanim.
 \v 5 From \add all\add* those \add descendants\add*, people spread out into areas near the coast, each group with their own language, and with \add all\add* the clans making up their nations.
 \s2 Ham’s descendants
 \p
@@ -426,13 +426,13 @@
 \v 12 and Resen, between Nineveh and the large city of Kelah.
 \p
 \v 13 Mitsrayim fathered Ludim, Anamim, Lehavim, Naftuhim,
-\v 14 Patrusi, and Kasluhim (who the Pelishtim came from), and Kaftorim.
+\v 14 Patrusi, and Kasluhim (who the Pelishtim \add (Philistines)\add* came from), and Kaftorim.
 \p
 \v 15 Kena’an \add (Canaan)\add* fathered Tsidon his firstborn, then Het,\f + \fr 10:15 \ft The ancestor of the Hitim.\f*
 \v 16 Yevusi, Amori, Girgashi.
 \v 17 Hivi, Arki, Sini,
 \v 18 Arvadi, Tsemari, and Hamati. Later on, the Kena’an clans spread in all directions
-\v 19 and their border went from Tsidon toward Gerar as far as Azah \add (Gaza)\add*, and then toward Sedom, Amorah \add (Gomorrah)\add*, Admah, and Tsevoim, as far as Lesha.
+\v 19 and their border went from Tsidon toward Gerar as far as Azah \add (Gaza)\add*, and then toward Sedom \add (Sodom)\add*, Amorah \add (Gomorrah)\add*, Admah, and Tsevoim, as far as Lesha.
 \v 20 Those are Ham’s descendants according to their clans, languages, regions, and nations.
 \s2 Shem’s descendants
 \p
@@ -541,7 +541,7 @@
 \p
 \v 8 \add So\add* Avram said to Lot, “Let’s not have quarrelling between you and I, or between yours herdsmen and mine, because we’re \add relatives\add*.
 \v 9 Isn’t the whole land available to you? So let’s separate. If you go to the left then I’ll go right, or if you go to the right then I’ll go left.”
-\v 10 Lot looked \add all around\add* and saw that all the Yarden \add (Jordan)\add* \add river valley\add* plain was well-watered through towards Tsoar, \add just\add* like Yahweh’s garden\x + \xo 13:10: \xt Gen 2:10.\x* \add had been\add* before \add he\add* destroyed Sedom and Amorah \add (Gomorrah)\add*, and like Mitsrayim \add (Egypt)\add*.
+\v 10 Lot looked \add all around\add* and saw that all the Yarden \add (Jordan)\add* \add river valley\add* plain was well-watered through towards Tsoar, \add just\add* like Yahweh’s garden\x + \xo 13:10: \xt Gen 2:10.\x* \add had been\add* before \add he\add* destroyed Sedom \add (Sodom)\add* and Amorah \add (Gomorrah)\add*, and like Mitsrayim \add (Egypt)\add*.
 \v 11 Lot chose all of the Yarden plain for himself, and so \add he\add* travelled to the east and they separated from each other.
 \v 12 \add So\add* Avram settled in Kena’an \add (Canaan)\add*, and Lot settled in the cities of the plain and moved his tents as far as Sedom.
 \v 13 \add However,\add* the people of Sedom were extremely wicked, \add constantly\add* disobeying Yahweh.
@@ -556,7 +556,7 @@
 \s1 Five kings defend against four attackers
 \p
 \v 1 At the time when Amrafel was king of Shin’ar, Areyok was king of Elasar, Kedorla’omer was king of Eylam, and Tid’al was king of the Goyim,
-\v 2 they went to war against Bera king of Sedom, Birsha king of Amorah \add (Gomorrah)\add*, Shin’av king of Admah, Shem’ever king of Tsevoim, and the king of Bela (also known as Tsoar).
+\v 2 they went to war against Bera king of Sedom \add (Sodom)\add*, Birsha king of Amorah \add (Gomorrah)\add*, Shin’av king of Admah, Shem’ever king of Tsevoim, and the king of Bela (also known as Tsoar).
 \v 3 Those latter five \add kings\add* joined forces in the Siddim valley (\add also\add* known as the Salt \add (Dead)\add* sea valley).
 \v 4 They had been subject to \add King\add* Kedorla’omer for twelve years, but in the thirteenth year they rebelled.
 \p
@@ -570,14 +570,14 @@
 \v 11 Then \add the four attacking kings\add* took all the \add peoples’\add* possessions from Sedom and Amorah and all their food and left.
 \s1 Avram rescues Lot
 \p
-\v 12 Avram’s nephew Lot and all his possessions also got taken because he was living in Sedom \add city\add*,
+\v 12 Avram’s nephew Lot and all his possessions also got taken because he was living in Sedom \add (Sodom)\add* \add city\add*,
 \v 13 \add but\add* someone who escaped came and reported \add that news\add* to Avram the Ivri \add (Hebrew)\add*. \add At that time,\add* Avram was \add still\add* living by the terebinth trees of Mamre the Amori, the brother of Eshkol and the brother of Aner, and the three of them had formed an alliance \add together\add*.
 \v 14 When Avram heard that his nephew had been taken captive, he led out his 318 trained men who’d \add all\add* been born in his house, and he pursued his enemies as far as Dan \add town\add*.
 \v 15 During the night, \add Avram\add* split in his slaves into groups and they attacked \add the four kings and their soldiers\add* and pursued them to Hovah (north of Damesek \add (Damascus)\add*).
 \v 16 They were able to bring back all the possessions, as well as his nephew Lot and his possessions, and also the women and the \add other\add* people \add who’d been captured\add*.
 \s1 Malki-Tsedek blesses Avram
 \p
-\v 17 After \add Avram\add* returned from \add defeating\add* Kedorla’omer and his allied kings, the king of Sedom went out to meet \add Avram\add* in Shaveh valley (also called the king’s valley) .
+\v 17 After \add Avram\add* returned from \add defeating\add* Kedorla’omer and his allied kings, the king of Sedom \add (Sodom)\add* went out to meet \add Avram\add* in Shaveh valley (also called the king’s valley) .
 \v 18 Then Malki-Tsedek \add (Melchizedek)\add* the king of Shalem brought out bread and wine—he was a priest to the most high God.\x + \xo 14:18-20: \xt Heb 7:1-10.\x*
 \v 19 \add Malki-Tsedek\add* blessed \add Avram\add*, saying:
 \q1 “May Avram be blessed by the most high God,
@@ -587,7 +587,7 @@
 \q1 who enabled you to defeat your enemies.”
 \m Then \add Avram\add* gave to \add Malki-Tsedek\add* a tenth of everything \add he had recovered\add*.
 \p
-\v 21 Then the king of Sedom said to Avram, “Give my people back to me, but keep the possessions for yourself.”
+\v 21 Then the king of Sedom \add (Sodom)\add* said to Avram, “Give my people back to me, but keep the possessions for yourself.”
 \p
 \v 22 \add But\add* Avram said to the king of Sedom, “I promise by Yahweh, most high God, the owner of heaven and earth,
 \v 23 that I won’t take anything of yours, not even the strap of a sandal, so that you won’t \add be able to\add* say that it was you who made \add me\add* wealthy.
@@ -722,7 +722,7 @@
 \p “No, because you did laugh,” he said.
 \s1 Avraham bargains with Yahweh about Sedom
 \p
-\v 16 Then the \add three\add* men got up \add to leave\add* and looked down toward Sedom, and Avraham went with them to \add see\add* them off.
+\v 16 Then the \add three\add* men got up \add to leave\add* and looked down toward Sedom \add (Sodom)\add*, and Avraham went with them to \add see\add* them off.
 \v 17 Then Yahweh said \add to himself\add*, “Should I hide what I’m about to do from Avraham?
 \v 18 \add His descendants\add* are certainly going to become a great and mighty nation, and all the nations of the earth will be blessed through him \add and them\add*,
 \v 19 because I’m aware that he’ll command his children and his household after him, and they’ll follow Yahweh’s path by their \add right\add* and just behaviour, so that Yahweh will bring about for Avraham what he’s said to him.”
@@ -756,7 +756,7 @@
 \c 19
 \s1 Sexual depravity in Sedom
 \p
-\v 1 \add So\add* the two messengers arrived at Sedom in the evening, and Lot was sitting at the city gate. When Lot saw them, he got up to meet them and knelt down in front of them with \add his\add* face to the ground.
+\v 1 \add So\add* the two messengers arrived at Sedom \add (Sodom)\add* in the evening, and Lot was sitting at the city gate. When Lot saw them, he got up to meet them and knelt down in front of them with \add his\add* face to the ground.
 \v 2 Then he said, “Listen, my masters: Come with me to your slave’s home and wash your feet and stay the night. Then you can get up early and continue on your way.”
 \p But they said, “No, rather we’ll \add just\add* spend the night in the street.”
 \v 3 However, \add Lot\add* insisted, so they followed him \add off the main road\add* and went into his house. Then he prepared a feast for them and baked unleavened bread, and they ate.
@@ -792,7 +792,7 @@
 \s1 The destruction of Sedom and Amorah/Gomorrah
 \p
 \v 23 The sun had already risen by the time Lot \add and family\add* reached Tsoar.
-\v 24 Then Yahweh rained burning sulfur down onto Sedom and Amorah \add (Gomorrah)\add*,\x + \xo 19:24-25: \xt Mat 10:15; 11:23-24; Luk 10:12; 17:29; 2Pe 2:6; Yud 7.\x*
+\v 24 Then Yahweh rained burning sulfur down onto Sedom \add (Sodom)\add* and Amorah \add (Gomorrah)\add*,\x + \xo 19:24-25: \xt Mat 10:15; 11:23-24; Luk 10:12; 17:29; 2Pe 2:6; Yud 7.\x*
 \v 25 and he destroyed those cities and all their inhabitants as well, as all of the plain including all the vegetation.
 \v 26 \add But\add* \add Lot’s\add* wife who was following him looked back and she turned into a pillar of salt.\x + \xo 19:26: \xt Luk 17:32.\x*
 \p
@@ -884,7 +884,7 @@
 \v 30 “Because I want you to take them,” \add Avraham\add* insisted. “I want them to be the verification that it was \em me\em* who dug this well.”
 \v 31 So that’s why the place was named ‘Be’er-Sheva’ \add (Beersheba,\add* \add which means ‘Well of the seven’ or ‘Well of the oath’)\add*, because that’s where the two of them made their agreement.
 \p
-\v 32 \add So\add* the agreement was made at Be’er-Sheva, then Avimelek and Pikol, the commander of his army, got up and returned \add home\add* to the Pelishti region.
+\v 32 \add So\add* the agreement was made at Be’er-Sheva, then Avimelek and Pikol, the commander of his army, got up and returned \add home\add* to the Pelishti \add (Philistine)\add* region.
 \v 33 Then \add Avraham\add* planted a tamarisk tree there at Be’er-Sheva, and he prayed to Yahweh, the god of eternity.
 \v 34 Then Avraham continued his stay in the Pelishti region for quite some time.
 \c 22
@@ -1113,7 +1113,7 @@
 \c 26
 \s1 Yitshak moves to Gerar
 \p
-\v 1 Then there was a famine in the region (a different one from the earlier famine that was in the days of Avraham) so Yitshak \add (Isaac)\add* \add moved\add* to Gerar, \add the region of\add* Avimelek, the Pelishtim king.
+\v 1 Then there was a famine in the region (a different one from the earlier famine that was in the days of Avraham) so Yitshak \add (Isaac)\add* \add moved\add* to Gerar, \add the region of\add* Avimelek, the Pelishtim \add (Philistines)\add* king.
 \v 2 Then Yahweh appeared to \add Yitshak\add* and told him, “Don’t go down to Mitsrayim \add (Egypt)\add*—stay in the area that I’ll tell you.
 \v 3 Stay as a guest in this region, and I’ll be with you and bless you, because I’ll give all this \add land\add* to you and to your descendants, and I’ll confirm the oath that I made to your father Avraham.\x + \xo 26:3-4: \xt Gen 22:16-18.\x*
 \v 4 I’ll multiply your \add descendants\add* \add to be as numerous\add* as the stars in the sky, and I’ll give all this region to them. And all the nations on the earth will be blessed through your \add descendants\add*,
@@ -1121,7 +1121,7 @@
 \p
 \v 6 \add So\add* Yitshak settled \add there\add* in Gerar.
 \v 7 Then the men of the place asked about his wife, and he said, “She’s my sister,”\x + \xo 26:7: \xt Gen 12:13; 20:2.\x* because he was afraid to say, “She’s my wife.” He was thinking, “What if the men in this place kill me because Rivkah is so beautiful to look at.”
-\v 8 Then when he’d been in that area for quite a while, the Pelishti King Avimelek looked down from a window and saw that \add to his surprise\add*, Yitshak was laughing \add together\add* with his wife Rivkah.
+\v 8 Then when he’d been in that area for quite a while, the Pelishti \add (Philistine)\add* King Avimelek looked down from a window and saw that \add to his surprise\add*, Yitshak was laughing \add together\add* with his wife Rivkah.
 \v 9 \add So\add* Avimelek called for Yitshak and said, “Hey, she’s really your wife! So how could you say, ‘She’s my sister’?”
 \p “Because I said \add to myself\add*, ‘I might die because of her.’,” Yitshak replied.
 \p
@@ -1130,7 +1130,7 @@
 \p
 \v 12 Then Yitshak \add planted a crop\add* in that land and Yahweh blessed him and gave him one hundred times as much as he’d planted.
 \v 13 Hence he became \add wealthier\add* and that repeated until \add eventually\add* he was \add very powerful\add*.
-\v 14 He \add also\add* owned sheep and goats, and cattle, and many slaves. \add Because\add* the Pelishtim \add now\add* envied him,
+\v 14 He \add also\add* owned sheep and goats, and cattle, and many slaves. \add Because\add* the Pelishtim \add (Philistines)\add* \add now\add* envied him,
 \v 15 they blocked up all the wells that his father’s slaves had dug when his father Avraham had been alive, and they filled them with dirt.
 \p
 \v 16 Then \add King\add* Avimelek told Yitshak, “You all \add need to\add* leave this area because you’ve become more powerful than us.”
@@ -1818,7 +1818,7 @@
 \p
 \v 27 When the time came for \add Tamar\add* to give birth, wow, \add she was going to have twins\add*.
 \v 28 \add While\add* she was giving birth, one \add of the babies poked\add* out a hand and the midwife tied a scarlet thread \add around its wrist\add*, saying, “This one came out first.”
-\v 29 \add However,\add* it pulled its hand back in, then wow, its brother \add was delivered first\add*. Then she\f + \fr 38:28 \ft It’s not clear from the text who ‘she’ was—either the mother or the midwife. Similarly, the ‘he’ in the next sentence (and in the next verse) is presumably the father.\f* said, “How \add did you manage to\add* break out first?” So he named him ‘Perets’ \add (which means ‘break out’)\add*.
+\v 29 \add However,\add* it pulled its hand back in, then wow, its brother \add was delivered first\add*. Then she\f + \fr 38:29 \ft It’s not clear from the text who ‘she’ was—either the mother or the midwife. Similarly, the ‘he’ in the next sentence (and in the next verse) is presumably the father.\f* said, “How \add did you manage to\add* break out first?” So he named him ‘Perets’ \add (which means ‘break out’)\add*.
 \v 30 After that, his brother who had the scarlet thread on his \add wrist\add* was delivered, and he named him Zerah.
 \c 39
 \s1 Yosef and Potifar’s wife

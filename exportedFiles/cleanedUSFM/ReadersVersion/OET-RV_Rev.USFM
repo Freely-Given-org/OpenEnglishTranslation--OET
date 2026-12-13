@@ -1,7 +1,7 @@
-\id REV - Open English Translation—Readers’ Version (OET-RV) v0.2.14
+\id REV - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.2.18
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 REV
+\rem ESFM v0.7 REV
 \rem WORDTABLE OET-LV_NT_word_table.tsv
 \h Revelation
 \toc1 Revelation
@@ -26,7 +26,7 @@
 \io1 The final judgement \ior 20:11-15\ior*
 \io1 The new sky and earth, and the new Yerushalem \ior 21:1–22:5\ior*
 \io1 Ending \ior 22:6-21\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \p
@@ -68,7 +68,7 @@
 \v 3 \add I’m aware that\add* you’ve endured and even suffered \add persecution\add* because you’ve \add believed in\add* me, but you’ve never given up.
 \v 4 However, I do have something against you: you’ve abandoned the love that you first had.
 \v 5 So \add now, you need to\add* remember where you’ve fallen from, and repent and repeat how you behaved at the beginning, but if you don’t, I’ll come to you and if you don’t repent, I’ll remove your lampstand from its place.
-\v 6 But you do have this going for you: you hate what the \add disciples of\add* Nikolaos are doing,\f + \fr 2:7 \ft Nicolaus’ disciples ate food that had been sacrificed to idols and committed sexual sins.\f* just like I do.
+\v 6 But you do have this going for you: you hate what the \add disciples of\add* Nikolaos are doing,\f + \fr 2:6 \ft Nikolaos’ disciples ate food that had been sacrificed to idols and committed sexual sins.\f* just like I do.
 \p
 \v 7 Everyone who wants to understand needs to listen to what \add God’s\add* \nd spirit\nd* is saying to the assemblies.
 \p I will grant \add the right\add* to eat from the tree \add that gives\add* life\x + \xo 2:7: \xt Gen 2:9; Rev 22:2.\x* in \nd God’s\nd* paradise\x + \xo 2:7: \xt Eze 28:13; 31:8 (LXX).\x* to everyone who overcomes.”
@@ -210,7 +210,7 @@
 \v 6 Then I heard \add something\add* like a voice from among the four living creatures that said, “A kilo of wheat for a day’s pay, or \add $three kilograms\add* of barley for the same price. But don’t harm the oil and wine \add supplies\add*.”
 \p
 \v 7 When \add the lamb\add* broke the fourth seal, I heard the voice of the fourth living creature saying, “Come.”
-\v 8 Then I looked, and wow, there was a green horse. The one sitting on it was named ‘Death’, and Haidais was \add sitting\add* behind him. They were given authority over a quarter of the earth: to execute people with the sword, with famine, with death, and with the wild animals on the earth.\x + \xo 6:8: \xt Eze 14:21.\x*
+\v 8 Then I looked, and wow, there was a green horse. The one sitting on it was named ‘Death’, and Haidais \add (Hades)\add* was \add sitting\add* behind him. They were given authority over a quarter of the earth: to execute people with the sword, with famine, with death, and with the wild animals on the earth.\x + \xo 6:8: \xt Eze 14:21.\x*
 \p
 \v 9 When \add the lamb\add* broke the fifth seal, under the altar I saw the souls of everyone who had been killed because of \nd God’s\nd* word and because of the testimony that they had upheld.
 \v 10 Those souls called out loudly, “You, master, \add always do what is right\add* and \add decide what is right\add*! So please condemn and punish the people on the earth who killed us.”
@@ -328,7 +328,7 @@
 \v 6 Those witnesses have the power to stop the rain so that it doesn’t rain while they’re speaking out,\x + \xo 11:6: \xt 1Ki 17:1.\x* and they have power to turn \add rivers and lakes\add* into blood,\x + \xo 11:6: \xt Exo 7:17-19.\x* and to damage the earth with every type of disaster just as often as they want.\x + \xo 11:6: \xt 1Sam 4:8.\x*
 \p
 \v 7 When \add the two witnesses\add* have finished speaking out, the creature that comes up from the deep, dark pit\x + \xo 11:7: \xt Dan 7:7; Rev 13:5-7; 17:8.\x* will attack them. It’ll overpower them\x + \xo 11:7: \xt Dan 7:21.\x* and \add then\add* kill them.
-\v 8 Their \add corpses\add* will \add lie\add* on the road of the great city, which in spiritual terms is called Sedom\x + \xo 11:8: \xt Isa 1:9-10.\x* and/or Mitsrayim \add (Egypt)\add*—where their \nd master\nd* was executed \add by being nailed to\add* a stake.\x + \xo 11:8: \xt Jhn 20:25.\x*
+\v 8 Their \add corpses\add* will \add lie\add* on the road of the great city, which in spiritual terms is called Sedom \add (Sodom)\add*\x + \xo 11:8: \xt Isa 1:9-10.\x* and/or Mitsrayim \add (Egypt)\add*—where their \nd master\nd* was executed \add by being nailed to\add* a stake.\x + \xo 11:8: \xt Jhn 20:25.\x*
 \v 9 People from every nation and \add tribe\add* and language will look at their corpses for three and a half days and will prevent their corpses from being put into a tomb.
 \v 10 Those who are living on the earth will be happy about it and celebrate and send gifts to each another because those two prophets had tormented them,
 \v 11 but after three and a half days, \nd God’s\nd* breath of life will enter into them and they’ll stand up.\x + \xo 11:11: \xt Eze 37:10.\x* The people who see that will be terrified.
@@ -450,7 +450,7 @@
 \q1 “What you do, \nd Yahweh God\nd*, ruler over everything,
 \q2 is powerful and marvellous.
 \q1 Your ways PATHS? are fair and honest,
-\q2 king of the ages.\f + \fr 15:2 \ft TC: There’s a textual variant here where some manuscripts have ‘εθνων’ (nations) and other readings instead of the older reading: ‘αἰώνων’ (ages).\f*
+\q2 king of the ages.\f + \fr 15:3 \ft TC: There’s a textual variant here where some manuscripts have ‘εθνων’ (nations) and other readings instead of the older reading: ‘αἰώνων’ (ages).\f*
 \q1
 \v 4 Who will \add refuse\add* to respect you, \nd Yahweh\nd*,
 \q2 and honour your name?\x + \xo 15:4: \xt Jer 10:7.\x*
@@ -489,7 +489,7 @@
 \p
 \v 15 (“Listen, I am coming \add unexpectedly\add* like a thief!\x + \xo 16:15: \xt Mat 24:43-44; Luk 12:39-40; Rev 3:3.\x* It’ll be good for the ones who are alert and with their clothes ready so they won’t have to walk around naked and exposed.”)
 \p
-\v 16 Then \add the demons’ spirits\add* gathered \add the rulers\add* at the place called Harmagedon in Hebrew.\x + \xo 16:16: \xt 2Ki 23:29; Zech 12:11.\x*
+\v 16 Then \add the demons’ spirits\add* gathered \add the rulers\add* at the place called Harmagedon \add (Armageddon)\add* in Hebrew.\x + \xo 16:16: \xt 2Ki 23:29; Zech 12:11.\x*
 \p
 \v 17 The \em seventh\em* \add messenger\add* poured out his bowl onto the air and a loud voice came out from the throne in the temple saying, “It’s \add now\add* done.”
 \v 18 Then there was \add lightning\add* and \add thunder\add* and \add other\add* sounds, and a terrible earthquake, such as had not happened since people had been on the earth. Such a powerful earthquake, so massive!\x + \xo 16:18: \xt Rev 8:5; 11:13,19.\x*
@@ -628,7 +628,7 @@
 \p
 \v 11 Then I saw a large white throne with someone sitting on it.\x + \xo 20:11-12: \xt Dan 7:9-10.\x* Earth and sky fled from his presence but they couldn’t find \add where to go\add*.
 \v 12 Then I saw the dead—both prominent people and the lowly—standing before the throne, and \add some\add* books were opened and then another book was opened—the book of life.\x + \xo 20:12: \xt Dan 12:1.\x* Then the dead were judged from the things written in the books according to what they’d done.
-\v 13 The sea gave up the dead in it, and ‘death’ and Haidais gave up the dead in them, and then every one of them was judged according to what they’d done.
+\v 13 The sea gave up the dead in it, and ‘death’ and Haidais \add (Hades)\add* gave up the dead in them, and then every one of them was judged according to what they’d done.
 \v 14 Then ‘death’ and Haidais were thrown into the lake of fire. That’s the second death—the lake of fire,
 \v 15 and anyone whose \add name\add* couldn’t be found in the book of life was thrown into that lake of fire.
 \c 21

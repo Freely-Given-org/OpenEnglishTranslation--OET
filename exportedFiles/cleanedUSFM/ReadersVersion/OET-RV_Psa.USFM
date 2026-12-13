@@ -1,7 +1,7 @@
-\id PSA - Open English Translation—Readers’ Version (OET-RV) v0.5.0
+\id PSA - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.5.5
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 PSA
+\rem ESFM v0.7 PSA
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \h Songs
 \toc1 Songs
@@ -13,7 +13,7 @@
 \is1 Introduction
 \ip This collection of \bk Songs\bk* includes songs, poems, chants, and prayers, that the Ivrim used in their meditation and worship, and then those eventually got added to this collection. We have chosen not to use the name ‘Psalms’ which comes from the Greek word ‘ψαλμός’ which means ‘a song sung to the harp’, because most English readers don’t even know that meaning. The title ‘Songs’ isn’t perhaps ideal, but does at least suggest that they were sung, read, or chanted with music.
 \ip There are many classes of the songs for believers in Yahweh: there are songs of praising and worshipping Yahweh, there are prayers requesting help or rescue from situations, requesting forgiveness, songs thanking or blessing Yahweh, and requests to curse their enemies. These prayers are sometimes personal and sometimes on behalf of the entire nation.
-\ip Seven of these songs/poems are acrostic poems, i.e., the first verse starts with the first Hebrew letter (alef) and the second with the second Hebrew letter (beyt), etc. We have chosen to display those Hebrew letters to help the English reader understand that there is that acrostic background to the poem. The seven songs are \jmp Song 25|link-href="../byC/PSA_C25.htm#Top"\jmp*, \jmp Song 34|link-href="../byC/PSA_C34.htm#Top"\jmp*, \jmp Song 37|link-href="../byC/PSA_C37.htm#Top"\jmp*, \jmp Song 111|link-href="../byC/PSA_C111.htm#Top"\jmp*, \jmp Song 112|link-href="../byC/PSA_C112.htm#Top"\jmp*, the longest \jmp Song 119|link-href="../byC/PSA_C119.htm#Top"\jmp*, and \jmp Song 145|link-href="../byC/PSA_C145.htm#Top"\jmp*.
+\ip Seven of these songs/poems are acrostic poems, i.e., the first verse starts with the first Hebrew letter (alef) and the second with the second Hebrew letter (beyt), etc. We have chosen to display those Hebrew letters to help the English reader understand that there is that acrostic background to the poem. The seven songs are \jmp Song 25|link-href="https://Freely-Given.org/OBD/OET/byC/PSA_C25.htm#Top"\jmp*, \jmp Song 34|link-href="https://Freely-Given.org/OBD/OET/byC/PSA_C34.htm#Top"\jmp*, \jmp Song 37|link-href="https://Freely-Given.org/OBD/OET/byC/PSA_C37.htm#Top"\jmp*, \jmp Song 111|link-href="https://Freely-Given.org/OBD/OET/byC/PSA_C111.htm#Top"\jmp*, \jmp Song 112|link-href="https://Freely-Given.org/OBD/OET/byC/PSA_C112.htm#Top"\jmp*, the longest \jmp Song 119|link-href="https://Freely-Given.org/OBD/OET/byC/PSA_C119.htm#Top"\jmp*, and \jmp Song 145|link-href="https://Freely-Given.org/OBD/OET/byC/PSA_C145.htm#Top"\jmp*.
 \ip Yeshua/Jesus and other contributors to \bk The Messianic Update\bk* (The New Testament) used these songs and valued this collection for use in church worship since the beginning.
 \ip The one hundred and fifty songs are divided into five sub-collections.
 \iot Main components of this collection
@@ -23,7 +23,7 @@
 \io1 Fourth collection: Songs \ior 90–106\ior*
 \io1 Fifth collection: Songs \ior 107–150\ior*
 \im There are a hundred and fifty songs, poems, and prayers in this collection that were used by the Ivrim in their worship. Many seem to have been written in the time of King David and others around the time of the end of David’s kingdom. These songs and prayers are still important today for use by Jewish believers in their worship. These songs reveal the inner emotions of the author like anger and sorrow, happiness and trusting, and hope.
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \cl Song
 \c 1
@@ -784,7 +784,7 @@
 \q1 He saved me because he was pleased with me.
 \q1
 \v 20 Yahweh has rewarded me because \add I’ve done nothing wrong\add*.
-\q1 He has restored me because \add I’m innocent\add*.
+\q1 He has restored me because \add I’m innocent\add*,
 \q1
 \v 21 because I’ve \add followed\add* Yahweh’s \add instructions\add*
 \q1 and haven’t acted wickedly towards my god.
@@ -2964,7 +2964,7 @@
 \q1 \add but\add* I will trust in you.
 \c 56
 \s1 The praying due trusting of God
-\d For the musical director: a song\f + \fr 56:0 \ft In Hebrew, ‘miktam’ is perhaps the name of this class of song.\f* by David, written when the Pelishtim captured him at Gat.\x + \xo 56:0: \xt 1Sam 21:11-15.\x* To be sung to the tune of “A dove on distant oak trees”.
+\d For the musical director: a song\f + \fr 56:0 \ft In Hebrew, ‘miktam’ is perhaps the name of this class of song.\f* by David, written when the Pelishtim \add (Philistines)\add* captured him at Gat.\x + \xo 56:0: \xt 1Sam 21:11-15.\x* To be sung to the tune of “A dove on distant oak trees”.
 \q1
 \v 1 Be merciful to me, God, because \add men\add* are attacking me.
 \q1 \add Those\add* who fight me press \add their\add* assault all day \add long\add*.
@@ -3012,7 +3012,7 @@
 \q1 because I \add come to you to be safe\add* until these troubles are over.
 \q1 I stay under your wings for protection until this destruction is over.
 \q1
-\v 2 I will cry to the highest God—
+\v 2 I will cry to the highest god—
 \q1 to God, who \add ensures that I get justice\add*.
 \q1
 \v 3 He will send help from heaven and rescue me,
@@ -3037,7 +3037,7 @@
 \q1 I’ll wake up the dawn.
 \q1
 \v 9 My master, I’ll give thanks to you among the peoples.
-\q1 I’ll sing praises to you among the nations.
+\q1 I’ll sing praises to you among the nations,
 \q1
 \v 10 because your loyal commitment is great—reaching to the heavens,
 \q1 and your faithfulness to the clouds.
@@ -3172,7 +3172,7 @@
 \q1
 \v 8 Moav \add (Moab)\add* is my wash-basin.
 \q1 I’ll toss my shoe on Edom \add to indicate my ownership of it\add*.
-\q1 I’ll shout triumphantly because of Peleshet.”
+\q1 I’ll shout triumphantly because of Peleshet \add (Philistia)\add*.”
 \q1
 \v 9 Who will bring me into the \add fortified\add* city?
 \q1 Who will lead me to Edom?
@@ -3201,7 +3201,7 @@
 \v 4 Let me live in your tent forever.
 \q1 Let me \add find protection\add* under the shelter of your wings. \qs (\+add Instrumental break\+add*.)\qs*
 \q1
-\v 5 because you, God, have heard my promises.
+\v 5 \add Yes,\add* you, God, have heard my promises.
 \q1 You’ve given me the inheritance \add that’s given to\add* those who honour you.
 \q1
 \v 6 You’ll \add prolong\add* the king’s life—
@@ -3455,9 +3455,9 @@
 \d For the musical director: a praise song \add to be accompanied by\add* stringed instruments.
 \q1
 \v 1 May God be gracious to us and bless us,
-\q1 and \add show kindness towards\add* us \qs (\+add Instrumental break\+add*.)\qs*
+\q1 and \add show kindness towards\add* us. \qs (\+add Instrumental break\+add*.)\qs*
 \q1
-\v 2 so that those living on earth will know what you’re like.
+\v 2 Then those living on earth will know what you’re like.
 \q1 All the nations will \add learn about\add* your salvation.
 \q1
 \v 3 Let the peoples praise you, God.
@@ -4301,7 +4301,7 @@
 \q1 and they would return and earnestly look for him.
 \q1
 \v 35 They would \add call to mind\add* that God was their \add security\add*
-\q1 and that the highest God was their rescuer.
+\q1 and that the highest god was their rescuer.
 \q1
 \v 36 But they’d flatter him with their mouth,
 \q1 and lie to him with their words.
@@ -4367,7 +4367,7 @@
 \q1 and assigned them their inheritance.
 \q1 He settled the Israeli tribes in their tents.\x + \xo 78:55: \xt Josh 11:16-23.\x*
 \q1
-\v 56 \add Yet\add* they challenged and defied the highest God
+\v 56 \add Yet\add* they challenged and defied the highest god
 \q1 and didn’t \add obey\add* his solemn commands.
 \q1
 \v 57 They were unfaithful and acted treacherously like their ancestors.
@@ -4628,7 +4628,7 @@
 \q1 of Moav \add (Moab)\add* and the Hagrim,
 \q2
 \v 7 Geval, Amon, Amalek,
-\q1 and also Peleshet and the inhabitants of Tsor \add (Tyre)\add*.
+\q1 and also Peleshet \add (Philistia)\add* and the inhabitants of Tsor \add (Tyre)\add*.
 \q2
 \v 8 Ashur \add (Assyria)\add* also has joined with them.
 \q1 They have become an arm for the descendants of Lot. \qs (\+add Instrumental break\+add*.)\qs*
@@ -4815,7 +4815,7 @@
 \v 3 Wonderful things are said about you, city of God. \qs (\+add Instrumental break\+add*.)\qs*
 \q1
 \v 4 “I mention Rahav and Bavel \add (Babylon)\add* to my followers.
-\q1 See, there are Peleshet, and Tsor \add (Tyre)\add*, along with Kush \add (Ethiopia)\add*—
+\q1 See, there are Peleshet \add (Philistia)\add*, and Tsor \add (Tyre)\add*, along with Kush \add (Ethiopia)\add*—
 \q1 and will say, ‘This one was born there.’ ”
 \q1
 \v 5 It will be said about Tsiyon, “Each of those was born in her,
@@ -4892,7 +4892,7 @@
 \d A song\f + \fr 89:0 \ft In Hebrew, ‘maskil’ is perhaps the name of this class of song.\f* of Eytan the Ezrahi.\f + \fr 89:0 \ft ‘Ezrahi’ probably means a descendant of Zerah. (See 1 Chronicles 2:6.)\f*
 \q1
 \v 1 I will sing of Yahweh’s acts of loyal commitment forever.
-\q1 I will declare your truthfulness to future generations.
+\q1 I will declare your truthfulness to future generations,
 \q1
 \v 2 because I’ve said, “Loyal commitment has been established forever.
 \q1 You have established your truthfulness in the heavens.”
@@ -4941,7 +4941,7 @@
 \q1 and they \add praise you for always doing what is right\add*.
 \q1
 \v 17 You are their majestic strength,
-\q1 and by your favour our \add strength turns into victory\add*.
+\q1 and by your favour our \add strength turns into victory\add*,
 \q1
 \v 18 because our shield belongs to Yahweh—
 \q1 our king belongs to Yisrael’s \add (Israel’s)\add* holy \add one\add*.
@@ -5853,7 +5853,7 @@
 \q1 His judgements \add are felt\add* throughout the entire world.
 \q1
 \v 8 He \add never forgets\add* his agreement \add with us\add*—
-\q1 \add Any promise he made\add* \add will endure\add* for a thousand generations.
+\q1 \add Any promise he made\add* \add will endure\add* for a thousand generations,
 \q1
 \v 9 \add like\add* \add the one\add* he made with Avraham,\x + \xo 105:9: \xt Gen 12:7; 17:8.\x*
 \q1 and his oath to Yitshak \add (Isaac)\add*.\x + \xo 105:9: \xt Gen 26:3.\x*
@@ -6295,7 +6295,7 @@
 \q1
 \v 9 Moav \add (Moab)\add* is my washbasin.
 \q1 I’ll throw my sandal over Edom.
-\q1 I’ll shout in triumph over Peleshet.
+\q1 I’ll shout in triumph over Peleshet \add (Philistia)\add*.
 \q1
 \v 10 Who will bring me into the \add fortified\add* city?
 \q1 Who will lead me to Edom?”

@@ -1,7 +1,7 @@
-\id JDG - Open English Translation—Readers’ Version (OET-RV) v0.3.1
+\id JDG - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.3.4
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 JDG
+\rem ESFM v0.7 JDG
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \h Heroes and Guides
 \toc1 Various Heroes and Guides
@@ -19,7 +19,7 @@
 \io1 The events up until Yehoshua’s death \ior 1:1–2:10\ior*
 \io1 The various heroes/guides of Yisrael \ior 2:11–16:31\ior*
 \io1 Various other events \ior 17:1–21:25\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \s1 Yehudah and Shim’on capture Adoni-Vezek
@@ -112,7 +112,7 @@
 \p
 \v 1 The \add following\add* are the kingdoms which Yahweh allowed to remain so as to test the \add newer generations\add* of Yisrael \add (Israel)\add* who hadn’t experienced the battles in Kena’an \add (Canaan)\add*
 \v 2 (\add if\add* only for the sake of teaching warfare to those generations who hadn’t experienced it):
-\v 3 the five Pelishti rulers and the Kena’anim \add (Canaanites)\add*, the Tsidonim \add (Sidonians)\add*, the Hivim that live on Mt. Levanon between Mt. Ba’al-Hermon and Levo-Hamat.\f + \fr 3:3 \ft Or, ‘the entrance to Hamat’.\f*
+\v 3 the five Pelishti \add (Philistine)\add* rulers and the Kena’anim \add (Canaanites)\add*, the Tsidonim \add (Sidonians)\add*, the Hivim that live on Mt. Levanon between Mt. Ba’al-Hermon and Levo-Hamat.\f + \fr 3:3 \ft Or, ‘the entrance to Hamat’.\f*
 \v 4 They were \add left\add* to test Yisrael to \add find out\add* if they would obey Yahweh’s instructions that had been given through Mosheh \add (Moses)\add* to their ancestors,
 \v 5 and \add so\add* the Israelis lived among the Kena’anim, the Hitim, the Amorim, the Perizim, the Hivim, and the Yevusim.
 \v 6 They took their daughters as wives, and gave their own daughters \add to be married\add* to their sons, and they \add worshipped\add* their gods.
@@ -149,7 +149,7 @@
 \v 30 \add So\add* Moav was subdued that day by the Israelis, and \add there was peace in the region\add* for eighty years.
 \s1 Shamgar
 \p
-\v 31 After \add Ehud\add* came Shamgar (Anat’s son), and he rescued Yisrael \add (Israel)\add* by killing six hundred Pelishtim with a cattle prod.
+\v 31 After \add Ehud\add* came Shamgar (Anat’s son), and he rescued Yisrael \add (Israel)\add* by killing six hundred Pelishtim \add (Philistines)\add* with a cattle prod.
 \c 4
 \s1 Deborah and Barak
 \p
@@ -565,7 +565,7 @@
 \v 5 Then Yair died and he was buried in Kamon.
 \s1 The making again of bad of Israelis
 \p
-\v 6 The \add Israelis\add* continued to do \add what Yahweh considered evil\add*: they worshipped the Ba’als, the Ashtarot, the gods of Aram \add (Syria)\add*, the gods of Tsidon \add (Sidon)\add*, the gods of Moav \add (Moab)\add*, the gods of the sons of Amon, and the gods of the Pelishtim. They forsook Yahweh and didn’t serve him.
+\v 6 The \add Israelis\add* continued to do \add what Yahweh considered evil\add*: they worshipped the Ba’als, the Ashtarot, the gods of Aram \add (Syria)\add*, the gods of Tsidon \add (Sidon)\add*, the gods of Moav \add (Moab)\add*, the gods of the sons of Amon, and the gods of the Pelishtim \add (Philistines)\add*. They forsook Yahweh and didn’t serve him.
 \v 7 Yahweh \add was very angry with\add* Yisrael \add (Israel)\add*, so he \add allowed the Pelishtim and the Amonim to harass them\add*.
 \v 8 They shattered and oppressed the \add Israelis\add* that year, \add but it went on\add* for eighteen years for all the \add Israelis\add* who were on the opposite side of the Yarden \add (Jordan)\add* in the land of the Amorim, which is in the Gilead.
 \v 9 Then the \add Amonim\add* also crossed over the Yarden to fight against Yehudah \add (Judah)\add*, against Benyamin, and against the \add half-tribe\add* of Efrayim \add (Ephraim)\add*.
@@ -589,7 +589,7 @@
 \v 2 Gilead’s wife also gave birth to sons for him, and \add when\add* those sons of the wife grew up, they drove Yiftah out and told him, “You won’t \add get any inheritance from our father’s estate\add* because you’re a son of another woman.”
 \v 3 \add So\add* Yiftah fled from the presence of his \add half-\add*brothers and he settled in the Tov region. Unprincipled men associated around Yiftah and went around with him.
 \p
-\v 4 \add Some time later\add*, the \add Amonim battled against\add* Yisrael \add (Israel)\add*.
+\v 4 \add Some time later\add*, the \add Amonim battled against\add* Yisrael \add (Israel)\add*,
 \v 5 and \add that was when\add* the elders of Gilead went to summon Yiftah from the Tov region.
 \v 6 Then \add requested\add* Yiftah, “Come and be our commander so we can fight against the \add Amonim\add*.”
 \p
@@ -664,7 +664,7 @@
 \c 13
 \s1 Shimshon’s birth
 \p
-\v 1 The \add Israelis\add* continued to do \add what Yahweh considered as evil\add*, so \add he\add* \add allowed the Pelishtim to oppress them\add* for forty years.
+\v 1 The \add Israelis\add* continued to do \add what Yahweh considered as evil\add*, so \add he\add* \add allowed the Pelishtim\add* \add (Philistines)\add* \add to oppress them\add* for forty years.
 \v 2 \add Now\add* there was a man named Manoah from Tsor’ah, of the families of the Danim. His wife was barren \add so they had no children\add*.
 \v 3 \add One day,\add* Yahweh’s messenger appeared to the wife and told her, “Listen, please, you are barren and \add have never\add* given birth, but you will conceive and \add have\add* a son.
 \v 4 Now take care that you surely don’t drink wine or strong drink, and that you don’t eat anything \add prohibited by our rules\add*,
@@ -704,10 +704,10 @@
 \c 14
 \s1 Shimshon and the woman from Timnah
 \p
-\v 1 \add One time when\add* Shimshon \add (Samson)\add* went to Timnah, he \add noticed\add* a young, Pelishti woman \add there\add*,
+\v 1 \add One time when\add* Shimshon \add (Samson)\add* went to Timnah, he \add noticed\add* a young, Pelishti \add (Philistine)\add* woman \add there\add*,
 \v 2 and he went \add back home\add* and he reported to his \add parents\add*, “I saw a Pelishti woman in Timnah \add that I’d like you to get for me as my\add* wife.”
 \p
-\v 3 “Isn’t there a woman among your relatives?” his \add parents asked\add* him, “Or among all of \add our\add* people? Why take a wife from the uncircumcised Pelishtim?”
+\v 3 “Isn’t there a woman among your relatives?” his \add parents asked\add* him, “Or among all of \add our\add* people? Why take a wife from the uncircumcised Pelishtim \add (Philistines)\add*?”
 \p “Get her for me,” Shimshon said to his father, “because \add I feel she’s right for me\add*.”
 \p
 \v 4 \add Now his parents\add* didn’t know that Yahweh \add was arranging this\add*, because he was seeking an opportunity against the Pelishtim who were \add oppressing\add* Yisrael \add (Israel)\add* at that time.
@@ -748,7 +748,7 @@
 \v 1 Some days later during the wheat harvest, Shimshon visited his wife with a young goat \add as a present for the family, because\add* he said, “I’ll go into the bedroom with my wife.” \add But\add* her father wouldn’t allow him to go in,
 \v 2 and \add pleaded\add*, “Truly, \add I thought that you must\add* hate her, so I gave her to your close friend. \add But wouldn’t\add* her younger sister be better \add anyway\add*? Please, \add would you take her instead\add*.”
 \p
-\v 3 Shimshon \add responded\add*, “This time I’m blameless concerning the Pelishtim when I \add cause trouble for\add* them.”
+\v 3 Shimshon \add responded\add*, “This time I’m blameless concerning the Pelishtim \add (Philistines)\add* when I \add cause trouble for\add* them.”
 \v 4 Then \add he\add* went and captured three hundred foxes and \add tied them in pairs\add*—tail to tail. He took torches, and \add tied\add* one torch between \add the tails of each pair\add*.
 \v 5 He \add lit\add* the torches and let \add the foxes\add* loose into the grain \add crops\add* of the Pelishtim. As a result, he burnt both the standing grain \add plants\add* and also the \add harvested\add* \add stacks\add* of sheaves, and even a vineyard and an olive orchard.
 \v 6 \add So\add* the Pelishtim \add asked\add*, “Who did this?”
@@ -757,10 +757,10 @@
 \v 8 Then he attacked the \add Pelishtim\add* and \add crippled many of them, before going to\add* Eytam’s rock where he lived in a cave.
 \s1 Shimshon defeats the Pelishtim
 \p
-\v 9 \add However\add*, the Pelishti \add warriors\add* went and camped in Yehudah \add (Judah)\add*, and spread out \add around the town of\add* Lehi.
+\v 9 \add However\add*, the Pelishti \add (Philistine)\add* \add warriors\add* went and camped in Yehudah \add (Judah)\add*, and spread out \add around the town of\add* Lehi.
 \v 10 \add But\add* the \add men\add* of Yehudah \add asked\add* \add them\add*, “Why have you all come \add here to attack\add* us?”
 \p “We’ve come to \add capture\add* Shimshon \add (Samson)\add*,” they \add replied\add*. “To \add give him some of his own back\add*.”
-\v 11 Then three thousand men from Yehudah went down to the crevice in Eytam’s rock, and told Shimshon, “Don’t you realise that the Pelishtim are ruling over us? \add Why are you causing more trouble for\add* us?”
+\v 11 Then three thousand men from Yehudah went down to the crevice in Eytam’s rock, and told Shimshon, “Don’t you realise that the Pelishtim \add (Philistines)\add* are ruling over us? \add Why are you causing more trouble for\add* us?”
 \p “Just as they’ve done to me,” he \add replied\add*, “so I’ve done to them.”
 \p
 \v 12 “We’ve come \add here to tie you up so we can hand\add* you over to the Pelishtim,” they said.
@@ -769,7 +769,7 @@
 \v 13 “No, however, we’ll certainly tie you up,” they \add replied\add*, “and we’ll hand you over to them. But truly we won’t kill you.” Then they tied him up with two new ropes and brought him up from the \add rocks\add*.
 \p
 \v 14 \add When they’d taken him\add* as far as Lehi, the Pelishtim shouted \add triumphantly\add* \add when they saw\add* him. Then Yahweh’s spirit \add rose in\add* \add Shimshon\add* and the ropes \add around\add* his arms \add just seemed as weak as burnt\add* flax stalks \add when he simply snapped them off him\add*.
-\v 15 He saw a fresh donkey’s jawbone \add lying on the ground\add*, and he reached out his hand and \add grabbed\add* it, and he slaughtered a thousand \add Pelishti\add* men with it.
+\v 15 He saw a fresh donkey’s jawbone \add lying on the ground\add*, and he reached out his hand and \add grabbed\add* it, and he slaughtered a thousand \add Pelishti\add* \add (Philistine)\add* men with it.
 \v 16 Then Shimshon \add declared\add*,
 \q1 “With a donkey’s jawbone, one heap, two heaps,
 \q1 with a donkey’s jawbone, I’ve slaughtered a thousand men.”
@@ -787,7 +787,7 @@
 \v 3 Shimshon \add stayed with her\add* until the middle of the night, then he got up. He picked up both the gates including the cross-bar and their posts, and hoisted them up onto his shoulders, and he carried them up to the top of the hill which is in front of Hevron.
 \s1 Shimshon and Dililah
 \p
-\v 4 \add Sometime\add* after that, \add Shimshon\add* \add (Samson)\add* fell in love with a \add Pelishti\add* woman named Dililah who \add lived in\add* the Sorek valley.
+\v 4 \add Sometime\add* after that, \add Shimshon\add* \add (Samson)\add* fell in love with a \add Pelishti\add* \add (Philistine)\add* woman named Dililah who \add lived in\add* the Sorek valley.
 \v 5 The Pelishti leaders came to her and \add requested\add*, “Make him open up. \add Find out what makes him strong, and how we can beat\add* him, so that we can tie him up \add to keep him in our power\add*. Then we’ll each give you one thousand one hundred silver coins.”
 \p
 \v 6 \add So\add* Dililah \add asked\add* Shimshon, “Please, tell me \add what makes you so strong\add*, and how \add could someone tie you up to keep you in their power\add*?”
@@ -795,7 +795,7 @@
 \v 7 “If they’d tie me up with seven green cords that haven’t been dried,” \add he\add* \add replied\add*, “then I’d become weak and be just like any other man.”
 \p
 \v 8 \add So\add* the Pelishti leaders brought her seven green cords that hadn’t been dried, and she tied him up with them.
-\v 9 Now she had an ambush \add group\add* \add ready\add* in the \add next\add* room when she said to him, “The Pelishtim are \add here to get\add* you, Shimshon!” But he tore the cords to shreds just like a strip of flax fiber is torn to shreds when \add the fire reaches it\add*, \add thus\add* \add they didn’t find out\add* \add the secret of\add* his strength.
+\v 9 Now she had an ambush \add group\add* \add ready\add* in the \add next\add* room when she said to him, “The Pelishtim \add (Philistines)\add* are \add here to get\add* you, Shimshon!” But he tore the cords to shreds just like a strip of flax fiber is torn to shreds when \add the fire reaches it\add*, \add thus\add* \add they didn’t find out\add* \add the secret of\add* his strength.
 \v 10 Then Dililah said to \add him\add*, “Listen, you deceived me and lied to me. Now tell me, please, \add how could someone tie you up?\add*”
 \p
 \v 11 “Actually, if they would tie me with new ropes \add which have never been used\add*,” he \add replied\add*, “I’d become weak and be just like any other man.”
@@ -811,20 +811,20 @@
 \v 16 \add Day after day she nagged and pestered him until he was sick to death of hearing it\add*.
 \v 17 \add So\add* \add finally\add* he told her \add his secret\add*, “\add My hair has never been cut\add* because I’ve been a Nazirite to God \add since my birth\add*. If \add my head\add* would be shaved, then my strength would leave me, and I’d become weak—I’d be just like any other man.”
 \p
-\v 18 When Dililah perceived that he’d told her \add his deepest secret\add*, she summoned the Pelishti leaders, “Come \add here\add* one more time, because he’s told me \add his secret\add*.” \add So\add* the Pelishti leaders came, bringing the silver \add coins\add* \add with them\add*.
+\v 18 When Dililah perceived that he’d told her \add his deepest secret\add*, she summoned the Pelishti \add (Philistine)\add* leaders, “Come \add here\add* one more time, because he’s told me \add his secret\add*.” \add So\add* the Pelishti leaders came, bringing the silver \add coins\add* \add with them\add*.
 \v 19 Then she made him fall asleep on her knees, and she called in a man to shave off his seven locks \add of hair\add*, causing him to start to weaken, and his \add additional\add* strength left him.
 \v 20 Then she said, “The Pelishtim are \add here to get\add* you, Shimshon!” He woke up and \add thought to himself\add*, “I’ll escape like \add all the other times\add* and I’ll shake myself loose.” But he didn’t know that Yahweh had left him.
 \v 21 \add So\add* the Pelishtim seized him, and they gouged out his eyes. They brought him to Azah \add (Gaza)\add* and chained him with a pair of bronze shackles, then \add they put him to work in prison\add* grinding \add grain\add*.
 \v 22 \add However,\add* \add over time\add* his hair began to grow back again.
 \s1 Shimshon’s death
 \p
-\v 23 \add Some time later,\add* the Pelishti leaders gathered together for a celebration and to offer a large sacrifice to their god Dagon, saying, “Our god has \add helped us capture\add* our terrible enemy, Shimshon \add (Samson)\add*.”
+\v 23 \add Some time later,\add* the Pelishti \add (Philistine)\add* leaders gathered together for a celebration and to offer a large sacrifice to their god Dagon, saying, “Our god has \add helped us capture\add* our terrible enemy, Shimshon \add (Samson)\add*.”
 \v 24 When the people saw him, they praised their god, saying, “Our god has \add helped us capture\add* our enemy—the devastator of our region who \add killed so many of us\add*.”
 \v 25 \add Later in the celebration when the drink had liberated their thinking\add*, they said, “Call for Shimshon so he can \add entertain us\add*.” So they \add brought\add* Shimshon in from the \add prison\add* and \add taunted him\add* \add to get them all laughing\add*. They made him stand among the pillars \add of the building\add*
 \v 26 and \add he\add* \add asked\add* the servant who was \add guiding him\add* by the hand, “Place my hands against the two pillars holding up the building \add so\add* I can lean on them.”
 \v 27 The building was full of the men and the women, \add including\add* the Pelishti leaders. On the roof there were about three thousand men and women watching the entertainment with Shimshon.
 \p
-\v 28 Then Shimshon called out to Yahweh, “My master Yahweh, please remember me. Strengthen me please, just this time, oh God, so that I can avenge myself by one \add last\add* act of vengeance on the Pelishtim \add to make them pay for\add* my two eyes.”
+\v 28 Then Shimshon called out to Yahweh, “My master Yahweh, please remember me. Strengthen me please, just this time, oh God, so that I can avenge myself by one \add last\add* act of vengeance on the Pelishtim \add (Philistines)\add* \add to make them pay for\add* my two eyes.”
 \v 29 Then \add he\add* \add took hold\add* of the two centre pillars on which the building depended, and \add pressed out\add* against them—one in his right hand and one in his left.
 \v 30 Then \add he\add* \add exclaimed\add*, “\add Let me\add* die with the Pelishtim!” He stretched out with \add his\add* strength and the building fell on \add their\add* leaders and all of the people in it. \add So\add* he killed more people at his death than he had killed during his life.
 \p
@@ -952,7 +952,7 @@
 \v 7 Listen, all of you Israelis, \add what’s your advice? What should we do about it?\add*.”
 \p
 \v 8 All the people \add agreed together and\add* started saying, “We won’t go back to our \add families\add*. We won’t return to our \add houses\add*.
-\v 9 \add rather\add* this is what we must do to Giveah: \add choose by lot who will fight against\add* \add them\add*.
+\v 9 \add Rather\add* this is what we must do to Giveah: \add choose by lot who will fight against\add* \add them\add*.
 \v 10 \add Choose a tenth of our men\add* to \add go and\add* get supplies \add for the other warriors to travel\add* to Giveah in Benyamin \add after what they did that\add* outraged Yisrael.
 \v 11 \add So\add* all Yisrael was united together against that city.
 \p

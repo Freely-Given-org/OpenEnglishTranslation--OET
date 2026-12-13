@@ -1,7 +1,7 @@
-\id 1PE - Open English Translation—Readers’ Version (OET-RV) v0.2.6
+\id 1PE - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.2.7
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 PE1
+\rem ESFM v0.7 PE1
 \rem WORDTABLE OET-LV_NT_word_table.tsv
 \h 1 Kefa
 \toc1 1 Kefa (Peter)
@@ -21,7 +21,7 @@
 \io1 Advice concerning the coming persecutions \ior 3:8–4:19\ior*
 \io1 Advice for teachers and believers \ior 5:1-11\ior*
 \io1 Farewell \ior 5:12-14\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \p
@@ -81,7 +81,7 @@
 \m
 \v 7 To all of you who believe, this \add cornerstone\add* is valuable, but to those who don’t believe:
 \q1 ‘The building-stone which the builders rejected
-\q2 ended up becoming the \add vital\add* cornerstone.’\x + \xo 2:7: \xt Psa 118:22.\x*
+\q2 ended up becoming the \add vital\add* cornerstone,’\x + \xo 2:7: \xt Psa 118:22.\x*
 \m
 \v 8 and \add he’ll be\add*:
 \q1 ‘A stone that people stumble over

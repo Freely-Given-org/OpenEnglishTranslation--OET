@@ -1,7 +1,7 @@
-\id 2SA - Open English Translation—Readers’ Version (OET-RV) v0.3.1
+\id 2SA - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.3.5
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 SA2
+\rem ESFM v0.7 SA2
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \h 2 Shmuel
 \toc1 2 Shmuel (Samuel)
@@ -20,7 +20,7 @@
 \io2 b. David takes Uriyah’s wife \ior 11:1–12:25\ior*
 \io2 c. The battles and the difficulties \ior 12:26–20:26\ior*
 \io2 d. The later years \ior 21:1–24:25\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \s1 David learns about Sha’ul’s death
@@ -60,7 +60,7 @@
 \q1
 \v 20 Don’t tell \add them\add* in Gat.
 \q1 Don’t let \add them\add* take the news to Ashkelon’s streets,
-\q1 in case the Pelishti \add women\add* celebrate,
+\q1 in case the Pelishti \add (Philistine)\add* \add women\add* celebrate,
 \q1 and the daughters of the uncircumcised are elated.
 \b
 \q1
@@ -133,8 +133,8 @@
 \v 16 Each of them grabbed his opponent’s head and then thrust his sword into his side, so they both fell \add down\add* dead together. \add So\add* that place in Giveon was \add named\add* ‘Helkat-Hatsurim’ \add (meaning ‘Field of Daggers’)\add*.
 \p
 \v 17 \add That led on to\add* a very intense battle that day, \add but\add* Avner and the Israeli men were \add defeated\add* by David’s servants.
-\v 18 Tseruyah’s three sons were there: Yoav, Avishay, and Asahel, (Asahel was a \add fast runner\add*—like a wild antelope.)
-\v 19 and Asahel chased after Avner and \add wouldn’t give up\add*.
+\v 18 Tseruyah’s three sons were there: Yoav, Avishay, and Asahel, and Asahel was a \add fast runner\add*—like a wild antelope.
+\v 19 \add When Avner fled,\add* Asahel chased after \add him\add* and \add wouldn’t give up\add*.
 \v 20 Avner turned and said, “Is that you, Asahel?”
 \p “\add Yes,\add* it’s me,” he \add answered\add*.
 \p
@@ -177,7 +177,7 @@
 \v 12 Then Avner sent messengers to David to tell \add him\add*, “Who should be king of this \add country\add*? \add Let’s come to an agreement and then I could join you\add* \add and help\add* make all of Yisrael turn to you.”
 \p
 \v 13 “\add Yes,\add* good,” \add David\add* \add replied\add*. “\add I’m happy to come to an agreement with you on one condition: you must bring my wife—Sha’ul’s daughter, Mikal—if you want to be accepted here\add*.”
-\v 14 Then David sent messengers to Sha’ul’s son Ish-Boshet saying, “Give \add Mikal back to\add* me. \add I earnt her as my wife with\add* the foreskins of one-hundred Pelishtim.”\x + \xo 3:14: \xt 1Sam 18:27.\x*
+\v 14 Then David sent messengers to Sha’ul’s son Ish-Boshet saying, “Give \add Mikal back to\add* me. \add I earnt her as my wife with\add* the foreskins of one-hundred Pelishtim \add (Philistines)\add*.”\x + \xo 3:14: \xt 1Sam 18:27.\x*
 \v 15 \add So\add* Ish-Boshet \add had her taken\add* from \add her\add* husband (Layish’s son Paltiel),
 \v 16 \add but\add* he walked along behind her, weeping, as far as Bahurim \add where finally\add* Avner told him to go \add back home\add* and \add so he did\add*.
 \p
@@ -268,7 +268,7 @@
 \s4 Full kingdom
 \r (1 Chr. 14:8-17)
 \p
-\v 17 \add When\add* the Pelishtim heard that David had been \add declared\add* as king over \add all\add* Yisrael \add (Israel)\add*, \add their army set off to capture\add* \add him\add*, \add but\add* David heard and \add retreated\add*\f + \fr 5:17 \ft The Hebrew says ‘descended’, but doesn’t tell us either from where (probably Yerushalem) or to where (possibly Masada).\f* to the fortress.
+\v 17 \add When\add* the Pelishtim \add (Philistines)\add* heard that David had been \add declared\add* as king over \add all\add* Yisrael \add (Israel)\add*, \add their army set off to capture\add* \add him\add*, \add but\add* David heard and \add retreated\add*\f + \fr 5:17 \ft The Hebrew says ‘descended’, but doesn’t tell us either from where (probably Yerushalem) or to where (possibly Masada).\f* to the fortress.
 \v 18 The Pelishtim \add moved in\add* and took over the Rafa valley,
 \v 19 and David inquired from Yahweh, “Should I \add attack\add* the Pelishtim? Will you \add help me defeat them\add*?”
 \p “\add Yes,\add* \add attack them\add*,” Yahweh \add replied\add*, “because I’ll certainly \add help you to defeat them\add*.”
@@ -332,7 +332,7 @@
 \v 9 Everywhere you’ve gone, I’ve been with you and \add destroyed your enemies in front of you\add*, and I will make you \add famous like all the famous\add* people on the earth.
 \v 10 I will \add establish\add* a place for the \add Israelis\add* and put them there to live, and they won’t \add be afraid because evil people\add* won’t continue to oppress them \add like happened in the past\add*
 \v 11 \add when I appointed heroes\add* \add (traditionally ‘judges’)\add* over my people Yisrael \add (Israel)\add*. I will give you \add peace\add* from all your enemies, and I, Yahweh, will \add enable your descendants to rule after you\add*.
-\v 12 \add when your time on earth comes to an end\add* and you’re laid down with your ancestors, I will appoint one of your sons to be king and I will establish his kingdom.\x + \xo 7:12: \xt Psa 89:3-4; 132:11; Yhn 7:42; Acts 2:30.\x*
+\v 12 \add When your time on earth comes to an end\add* and you’re laid down with your ancestors, I will appoint one of your sons to be king and I will establish his kingdom.\x + \xo 7:12: \xt Psa 89:3-4; 132:11; Yhn 7:42; Acts 2:30.\x*
 \v 13 He’s \add the one who’ll build a temple for me\add*, and I will \add make his descendents reign\add* forever.
 \v 14 I myself will become like a father to him, and he’ll become like a son to me.\x + \xo 7:14: \xt Psa 89:26-27; 2Cor 6:18; Heb 1:5.\x* When he \add disobeys, I’ll punish him like fathers punish their sons\add*.
 \v 15 \add But\add* my kindness won’t turn away from you like I turned away from Sha’ul \add (Saul)\add*—\add the one who I removed ahead of you\add*.
@@ -361,7 +361,7 @@
 \s4 Full kingdom
 \r (1 Chr. 18:1-17)
 \p
-\v 1 \add Sometime later,\add* David \add attacked\add* the Pelishtim and \add defeated\add* them, and \add he\add* \add captured\add* Meteg-Ha’amah from \add them\add*.
+\v 1 \add Sometime later,\add* David \add attacked\add* the Pelishtim \add (Philistines)\add* and \add defeated\add* them, and \add he\add* \add captured\add* Meteg-Ha’amah from \add them\add*.
 \p
 \v 2 Then he \add defeated\add* the \add Moavim\add*. \add David\add* forced them to lie on the ground and \add used a length of rope to decide their fate—those inside two lengths of the rope were killed, and those inside the third length were spared\add* and \add so\add* the Moavim became David’s servants—bringing him tribute.
 \p
@@ -376,7 +376,7 @@
 \v 9 \add When\add* Hamat’s King Toeu heard that David had \add defeated\add* Hadadezer’s entire army,
 \v 10 \add he\add* sent his son Yoram to ask for peace \add for Hamat\add* and to \add congratulate\add* him for fighting Hadadezer and \add defeating\add* him because Hadadezer \add often battled against\add* Toeu. \add Yoram\add* \add brought containers with him, made\add* of gold, silver, and bronze.
 \v 11 King David \add dedicated\add* them to Yahweh, \add along\add* with the silver and gold \add that he’d taken\add* from all the nations that \add they’d conquered\add*:
-\v 12 from Aram and Moav \add (Moab)\add*, from the \add Amonim\add* and the Pelishtim, and from Amalek and from the plunder of Tsovah’s King Hadadezer (son of Rehov).
+\v 12 from Aram and Moav \add (Moab)\add*, from the \add Amonim\add* and the Pelishtim \add (Philistines)\add*, and from Amalek and from the plunder of Tsovah’s King Hadadezer (son of Rehov).
 \p
 \v 13 Then David made \add more of\add* a name \add for himself\add* when he returned from \add defeating eighteen thousand Arameans\add* in the Salt valley.\x + \xo 8:13: \xt Psa 60 header.\x*
 \v 14 He \add stationed\add* garrisons \add throughout\add* Edom and \add made the people\add* his servants, and Yahweh \add protected\add* David wherever \add they fought\add*.
@@ -891,7 +891,7 @@
 \s1 David returns to Yerushalem
 \s4 Full kingdom
 \p \add But Avshalom’s\add* \add (Absalom’s)\add* \add warriors had all returned to their homes\add*
-\v 9 and \add over time\add*, people \add all across\add* Yisrael \add (Israel)\add* began to quarrel and say, “The king rescued us from the \add plans\add* of our enemies \add including\add* the Pelishtim, but now he’s \add left Yisrael\add* and fled away from Avshalom.
+\v 9 and \add over time\add*, people \add all across\add* Yisrael \add (Israel)\add* began to quarrel and say, “The king rescued us from the \add plans\add* of our enemies \add including\add* the Pelishtim \add (Philistines)\add*, but now he’s \add left Yisrael\add* and fled away from Avshalom.
 \v 10 We anointed Avshalom to be over us, but he died in the battle. So why \add aren’t we doing something\add* about returning \add David as\add* king?”
 \p
 \v 11 \add So\add* King David sent the \add two\add* priests Tsadok and Evyatar to the leaders of Yehudah \add (Judah)\add* \add to ask\add*, “Why are you the last \add group\add* to return the king to \add the palace since the king has heard that the rest of Yisrael want it\add*?
@@ -1020,16 +1020,16 @@
 \v 10 Then Ayah’s daughter Ritspah took \add coarse, abrasive\add* sackcloth and she spread it on the rock \add where the corpses were\add*. She \add kept the birds away during the\add* day and the animals at night—\add staying there\add* from the beginning of the harvest until \add the beginning of the rainy season\add*.
 \p
 \v 11 \add David was told\add* what Ritspah had done,
-\v 12 and \add he\add* went and got the bones of Sha’ul and his son Yonatan from the \add leaders\add* of Yavesh-Gilead, who had stolen them from the square of Beyt-Shean where the \add Pelishtim\add* had hung them there on the day the Pelishtim had \add defeated\add* Sha’ul at Gilboa.\x + \xo 21:12: \xt 1Sam 31:8-13.\x*
+\v 12 and \add he\add* went and got the bones of Sha’ul and his son Yonatan from the \add leaders\add* of Yavesh-Gilead, who had stolen them from the square of Beyt-Shean where the \add Pelishtim\add* \add (Philistines)\add* had hung them there on the day the Pelishtim had \add defeated\add* Sha’ul at Gilboa.\x + \xo 21:12: \xt 1Sam 31:8-13.\x*
 \v 13 \add David\add* took Sha’ul and Yonatan’s bones along with the bones of the \add seven\add* \add men\add* who’d been hung,
 \v 14 and \add his men\add* buried \add them\add* in the tomb of Sha’ul’s father Kish in Tsela (in the Benyamite region), doing everything that the king had commanded. After that, God \add answered their prayers\add* for the \add country\add*.
 \s1 Battles against Pelishti giants
 \s4 Full kingdom
 \r (1 Chr. 20:4-8)
 \p
-\v 15 The Pelishtim started attacking Yisrael \add (Israel)\add* again, and David and his men went down \add towards the coast\add* and fought \add back\add*, but David \add became exhausted\add*.
+\v 15 The Pelishtim \add (Philistines)\add* started attacking Yisrael \add (Israel)\add* again, and David and his men went down \add towards the coast\add* and fought \add back\add*, but David \add became exhausted\add*.
 \v 16 \add The Pelishtim had a champion\add* named Yishbi-Benov who was a descendant of giants. He wore new \add armour\add* and his bronze spear \add $weighed over three kilograms\add*. He \add intended\add* to kill David
-\v 17 \add but\add* Tseruyah’s son Avishay helped \add David\add*, and he struck the Pelishti and killed him. Then, David’s men \add made a decision\add*, saying, “You won’t go out to battle with us anymore \add because we don’t want\add* Yisrael’s lamp to be extinguished.”\x + \xo 21:17: \xt 1Ki 11:36; Psa 132:17.\x*
+\v 17 \add but\add* Tseruyah’s son Avishay helped \add David\add*, and he struck the Pelishti \add (Philistine)\add* and killed him. Then, David’s men \add made a decision\add*, saying, “You won’t go out to battle with us anymore \add because we don’t want\add* Yisrael’s lamp to be extinguished.”\x + \xo 21:17: \xt 1Ki 11:36; Psa 132:17.\x*
 \p
 \v 18 \add Some time\add* after that, there \add was another battle\add* with the Pelishtim at Gov, and Sibkay (the Hushati) \add killed\add* Saf who was \add another descendant\add* of the giants.
 \p
@@ -1259,13 +1259,13 @@
 \v 8 These are the names of David’s \add top\add* warriors:
 \p \bd Yoshev-Bashevet\bd* the Tahkemoni was the head of ‘The Three’. One time he attacked and killed eight hundred men with his spear.
 \p
-\v 9 Next after him was \bd Eleazar\bd*, the son of Ahohi’s son Dodo. \add Once he was\add* among the three powerful warriors with David when they taunted the Pelishtim who were gathered there for battle. The Israeli warriors \add retreated back up\add* their hill,
+\v 9 Next after him was \bd Eleazar\bd*, the son of Ahohi’s son Dodo. \add Once he was\add* among the three powerful warriors with David when they taunted the Pelishtim \add (Philistines)\add* who were gathered there for battle. The Israeli warriors \add retreated back up\add* their hill,
 \v 10 \add but\add* \add Eleazar\add* \add moved forward and attacked the Pelishtim until his arm became weak, and his hand cramped around\add* \add his\add* sword. Yahweh \add achieved\add* a great victory that day, and the \add other warriors\add* only returned afterwards to plunder \add the dead\add*.
 \p
 \v 11 Then there was Agge’s son \bd Shama\bd*, the Harari. The Pelishtim had assembled in formation where there happened to be a field full of lentils. The \add Israelis\add* fled from the Pelishtim
 \v 12 \add but\add* \add Shama\add* remained there in the middle of the field and killed \add many\add* Pelishtim. \add So the field was saved\add*, and Yahweh \add achieved\add* a great victory.
 \p
-\v 13 \add Once\add* as it was approaching harvest time, three of ‘The Thirty’ went to where David \add had been staying\add* at Adulam’s cave. There was a Pelishti unit camped in the Refaim valley.
+\v 13 \add Once\add* as it was approaching harvest time, three of ‘The Thirty’ went to where David \add had been staying\add* at Adulam’s cave. There was a Pelishti \add (Philistine)\add* unit camped in the Refaim valley.
 \v 14 At the time, David was in the fortress, and there was \add another\add* Pelishti unit in Beyt-Lehem \add (Bethlehem)\add*.
 \v 15 David \add was thirsty\add* \add one day\add* and \add asked\add*, “Who’ll \add get me a drink of water\add* from the Beyt-Lehem well by the gate?”
 \v 16 \add So\add* the three powerful warriors \add broke through\add* the Pelishti camp and got water from the Beyt-Lehem well near the gate. They carried it back to David, but he wouldn’t drink it—pouring it out instead \add as an offering\add* to Yahweh,

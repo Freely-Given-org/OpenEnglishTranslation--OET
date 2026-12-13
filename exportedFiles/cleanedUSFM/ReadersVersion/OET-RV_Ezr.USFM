@@ -1,7 +1,7 @@
-\id EZR - Open English Translation—Readers’ Version (OET-RV) v0.2.14
+\id EZR - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.2.16
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 EZR
+\rem ESFM v0.7 EZR
 \rem WORDTABLE OET-LV_OT_word_table.tsv
 \h Ezra
 \toc1 Ezra
@@ -15,7 +15,7 @@
 \io1 The first group of exiled Yehudim return home \ior 1:1–2:70\ior*
 \io1 The rebuilding of the temple and its dedication \ior 3:1–6:22\ior*
 \io1 Ezra leads other exiles to return to Yehudah/Judah \ior 7:1–10:44\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \s1 Koresh returns some Yehudim
@@ -165,7 +165,7 @@
 \v 62 \add They\add* had searched for their \add records\add* among the \add genealogies\add*, but \add couldn’t find\add* \add their families listed\add*, \add so\add* they were \add disqualified to serve as priests\add*.
 \v 63 \add Also\add* the governor told them that they mustn’t eat any of the holiest food until a priest \add could use the Urim and Tumim\add* \add to determine their status\add*.\x + \xo 2:63: \xt Num 27:21.\x*
 \p
-\v 64 \add Altogether in that group\add*, 42,360 people \add returned to Yehudah\add* \add (Judah)\add*.
+\v 64 \add Altogether in that group\add*, 42,360 people \add returned to Yehudah\add* \add (Judah)\add*,
 \v 65 \add not counting\add* their 7,337 male and female servants, plus 200 male and female musicians.
 \v 66 \add They also took\add* 736 horses and 245 mules,
 \v 67 435 camels and 6,720 donkeys.
@@ -198,7 +198,7 @@
 \c 4
 \s1 Opposition to rebuilding the temple
 \p
-\v 1 \add Now\add* the enemies of Yehudah \add (Judah)\add* and Benyamin heard that the \add Israelis who’d come back from\add* exile were building a temple for Yisrael’s \add (Israel’s)\add* god Yahweh.
+\v 1 \add Now\add* the enemies of Yehudah \add (Judah)\add* and Benyamin heard that the \add Israelis who’d come back from\add* exile were building a temple for Yisrael’s \add (Israel’s)\add* god Yahweh,
 \v 2 \add so\add* they went to Zerubavel and to the \add other\add* \add clan leaders\add* and they said to them, “Let us \add help you with the building work\add*, because like you, we \add worship\add* your god and we’ve been sacrificing to him since the days of the Assyrian king Esar-Hadon—the one who \add sent\add* us here.”\x + \xo 4:2: \xt 2Ki 17:24-41.\x*
 \p
 \v 3 \add But\add* Zerubavel, and Yeshua, and the rest of the \add Israelis clan leaders\add* said to them, “It’s not for you and for us to build a house for our god, but we ourselves together will build for Yisrael’s god Yahweh, just as the Persian King Koresh \add (Cyrus)\add* has commanded us.”

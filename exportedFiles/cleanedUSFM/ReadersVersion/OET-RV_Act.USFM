@@ -1,7 +1,7 @@
-\id ACT - Open English Translation—Readers’ Version (OET-RV) v0.4.18
+\id ACT - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.4.22
 \usfm 3.0
 \ide UTF-8
-\rem ESFM v0.6 ACT
+\rem ESFM v0.7 ACT
 \rem WORDTABLE OET-LV_NT_word_table.tsv
 \h Acts
 \toc1 Acts
@@ -31,7 +31,7 @@
 \io2 c. Paulos’s second missionary trip \ior 15:36–18:22\ior*
 \io2 d. Paulos’s third missionary trip \ior 18:23–21:16\ior*
 \io2 e. Paulos is imprisoned in Yerushalem, taken to Kaisareia, and from there to Romai \ior 21:17–28:31\ior*
-\rem This is still an early look into the unpolished text of the Open English Translation of the Bible. Please double-check the text in advance before using in public.
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
 \rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
 \c 1
 \s1 Introduction
@@ -52,7 +52,7 @@
 \v 9 After he’d said that and while they were still looking at him, he was lifted up \add into the sky\add* until they could no longer see him because of the \add clouds\add*.\x + \xo 1:9: \xt Mrk 16:19; Luk 24:50-51.\x*
 \p
 \v 10 As they stood there staring into the sky after he’d gone, suddenly two men in white clothes were standing beside them
-\v 11 and said, “You men from Galil! Why are you still standing there looking up at the sky? This \nd Yeshua\nd* who’s been taken up away from you into heaven will come back in the same way that you saw him go up into heaven.”
+\v 11 and said, “You men from Galil \add (Galilee)\add*! Why are you still standing there looking up at the sky? This \nd Yeshua\nd* who’s been taken up away from you into heaven will come back in the same way that you saw him go up into heaven.”
 \s1 Matiyah replaces Yehudah Iskariot
 \p
 \v 12 Then they walked down the Mt. of Olives and returned to Yerushalem \add (Jerusalem)\add* which was less than \add $a kilometre\add* away.
@@ -83,7 +83,7 @@
 \p
 \v 1 When the Day of Pentecost\x + \xo 2:1: \xt Lev 23:15-21; Deu 16:9-11.\x* \add actually\add* arrived, the believers met together in the same room.
 \v 2 Suddenly there was a noise in the sky that sounded like a strong wind, then it filled the entire house where they were sitting.
-\v 3 They saw what looked like tongues of fire that kept dividing\f + \fr 3:1 \ft See https://www.billmounce.com/monday-with-mounce/what-%E2%80%9Cdivided-tongue%E2%80%9D-acts-2-3-0\f* and then settling down on each one of them.
+\v 3 They saw what looked like tongues of fire that kept dividing\f + \fr 2:3 \ft See https://www.billmounce.com/monday-with-mounce/what-%E2%80%9Cdivided-tongue%E2%80%9D-acts-2-3-0\f* and then settling down on each one of them.
 \v 4 In this way they were all filled \nd with\nd* \add the\add* holy \nd spirit\nd* and began speaking in other languages as the \nd spirit\nd* enabled them.
 \p
 \v 5 At the time, there were godly Yehudim \add (Jews)\add* staying in Yerushalem \add (Jerusalem)\add* that had come from other countries all around the world.
@@ -92,7 +92,7 @@
 \v 8 \add So\add* how come we’re hearing them speak the \add languages\add* of the countries where we were born?
 \v 9 There’s people here from Parthia, Maday \add (Media)\add*, Eylam, Mesopotamia, Yehudah \add (Judea)\add*, Kappadokia, Pontos, Asia \add Minor\add*,
 \v 10 Frugia, Pamfulia, Mitsrayim \add (Egypt)\add*, Libya (near Kurainai \add (Cyrene)\add*), and visitors from Romai \add (Rome)\add*,
-\v 11 Kraitai \add (Crete)\add*, and Arav. Some are Yehudim and some are non-Jews who’ve converted \add to Youdaismos\add*. And we can hear them talking \nd about God\nd* in our languages.”
+\v 11 Kraitai \add (Crete)\add*, and Arav \add (Arabia)\add*. Some are Yehudim and some are non-Jews who’ve converted \add to Youdaismos\add*. And we can hear them talking \nd about God\nd* in our languages.”
 \v 12 Everyone was amazed and totally puzzled, asking each other, “What’s going on here?”
 \v 13 But others scoffed and said, “Ha, they’ve just had too much to drink.”
 \s1 Kefa’s sermon
@@ -114,7 +114,7 @@
 \q1 ‘I foresaw \nd Yahweh\nd* always being \add in front of\add* me. I refuse to \add be afraid\add* because he’s there on my right.
 \q1
 \v 26 Because of that, I was happy and spoke out my praises. My whole body lives in anticipation
-\v 27 because you’ll never abandon my soul in Haidais, nor will you allow the godly \add one\add* to decay.
+\v 27 because you’ll never abandon my soul in Haidais \add (Hades)\add*, nor will you allow the godly \add one\add* to decay.
 \v 28 You showed me the roads to life. You fill me with gladness because of your presence.’\x + \xo 2:25-28: \xt Psa 16:8-11 (LXX).\x*
 \p
 \v 29 “Fellow Israelis, we can tell you all with confidence that \add our\add* patriarch David both died and was buried, and his tomb is still here with us today.
@@ -456,7 +456,7 @@
 \v 37 ◘
 \v 38 \add So\add* he commanded \add the driver\add* to stop the chariot and they both climbed down, and Filippos \add (Philip)\add* immersed the official in the water.
 \v 39 But as they came out of the water, \nd Yahweh’s spirit\nd* snatched Filippos away and so the official never saw him again, but he continued on his journey very happy.
-\v 40 As for Filippos, he found himself at Azotos \add town\add*, and as he passed through \add the coastal towns\add* on the way to Kaisareia, he declared the good message in each town.
+\v 40 As for Filippos, he found himself at Azotos \add town\add*, and as he passed through \add the coastal towns\add* on the way to Kaisareia \add (Caesarea)\add*, he declared the good message in each town.
 \c 9
 \s1 Yeshua talks to Sha’ul
 \r (Acts 22:6-16; 26:12-18)
@@ -508,12 +508,12 @@
 \v 27 However Barnabas took \add Sha’ul\add* and brought him to the twelve, and \add Sha’ul\add* told them how he had seen the \nd master\nd* on the road, and been spoken to by him, and how he had spoken boldly in Damesek \add (Damascus)\add* in the \add name and authority\add* \nd of Yeshua\nd*.
 \v 28 \add So\add* \add Sha’ul\add* stayed connected with the believers, going in and out of Yerushalem and speaking boldly in the \add name and authority\add* of the \nd master\nd*.
 \v 29 He also talked and debated with the Greek-speaking Yehudim \add (Jews)\add*, but they wanted to kill him,
-\v 30 so when the brothers \add found out\add*, they took \add Sha’ul\add* down to Kaisareia \add on the coast\add*, and from there sent him \add on a ship\add* to Tarsos.
+\v 30 so when the brothers \add found out\add*, they took \add Sha’ul\add* down to Kaisareia \add (Caesarea)\add* \add on the coast\add*, and from there sent him \add on a ship\add* to Tarsos.
 \p
-\v 31 After that the \add assemblies\add*\f + \fr 9:31 \ft Lit. ‘assembly’ (singular). Jonathan Leeman in ‘One Assembly’ makes a good case that the force of κατά ‘throughout’ contributes to making the force of ἐκκλησία plural in this sentence (similar to Luke’s use in Luke 4:14, 23:5, Acts 9:42, 10:37).\f* of believers throughout Yehudah \add (Judea)\add* and Galil and Shomron \add (Samaria)\add* had peace and grew in their respect and service of the \nd master\nd*, as well as increasing in numbers through the encouragement of the holy \nd spirit\nd*.
+\v 31 After that the \add assemblies\add*\f + \fr 9:31 \ft Lit. ‘assembly’ (singular). Jonathan Leeman in ‘One Assembly’ makes a good case that the force of κατά ‘throughout’ contributes to making the force of ἐκκλησία plural in this sentence (similar to Luke’s use in Luke 4:14, 23:5, Acts 9:42, 10:37).\f* of believers throughout Yehudah \add (Judea)\add* and Galil \add (Galilee)\add* and Shomron \add (Samaria)\add* had peace and grew in their respect and service of the \nd master\nd*, as well as increasing in numbers through the encouragement of the holy \nd spirit\nd*.
 \s1 Kefa heals Aineas
 \p
-\v 32 Kefa \add (Peter; Grk. Petros)\add* travelled around the country and then went to visit the dedicated believers in Lod.
+\v 32 Kefa \add (Peter; Grk. Petros)\add* travelled around the country and then went to visit the dedicated believers in Lod \add (Lydda)\add*.
 \v 33 He saw a paralysed man named Aineas who’d spent eight years lying on \add his\add* pallet,
 \v 34 and said to him, “Aineas, \nd Yeshua \+add (Jesus; Grk. Yesus)\+add*\nd* \add the\add* \nd messiah\nd* is healing you. Stand up and pack up your bed.” And straight away Aineas stood up
 \v 35 and all the people living in Lod and Sharon who saw him became followers of the \nd master\nd*.
@@ -521,7 +521,7 @@
 \p
 \v 36 Then in Yafo \add (Joppa)\add* there was a believer named Tabita (or Dorkas if translated) and she did a lot of good things as well as \add being generous to the poor\add*.
 \v 37 Around that time she got sick and died. After washing her body, they placed it in an upper room,
-\v 38 and since Yafo was near Lod and the believers had heard that Kefa \add (Peter; Grk. Petros)\add* was there, they quickly sent two men to request, “Please come as soon as possible.”
+\v 38 and since Yafo was near Lod \add (Lydda)\add* and the believers had heard that Kefa \add (Peter; Grk. Petros)\add* was there, they quickly sent two men to request, “Please come as soon as possible.”
 \v 39 \add So\add* Kefa went with them, and when they arrived in Yafo they took him up to the room. All the widows stood there, sobbing and showing him various clothes that Tabita had made for them.
 \v 40 But Kefa had them all removed from the room, and then kneeling down he prayed before turning back to the body and said, “Tabita, get up.” Then she opened her eyes, and seeing Kefa there she sat up.
 \v 41 \add Kefa\add* helped her to stand up, then he called the believers and the widows, and presented the live \add Tabita\add* to them.
@@ -530,7 +530,7 @@
 \c 10
 \s1 Kefa and Kornelios each hear from God
 \p
-\v 1 Just up in Kaisareia there was a \add Roman\add* army commander named Kornelios (leader of the ‘Italian Regiment’)
+\v 1 Just up in Kaisareia \add (Caesarea)\add* there was a \add Roman\add* army commander named Kornelios (leader of the ‘Italian Regiment’)
 \v 2 who, along with all his household, worshipped God and obeyed his laws. He gave to the poor and regularly asked \nd God\nd* for help.
 \v 3 One afternoon around 3pm he had a vision where he clearly saw one \nd of God’s\nd* \add messengers\add* come into the house and call, “Kornelios.”
 \p
@@ -562,7 +562,7 @@
 \v 22 They answered, “We were sent by Kornelios who’s an army commander who worships \nd God\nd* and obeys his laws and has a good reputation with you Jewish people. A holy messenger told him to send for you to come to his house so they can listen to what you have to say.”
 \v 23 So \add Kefa\add* invited them in to stay the night.
 \p The next day, \add Kefa\add* and some of the believers from Yafo \add (Joppa)\add* started out with them
-\v 24 and they arrived in Kaisareia the following day. Kornelios was expecting them and had also invited some relatives and close friends to join them.
+\v 24 and they arrived in Kaisareia \add (Caesarea)\add* the following day. Kornelios was expecting them and had also invited some relatives and close friends to join them.
 \v 25 Kefa entered the house and when they met, Kornelios knelt down and worshipped him
 \v 26 but Kefa pulled him up and said, “Stand up. I’m just a man like you.”
 \v 27 After they greeted each other, \add Kefa\add* went into the main room and found that quite a few people had gathered there.
@@ -578,7 +578,7 @@
 \v 34 \add So\add* Kefa \add (Peter; Grk. Petros)\add* spoke up and said, “Honestly, I’m still just realising that \nd God\nd* doesn’t favour only certain people,\x + \xo 10:34: \xt Deu 10:17.\x*
 \v 35 but he accepts people from any nation as long as they honour and obey him.
 \v 36 He sent us a message through the descendants of Yisrael \add (Israel)\add*—a good message that teaches that we can have peace through \nd Yeshua \+add (Jesus; Grk. Yesus)\+add*\nd* \add the\add* \nd messiah\nd*—everyone’s \nd master\nd*.
-\v 37 And you all know the news that started in Galil and spread through all Yehudah \add (Judea)\add* after the time of Yohan’s \add (John’s; Grk. Yoannes’)\add* teaching and ministry of immersion—
+\v 37 And you all know the news that started in Galil \add (Galilee)\add* and spread through all Yehudah \add (Judea)\add* after the time of Yohan’s \add (John’s; Grk. Yoannes’)\add* teaching and ministry of immersion—
 \v 38 how God filled \nd Yeshua\nd* from Nazaret \add (Nazareth)\add* \nd with\nd* \add the\add* holy \nd spirit\nd* and with power, and who then went around doing good and healing all those oppressed by the devil, because \nd God\nd* was with him.
 \v 39 We are witnesses of all the things he did in the Jewish provinces and in Yerushalem \add (Jerusalem)\add*, and then how they executed him \add by nailing him to\add* a \add tall\add* post.\x + \xo 10:39: \xt Jhn 20:25.\x*
 \v 40 Then \nd God\nd* \add brought him back to life\add* on the third day and sent him where he could be seen,
@@ -606,7 +606,7 @@
 \v 8 But I said, ‘\nd Master\nd*, I can’t because I’ve never eaten anything that’s forbidden.’
 \v 9 But the voice from the sky spoke again, ‘Don’t you be treating anything as unclean that \nd God\nd* has made clean.’
 \v 10 That happened three times, and then it was pulled up again into the sky.
-\v 11 Next minute there were three men at the house where I was staying \add saying\add* that they had been sent from Kaisareia to fetch me,
+\v 11 Next minute there were three men at the house where I was staying \add saying\add* that they had been sent from Kaisareia \add (Caesarea)\add* to fetch me,
 \v 12 and the \nd spirit\nd* told me to go with them without questioning anything they said. These six other believers went with me, and we arrived at the house of the man \add who had sent the three\add*.
 \v 13 He told us how he’d seen one \add of\add* \add God’s\add* \add messengers\add* standing there in his house and who’d told him, ‘Send \add someone\add* to Yafo to fetch Shim’on \add (Simon)\add*, the one called Kefa,
 \v 14 and he will explain to you how you and all your household can be saved.’
@@ -617,7 +617,7 @@
 \v 18 When the group heard all that, they had no objections and they praised \nd God\nd*, saying, “It seems that \nd God\nd* has also allowed the pagans to \add repent\add* and \add live\add*.”
 \s1 Many in Antiokeia become believers
 \p
-\v 19 Over time, due to the persecution that began with Stefanos’s killing, the ones who had moved away went as far as Foinikai, Kupros \add (Cyprus)\add*, and Antiokeia, but they only shared Yeshua’s \add (Jesus’; Grk. Yesus’)\add* teaching with other Yehudim \add (Jews)\add*.
+\v 19 Over time, due to the persecution that began with Stefanos’s killing, the ones who had moved away went as far as Foinikai \add (Phoenicia)\add*, Kupros \add (Cyprus)\add*, and Antiokeia, but they only shared Yeshua’s \add (Jesus’; Grk. Yesus’)\add* teaching with other Yehudim \add (Jews)\add*.
 \v 20 However, some of the believers were from Kupros and Kurainai \add (Cyrene)\add*, and when they got to Antiokeia they declared the good news from the \nd master Yeshua\nd* to the Hellains \add (Greeks)\add*.
 \v 21 \nd Yahweh\nd* caused their efforts to prosper, so a large number of Hellains believed and \add decided to follow\add* the \nd master\nd*.
 \p
@@ -660,7 +660,7 @@
 \p
 \v 18 Once daylight came, there was pandemonium among the soldiers \add in the prison as they tried to figure out\add* what had happened to Kefa.
 \v 19 Then when \add King\add* Herodes sent for \add Kefa\add* and he wasn’t there, the prison guards were interrogated and then taken away to be executed.
-\p After that, \add Herodes\add* \add (Herod)\add* left Yehudah \add (Judea)\add* and went up to Kaisareia to stay.
+\p After that, \add Herodes\add* \add (Herod)\add* left Yehudah \add (Judea)\add* and went up to Kaisareia \add (Caesarea)\add* to stay.
 \s1 The death of Herodes
 \p
 \v 20 Now King \add Herodes\add* \add (Herod)\add* was disputing with the people of Tsor \add (Tyre)\add* and Tsidon \add (Sidon)\add*, and so they got together and persuaded Blastos, a close personal servant of the king, to be their spokesman in asking for peace because they were dependent on food from the king’s provinces.
@@ -715,7 +715,7 @@
 \v 28 Despite not finding even one charge against him worthy of death, they requested Pilatos \add (Pilate)\add* to execute him
 \v 29 and when they’d done all the things that \add the prophets\add* had written about him, they took his body down from the post \add he’d been nailed to\add*\x + \xo 13:29: \xt Jhn 20:25.\x* and placed it in a \add burial chamber\add*.
 \v 30 But \nd God\nd* \add brought him back to life\add*
-\v 31 and his followers who had come to Yerushalem from Galil saw him for several days and now testify about that to the people.
+\v 31 and his followers who had come to Yerushalem from Galil \add (Galilee)\add* saw him for several days and now testify about that to the people.
 \v 32 \add So\add* now we’re preaching this good message to you that what God promised to \add our\add* ancestors
 \v 33 has now been fulfilled for our descendants, now that \nd God\nd* \add brought \+nd Yeshua\+nd* back to life\add* just like it’s written in the second psalm:
 \q1 ‘You are my son;
@@ -798,7 +798,7 @@
 \v 1 Then some \add people\add* came \add to Antiokeia\add* from Yehudah \add (Judea)\add* and were teaching the believers that according to Mosheh’s \add (Moses’)\add* teachings, you can’t be saved unless you’ve been circumcised.
 \v 2 That led to no end of argument and debate between them and Paulos and Barnabas until it was decided that \add the two of them\add* and some other believers should go to Yerushalem \add (Jerusalem)\add* to ask the missionaries and the elders there about that issue.
 \p
-\v 3 So indeed the assembly sent the group on their way, and as they passed through Foinikai and Shomron \add (Samaria)\add*, they described how non-Jews had become believers and that news made the believers there very happy.
+\v 3 So indeed the assembly sent the group on their way, and as they passed through Foinikai \add (Phoenicia)\add* and Shomron \add (Samaria)\add*, they described how non-Jews had become believers and that news made the believers there very happy.
 \p
 \v 4 When they arrived in Yerushalem, they were welcomed by the assembly and the missionaries and the elders, and they explained how \nd God\nd* had used them.
 \v 5 But some of the believers who were also \add Pharisee party members\add* stood up and said, “It’s quite proper for them to be circumcised and to be commanded to keep the Jewish religious \add laws\add*.”
@@ -932,10 +932,10 @@
 \v 12 Because it did, many of the people believed including quite a few of the prominent Hellains \add (Greeks)\add*.
 \v 13 But when the Yehudim \add (Jews)\add* from Thessalonikai \add found out\add* that \nd God’s\nd* message was also being declared by Paulos there in Beroia, they \add soon\add* turned up to agitate and stir the crowds.
 \v 14 \add So\add* the believers immediately sent Paulos off to the coast, but Silas and Timotheos both stayed.
-\v 15 The ones guiding Paulos took him to Athainai before they headed back with \add his\add* instructions for Silas and Timotheos to come and join him \add again\add* as soon as possible.
+\v 15 The ones guiding Paulos took him to Athainai \add (Athens)\add* before they headed back with \add his\add* instructions for Silas and Timotheos to come and join him \add again\add* as soon as possible.
 \s1 People of Athainai like new ideas
 \p
-\v 16 While Paulos stayed in Athainai waiting for them, he was upset in his spirit as he observed how idolatrous the people were.
+\v 16 While Paulos stayed in Athainai \add (Athens)\add* waiting for them, he was upset in his spirit as he observed how idolatrous the people were.
 \v 17 So while he stayed busy \add having discussions\add* with the Yehudim \add (Jews)\add* and other worshippers from the \add meeting hall\add*, he also spent time every day with anyone who just happened to be around in the marketplace.
 \v 18 Some of the Epikoureios and Stoikos philosophers enjoyed discussing things with him, but others just mocked him, “What does this babbler want to talk about \add now\add*?”
 \p But others said, “Seems that he’s talking about strange demons,” because he was preaching the good message about \nd Yeshua\nd* \add (Jesus; Grk. Yesus)\add* and \add coming back to life\add*.
@@ -964,7 +964,7 @@
 \c 18
 \s1 Paulos resides in Korinthos for some time
 \p
-\v 1 After that, \add Paulos\add* left Athainai and travelled to Korinthos.
+\v 1 After that, \add Paulos\add* left Athainai \add (Athens)\add* and travelled to Korinthos.
 \v 2 There he came across a Yehudi \add (Jew)\add* named Akulas \add (Aquila)\add* who had been born in Pontos but who had recently moved from Italia along with his wife Priskilla because \add Emperor\add* Klaudios had ordered all Yehudim \add (Jews)\add* to leave Romai. So \add Paulos\add* approached them,
 \v 3 and since they worked in the same trade, he ended up staying with them and they worked together in \add their\add* craft of tent-making.
 \v 4 On every Rest Day, \add Paulos\add* debated in the \add Jewish meeting hall\add*, and was persuading both Yehudim and Hellains \add (Greeks)\add*.
@@ -992,7 +992,7 @@
 \v 20 They asked him to remain longer, but he turned them down
 \v 21 although as he gave his farewells, he said, “I’ll come back here again if \nd God\nd* wills it,” then he sailed on from Efesos.
 \p
-\v 22 When he landed at Kaisareia, he went \add to Yerushalem\add* \add (Jerusalem)\add* and greeted the assembly there before continuing on to Antiokeia.
+\v 22 When he landed at Kaisareia \add (Caesarea)\add*, he went \add to Yerushalem\add* \add (Jerusalem)\add* and greeted the assembly there before continuing on to Antiokeia.
 \v 23 He stayed there for some time before travelling through the \add regions\add* of Galatia and Frugia strengthening \add the faith of\add* the believers \add through his teaching\add*.
 \s1 Apollos teaches in Efesos and Korinthos
 \p
@@ -1115,14 +1115,14 @@
 \s1 Paulos goes to Yerushalem
 \p
 \v 1 When it was time for us to sail, we left them and sailed directly across to Kos before going on to Rodos the next day and then on to Patara.
-\v 2 From there we found a ship heading to Foinikai, so we boarded that and set off.
+\v 2 From there we found a ship heading to Foinikai \add (Phoenicia)\add*, so we boarded that and set off.
 \v 3 After sighting Kupros \add (Cyprus)\add* and then leaving it behind on our left, we sailed on to Aram \add (Syria)\add* and docked there at Tsor \add (Tyre)\add* port where the ship had cargo to be unloaded.
 \v 4 We searched for the believers there and then stayed on with them for seven days. They were inspired by the \nd spirit\nd* to tell Paulos not to go to Yerushalem \add (Jerusalem)\add*.
 \v 5 Once our time was up there and everyone knew that we were leaving, even the wives and children accompanied us out of the city to the port. We all knelt on the beach and prayed
 \v 6 before we continued on and boarded \add our\add* ship and they went back to their own homes.
 \p
 \v 7 \add So\add* we sailed from Tsor down to Ptolemais where we were able to greet the \add brothers and sisters\add* and stay overnight with them.
-\v 8 The next day we continued on to Kaisareia and ended up in Filippos’s \add (Philip’s)\add* house. He was one of the \add original\add* seven \add men who had been given the responsibility of distributing aid\add*—a preacher of the good message, and we stayed with him.
+\v 8 The next day we continued on to Kaisareia \add (Caesarea)\add* and ended up in Filippos’s \add (Philip’s)\add* house. He was one of the \add original\add* seven \add men who had been given the responsibility of distributing aid\add*—a preacher of the good message, and we stayed with him.
 \v 9 \add Filippos\add* had four unmarried daughters \add still at home\add*, and they shared messages from God.
 \v 10 Several days later a man named Agabos came from Yehudah \add (Judea)\add*. He too shared messages from God
 \v 11 and when he arrived, he picked up Paulos’s belt and tied it around his own feet and hands, telling them that the holy \nd spirit\nd* had told him that this is how the owner of the belt would be treated by the Jewish leaders in Yerushalem before they would then hand him over to the non-Jews to be dealt with.
@@ -1132,7 +1132,7 @@
 \p
 \v 14 When we saw that we couldn’t \add change his mind\add*, we didn’t say anything else, figuring out that whatever the \nd master\nd* wills for the situation would happen,
 \v 15 and so after those several days, we had gotten everything ready and started off for Yerushalem.
-\v 16 Some of the believers from Kaisareia accompanied us and led us to the home of a man named Mnason to stay—he was an older believer from Kupros \add (Cyprus)\add*.
+\v 16 Some of the believers from Kaisareia \add (Caesarea)\add* accompanied us and led us to the home of a man named Mnason to stay—he was an older believer from Kupros \add (Cyprus)\add*.
 \s1 Paulos visits Ya’akov and makes a vow
 \p
 \v 17 When we arrived at Yerushalem \add (Jerusalem)\add*, the \add brothers and sisters\add* there happily welcomed us,
@@ -1253,7 +1253,7 @@
 \v 22 The commander told the young man not to tell anyone else about the ambush and dismissed him.
 \s1 Paulos is escorted away in the night
 \p
-\v 23 Then the commander called in two of \add his\add* centurions and ordered them to prepare two-hundred soldiers to travel as far as Kaisareia, supported by seventy mounted soldiers and two-hundred more with spears. They were to be ready to leave by 9pm,
+\v 23 Then the commander called in two of \add his\add* centurions and ordered them to prepare two-hundred soldiers to travel as far as Kaisareia \add (Caesarea)\add*, supported by seventy mounted soldiers and two-hundred more with spears. They were to be ready to leave by 9pm,
 \v 24 along with a horse for Paulos to ride, and were to get him safely to Governor Felix.
 \v 25 Then the commander wrote a letter ready to take:
 \p
@@ -1265,7 +1265,7 @@
 \p
 \v 31 So the soldiers carried out their instructions and took Paulos as far as Antipatris during the night.
 \v 32 The next morning the foot soldiers returned to the barracks, leaving the mounted soldiers to take him on
-\v 33 to Kaisareia, where they presented Paulos to the governor along with the letter.
+\v 33 to Kaisareia \add (Caesarea)\add*, where they presented Paulos to the governor along with the letter.
 \v 34 After reading the letter the governor asked \add Paulos\add* what province that he’s from and \add found out\add* that he was from Kilikia.
 \v 35 Then he ordered \add Paulos\add* to be kept under guard \add in the prison\add* in Herodes’s \add (Herod’s)\add* palace until he would hear from him in the future once his accusers got there.
 \c 24
@@ -1310,7 +1310,7 @@
 \c 25
 \s1 Tried yet again, Paulos appeals to Kaisar
 \p
-\v 1 After Festos had been in the area for three days, he made the uphill trip from Kaisareia to Yerushalem \add (Jerusalem)\add*.
+\v 1 After Festos had been in the area for three days, he made the uphill trip from Kaisareia \add (Caesarea)\add* to Yerushalem \add (Jerusalem)\add*.
 \v 2 There the chief priests and the Jewish leaders repeated their case against Paulos, and they implored \add Festos\add*,
 \v 3 asking as a \add special\add* favour, that he would order \add Paulos\add* to be sent to Yerushalem (because they wanted to ambush and kill him on the way).
 \v 4 But Festos replied that he’d keep Paulos in Kaisareia and he was heading back there soon,
@@ -1328,7 +1328,7 @@
 \v 12 So Festos conferred with his legal counsel and answered, “Well, you’ve appealed to Kaisar so you’ll go to Kaisar!”
 \s1 King Agrippas wants to hear from Paulos
 \p
-\v 13 Several days later, King Agrippas and \add his sister\add* Bernike arrived in Kaisareia to meet Festos.
+\v 13 Several days later, King Agrippas and \add his sister\add* Bernike arrived in Kaisareia \add (Caesarea)\add* to meet Festos.
 \v 14 As they \add had planned to\add* stay on for a few days, Festos mentioned about Paulos to the king, telling him, “There’s a prisoner here that Felix left behind.
 \v 15 When I was in Yerushalem \add (Jerusalem)\add*, the chief priests and Jewish elders reported to me, wanting a conviction of this man.
 \v 16 I told them that it’s not the Roman way to convict someone until they’ve been able to face \add their\add* accusers and make \add their\add* defence against the accusations.
@@ -1458,7 +1458,7 @@
 \c 28
 \s1 On Melitai island
 \p
-\v 1 Once everyone was safe, we discovered that the island is called Melitai.
+\v 1 Once everyone was safe, we discovered that the island is called Melitai \add (Malta)\add*.
 \v 2 And the people there showed incredible kindness to us as they welcomed us and lit a fire, as it started raining \add again\add* and was \add very\add* cold.
 \v 3 However when Paulos was helping to pick up sticks and putting them on the fire, a viper was driven out by the heat and clamped its jaws down on his hand.
 \v 4 When the islanders saw the snake hanging from his hand they decided that he must be a murderer who had survived the shipwreck but \add now\add* fate had \add finally\add* decided his time was up.
