@@ -1,4 +1,4 @@
-\id PSA - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.5.5
+\id PSA - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.5.6
 \usfm 3.0
 \ide UTF-8
 \rem ESFM v0.7 PSA
@@ -59,7 +59,7 @@
 \rem /s1 God's Promise to His Anointed; God's Chosen King
 \q1
 \v 1 \z1 Why do nations¦243270 make plans,
-\q2 ≈and¦243271 people¦243271 groups devise¦243272 empty schemes?\x + \xo 2:1-2: \xt Acts 4:25-26.\x*
+\q2 ≈and¦243271 \add ≈people¦243271 groups\add* devise¦243272 empty schemes?\x + \xo 2:1-2: \xt Acts 4:25-26.\x*
 \q1
 \v 2 The \z1hilite kings¦243278\z1hilite* of¦243278 \add this\add* \z1hilite world¦243280\z1hilite* take¦243276 their¦243276 stand¦243276
 \q2 ≈and¦243281 the rulers¦243281 collaborate against Yahweh¦243287 and¦243288 his¦243290 chosen \add one\add*,
@@ -2860,7 +2860,7 @@
 \c 52
 \s1 God's judgement and mercy
 \rem /s1 Judgment on the Deceitful; God's Judgment and Grace
-\d For the musical director¦252160: a¦252161 song¦252161\f + \fr 52:0 \ft In Hebrew, ‘maskil’ is perhaps the name of this class of song.\f* by David¦252162 \add written\add* when¦252164 Doeg¦252166 the¦252167 Edomi¦252167 reported¦252168 to¦252169 \add King\add* Sha'ul¦252169 that, “David¦252173 went¦252172 there to¦252174 Ahimelek¦252177.”
+\d For the musical director¦252160: a¦252161 song¦252161\f + \fr 52:0 \ft In Hebrew, ‘maskil’ is perhaps the name of this class of song.\f* by David¦252162 \add written\add* when¦252164 Doeg¦252166 the¦252167 Edomi¦252167 reported¦252168 to¦252169 \add King\add* Sha'ul¦252169 that, “David¦252173 went¦252172 there to¦252174 Ahimelek¦252176+252177.”
 \q1
 \v 1 \z1 Why¦252180 are you¦252182 proud¦252182 of making trouble, \add you\add* powerful¦252184 \add man\add*?
 \q1 God's¦252186 \z1hilite loyal¦252185 commitment¦252185\z1hilite* comes every¦252187 day¦252189.
@@ -3044,7 +3044,7 @@
 \q1 as they just¦252812 wait¦252813 \add for the opportunity to take\add* my¦252814 life¦252814.
 \q1
 \v 7 Don't let them¦252822 escape \add ≈when they've done evil¦252819 things\add*.
-\q1 In¦252823 \add &your\add* anger¦252823, God¦252827, bring¦252826 down¦252826 those people¦252824 groups.
+\q1 In¦252823 \add &your\add* anger¦252823, God¦252827, bring¦252826 down¦252826 those \add ≈people¦252824 groups\add*.
 \q1
 \v 8 You \add ≈keep track of\add* my \add #wanderings¦252830\add*
 \q1 and put¦252833 my¦252834 tears¦252834 into¦252835 your¦252835 bottle¦252835.
@@ -3481,7 +3481,7 @@
 \q1 His¦254285 eyes¦254285 keep¦254287 watch¦254287 on the nations¦254286.
 \q1 Don't¦254290 let¦254292 rebellious¦254288 \add >people\add* \add ≈pat themselves¦254294 on the back\add*. \qs (\+add ≈Instrumental¦254295 break¦254295\+add*.)\qs*
 \q1
-\v 8 \z3 Be a blessing¦254297 to God¦254300, you people¦254298 groups.
+\v 8 \z3 Be a blessing¦254297 to God¦254300, you \add ≈people¦254298 groups\add*.
 \q1 Let the¦254302 \add #sounds¦254302\add* of¦254302 praising¦254303 him be \z3hilite heard¦254301\z3hilite*.
 \q1
 \v 9 He maintains us among the living¦254307,
@@ -4311,7 +4311,7 @@
 \q1 the wonderful¦256947 things that¦256948 he¦256949 had¦256949 shown¦256949 them¦256949.
 \q1
 \v 12 \z2 They forgot the marvellous things that he'd¦256953 done¦256953
-\q1 in¦256955 the sight of¦256956 their¦256952 ancestors¦256952 in Mitsrayim¦256956 \add !(Egypt¦256956)\add* in the¦256957 \z2hilite Tsoan¦256959\z2hilite* region¦256957.
+\q1 in¦256955 the sight of¦256956 their¦256952 ancestors¦256952 in Mitsrayim¦256955+256956 \add !(Egypt¦256955+256956)\add* in the¦256957 \z2hilite Tsoan¦256959\z2hilite* region¦256957.
 \q1
 \v 13 He¦256961 divided¦256961 the sea¦256962 and¦256963 led them¦256963 across¦256963 it.
 \q1 ≈He¦256964 made¦256964 the \add ≈water¦256966 on each side\add* stand¦256964 up¦256964 like¦256967 walls.
@@ -4627,7 +4627,7 @@
 \q1 ≈a¦257906 decree¦257906 given by Ya'akov's¦257911 god¦257910.
 \q1
 \v 5 He issued it as a¦257914 regulation in¦257916 Yosef¦257916 \add !(Joseph¦257916,\add* \add Yosef, but referring to Yisrael)\add*
-\q1 when he¦257917 went¦257918 against Mitsrayim¦257922 \add !(Egypt¦257922)\add*,
+\q1 when he¦257917 went¦257918 against Mitsrayim¦257921+257922 \add !(Egypt¦257921+257922)\add*,
 \q1 \z2 where I¦257927 \z2hilite heard¦257927\z2hilite* a¦257923 voice that¦257924 I¦257926 didn't¦257924 recognize¦257926:
 \q1
 \v 6 “I¦257930 removed¦257930 the burden¦257931 from his shoulder¦257932.
@@ -4643,7 +4643,7 @@
 \v 9 There mustn't be¦257966 any foreign god among you.
 \q1 ≈You mustn't worship¦257971 any \add ≈foreign\add* god¦257972.
 \q1
-\v 10 I'm¦257976 your¦257979 god¦257979 Yahweh¦257978 who¦257980 brought¦257980 you¦257980 out of¦257981 Mitsrayim¦257982 \add !(Egypt¦257982)\add*.
+\v 10 I'm¦257976 your¦257979 god¦257979 Yahweh¦257978 who¦257980 brought¦257980 you¦257980 out of Mitsrayim¦257981+257982 \add !(Egypt¦257981+257982)\add*.
 \q1 Open your¦257985 mouth¦257985 wide, and¦257986 I'll¦257986 fill¦257986 it¦257986.
 \q1
 \v 11 \z4 \add ≈But¦257989\add* my¦257992 people¦257992 didn't \z4hilite listen¦257991\z4hilite* to¦257993 my¦257993 words¦257993.
@@ -5487,7 +5487,7 @@
 \q1
 \v 10 \z2 Tell¦260573 \add all\add* the nations¦260574 that Yahweh¦260576 reigns¦260577.
 \q1 He \add ≈put the planet in its place and¦260578 nothing will¦260584 shake¦260584 it\add*.
-\q1 He¦260585 will¦260585 judge¦260585 each people¦260586 group with¦260587 fairness.
+\q1 He¦260585 will¦260585 judge¦260585 each \add ≈people¦260586 group\add* with¦260587 fairness.
 \q1
 \v 11 Let¦260589 the¦260590 skies¦260590 be¦260591 glad¦260591 and let the¦260592 \z2hilite land¦260592\z2hilite* be happy.
 \q1 ≈Let¦260593 the¦260594 \add #oceans¦260594\add* and¦260595 everything in \add #them\add* roar.
@@ -5573,7 +5573,7 @@
 \q1
 \v 9 to¦260832 Yahweh¦260834 who's coming¦260836 to¦260837 judge¦260837 the¦260838 \z3hilite earth¦260838\z3hilite*.
 \q1 He'll¦260839 judge¦260839 the world¦260841 with¦260842 impartiality,
-\q1 ≈and¦260843 \add ≡judge\add* the people¦260843 groups with¦260844 fairness¦260842.
+\q1 ≈and¦260843 \add ≡judge\add* the \add ≈people¦260843 groups\add* with¦260844 fairness¦260842.
 \c 99
 \s1 The holiness of our god
 \rem /s1 God the Supreme King; Praise to God for His Holiness
@@ -5730,7 +5730,7 @@
 \v 21 Then Yahweh's¦261347 name¦261346 will be declared¦261344 in¦261345 \z3hilite Tsiyon¦261345\z3hilite* \add !(Zion¦261345)\add*,
 \q1 ≈and¦261348 he'll be praised¦261348 in¦261349 Yerushalem¦261349 \add !(Jerusalem¦261349)\add*
 \q1
-\v 22 when¦261352 all the people¦261353 groups are gathered¦261352 together¦261354,
+\v 22 when¦261352 all the \add ≈people¦261353 groups\add* are gathered¦261352 together¦261354,
 \q1 ≈and¦261355 the kingdoms¦261355 \add ≡assembled\add* to¦261356 serve¦261356 Yahweh¦261359.
 \q1
 \v 23 \z2 He's¦261362 \add ≈sapped¦261362\add* my¦261364 strength¦261364 \add right here\add* in mid-life.
@@ -5776,7 +5776,7 @@
 \q1 and¦261473 \add ≈gives\add* justice¦261473 to¦261474 all¦261474 those¦261476 who¦261476 are¦261476 oppressed¦261476.
 \q1
 \v 7 He¦261478 revealed¦261478 his¦261479 ways¦261479 through Mosheh¦261480 \add !(Moses¦261480)\add*,
-\q1 ≈and his activities to¦261481 the¦261481 \add ≈Israelis¦261482\add*.
+\q1 ≈and his activities to¦261481 the \add ≈Israelis¦261481+261482\add*.
 \q1
 \v 8 Yahweh¦261487 is gracious¦261486 and merciful,\x + \xo 103:8: \xt Jam 5:11.\x*
 \q1 \add ≈slow to get\add* angry¦261489 and¦261490 \add ≈generous in his\add* \z3hilite loyal¦261492 commitment¦261492\z3hilite* \add to us\add*.
@@ -5945,7 +5945,7 @@
 \r (1 Chr. 16:8-22)
 \q1
 \v 1 \z1 Give¦261989 thanks¦261989 to¦261990 Yahweh¦261990. \add ≈Ask him when you need help\add*.
-\q1 Tell \add every\add* people¦261994 group \add ≈about¦261995 what he's done\add*.
+\q1 Tell \add every\add* \add ≈people¦261994 group\add* \add ≈about¦261995 what he's done\add*.
 \q1
 \v 2 Sing¦261997 to¦261999 him¦261999. Sing¦262001 praises¦262001 to¦262003 him¦262003.
 \q1 Tell¦262004 about¦262007 his¦262007 wonderful¦262007 \add >miracles\add*.
@@ -6136,7 +6136,7 @@
 \q1 ≈and Aharon¦262514 \add !(Aaron¦262514)\add*, Yahweh's¦262516 \add ≈chosen priest\add*.\x + \xo 106:16-18: \xt Num 16:1-35.\x*
 \q1
 \v 17 The earth¦262520 opened¦262518 up¦262521 and¦262521 swallowed¦262521 Datan¦262522,
-\q1 ≈and¦262523 covered¦262523 over¦262524 Aviram's¦262527 followers.
+\q1 ≈and¦262523 covered¦262523 over¦262524 Aviram's¦262526+262527 followers.
 \q1
 \v 18 Then¦262529 fire¦262531 blazed among¦262532 them,
 \q1 ≈and the \add #flames¦262533\add* burnt¦262529 up the wicked¦262535 \add >people\add*.
@@ -6192,7 +6192,7 @@
 \q1 →and¦262654 then he¦262654 \add ended up\add* speaking¦262654 rashly¦262654.
 \b
 \q1
-\v 34 \z4 They¦262659 didn't¦262657 destroy¦262659 those people¦262662 groups
+\v 34 \z4 They¦262659 didn't¦262657 destroy¦262659 those \add ≈people¦262662 groups\add*
 \q1 as Yahweh¦262665 had¦262664 \add ≈told¦262664 them¦262666 to¦262666 do\add*.\x + \xo 106:34-36: \xt Jdg 2:1-3; 3:5-6.\x*
 \q1
 \v 35 \add ≈Instead\add* they¦262668 mingled¦262668 with¦262669 \add those\add* other groups,
@@ -6391,7 +6391,7 @@
 \v 2 Wake¦263177 up, lute and¦263179 harp¦263179—
 \q1 I'll¦263180 wake¦263180 up¦263180 the dawn¦263181.
 \q1
-\v 3 I¦263184 will¦263184 give¦263184 thanks¦263184 to¦263184 you¦263184, Yahweh¦263187, among¦263185 the people¦263185 \add group\add*s.
+\v 3 I¦263184 will¦263184 give¦263184 thanks¦263184 to¦263184 you¦263184, Yahweh¦263187, among¦263185 the \add ≈people¦263185 groups\add*.
 \q1 ≈I¦263188 will¦263188 sing¦263188 praises¦263188 to¦263188 you¦263188 among the nations¦263191
 \q1
 \v 4 because¦263194 your loyal¦263200 commitment¦263200 \add ≈extends to\add* the heavens¦263199
@@ -6700,7 +6700,7 @@
 \rem /s1 A Passover Song; God's Wonders at the Exodus
 \q1
 \v 1 \z1 When¦263959 Yisrael¦263960 \add !(Israel¦263960)\add* left¦263959 Mitsrayim¦263961 \add !(Egypt¦263961)\add*
-\q1 (\z1hilite Ya'akov's¦263963\z1hilite* \add !(Jacob's¦263963)\add* descendants \add ≡leaving\add* a¦263964 people¦263964 who¦263965 spoke¦263965 a¦263965 foreign¦263965 language¦263965),
+\q1 (\z1hilite Ya'akov's¦263962+263963\z1hilite* \add !(Jacob's¦263962+263963)\add* descendants \add ≡leaving\add* a¦263964 people¦263964 who¦263965 spoke¦263965 a¦263965 foreign¦263965 language¦263965),
 \q1
 \v 2 Yehudah¦263968 \add !(Judah¦263968)\add* became¦263967 his¦263969 sacred place,
 \q1 ≈\add and\add* Yisrael¦263970 his¦263971 kingdom.
@@ -6755,15 +6755,15 @@
 \v 9 \z3 Yisrael¦264104 \add !(Israel¦264104)\add*, \z3hilite trust¦264105\z3hilite* in¦264106 Yahweh¦264106—
 \q1 he's¦264109 \add %your\add* help¦264107 and¦264108 \add ≈protection\add*.
 \q1
-\v 10 \add You priests\add*, descendants of¦264111 Aharon¦264112 \add !(Aaron¦264112)\add*, \z3hilite trust¦264113\z3hilite* in¦264114 Yahweh¦264114—
+\v 10 \add You priests\add*, descendants¦264111 of Aharon¦264112 \add !(Aaron¦264112)\add*, \z3hilite trust¦264113\z3hilite* in¦264114 Yahweh¦264114—
 \q1 he's¦264117 \add %your\add* help¦264115 and¦264116 \add ≈protection\add*.
 \q1
 \v 11 You who \add ≈respect¦264119 and strive to obey\add* Yahweh¦264120, \z3hilite trust¦264121\z3hilite* in¦264122 \add *him¦264122\add*—
 \q1 he's¦264125 \add %your\add* help¦264123 and¦264124 \add ≈protection\add*.
 \q1
 \v 12 \z4 Yahweh¦264127 \add ≈takes notice\add* of us¦264128 and will¦264129 \z4hilite bless¦264129\z4hilite* us.
-\q1 He'll¦264130 \z4hilite bless¦264130\z4hilite* the¦264133 descendants of¦264133 Yisrael¦264134 \add !(Israel¦264134)\add*.
-\q1 ≈He'll¦264135 \z4hilite bless¦264135\z4hilite* the¦264138 descendants of¦264138 Aharon¦264139.
+\q1 He'll¦264130 \z4hilite bless¦264130\z4hilite* the descendants of Yisrael¦264133+264134 \add !(Israel¦264133+264134)\add*.
+\q1 ≈He'll¦264135 \z4hilite bless¦264135\z4hilite* the descendants¦264138 of Aharon¦264139.
 \q1
 \v 13 He¦264141 will¦264141 \z4hilite bless¦264141\z4hilite* those who honour¦264142 \add *him¦264143\add*—
 \q1 both young and old.
@@ -6850,7 +6850,7 @@
 \rem /s1 Universal Call to Worship; In Praise of the Lord
 \q1
 \v 1 \z1 Praise¦264371 Yahweh¦264374, all¦264375 you nations¦264377.
-\q1 ≈Speak highly of him¦264378, all¦264379 you people¦264381 \add groups\add*
+\q1 ≈Speak highly of him¦264378, all¦264379 you \add ≈people¦264381 groups\add*
 \q1
 \v 2 \z2 because¦264383 his loyal¦264387 commitment¦264387 towards¦264385 us¦264385 is extensive,
 \q1 and¦264388 Yahweh's¦264390 trustworthiness endures forever¦264391.
@@ -6865,7 +6865,7 @@
 \v 2 Let¦264405 Yisrael¦264408 \add !(Israel¦264408)\add* now say¦264405,
 \q1 “His \z1hilite loyal¦264411 commitment¦264411\z1hilite* endures forever¦264410.”
 \q1
-\v 3 Let¦264413 Aharon's¦264418 \add !(Aaron's¦264418)\add* descendants now say¦264413,
+\v 3 Let¦264413 Aharon's¦264418 \add !(Aaron's¦264418)\add* descendants¦264416 now say¦264413,
 \q1 “His \z1hilite loyal¦264421 commitment¦264421\z1hilite* endures forever¦264420.”
 \q1
 \v 4 Let¦264423 Yahweh's¦264427 loyal¦264430 followers say¦264423,
@@ -7612,7 +7612,7 @@
 \q1 \add following\add* \add ≈what was revealed\add* to¦266187 Yisrael¦266187 \add !(Israel¦266187)\add* to¦266188 give¦266188 thanks¦266188 to¦266189 Yahweh¦266190,
 \q1
 \v 5 because¦266192 judgement¦266197 thrones remained there¦266193—
-\q1 thrones of¦266200 David's¦266200 \add ≈descendants\add*.
+\q1 thrones of¦266200 David's¦266200 \add ≈descendants¦266199\add*.
 \b
 \q1
 \v 6 \z3 Pray for¦266202 Yerushalem¦266204 to have \add ≈\z3hilite peace¦266203\z3hilite* and prosperity\add*.
@@ -7990,8 +7990,8 @@
 \q1 as will¦267244 all¦267246 \add #those\add* who¦267247 \add ≈put their trust¦267249 in¦267250\add* them¦267250.
 \b
 \q1
-\v 19 \z1 \add ≈Descendants\add* of¦267252 Yisrael¦267253 \add !(Israel¦267253)\add*, bless¦267254 Yahweh¦267257.
-\q1 ≈\add ≈Descendants\add* of¦267258 Aharon¦267259 \add !(Aaron¦267259)\add*, bless¦267260 Yahweh¦267263.
+\v 19 \z1 \add ≈Descendants\add* of Yisrael¦267252+267253 \add !(Israel¦267252+267253)\add*, bless¦267254 Yahweh¦267257.
+\q1 ≈\add ≈Descendants\add* of Aharon¦267258+267259 \add !(Aaron¦267258+267259)\add*, bless¦267260 Yahweh¦267263.
 \q1
 \v 20 \add ≈Descendants\add* of¦267265 Levi, bless¦267267 Yahweh¦267270.
 \q1 ≈All you who respect¦267271 Yahweh¦267272, bless¦267273 \add *him¦267276\add*.
@@ -8717,7 +8717,7 @@
 \q1
 \v 14 He¦269257 has¦269257 \add ≈increased his people's military strength\add*.
 \q1 Praise¦269261 from¦269262 all¦269262 his¦269264 faithful¦269264 \add >ones\add*—
-\q1 from Yisrael's¦269266 \add !(Israel's¦269266)\add* \add ≈descendants\add*—the people¦269267 near¦269269 to¦269269 him¦269269.
+\q1 from Yisrael's¦269265+269266 \add !(Israel's¦269265+269266)\add* \add ≈descendants\add*—the people¦269267 near¦269269 to¦269269 him¦269269.
 \b
 \q1 \z1 \z1hilite Praise¦269270\z1hilite* Yahweh.
 \c 149
@@ -8745,7 +8745,7 @@
 \q1 \add ≈but¦269323\add* hold \add ≈sharp\add* \add #swords¦269323\add* in¦269325 their¦269325 \add #hands¦269325\add*
 \q1
 \v 7 to inflict vengeance¦269328 on¦269329 the nations¦269329
-\q1 ≈and punishment on the people¦269333 groups,
+\q1 ≈and punishment on the \add ≈people¦269333 groups\add*,
 \q1
 \v 8 to¦269335 tie¦269335 their¦269336 kings¦269336 up with¦269337 chains¦269337
 \q1 ≈and¦269338 to put their¦269338 \add ≈leading citizens\add* into iron¦269340 shackles¦269339.

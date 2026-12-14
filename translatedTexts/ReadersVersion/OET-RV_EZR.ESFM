@@ -1,4 +1,4 @@
-\id EZR - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.2.16
+\id EZR - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.2.17
 \usfm 3.0
 \ide UTF-8
 \rem ESFM v0.7 EZR
@@ -49,7 +49,7 @@
 \li1
 \v 5 775 descendants¦217422 of¦217422 Arah¦217423,
 \li1
-\v 6 2,812 descendants¦217430 of¦217430 Pahat¦217432-Moav¦217433, from the¦217434 families of¦217435 Yeshua¦217435 and Yoav¦217436,
+\v 6 2,812 descendants¦217430 of¦217430 Pahat¦217432-Moav¦217433, from the families of¦217435 Yeshua¦217434+217435 and Yoav¦217436,
 \li1
 \v 7 1,254 descendants¦217444 of¦217444 Eylam¦217445,
 \li1
@@ -80,38 +80,38 @@
 \v 20 95 descendants¦217544 of¦217544 Givar¦217545.
 \p
 \v 21 \add And from these towns:\add*
-\li1 123 from Beyt¦217551-Lehem¦217553 \add !(Bethlehem¦217551)\add*,
+\li1 123 from Beyt¦217550+217551-Lehem¦217553 \add !(Bethlehem¦217551)\add*,
 \li1
-\v 22 56 from Netofah¦217560,
+\v 22 56 from Netofah¦217559+217560,
 \li1
-\v 23 128 from Anatot¦217565,
+\v 23 128 from Anatot¦217564+217565,
 \li1
-\v 24 42 from Azmavet¦217572,
+\v 24 42 from Azmavet¦217571+217572,
 \li1
 \v 25 743 from Kiryat¦217579-Yearim, Kefirah¦217580, and¦217581 Be'erot¦217581,
 \li1
-\v 26 621 from Ramah¦217589 and¦217590 Geva¦217590,
+\v 26 621 from Ramah¦217588+217589 and¦217590 Geva¦217590,
 \li1
-\v 27 122 from Mikmas¦217598,
+\v 27 122 from Mikmas¦217597+217598,
 \li1
-\v 28 223 from Beyt¦217605-El¦217607 \add !(Bethel¦217605)\add* and¦217608 Ay¦217608,
+\v 28 223 from Beyt¦217604+217605-El¦217607 \add !(Bethel¦217605)\add* and¦217608 Ay¦217608,
 \li1
-\v 29 52 from Nevo¦217615,
+\v 29 52 from Nevo¦217614+217615,
 \li1
-\v 30 156 from Magbish¦217621,
+\v 30 156 from Magbish¦217620+217621,
 \li1
-\v 31 1,254 from the¦217627 other¦217629 Eylam¦217628,
+\v 31 1,254 from the other¦217629 Eylam¦217627+217628,
 \li1
-\v 32 320 from Harim¦217637,
+\v 32 320 from Harim¦217636+217637,
 \li1
-\v 33 725 from Lod¦217645, Hadid¦217646, and¦217647 Ono¦217647,
+\v 33 725 from Lod¦217643+217645, Hadid¦217646, and¦217647 Ono¦217647,
 \li1
-\v 34 345 from Yeriho¦217655 \add !(Jericho¦217655)\add*,
+\v 34 345 from Yeriho¦217654+217655 \add !(Jericho¦217654+217655)\add*,
 \li1
-\v 35 3,630 from Sena'ah¦217663.
+\v 35 3,630 from Sena'ah¦217662+217663.
 \p
 \v 36 The¦217671 priests¦217671 \add who returned\add*:
-\li1 973 descendants¦217672 of¦217672 Yedayah¦217673 (descendants of¦217675 Yeshua¦217675),
+\li1 973 descendants¦217672 of¦217672 Yedayah¦217673 (descendants of¦217675 Yeshua¦217674+217675),
 \li1
 \v 37 1,052 descendants¦217682 of¦217682 Imer¦217683,
 \li1
@@ -120,49 +120,49 @@
 \v 39 1,017 descendants¦217697 of¦217697 Harim¦217698.
 \p
 \v 40 The¦217704 Levites¦217704 \add who returned\add*:
-\li1 74 descendants¦217705 of¦217705 Yeshua¦217707 and¦217708 Kadmiel¦217708, who were from the¦217709 family of¦217710 Hodavyah¦217710,
+\li1 74 descendants¦217705 of¦217705 Yeshua¦217707 and¦217708 Kadmiel¦217708, who were from the family of¦217710 Hodavyah¦217709+217710,
 \li1
 \v 41 128 musicians who were descendants¦217716 of¦217716 Asaf¦217717,
 \li1
-\v 42 139 gatekeepers who were descendants¦217723 of¦217723 the¦217724 gatekeepers¦217724 Shalum¦217727, Ater¦217730, Talmon¦217733, Akuv¦217736, Hatita¦217738, and Shovay¦217740,
+\v 42 139 gatekeepers who were descendants¦217723 of¦217723 the¦217724 gatekeepers¦217724 Shalum¦217725+217727, Ater¦217728+217730, Talmon¦217731+217733, Akuv¦217734+217736, Hatita¦217737+217738, and Shovay¦217739+217740,
 \p
 \v 43 The¦217747 temple¦217747 servants¦217747 \add who returned\add*:
-\li1 The¦217748 descendants¦217748 of¦217748 Tsiha¦217750, Hasufa¦217753, and Tabaeot¦217755,
+\li1 The¦217748 descendants¦217748 of¦217748 Tsiha¦217750, Hasufa¦217751+217753, and Tabaeot¦217754+217755,
 \li1
-\v 44 the¦217757 descendants¦217757 of¦217757 Keyros¦217759, Siea¦217762, and Padon¦217764,
+\v 44 the¦217757 descendants¦217757 of¦217757 Keyros¦217759, Siea¦217760+217762, and Padon¦217763+217764,
 \li1
-\v 45 the¦217766 descendants¦217766 of¦217766 Levana¦217768, Hagava¦217771, and Akuv¦217773,
+\v 45 the¦217766 descendants¦217766 of¦217766 Levana¦217768, Hagava¦217769+217771, and Akuv¦217772+217773,
 \li1
-\v 46 the¦217775 descendants¦217775 of¦217775 Hagav¦217777, Shalmay¦217780, and Hanan¦217783,
+\v 46 the¦217775 descendants¦217775 of¦217775 Hagav¦217777, Shalmay¦217778+217780, and Hanan¦217782+217783,
 \li1
-\v 47 the¦217785 descendants¦217785 of¦217785 Gidel¦217787, Gahar¦217790, and Reayah¦217792,
+\v 47 the¦217785 descendants¦217785 of¦217785 Gidel¦217787, Gahar¦217788+217790, and Reayah¦217791+217792,
 \li1
-\v 48 the¦217794 descendants¦217794 of¦217794 Retsin¦217796, Nekoda¦217799, and Gazam¦217801,
+\v 48 the¦217794 descendants¦217794 of¦217794 Retsin¦217796, Nekoda¦217797+217799, and Gazam¦217800+217801,
 \li1
-\v 49 the¦217803 descendants¦217803 of¦217803 Uza¦217805, Paseah¦217808, and Besay¦217810,
+\v 49 the¦217803 descendants¦217803 of¦217803 Uza¦217805, Paseah¦217806+217808, and Besay¦217809+217810,
 \li1
 \v 50 the descendants of Asnah, Meunim¦217817, and Nefushesim,
 \li1
-\v 51 the¦217823 descendants¦217823 of¦217823 Bakbuk¦217825, Hakufa¦217828, and Harhur¦217830,
+\v 51 the¦217823 descendants¦217823 of¦217823 Bakbuk¦217825, Hakufa¦217826+217828, and Harhur¦217829+217830,
 \li1
-\v 52 the¦217832 descendants¦217832 of¦217832 Batslut¦217834, Mehida¦217837, and Harsha¦217839,
+\v 52 the¦217832 descendants¦217832 of¦217832 Batslut¦217834, Mehida¦217835+217837, and Harsha¦217838+217839,
 \li1
-\v 53 the¦217841 descendants¦217841 of¦217841 Barkos¦217843, Sisera¦217846, and Temah¦217849,
+\v 53 the¦217841 descendants¦217841 of¦217841 Barkos¦217843, Sisera¦217844+217846, and Temah¦217847+217849,
 \li1
-\v 54 and the¦217851 descendants¦217851 of¦217851 Netsiah¦217852 and Hatifa¦217854.
+\v 54 and the¦217851 descendants¦217851 of¦217851 Netsiah¦217852 and Hatifa¦217853+217854.
 \p
 \v 55 The¦217856 descendants¦217856 of¦217856 Shelomoh's¦217858 \add !(Solomon's¦217858)\add* servants¦217857 \add who returned\add*:
-\li1 the¦217859 descendants¦217859 Sotay¦217861, Soferet¦217864, Peruda¦217866,
+\li1 the¦217859 descendants¦217859 Sotay¦217861, Soferet¦217862+217864, Peruda¦217865+217866,
 \li1
-\v 56 the descendants of Ya'alah, Darkon¦217873, and Gidel¦217875,
+\v 56 the descendants of Ya'alah, Darkon¦217871+217873, and Gidel¦217874+217875,
 \li1
-\v 57 the¦217877 descendants¦217877 of¦217877 Shefatyah¦217878, Hatil¦217881, Pokeret¦217883 Tsevayim¦217884, and Ami¦217886.
+\v 57 the¦217877 descendants¦217877 of¦217877 Shefatyah¦217878, Hatil¦217879+217881, Pokeret¦217882+217883 Tsevayim¦217884, and Ami¦217885+217886.
 \m
 \v 58 \add Altogether\add* there were 392 descendants¦217891 of¦217888 temple¦217890 workers and¦217891 Shelomoh's¦217893 servants \add who returned\add*.
 \p
 \v 59 \add ≈Another group\add* went¦217901 from¦217902 \add the towns of\add* Tel¦217902-Melah¦217903, Tel¦217904-Harsha¦217905, Keruv¦217906, Adan¦217907, and Imer¦217908, \add ≈but¦217909\add* they¦217910 \add ≈didn't¦217909 know their¦217914 ancestry¦217914\add* \add from before they were taken as captives\add*.
 \p
-\v 60 There were 652 people who were descendants¦217920 of¦217920 Delayah¦217922, Toviyah¦217925, and Nekoda¦217927,
+\v 60 There were 652 people who were descendants¦217920 of¦217920 Delayah¦217922, Toviyah¦217923+217925, and Nekoda¦217926+217927,
 \v 61 and¦217934 from the¦217934 sons of¦217934 the¦217935 priests¦217935: the¦217936 descendants¦217936 of¦217936 Havayah¦217937; the¦217938 descendants¦217938 of¦217938 Hakots¦217939; and the¦217940 descendants¦217940 of¦217940 Barzilay¦217941, who¦217942 took¦217943 a¦217947 wife¦217947 from the¦217944 daughters¦217944 of¦217944 Barzilay¦217945 the¦217946 Giladi, so¦217948 he¦217948 was¦217948 called¦217948 by their¦217951 name¦217951.
 \v 62 \add *They\add* had searched¦217954 for their¦217955 \add #records¦217956\add* among the \add ≈genealogies\add*, but¦217957 \add ≈couldn't find¦217958\add* \add their families listed\add*, \add ≈so¦217959\add* they¦217959 were¦217959 \add ≈disqualified to serve as priests¦217962\add*.
 \v 63 \add ≈Also¦217964\add* the¦217965 governor¦217965 told¦217964 them¦217966 that¦217967 they¦217970 mustn't eat¦217970 any¦217971 of¦217971 the holiest food until¦217973 a¦217975 priest¦217975 \add ≈could use the Urim¦217976 and¦217977 Tumim¦217977\add* \add to determine their status\add*.\x + \xo 2:63: \xt Num 27:21.\x*
@@ -182,7 +182,7 @@
 \p
 \v 1 In the¦218082 seventh¦218082 month¦218081, the¦218083 Israelis¦218083+218084 from \add &their\add* \add various\add* cities¦218085, gathered¦218087 together \add ≈in unity\add* in Yerushalem¦218093 \add !(Jerusalem¦218093)\add*.
 \v 2 Then¦218096 Yotsadak's¦218100 son Yeshua¦218097 and¦218101 his brothers the¦218102 priests¦218102, and¦218103 Shealtiyel's¦218106 son Zerubavel¦218103 and¦218107 his brothers, and¦218108 they¦218108 built¦218108 the¦218111 altar¦218111 to¦218114 offer¦218114 up¦218114 burnt¦218116 offerings¦218116 to Yisrael's¦218113 \add !(Israel's¦218113)\add* god on¦218115 it¦218115\x + \xo 3:2: \xt Exo 27:1.\x* as is¦218117 written¦218117 in¦218118 the¦218118 law¦218118 of¦218118 Mosheh¦218119 \add !(Moses¦218119)\add*, the¦218120 man¦218120 of¦218120 God.
-\v 3 They¦218124 set¦218124 the¦218125 altar¦218125 up¦218134 on¦218126 its¦218128 \add #foundation¦218128\add* because¦218129 they were¦218131 worried \add about trouble from\add* some of the¦218132 \add other\add* people¦218132 groups \add ≈in the¦218133 region\add*. Then¦218134 they¦218134 offered¦218134 burnt¦218138 offerings¦218138 to¦218139 Yahweh¦218139 on it \add as well as the regular\add* morning¦218141 and¦218142 evening¦218142 burnt offerings.\x + \xo 3:3: \xt Num 28:1-8.\x*
+\v 3 They¦218124 set¦218124 the¦218125 altar¦218125 up¦218134 on¦218126 its¦218128 \add #foundation¦218128\add* because¦218129 they were¦218131 worried \add about trouble from\add* some of the¦218132 \add other\add* \add ≈people¦218132 groups\add* \add ≈in the¦218133 region\add*. Then¦218134 they¦218134 offered¦218134 burnt¦218138 offerings¦218138 to¦218139 Yahweh¦218139 on it \add as well as the regular\add* morning¦218141 and¦218142 evening¦218142 burnt offerings.\x + \xo 3:3: \xt Num 28:1-8.\x*
 \v 4 Then¦218144 they¦218144 observed the¦218147 Celebration¦218147 in Shelters as \add ≈per the¦218148 written¦218149 instructions\add*\x + \xo 3:4: \xt Num 29:12-38.\x* with a¦218150 burnt¦218150 offering¦218150 each day as required.
 \v 5 After¦218160 that \add was over\add*, they kept up the \add ≈regular¦218164\add* burnt¦218163 offerings¦218163, plus¦218165 those for¦218165 the new moons¦218165 and¦218166 other times¦218168 that Yahweh¦218169 required,\x + \xo 3:5: \xt Num 28:11–29:39.\x* as well as any free-will¦218173 offerings¦218173 to¦218174 Yahweh¦218174.
 \v 6 ⇔\add ≈Even though the temple¦218184 foundation¦218187 rebuilding hadn't started yet\add*, the people started sacrificing burnt¦218182 offerings¦218182 to¦218183 Yahweh \add ≈from the beginning¦218180 of October\add*.
@@ -193,7 +193,7 @@
 \rem /s1 Foundation Laid for the Temple
 \p
 \v 8 In¦218217 the¦218218 second month¦218225 of¦218219 second year¦218217 \add ≈since their¦218219 return¦218219 to\add* Yerushalem¦218224 \add !(Jerusalem¦218224)\add*, Shealtiyel's¦218231 son Zerubavel¦218228 and Yotsadak's¦218235 son Yeshua¦218232, and¦218236 the¦218236 rest¦218236 of¦218236 their¦218237 brothers¦218237 the¦218239 priests¦218239 and¦218240 the¦218240 Levites¦218240, and¦218241 \add ≈everyone¦218241 except who'd¦218243 returned¦218243\add* to Yerushalem from¦218244 captivity¦218244, began¦218227 work on God's residence, and¦218246 they¦218246 appointed¦218246 the¦218249 Levites¦218249 who were twenty¦218251 and¦218253 over¦218255 to¦218254 act¦218254 as¦218254 overseers¦218254 for the¦218257 work¦218257 of¦218257 \add rebuilding\add* Yahweh's¦218260 \add ≈temple\add*.
-\v 9 \add ≈And¦218263\add* Yeshua¦218264 with his¦218265 brothers and their sons, Kadmiel¦218267 and¦218268 his¦218268 sons¦218269, (all descendants of¦218269 Yehudah¦218271 \add !(Judah¦218271)\add*) \add ≈cooperated\add* to¦218273 act¦218273 as¦218273 overseers¦218273 for those doing¦218276 the¦218277 work¦218277 at the \add ≈temple¦218278\add* \add together with\add* Henadad's¦218282 sons¦218283 \add ≈and grandsons\add*, and their brothers the¦218285 Levites¦218285.
+\v 9 \add ≈And¦218263\add* Yeshua¦218264 with his¦218265 brothers and their sons, Kadmiel¦218267 and¦218268 his¦218268 sons¦218269, (all descendants of¦218269 Yehudah¦218271 \add !(Judah¦218271)\add*) \add ≈cooperated\add* to¦218273 act¦218273 as¦218273 overseers¦218273 for those doing¦218276 the¦218277 work¦218277 at the \add ≈temple¦218278\add* \add together with\add* Henadad's¦218281+218282 sons¦218283 \add ≈and grandsons\add*, and their brothers the¦218285 Levites¦218285.
 \p
 \v 10 \add ≈When¦218287 the¦218288 builders¦218288 had\add* laid the¦218291 \add ≈foundation¦218287\add* of¦218291 Yahweh's¦218292 temple¦218291, they¦218293 \add ≈got¦218293\add* the¦218294 priests¦218294 \add ≈to stand there in their robes\add* with¦218296 \add &their\add* trumpets¦218296, and¦218297 Asaf's¦218300 descendants¦218298 (who were Levites¦218297) with¦218301 \add &their\add* cymbals¦218301, to¦218302 praise¦218302 Yahweh¦218305 \add ≈using the¦218308 rhythms composed by\add* David¦218309, the¦218310 \add former\add* Israeli¦218312 king¦218310.\x + \xo 3:10: \xt 1Ch 25:1.\x*
 \v 11 Then¦218314 they¦218314 sang¦218314 in response—praising¦218315 and¦218316 thanking¦218316 Yahweh¦218317: “\add ≈Yes,\add* he¦218319 is good¦218319, because¦218320 his¦218323 loyal¦218323 commitment¦218323 to Yisrael¦218326 \add !(Israel¦218326)\add* \add ≈will continue forever¦218322\add*.”\x + \xo 3:11: \xt 1Ch 16:34; 2Ch 5:13; 7:3; Psa 100:5; 106:1; 107:1; 118:1; 136:1; Jer 33:11.\x*
@@ -309,7 +309,7 @@
 \p
 \v 19 \add ≈So¦219696 the people who'd returned from exile¦219699 celebrated¦219696 the¦219702 ‘pass-over¦219702’ in late April\add*.\x + \xo 6:19: \xt Exo 12:1-20.\x*
 \v 20 The¦219710 priests¦219710 and¦219711 Levites¦219711 \add ≈all¦219713 had to be¦219714 individually\add* purified¦219709, and¦219715 they¦219715 slaughtered¦219715 the¦219716 \add ≈lambs\add* for all¦219717 the¦219719 \add ≈exiles¦219720\add* and¦219721 for¦219721 their¦219721 brothers¦219721 the¦219722 priests¦219722, and¦219723 for¦219723 themselves¦219723.
-\v 21 \add ≈Then¦219725 all the¦219726 Israelis¦219726 ate¦219725\add* \add the meal\add*—those who'd¦219729 returned¦219729 from¦219730 the¦219730 exile¦219730 and¦219731 every¦219731 one¦219732 who'd¦219732 separated¦219732 themselves from¦219733 the¦219733 uncleanness¦219733 of¦219733 the¦219734 nations¦219734 of¦219734 the¦219736 land¦219736 in order to search¦219738 for¦219739 Yisrael's \add !(Israel's)\add* god¦219740 Yahweh¦219739.
+\v 21 \add ≈Then¦219725 all the¦219726 Israelis¦219726+219728 ate¦219725\add* \add the meal\add*—those who'd¦219729 returned¦219729 from¦219730 the¦219730 exile¦219730 and¦219731 every¦219731 one¦219732 who'd¦219732 separated¦219732 themselves from¦219733 the¦219733 uncleanness¦219733 of¦219733 the¦219734 nations¦219734 of¦219734 the¦219736 land¦219736 in order to search¦219738 for¦219739 Yisrael's \add !(Israel's)\add* god¦219740 Yahweh¦219739.
 \v 22 Then¦219743 they¦219743 happily enjoyed the Flat¦219746 Bread¦219746 Celebration¦219743 for seven¦219747 days¦219748, because¦219750 Yahweh¦219753 had¦219752 \add ≈made¦219752 them¦219752 happy¦219752\add*, and¦219754 had¦219754 caused the Assyrian king¦219756 \add ≈to show favour to\add* them¦219759, to¦219760 \add ≈assist their¦219761 work¦219762 rebuilding\add* the¦219763 house¦219763 of¦219763 God, the¦219766 god¦219766 of¦219766 Yisrael¦219767.
 \c 7
 \s1 Ezra arrives in Yerushalem
@@ -364,7 +364,7 @@
 \li1 from¦220330 the¦220330 descendants¦220330 of¦220331 Itamar¦220331: Daniyel¦220332,
 \li1 from¦220334 the¦220334 descendants¦220334 of¦220335 David¦220335: Hatush¦220336,
 \li1
-\v 3 from¦220339 the¦220339 descendants¦220339 of¦220340 Shekanyah¦220340 \add ≈and\add* Par'osh¦220343: Zekaryah¦220344 and¦220345 a¦220346 hundred¦220348 and¦220349 fifty¦220349 \add other\add* men,
+\v 3 from¦220339 the¦220339 descendants¦220339 of¦220340 Shekanyah¦220340 \add ≈and\add* Par'osh¦220342+220343: Zekaryah¦220344 and¦220345 a¦220346 hundred¦220348 and¦220349 fifty¦220349 \add other\add* men,
 \li1
 \v 4 from¦220352 the¦220352 descendants¦220352 of¦220353 Pahat¦220353-Moav¦220354: Zerahyah's¦220358 son¦220356 Elyehoeynay¦220355 and¦220359 two¦220360 hundred¦220360 \add other\add* men,
 \li1
@@ -394,7 +394,7 @@
 \v 16 \add ≈So¦220501 I¦220501 summoned\add* the following leaders¦220511: Eliezer¦220502, Ariel¦220503, Shemayah¦220504, Elnatan¦220505, Yariv¦220506, \add a second\add* Elnatan¦220507, Natan¦220508, Zekaryah¦220509, and¦220510 Meshulam¦220510, as well as the wise men: Yoyariv¦220512 and¦220513 \add a third\add* Elnatan¦220513.
 \v 17 I¦220516 commanded¦220516 them¦220518 to go to¦220519 Ido¦220521, the¦220522 leader¦220522 at Kasifya¦220523, and¦220525 I¦220525 \add ≈told them to tell\add* Ido¦220531 and his¦220532 relatives¦220532 (temple¦220533 servants¦220533 in¦220535 Kasifya¦220535) to¦220537 send¦220537 us¦220539 \add @some Levites\add* who would \add go to Yerushalem\add* \add !(Jerusalem)\add* \add to\add* serve¦220540 in our¦220542 god's¦220542 \add ≈temple\add*.
 \v 18 \add ≈Then¦220544 since we had God's¦220548 favour\add*, they sent us¦220550 a¦220551 \add ≈talented\add* man¦220551 (from¦220553 the¦220553 sons¦220553 of¦220554 Mahli¦220554, son¦220555 of¦220555 Levi¦220557, son¦220558 of¦220558 Yisrael¦220560 \add !(Israel¦220560)\add*) and eighteen of¦220562 his¦220562 sons and¦220563 \add ≈other relatives¦220563\add*.
-\v 19 \add They also sent\add* Hashavyah¦220569 and¦220570 Yeshayah¦220571 \add !(Isaiah¦220571,\add* from¦220572 Merari's¦220573 sons), and their relatives¦220574 and¦220575 sons¦220575—some twenty¦220576 men—
+\v 19 \add They also sent\add* Hashavyah¦220569 and¦220570 Yeshayah¦220571 \add !(Isaiah¦220571,\add* from¦220572 Merari's¦220573 sons¦220572), and their relatives¦220574 and¦220575 sons¦220575—some twenty¦220576 men—
 \v 20 plus two¦220588 hundred¦220588 and¦220579 twenty¦220589 \add descendants of\add* Levite¦220586 temple¦220581 servants¦220581 that \add King\add* David¦220583 and¦220584 \add &his¦220584\add* officials¦220584 had¦220582 appointed¦220582 for¦220585 service—all¦220590 designated¦220591 by¦220592 \add #name¦220592\add*.
 \s1 Ezra's fasting and praying
 \rem /s1 Fasting and Prayer for Protection; Ezra Leads the People in Fasting and Prayer
@@ -445,14 +445,14 @@
 \v 12 \add ≈So¦221143\add* now¦221143, don't¦221145 give¦221147 your daughters to their sons¦221153 \add to marry\add*, or \add ≈vice versa\add*.\x + \xo 9:12: \xt Exo 34:11-16; Deu 7:1-5.\x* And¦221154 don't¦221154 \add ≈try¦221156 to make¦221169 long-term peace¦221157 treaties or contracts with them\add*. \add ≈Then\add* you all will \add ≈stay in power\add*, and eat¦221164 the¦221167 good¦221167 things¦221167 of¦221167 the¦221168 land¦221168, and \add ≈be able to pass it on to¦221170 your¦221170 children for all their future generations\add*.’
 \p
 \v 13 “Yet after¦221175 everything¦221176 that's¦221178 \add ≈happened to us¦221179 as a result\add* our¦221180 evil¦221181 actions¦221180 and¦221182 our¦221182 great¦221183 guilt¦221182 (even though you¦221186, our¦221187 god¦221187, \add ≈didn't punish us as harshly as you¦221188 could have¦221188\add*, and¦221191 you've¦221191 \add ≈allowed us to¦221192 survive as¦221194 we're here now\add*),
-\v 14 should we¦221196 return¦221196 to¦221197 \add ≈disobeying your¦221198 instructions¦221198\add* and¦221199 to¦221199 intermarrying¦221199 with¦221200 those¦221202 people¦221200 groups \add ≈with their evil practices\add*? You'd¦221204 \add rightfully\add* be¦221204 angry¦221204 \add enough\add* with¦221206 us¦221206 as \add ≈to¦221210 wipe us out completely without leaving any\add* remnant¦221211 or survivors¦221212?
+\v 14 should we¦221196 return¦221196 to¦221197 \add ≈disobeying your¦221198 instructions¦221198\add* and¦221199 to¦221199 intermarrying¦221199 with¦221200 those¦221202 \add ≈people¦221200 groups\add* \add ≈with their evil practices\add*? You'd¦221204 \add rightfully\add* be¦221204 angry¦221204 \add enough\add* with¦221206 us¦221206 as \add ≈to¦221210 wipe us out completely without leaving any\add* remnant¦221211 or survivors¦221212?
 \v 15 Yahweh¦221215, the¦221216 god¦221216 of¦221216 Yisrael¦221217 \add !(Israel¦221217)\add*, you \add ≈always do what is¦221218 right¦221218\add*, because¦221220 \add here\add* we¦221222 are¦221222 as¦221224 survivors¦221223 even to this day¦221224. \add ≈So¦221230, yes, here¦221226 we¦221226 are standing in¦221228 front of¦221228 you\add* in our¦221228 guilt¦221228, because¦221229 none \add ≈of us are innocent enough to¦221231 stand¦221231 in front¦221232 of you because of what we've done\add*.”
 \c 10
 \s1 The people's acceptance of their sin
 \rem /s1 The Plan for Ending Mixed Marriages; The People's Confession of Sin; The People Confess Their Sin; The People's Response
 \p
 \v 1 When¦221238 Ezra¦221239 prayed¦221238 and¦221240 confessed¦221240 \add like that\add*, weeping¦221243 and¦221244 \add ≈bowing¦221244 down low in¦221245 front¦221245\add* of¦221245 the¦221246 \add ≈temple¦221246\add*, an extremely \add ≈large number of¦221246 Israeli¦221250\add* men¦221255 and¦221256 women¦221256 and¦221257 children¦221257 gathered¦221248 around him¦221249 \add ≈to join in and weep aloud\add*.
-\v 2 Then¦221267 Yehiel's¦221271 son¦221269 Shekanyah¦221268 (from¦221272 the¦221272 sons¦221272 of¦221273 Eylam¦221273) answered¦221267 and¦221275 \add ≈admitted\add* to¦221276 Ezra¦221276, “We ourselves have¦221278 behaved¦221278 unfaithfully¦221278 towards¦221279 our¦221279 god¦221279 and¦221280 have¦221280 married¦221280 foreign¦221282 women¦221281 from¦221283 the¦221283 \add other\add* people¦221283 groups in \add ≈this region¦221284\add*. \add ≈But¦221285\add* there's¦221286 still hope¦221288 for¦221289 Yisrael¦221289 \add !(Israel¦221289)\add* concerning this¦221292.
+\v 2 Then¦221267 Yehiel's¦221271 son¦221269 Shekanyah¦221268 (from¦221272 the¦221272 sons¦221272 of¦221273 Eylam¦221273) answered¦221267 and¦221275 \add ≈admitted\add* to¦221276 Ezra¦221276, “We ourselves have¦221278 behaved¦221278 unfaithfully¦221278 towards¦221279 our¦221279 god¦221279 and¦221280 have¦221280 married¦221280 foreign¦221282 women¦221281 from¦221283 the¦221283 \add other\add* \add ≈people¦221283 groups\add* in \add ≈this region¦221284\add*. \add ≈But¦221285\add* there's¦221286 still hope¦221288 for¦221289 Yisrael¦221289 \add !(Israel¦221289)\add* concerning this¦221292.
 \v 3 \add ≈So¦221294\add* now¦221294, let's¦221295 \add ≈make¦221295 an agreement¦221297\add* with our god to¦221299 \add ≈send¦221299 all¦221300 those¦221303 women¦221302 back, along¦221305 with their children\add*, \add ≈following the¦221305 advice¦221305\add* of¦221305 my¦221306 master¦221306 and¦221307 the ones who¦221303 \add ≈strive to obey God's¦221309 instructions\add*, and¦221310 as per the¦221310 law¦221310.
 \v 4 \add ≈So¦221318 take¦221320 action¦221321 because¦221314 this is now in your hands, but¦221318\add* we're¦221318 with¦221319 you¦221319. \add ≈Lead strongly¦221320 and¦221321 make¦221321 a clear decision\add*.”
 \p

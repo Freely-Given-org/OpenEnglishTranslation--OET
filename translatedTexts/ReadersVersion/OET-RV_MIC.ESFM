@@ -1,4 +1,4 @@
-\id MIC - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.2.10
+\id MIC - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.2.11
 \usfm 3.0
 \ide UTF-8
 \rem ESFM v0.7 MIC
@@ -41,7 +41,7 @@
 \b
 \q1
 \v 5 All¦371499 that¦371501 is because¦371497 of¦371497 Ya'akov's¦371498 \add !(Jacob's¦371498)\add* disobedience,
-\q1 and¦371502 because¦371502 of the¦371502 sins¦371502 of¦371502 the¦371503 \add ≈Israeli¦371504 people\add*.
+\q1 and¦371502 because¦371502 of the¦371502 sins¦371502 of¦371502 the \add ≈Israeli¦371503+371504 people\add*.
 \q1 What was¦371507 Ya'akov's¦371508 transgression? Isn't¦371509 it Shomron¦371510 \add !(Samaria¦371510)\add*?
 \q1 What is¦371512 Yehudah's¦371513 \add !(Judah's¦371513)\add* high¦371512 \add #place¦371512\add*? Isn't¦371514 it Yerushalem¦371515 \add !(Jerusalem¦371515)\add*?
 \q1
@@ -135,7 +135,7 @@
 \q1 “They¦371787 shouldn't preach¦371787 those¦371788 \add >things\add*—
 \q1 \add that sort of\add* disgrace¦371791 will¦371790 never \add ≈happen to us\add*.”
 \q1
-\v 7 Do \add ≈Ya'akov's¦371796\add* \add !(Jacob's¦371796)\add* \add ≈descendants\add* \add really\add* \add ≈ask¦371793\add*,
+\v 7 Do \add ≈Ya'akov's¦371796\add* \add !(Jacob's¦371796)\add* \add ≈descendants¦371794\add* \add really\add* \add ≈ask¦371793\add*,
 \q1 “Is¦371797 Yahweh's¦371799 spirit¦371798 impatient¦371797?
 \q1 ≈Are these¦371802 his¦371803 actions¦371803?”
 \q1 Don't¦371804 my¦371805 words¦371805 do¦371806 good¦371806 to anyone who \add ≈obeys them\add*?
@@ -352,7 +352,7 @@
 \s1 God's salvation and his vengeance
 \rem /s1 Deliverance and Destruction; Deliverance and Punishment
 \q1
-\v 6 They'll¦372446 shepherd¦372446 Ashur¦372450 \add !(Assyria¦372450)\add* with¦372451 the sword¦372451—
+\v 6 They'll¦372446 shepherd¦372446 Ashur¦372449+372450 \add !(Assyria¦372449+372450)\add* with¦372451 the sword¦372451—
 \q1 ≈\add ≈that country¦372454 founded by\add* Nimrod¦372455 in its¦372456 entrances¦372456.\x + \xo 5:6: \xt Gen 10:8-11.\x*
 \q1 He'll¦372457 rescue¦372457 us¦372457 from¦372458 the Assyrians,
 \q1 when they come¦372461 into¦372462 our land,
@@ -416,7 +416,7 @@
 \q1 \add ≈Present your case\add* against¦372640 me¦372640.
 \q1
 \v 4 I¦372645 rescued you out of \add ≈slavery¦372649\add*
-\q1 ≈and brought¦372645 you¦372645 out of¦372646 Mitsrayim¦372647 \add !(Egypt¦372647)\add*.\x + \xo 6:4: \xt Exo 12:50-51.\x*
+\q1 ≈and brought¦372645 you¦372645 out of Mitsrayim¦372646+372647 \add !(Egypt¦372646+372647)\add*.\x + \xo 6:4: \xt Exo 12:50-51.\x*
 \q1 I sent¦372651 Mosheh¦372655 \add !(Moses¦372655)\add*, Aharon¦372656 \add !(Aaron¦372656)\add*,\x + \xo 6:4: \xt Exo 4:10-16.\x* and¦372657 Miryam¦372657 \add !(Miriam¦372657)\add*\x + \xo 6:4: \xt Exo 15:20.\x* to you.
 \q1
 \v 5 My¦372659 people¦372659, remember¦372660 what¦372663 Moav's¦372668 \add !(Moab's¦372668)\add* King¦372667 Balak¦372666 devised,
@@ -470,7 +470,7 @@
 \q1 ≈You'll press grapes, but not¦372819 drink¦372820 the wine¦372822.
 \q1
 \v 16 \add As a city,\add* you've kept¦372824 the¦372825 regulations¦372825 made by \add King\add* Omri¦372826,\x + \xo 6:16: \xt 1Ki 16:23-28.\x*
-\q1 ≈and¦372827 \add ≈behaved similarly\add* to Ahav's¦372831 \add evil\add* \add ≈descendants\add*.\x + \xo 6:16: \xt 1Ki 16:29-34; 21:25-26.\x*
+\q1 ≈and¦372827 \add ≈behaved similarly\add* to Ahav's¦372829+372831 \add evil\add* \add ≈descendants\add*.\x + \xo 6:16: \xt 1Ki 16:29-34; 21:25-26.\x*
 \q1 You¦372832 walk¦372832 by their¦372833 advice, so¦372834 I'll¦372835 make¦372835 you¦372836 into¦372837 a¦372837 ruin.
 \q1 \add ≈People¦372838 will hiss¦372839 at\add* your inhabitants¦372838,
 \q1 ≈and¦372840 my¦372841 people¦372841 \add ≈will mock you\add*.”
@@ -555,7 +555,7 @@
 \q1 \add ≈surrounded by\add* pastureland.
 \q1 Let¦373049 them¦373049 graze¦373049 in Bashan¦373050 and¦373051 Gilead¦373051 as¦373052 in the old days¦373052.
 \p
-\v 15 Just like¦373055 in the¦373055 days¦373055 when you¦373056 \add ≈were rescued\add* out¦373056 of¦373057 Mitsrayim¦373058 \add !(Egypt¦373058)\add*,
+\v 15 Just like¦373055 in the¦373055 days¦373055 when you¦373056 \add ≈were rescued\add* out¦373056 of Mitsrayim¦373057+373058 \add !(Egypt¦373057+373058)\add*,
 \q1 I'll¦373059 display¦373059 miracles¦373060 to them.
 \q1
 \v 16 The nations¦373063 will¦373062 see¦373062 and¦373064 be¦373064 ashamed¦373064 of all¦373065 their¦373066 power¦373066.

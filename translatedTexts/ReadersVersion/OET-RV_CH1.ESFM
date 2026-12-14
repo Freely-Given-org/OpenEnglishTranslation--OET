@@ -1,4 +1,4 @@
-\id 1CH - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.3.4
+\id 1CH - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.3.5
 \usfm 3.0
 \ide UTF-8
 \rem ESFM v0.7 CH1
@@ -43,10 +43,10 @@
 \rem /s2 The Hamites
 \p
 \v 8 Ham's¦187095 sons¦187094 were Kush¦187096, Mitsrayim¦187097, Put¦187098, and¦187099 Kena'an¦187099 \add !(Canaan¦187099)\add*.
-\v 9 Kush's¦187102 sons were Seva¦187103, Havilah¦187104, Savta¦187105, Raemah¦187106, and¦187107 Savteka¦187107. Raemah's¦187109 sons were Sheva¦187110 and¦187111 Dedan¦187111.
+\v 9 Kush's¦187102 sons¦187101 were Seva¦187103, Havilah¦187104, Savta¦187105, Raemah¦187106, and¦187107 Savteka¦187107. Raemah's¦187109 sons¦187108 were Sheva¦187110 and¦187111 Dedan¦187111.
 \v 10 Then¦187114 Kush¦187114 fathered¦187115 Nimrod¦187118 \add and\add* he became a¦187122 mighty¦187122 \add warrior\add*.
 \v 11 Mitsrayim¦187126 was the ancestor of the Lud, the Anamim¦187134, the Lehavim¦187137, the Naftuhim¦187140,
-\v 12 the Patrusim¦187144, the Kasluhim, and¦187145 the Kaftor¦187154 people groups. (The Pelishtim¦187151 \add !(Philistines¦187151)\add* descended from¦187150 the Kasluhim people group.)
+\v 12 the Patrusim¦187144, the Kasluhim, and¦187145 the \add ≈Kaftor¦187154 people group\add*. (The Pelishtim¦187151 \add !(Philistines¦187151)\add* descended from¦187150 the \add ≈Kasluhim people group\add*.)
 \v 13 Kena'an's¦187157 first son was Tsidon¦187161, and¦187163 then \add ≈he was also the ancestor of the Hitim\add*,
 \v 14 the¦187169 Yevusim¦187169, the¦187172 Amorim¦187172, the¦187174 Girgashim¦187174,
 \v 15 the¦187178 Hivim¦187178, the¦187181 Arkim¦187181, the¦187184 Sinim¦187184,
@@ -76,8 +76,8 @@
 \v 30 Mishma¦187320, Dumah¦187321, Masa¦187322, Hadad¦187323, Teyma¦187324,
 \v 31 Yetur¦187326, Nafish¦187327, and¦187328 Kedemah¦187328. Those¦187329 were Yishmael's¦187332 \add twelve\add* sons¦187331.
 \rem /s2 Descendants of Keturah
-\v 32 The¦187335 sons¦187335 of¦187337 Avraham's¦187338 slave-wife Keturah¦187336 were Zimran¦187342, Yakeshan¦187343, Medan¦187344, Midyan¦187345, Yishbak¦187346, and¦187347 Shuah¦187347. Yakeshan's¦187349 sons were Sheva¦187350 and¦187351 Dedan¦187351.
-\v 33 Midyan's¦187355 sons were Eyfah¦187356, Efer¦187357, Hanok¦187358, Avida¦187359, and¦187360 Elda'ah¦187360. All¦187361 those¦187363 were Keturah's¦187365 descendants.
+\v 32 The¦187335 sons¦187335 of¦187337 Avraham's¦187338 slave-wife Keturah¦187336 were Zimran¦187342, Yakeshan¦187343, Medan¦187344, Midyan¦187345, Yishbak¦187346, and¦187347 Shuah¦187347. Yakeshan's¦187349 sons¦187348 were Sheva¦187350 and¦187351 Dedan¦187351.
+\v 33 Midyan's¦187355 sons¦187354 were Eyfah¦187356, Efer¦187357, Hanok¦187358, Avida¦187359, and¦187360 Elda'ah¦187360. All¦187361 those¦187363 were Keturah's¦187365 descendants¦187364.
 \rem /s1 The Descendants of Esau; Descendants of Isaac
 \rem /s2 Descendants of Sarah
 \rem /r (Genesis 36.1-19)
@@ -99,25 +99,25 @@
 \rem /s1 The Kings of Edom
 \rem /r (Genesis 36.31-43)
 \v 39 Lotan's¦187419 sons¦187418 were Hori¦187420 and¦187421 Homam¦187421, and¦187422 Lotan's¦187423 sister¦187422 was Timna¦187424.
-\v 40 Shoval's¦187428 sons were Alvan¦187429, Manahat¦187430, Eyval¦187431, Shefo¦187432, and¦187433 Onam¦187433. Tsivoen's¦187436 sons¦187435 were Ayah¦187437 and¦187438 Anah¦187438.
-\v 41 Anah's¦187441 son was¦187442 Dishon¦187442. Dishon's¦187445 sons were Hamran¦187446, Eshban¦187447, Yitran¦187448, and¦187449 Keran¦187449.
-\v 42 Etser's¦187454 sons were Bilhan¦187455, Za'avan¦187456, and Ya'akan¦187457. Dishan's sons¦187458 were Uts¦187460 and¦187461 Aran¦187461.
+\v 40 Shoval's¦187428 sons¦187427 were Alvan¦187429, Manahat¦187430, Eyval¦187431, Shefo¦187432, and¦187433 Onam¦187433. Tsivoen's¦187436 sons¦187435 were Ayah¦187437 and¦187438 Anah¦187438.
+\v 41 Anah's¦187440+187441 son was¦187442 Dishon¦187442. Dishon's¦187445 sons¦187444 were Hamran¦187446, Eshban¦187447, Yitran¦187448, and¦187449 Keran¦187449.
+\v 42 Etser's¦187454 sons¦187452 were Bilhan¦187455, Za'avan¦187456, and Ya'akan¦187457. Dishan's sons¦187458 were Uts¦187460 and¦187461 Aran¦187461.
 \s1 Edom's rulers
 \rem /s1 Rulers of Edom
 \rem /s2 The Rulers of Edom
 \r (Gen. 36:31-43)
 \p
-\v 43 These¦187464 are¦187465 the¦187465 kings¦187465 who¦187466 ruled¦187467 the Edom¦187469 region¦187468 \add (where Se'ir's descendants lived)\add* before¦187470 any kings¦187473 ruled¦187471 over Yisrael¦187475 \add !(Israel¦187475)\add*: Bela¦187476 son¦187477 of¦187477 Be'or¦187479, and¦187480 his¦187481 city's¦187481 name¦187480 was Dinhavah¦187482.
+\v 43 These¦187464 are¦187465 the¦187465 kings¦187465 who¦187466 ruled¦187467 the Edom¦187469 region¦187468 \add (where Se'ir's descendants lived)\add* before¦187470 any kings¦187473 ruled¦187471 over Yisrael¦187474+187475 \add !(Israel¦187474+187475)\add*: Bela¦187476 son¦187477 of¦187477 Be'or¦187479, and¦187480 his¦187481 city's¦187481 name¦187480 was Dinhavah¦187482.
 \v 44 When¦187484 Bela¦187485 died¦187484, Zerah's¦187491 son¦187489 Yovav¦187488 from¦187492 Batserah¦187492 \add city\add* \add ≈replaced him¦187487 as king\add*.
-\v 45 When¦187494 Yovav¦187495 died¦187494, Husham¦187498 \add ≈replaced him as king\add*. He was from¦187499 the¦187499 region¦187499 where the¦187500 Teyman people group lived.
-\v 46 When¦187502 Husham¦187503 died¦187502, Bedad's¦187509 son¦187507 Hadad¦187506 \add ≈replaced him¦187505 as king\add*. His¦187517 city's¦187517 name¦187516 was Avit¦187518. \add @Hadad\add* defeated¦187510 the Midyan¦187513 people group in¦187514 the¦187514 Moav¦187515 \add !(Moab¦187515)\add* region¦187514.
+\v 45 When¦187494 Yovav¦187495 died¦187494, Husham¦187498 \add ≈replaced him as king\add*. He was from¦187499 the¦187499 region¦187499 where the¦187500 \add ≈Teyman people group\add* lived.
+\v 46 When¦187502 Husham¦187503 died¦187502, Bedad's¦187509 son¦187507 Hadad¦187506 \add ≈replaced him¦187505 as king\add*. His¦187517 city's¦187517 name¦187516 was Avit¦187518. \add @Hadad\add* defeated¦187510 the Midyan¦187513 \add people group\add* in¦187514 the¦187514 Moav¦187515 \add !(Moab¦187515)\add* region¦187514.
 \v 47 When¦187521 Hadad¦187522 died¦187521, Samlah¦187525 from¦187526 Masrekah¦187526 \add city\add* \add ≈replaced him¦187524 as king\add*.
 \v 48 When¦187528 Samlah¦187529 died¦187528, Shaul¦187532 from¦187533 Rehovot-on-the-river \add ≈replaced him¦187531 as king\add*.
 \v 49 When¦187536 Shaul¦187537 died¦187536, Akbor's¦187544 son¦187542 Ba'al¦187540-Hanan¦187541 \add ≈replaced him¦187539 as king\add*.
 \v 50 When¦187546 Ba'al¦187547-Hanan¦187548 died¦187546, Hadad¦187551 \add ≈replaced him¦187550 as king\add*. His¦187553 city's¦187553 name was Paeu¦187554. His¦187556 wife's¦187556 name was Meheytavel¦187557—she was the¦187558 daughter¦187558 of¦187558 Matred¦187560 \add ≈and the¦187561 granddaughter\add* of¦187561 Mey¦187562-Zahav¦187563.
 \p
 \v 51 Then¦187565 Hadad¦187566\x + \xo 1:51: \xt 1:50.\x* died¦187565.
-\p The¦187569 leaders¦187569 of¦187569 the Edom¦187570 people group were¦187568 Chiefs¦187571 Timna¦187572, Alvah¦187574, Yetet¦187577,
+\p The¦187569 leaders¦187569 of¦187569 the Edom¦187570 \add people group\add* were¦187568 Chiefs¦187571 Timna¦187572, Alvah¦187574, Yetet¦187577,
 \v 52 Oholivamah¦187580, Elah¦187582, Pinon¦187584,
 \v 53 Kenaz¦187587, Teyman¦187589, Mivtsar¦187591,
 \v 54 Magdiyel¦187594, and Iram¦187596. Those¦187597 were the¦187598 chiefs¦187598 of¦187598 Edom¦187599.
@@ -131,7 +131,7 @@
 \rem /s1 Judah; Descendants of Judah
 \rem /s2 To Hezron's Sons
 \p
-\v 3 Yehudah's¦187621 \add !(Judah's¦187621)\add* sons (with the¦187631 Kena'ani¦187631 \add !(Canaanite¦187631)\add* \add >woman\add* Bat-Shua¦187630) were Er¦187622, Onan¦187623, and¦187624 Shela¦187624. (Yehudah's eldest¦187635 son¦187625, Er¦187633, was evil¦187637 in¦187638 Yahweh's¦187639 eyes¦187638, and¦187640 he¦187640 killed¦187640 him¦187640.)
+\v 3 Yehudah's¦187621 \add !(Judah's¦187621)\add* sons¦187620 (with the¦187631 Kena'ani¦187631 \add !(Canaanite¦187631)\add* \add >woman\add* Bat-Shua¦187630) were Er¦187622, Onan¦187623, and¦187624 Shela¦187624. (Yehudah's eldest¦187635 son¦187625, Er¦187633, was evil¦187637 in¦187638 Yahweh's¦187639 eyes¦187638, and¦187640 he¦187640 killed¦187640 him¦187640.)
 \v 4 His¦187644 daughter-in-law¦187644 Tamar¦187643 had \add twin boys named\add* Perets¦187649 and¦187650 Zerah¦187652, so altogether Yehudah¦187656 had five¦187657 sons¦187655.
 \p
 \v 5 Perets's¦187662 sons¦187660 were Hetsron¦187663 and¦187664 Hamul¦187664.
@@ -144,7 +144,7 @@
 \v 9 Hetsron¦187693 had three sons¦187692: Yerahme'el¦187700, Ram¦187703, and¦187704 Keluvay¦187706.\f + \fr 2:9 \ft In the Hebrew, ‘Keluvay’ is called ‘Kalev’ (Caleb) below.\f*
 \rem /s2 From Ram Son of Hezron
 \p
-\v 10 Ram¦187708 was the father¦187709 of Aminadav¦187712, and¦187713 Aminadav¦187713 was the father¦187714 of Nahshon¦187717—a leader¦187718 of¦187718 the¦187719 \add ≈tribe\add* of¦187719 Yehudah¦187720 \add !(Judah¦187720)\add*.
+\v 10 Ram¦187708 was the father¦187709 of Aminadav¦187712, and¦187713 Aminadav¦187713 was the father¦187714 of Nahshon¦187717—a leader¦187718 of¦187718 the \add ≈tribe\add* of Yehudah¦187719+187720 \add !(Judah¦187719+187720)\add*.
 \v 11 Nahshon¦187722 was the father¦187723 of Salma¦187726. Salma¦187727 was the father¦187728 of Boaz¦187731.
 \v 12 Boaz¦187733 was the father¦187734 of Oved¦187737. Oved¦187738 was the father¦187739 of Yishay¦187742 \add !(Jesse¦187742)\add*.
 \v 13 Yishay¦187744 had his¦187748 son Eliav¦187751 first, Avinadav¦187752 second¦187753, Shimea¦187754 third¦187755.
@@ -171,14 +171,14 @@
 \v 25 Hetsron's¦187920 oldest son was Yerahme'el¦187918 \add and\add* his sons¦187916 were¦187915 Ram¦187923 (the oldest), Bunah¦187924, Oren¦187925, Otsem¦187926, and Ahiyah¦187927.
 \v 26 Yerahme'el¦187932 had another¦187931 wife¦187930 named¦187933 Atarah¦187934. She¦187935 was the¦187936 mother¦187936 of¦187936 Onam¦187937.
 \v 27 The¦187941 sons¦187941 of¦187941 Yerahme'el's¦187945 oldest son, Ram¦187943, were¦187940 Ma'ats¦187946, Yamin¦187947, and¦187948 Eker¦187948.
-\v 28 Onam's¦187953 sons¦187951 were¦187950 Shamay¦187954 and¦187955 Yada¦187955, and¦187956 Shamay's¦187957 sons were Nadav¦187958 and¦187959 Avishur¦187959.
+\v 28 Onam's¦187953 sons¦187951 were¦187950 Shamay¦187954 and¦187955 Yada¦187955, and¦187956 Shamay's¦187957 sons¦187956 were Nadav¦187958 and¦187959 Avishur¦187959.
 \p
 \v 29 Avishur's¦187963 wife¦187962 was Avihayil¦187964, and¦187965 \add ≈their sons were\add* Ahban¦187969 and¦187970 Molid¦187972.
-\v 30 Nadav's¦187975 sons were Seled¦187976 and¦187977 Apayim¦187977. (Seled¦187979 died¦187978 childless.)
-\v 31 Apayim's¦187985 son was¦187986 Yishei¦187986, Yishei's¦187988 son was¦187989 Sheshan¦187989, and¦187990 Sheshan's¦187991 son was¦187992 Ahlay¦187992.
+\v 30 Nadav's¦187975 sons¦187974 were Seled¦187976 and¦187977 Apayim¦187977. (Seled¦187979 died¦187978 childless.)
+\v 31 Apayim's¦187984+187985 son was¦187986 Yishei¦187986, Yishei's¦187987+187988 son was¦187989 Sheshan¦187989, and¦187990 Sheshan's¦187990+187991 son was¦187992 Ahlay¦187992.
 \p
 \v 32 The¦187994 sons¦187994 of¦187995 Shamay's¦187997 brother¦187996 Yada¦187995 were Yeter¦187998 and¦187999 Yonatan¦187999. (Yeter¦188001 died¦188000 childless.)
-\v 33 Yonatan's¦188007 sons were Pelet¦188008 and¦188009 Zaza¦188009.
+\v 33 Yonatan's¦188007 sons¦188006 were Pelet¦188008 and¦188009 Zaza¦188009.
 \m Those¦188010 were¦188011 the¦188012 descendants¦188012 of¦188012 Yerahme'el¦188013.
 \p
 \v 34 Sheshan¦188018 had no sons¦188019, only daughters¦188023. \add *He¦188024\add* had a¦188025 \add male\add* servant¦188025 from¦188026 Mitsrayim¦188026 \add !(Egypt¦188026)\add* whose name¦188027 was Yarha¦188028,
@@ -209,7 +209,7 @@
 \v 52 The descendants¦188236 of Shoval¦188237 (\add ≈founder¦188238\add* of¦188238 Kiryat¦188240-Yearim) were¦188235 Haroeh¦188241, half¦188243 of¦188243 the¦188244 Manahatim,
 \v 53 and¦188246 the¦188246 clans¦188246 from Kiryat¦188248-Yearim: the¦188249 Yitrim, the¦188250 Putim¦188250, the¦188251 Shumatim¦188251, and¦188252 the¦188252 Mishraim¦188252. From¦188253 those¦188253 came¦188254 the¦188255 Tsor'atim and¦188256 Eshtaolim¦188256.
 \v 54 Salma's¦188260 descendants¦188259 were \add the people of\add* Beyt¦188261-Lehem¦188262, the Netofatim, the clan of Atrot¦188264-Beyt¦188264-Yo'av¦188265, and¦188267 half¦188267 of¦188267 the¦188268 Manahatim¦188268, \add who were also\add* Tsor'im¦188269.
-\v 55 The clans¦188271 of¦188271 the scribes lived¦188273 at Yaebets¦188275: the¦188276 Tiratim¦188276, the Shimeatim, and the Sukatim¦188278. Those are¦188280 the Keynim who¦188281 descended from¦188282 Hamat¦188282, the¦188283 ancestor¦188283 of Rekav's¦188286 family.
+\v 55 The clans¦188271 of¦188271 the scribes lived¦188273 at Yaebets¦188275: the¦188276 Tiratim¦188276, the Shimeatim, and the Sukatim¦188278. Those are¦188280 the Keynim who¦188281 descended from¦188282 Hamat¦188282, the¦188283 ancestor¦188283 of Rekav's¦188286 family¦188284.
 \c 3
 \s1 King David's children
 \rem /s1 Descendants of David; Descendants of David and Solomon; King David's Children
@@ -225,7 +225,7 @@
 \v 6 \add Other sons were\add* Yavehar¦188369, Elishama¦188370, Elifelet¦188371,
 \v 7 Nogah¦188373, Nefeg¦188374, Yafia¦188375,
 \v 8 Elishama¦188377, Elyada¦188378, and¦188379 Elifelet¦188379. (Nine¦188380 in all.)
-\v 9 David¦188384 also¦188389 had sons from his slave-wives. Their¦188390 sister¦188390 was Tamar¦188389.
+\v 9 David¦188383+188384 also¦188389 had sons from his slave-wives. Their¦188390 sister¦188390 was Tamar¦188389.
 \s1 Descendants of King Shelomoh/Solomon
 \rem /s1 The Descendants of King Solomon; Descendants of Solomon
 \rem /s2 The Kings of Judah
@@ -236,17 +236,17 @@
 \v 13 he had a son Ahaz¦188418, he had a son¦188419 Hizkiyah¦188420 \add !(Hezekiah¦188420)\add*, he had a son¦188421 Menasheh¦188422 \add !(Manasseh¦188422)\add*,
 \v 14 he had a son Amon¦188425, \add and\add* he had a son¦188426 Yoshiyah¦188427 \add !(Josiah¦188427)\add*.
 \v 15 Yoshiyah¦188431 had four sons¦188430: The¦188432 oldest¦188432 was Yohanan¦188433, second¦188434 was Yehoyakim¦188435, third¦188436 was Tsidkiyah¦188437 \add !(Zedekiah¦188437)\add*, \add and\add* the¦188438 fourth¦188438 was Shalum¦188439.
-\v 16 Yehoyakim¦188442 had a son Yekaneyah¦188443, \add and\add* he had a son¦188444 Tsidkiyah¦188445.
+\v 16 Yehoyakim¦188441+188442 had a son Yekaneyah¦188443, \add and\add* he had a son¦188444 Tsidkiyah¦188445.
 \s1 Descendants of King Yekaneyah
 \rem /s1 Descendants of Jehoiachin; The Descendants of King Jehoiachin
 \rem /s2 The Royal Line After the Exile
 \p
 \v 17 Yekaneyah¦188449 \add was captured and taken to Bavel\add* \add !(Babylon)\add*. His sons¦188448 were Shealtiyel¦188451,
 \v 18 Malkiram¦188454, Pedayah¦188455, Shenatsar¦188456, Yekamyah¦188457, Hoshama¦188458, and¦188459 Nedavyah¦188459.
-\v 19 Pedayah's¦188462 sons were Zerubavel¦188463 and¦188464 Shimei¦188464. \add Two of\add* Zerubavel's sons¦188465 were¦188468 Meshulam¦188468 and¦188469 Hananyah¦188469, and¦188470 their¦188471 sister¦188471 was Shelomot.
+\v 19 Pedayah's¦188462 sons¦188461 were Zerubavel¦188463 and¦188464 Shimei¦188464. \add Two of\add* Zerubavel's sons¦188465 were¦188468 Meshulam¦188468 and¦188469 Hananyah¦188469, and¦188470 their¦188471 sister¦188471 was Shelomot.
 \v 20 Zerubavel's five¦188479 \add other\add* \add ≡sons\add* were Hashuvah¦188473, Ohel¦188474, Berekyah¦188475, Hasadyah¦188476, and Yushav¦188477-Hesed¦188478.
-\v 21 Hananyah's¦188483 descendants were¦188484 Pelatyah¦188484, Yeshayah¦188485 \add !(Isaiah¦188485)\add*, \add and\add* the¦188486 sons¦188486 of¦188486 Refayah¦188487, of¦188488 Arnan¦188489, of¦188490 Ovadyah¦188491, and of¦188492 Shekanyah¦188493.
-\v 22 Shekanyah's¦188497 six¦188506 descendants were Shemayah¦188498 and¦188499 Shemayah's¦188500 sons Hatush¦188501, Yigal¦188502, Bariah¦188503, Nearyah¦188504, and¦188505 Shafat¦188505.
+\v 21 Hananyah's¦188483 descendants were¦188484 Pelatyah¦188484, Yeshayah¦188485 \add !(Isaiah¦188485)\add*, \add and\add* the¦188486 sons¦188486 of¦188486 Refayah¦188487, of Arnan¦188488+188489, of Ovadyah¦188490+188491, and of Shekanyah¦188492+188493.
+\v 22 Shekanyah's¦188496+188497 six¦188506 descendants were Shemayah¦188498 and¦188499 Shemayah's¦188500 sons¦188499 Hatush¦188501, Yigal¦188502, Bariah¦188503, Nearyah¦188504, and¦188505 Shafat¦188505.
 \v 23 Nearyah's¦188510 three¦188514 sons¦188508 were¦188511 Elyehoeynay¦188511, Hizkiyah¦188512, and¦188513 Azrikam¦188513.
 \v 24 Elyehoeynay's¦188517 seven¦188526 sons¦188516 were Hodavyah¦188518, Elyashiv¦188520, Pelayah¦188521, Akuv¦188522, Yohanan¦188523, Delayah¦188524, and¦188525 Anani¦188525.
 \c 4
@@ -268,12 +268,12 @@
 \rem /s1 Other Family Lists
 \p
 \v 11 \add Another of Yehudah's\add* \add !(Judah's)\add* \add descendants was\add* Shuhah¦188676. His brother¦188674 Keluv¦188673 was the¦188674 father of¦188674 Mehir¦188680. \add @Mehir¦188681\add* was the¦188682 father¦188682 of¦188682 Eshton¦188683.
-\v 12 Eshton¦188685 was the father¦188686 of Beyt¦188689-Rafa¦188690, Paseah¦188693, and¦188694 Tehinah. Tehinah \add ?≈founded\add* Nahash¦188699 city, but \add ≈lived in\add* Rekah¦188702.
+\v 12 Eshton¦188685 was the father¦188686 of Beyt¦188689-Rafa¦188690, Paseah¦188693, and¦188694 Tehinah. Tehinah \add ?≈founded\add* Nahash¦188699 city, but \add ≈lived in\add* Rekah¦188701+188702.
 \p
-\v 13 Kenaz's¦188706 sons were Otniel¦188707 and¦188708 Serayah¦188708. And¦188709 Otniel's¦188710 sons were Hatat¦188711 \add ?and Me'onotay\add*.\f + \fr 4:13 \ft Not in the Hebrew, but ‘sons’ was plural, so it seems that it may have been accidentally dropped out of the text.\f*
+\v 13 Kenaz's¦188706 sons¦188705 were Otniel¦188707 and¦188708 Serayah¦188708. And¦188709 Otniel's¦188710 sons¦188709 were Hatat¦188711 \add ?and Me'onotay\add*.\f + \fr 4:13 \ft Not in the Hebrew, but ‘sons’ was plural, so it seems that it may have been accidentally dropped out of the text.\f*
 \v 14 Me'onotay¦188713 had a son Ofrah¦188717, and¦188718 Serayah¦188718 fathered¦188719 Yoav¦188722, the¦188723 \add ≈founder¦188723\add* of¦188723 Craftsmen's valley, because¦188726 they¦188728 were¦188728 craftsmen.
 \p
-\v 15 The¦188731 sons¦188731 of¦188732 Kalev¦188732 \add !(Caleb¦188732,\add* Yefuneh's¦188735 son) were¦188736 Iru¦188736, Elah¦188737, and¦188738 Na'am¦188738, and¦188739 Elah's¦188740 son was Kenaz¦188741.
+\v 15 The¦188731 sons¦188731 of¦188732 Kalev¦188732 \add !(Caleb¦188732,\add* Yefuneh's¦188735 son) were¦188736 Iru¦188736, Elah¦188737, and¦188738 Na'am¦188738, and¦188739 Elah's¦188739+188740 son was Kenaz¦188741.
 \p
 \v 16 Yehalel'el's¦188744 sons¦188743 were Zif¦188745, Zifah¦188746, Tirya¦188747, and¦188748 Asarel¦188748.
 \p
@@ -281,20 +281,20 @@
 \v 18 ⇔\add *She\add* was one of¦188789 Par'oh's¦188793 \add !(Pharaoh's¦188793)\add* \add #daughters¦188791\add*. Mered's¦188796 wife¦188770, who was a descendant of Yehudah \add !(Judah)\add*, gave birth¦188772 to Yered¦188775 \add !(Jared¦188775)\add* the¦188776 father¦188776 of¦188776 Gedor¦188777, Hever¦188780 the¦188781 father¦188781 of¦188781 Sokoh¦188782, and¦188783 Yekutiel¦188785 the¦188786 father¦188786 of¦188786 Zanoah¦188787.
 \v 19 The¦188799 sons¦188799 of¦188800 Hodiyah's¦188801 wife¦188800 (Naham's¦188803 sister¦188802) were the¦188804 father¦188804 of¦188804 Ke'ilah¦188805 the¦188806 Garmi¦188806 and¦188807 \add ≡the¦188804 father¦188804 of¦188804\add* Eshtemoa¦188807 the¦188808 Ma'akati.
 \p
-\v 20 Shim'on's¦188811 sons were Amnon¦188812, Rinah¦188813, Ben¦188814-Hanan¦188816, and¦188817 Tulon¦188817.
+\v 20 Shim'on's¦188811 sons¦188810 were Amnon¦188812, Rinah¦188813, Ben¦188814-Hanan¦188816, and¦188817 Tulon¦188817.
 \rem /s1 The Descendants of Shelah; Descendants of Judah's Son Shelah
-\p Yishei's¦188820 sons were Zohet¦188821 and¦188822 Ben¦188822-Zohet¦188824.
+\p Yishei's¦188820 sons¦188819 were Zohet¦188821 and¦188822 Ben¦188822-Zohet¦188824.
 \s1 Shelah's descendants
 \p
-\v 21 The¦188826 sons¦188826 of¦188826 Shela¦188827 (one of¦188828 Yehudah's¦188830 \add !(Judah's¦188830)\add* sons) were Er¦188831 (father¦188832 of¦188832 Lekah¦188833), Laedah¦188834 (father¦188835 of¦188835 Mareshah¦188836 and¦188837 the¦188837 clans¦188837 \add ≈who worked¦188840 with\add* linen¦188841 at Beyt-Eshbea¦188843),
+\v 21 The¦188826 sons¦188826 of¦188826 Shela¦188827 (one of¦188828 Yehudah's¦188830 \add !(Judah's¦188830)\add* sons) were Er¦188831 (father¦188832 of¦188832 Lekah¦188833), Laedah¦188834 (father¦188835 of¦188835 Mareshah¦188836 and¦188837 the¦188837 clans¦188837 \add ≈who worked¦188840 with\add* linen¦188841 at Beyt-Eshbea¦188842+188843),
 \v 22 Yokim¦188845 and¦188846 the¦188846 men¦188846 of¦188846 Kozava¦188847, and¦188848 Yoash¦188848 and¦188849 Saraf¦188849, who¦188850 ruled¦188852 in Moav¦188853 \add !(Moab¦188853)\add* and¦188854 Yashuvi-Lehem. (\add ≈All that is¦188857 from ancient¦188857 records\add*.)
 \v 23 They¦188859 were the¦188860 potters¦188860 \add ≈who lived¦188861 in\add* Netaeim¦188862 and¦188863 Gederah¦188863—they¦188868 lived¦188868 there¦188869 and \add ≈worked for\add* the¦188866 king¦188866.
 \s1 The descendants of Shim'on/Simeon
 \rem /s1 The Descendants of Simeon; Descendants of Simeon; Simeon
 \p
-\v 24 Shim'on's¦188873 \add !(Simeon's¦188873)\add* sons were Nemuel¦188874, Yamin¦188875, Yariv¦188876, Zerah¦188877, and Shaul¦188878.
+\v 24 Shim'on's¦188873 \add !(Simeon's¦188873)\add* sons¦188872 were Nemuel¦188874, Yamin¦188875, Yariv¦188876, Zerah¦188877, and Shaul¦188878.
 \v 25 \add @Shaul's\add* son was Shalum¦188880. \add @Shalum's¦188881\add* son¦188881 was Mivsam¦188882. \add @Mivsam's¦188883\add* son¦188883 was Mishma¦188884.
-\v 26 The¦188887 \add following were\add* Mishma's¦188888 descendants: \add @Mishma's\add* son was¦188889 Hamuel¦188889. \add @Hamuel's¦188890\add* son¦188890 was Zakur¦188891. \add @Zakur's¦188892\add* son¦188892 was Shimei¦188893.
+\v 26 The \add following were\add* Mishma's¦188888 descendants¦188887: \add @Mishma's\add* son was¦188889 Hamuel¦188889. \add @Hamuel's¦188890\add* son¦188890 was Zakur¦188891. \add @Zakur's¦188892\add* son¦188892 was Shimei¦188893.
 \v 27 Shimei¦188896 had sixteen sons¦188897 and six daughters¦188900, but¦188902 none of¦188902 his¦188902 brothers¦188902 had many¦188905 children, so¦188906 \add @Shim'on's\add* \add ≈descendants¦188912 were never as numerous as those\add* of¦188912 \add his younger brother\add* Yehudah¦188913 \add !(Judah¦188913)\add*.
 \p
 \v 28 \add @Shim'on's¦188916 descendants¦188916\add* lived¦188916 in¦188917 \add these cities and towns\add*: Be'er¦188917-Sheva¦188917 \add !(Beersheba¦188917)\add*, Moladah¦188920, Hatsar¦188921-Shual¦188922,\x + \xo 4:28-33: \xt Josh 19:2-8.\x*
@@ -319,11 +319,11 @@
 \s1 Re'uven's descendants
 \rem /s1 Reuben; Descendants of Reuben; The Descendants of Reuben
 \p
-\v 1 Re'uven¦189119 was the¦189120 first¦189120 \add child\add* born to Yisrael¦189122 \add !(Israel¦189122,\add* \add also known as Ya'akov\add* \add !(Jacob)\add* \add )\add*, but¦189126 when¦189126 he¦189126 \add ≈had sex with one of¦189127 his¦189128 father's¦189128 slave-wives\add*, his birthright was¦189129 given¦189129 to¦189131 the¦189131 sons¦189131 of¦189131 Yosef¦189132 \add !(Joseph¦189132)\add*, \add ≈another one of¦189133 Yisrael's¦189135 sons\add*. \add ≈So¦189136 Re'uven wasn't recorded as inheriting\add* the birthright¦189138,
+\v 1 Re'uven¦189118+189119 was the¦189120 first¦189120 \add child\add* born to Yisrael¦189122 \add !(Israel¦189122,\add* \add also known as Ya'akov\add* \add !(Jacob)\add* \add )\add*, but¦189126 when¦189126 he¦189126 \add ≈had sex with one of¦189127 his¦189128 father's¦189128 slave-wives\add*, his birthright was¦189129 given¦189129 to¦189131 the¦189131 sons¦189131 of¦189131 Yosef¦189132 \add !(Joseph¦189132)\add*, \add ≈another one of¦189133 Yisrael's¦189135 sons\add*. \add ≈So¦189136 Re'uven wasn't recorded as inheriting\add* the birthright¦189138,
 \v 2 \add ≈and although\add* Yehudah¦189141 \add !(Judah¦189141)\add* was¦189142 stronger¦189142 than his \add other\add* brothers¦189143 and¦189144 \add ≈would be the son to¦189144 produce a¦189144 ruler¦189144\add*, the¦189146 birthright¦189146 went¦189147 to¦189147 Yosef¦189147.\x + \xo 5:1-2: \xt Gen 35:22; 49:3-4; Gen 49:8-10.\x*
 \v 3 The¦189150 sons¦189150 of¦189150 Yisrael's¦189153 eldest¦189152 son Re'uven¦189151 were Hanok¦189154, Palu¦189155, Hetsron¦189156, and¦189157 Karmi¦189157.
 \p
-\v 4 \add Another of Re'uven's descendants was\add* Yoel¦189160, and his son was Shemayah¦189161. \add @Shemayah's\add* son was Gog¦189163. \add @Gog's¦189164\add* son¦189164 was Shimei¦189165.
+\v 4 \add Another of Re'uven's descendants was\add* Yoel¦189159+189160, and his son was Shemayah¦189161. \add @Shemayah's\add* son was Gog¦189163. \add @Gog's¦189164\add* son¦189164 was Shimei¦189165.
 \v 5 \add @Shimei's\add* son was Mikah¦189168. \add @Mikah's\add* son was Reayah¦189170. \add @Reayah's\add* son was Ba'al¦189172.
 \v 6 \add @Ba'al's\add* son¦189176 was Be'erah¦189175, who¦189177 became a¦189184 leader¦189184 of¦189185 the Re'uvenim, \add but\add* the Assyrian King¦189181 Tiglat¦189179-Pileser¦189180 \add ≈captured him and took¦189178 him back to¦189178 Ashur¦189182\add* \add !(Assyria¦189182)\add*.\x + \xo 5:6: \xt 2Ki 15:29.\x*
 \v 7 His¦189187 brothers by their clans¦189188, \add ≈as listed in their genealogical¦189189 records¦189189\add*: Yeiel¦189192 the¦189191 leader¦189191, Zekaryah¦189193,
@@ -351,7 +351,7 @@
 \s1 Menasheh's descendants
 \rem /s1 The Half-Tribe of Manasseh; The People of East Manasseh
 \p
-\v 23 The¦189435 descendants¦189435 of¦189436 the¦189436 Menasheh¦189438 \add !(Manasseh¦189438)\add* half-tribe¦189437 lived¦189439 in the¦189440 Bashan¦189441 region as far as Ba'al¦189444-Hermon¦189445 and¦189446 Senir¦189446, and¦189447 Mt¦189447. Hermon¦189449, \add and\add* they \add ≈increased in number\add*.
+\v 23 The¦189435 descendants¦189435 of¦189436 the¦189436 Menasheh¦189438 \add !(Manasseh¦189438)\add* half-tribe¦189437 lived¦189439 in the Bashan¦189441 region¦189440 as far as Ba'al¦189444-Hermon¦189445 and¦189446 Senir¦189446, and¦189447 Mt¦189447. Hermon¦189449, \add and\add* they \add ≈increased in number\add*.
 \v 24 Their clan leaders were Efer¦189458, Yishei¦189459, Eliel¦189460, Azriel¦189461, Yirmiyah¦189462, Hodavyah¦189463, and¦189464 Yahdiyel¦189464. They were all powerful and famous warriors¦189468, and leaders of their¦189472 clans.
 \s1 The exile of the eastern tribes
 \rem /s1 The Eastern Tribes Are Deported
@@ -366,8 +366,8 @@
 \p
 \v 2 Kohat's¦189533 sons¦189532 were Amram¦189534, Yitshar¦189535, Hevron¦189536, and¦189537 Uziel¦189537.
 \p
-\v 3 Amram's¦189542 children were Miryam¦189545 \add !(Miriam¦189545)\add*, Aharon¦189543 \add !(Aaron¦189543)\add*, and¦189544 Mosheh¦189544 \add !(Moses¦189544)\add*.
-\p Aharon's¦189548 sons were Nadav¦189549, Avihu¦189550, Eleazar¦189551, and¦189552 Itamar¦189552.
+\v 3 Amram's¦189541+189542 children were Miryam¦189545 \add !(Miriam¦189545)\add*, Aharon¦189543 \add !(Aaron¦189543)\add*, and¦189544 Mosheh¦189544 \add !(Moses¦189544)\add*.
+\p Aharon's¦189548 sons¦189547 were Nadav¦189549, Avihu¦189550, Eleazar¦189551, and¦189552 Itamar¦189552.
 \p
 \v 4 Eleazar¦189556 was the father¦189557 of Pinhas¦189560, \add and\add* Pinhas¦189561 was the father¦189562 of Avishua¦189565.
 \v 5 Avishua¦189568 was the father¦189569 of Buki¦189572, and¦189573 Buki¦189573 was the father¦189574 of Uzi¦189577.
@@ -404,7 +404,7 @@
 \p
 \v 28 Shmuel¦189811 \add !(Samuel¦189811)\add* had sons¦189810: his oldest¦189812 son \add Yoel\add* \add !(Joel)\add* and¦189814 his other \add ≡son\add* Aviyah¦189814.
 \p
-\v 29 Merari's¦189819 descendants started with Mahli¦189820. \add @Mahli's\add* son was Livni¦189821. \add @Livni's\add* son was Shimei¦189823. \add @Shimei's\add* son was Uza¦189825.
+\v 29 Merari's¦189819 descendants¦189818 started with Mahli¦189820. \add @Mahli's\add* son was Livni¦189821. \add @Livni's\add* son was Shimei¦189823. \add @Shimei's\add* son was Uza¦189825.
 \v 30 \add @Uza's\add* \add son was Shimea.\add* Shimea's¦189829 son¦189830 was Hagiyah¦189831. \add @Hagiyah's¦189830\add* son¦189832 was Asayah¦189833.
 \s1 The temple musicians
 \rem /s1 The Temple Musicians; Musicians Appointed by David
@@ -450,7 +450,7 @@
 \v 42 Adayah was Eytan's son. Eytan was Zimah's son. Zimah was Shimei's¦190008 son.
 \v 43 Shimei was Yahat's son. Yahat was Gereshon's son. Gereshon was Levi's¦190019 son.
 \p
-\v 44 \add @Heyman's\add* cousin Merari's¦190024 \add group\add* stood to the¦190028 left¦190028. Eytan¦190029 was Kishi's son. Kishi was Avdi's son. Avdi was Maluk's¦190038 son.
+\v 44 \add @Heyman's\add* cousin Merari's¦190023+190024 \add group\add* stood to the¦190028 left¦190028. Eytan¦190029 was Kishi's son. Kishi was Avdi's son. Avdi was Maluk's¦190038 son.
 \v 45 Maluk was Hashavyah's son. Hashavyah was Uziyah's son. Uziyah was Hilkiyah's¦190049 son.
 \v 46 Hilkiyah was Amtsi's son. Amtsi was Bani's son. Bani was Shemer's¦190060 son.
 \v 47 Shemer was Mahli's son. Mahli was Mushi's son. Mushi was Merari's son. Merari was Levi's¦190074 son.
@@ -466,7 +466,7 @@
 \rem /s1 Territory for the Levites; Where the Levites Lived; Settlements of the Levites
 \p
 \v 54 \add ≈Here's a list of places¦190152 where Aharon's¦190156\add* \add !(Aaron's¦190156)\add* \add ≈descendants lived¦190152. Kohat's descendants¦190155 were the first to¦190160 be allotted¦190162 property\add*.
-\v 55 They were given¦190165 Hevron¦190169 \add city\add* in¦190170 Yehudah¦190171 \add !(Judah¦190171)\add* and¦190172 the surrounding¦190175 pastureland¦190174,
+\v 55 They were given¦190165 Hevron¦190169 \add city\add* in¦190170 Yehudah¦190170+190171 \add !(Judah¦190170+190171)\add* and¦190172 the surrounding¦190175 pastureland¦190174,
 \v 56 \add ≈except that\add* Kalev \add !(Caleb)\add* received the¦190180 \add #fields¦190180\add* \add farther from\add* the¦190181 city¦190181 and¦190182 the villages¦190184 \add around\add* the city. (Kalev¦190186 was Yefuneh's¦190189 son¦190187.)
 \v 57 Those descendants¦190193 of¦190193 Aharon¦190194 were given¦190195 Hevron¦190202 (a refuge¦190199 city¦190198), as well as these towns and¦190203 their \add nearby\add* pastureland: Livnah¦190205, Yatir¦190211, Eshtemoa¦190214,
 \v 58 Hilen¦190222, Devir¦190228,
@@ -476,8 +476,8 @@
 \p
 \v 62 The¦190296 clans¦190298 of¦190298 Gereshon's descendants¦190296 received thirteen cities¦190308 from¦190299 the¦190299 Yisakar¦190300 \add !(Issachar¦190300)\add*, Asher¦190302, and¦190303 Naftali¦190304 \add !(Naphtali¦190304)\add* tribes¦190299, and¦190305 the¦190305 part of¦190305 the Menasheh¦190306 tribe that lived in¦190307 the Bashan¦190307 \add region\add* \add across the Yarden\add* \add !(Jordan)\add* \add river\add*.
 \v 63 The¦190314 clans¦190316 of¦190314 Merari's¦190315 descendants¦190314 \add ≈received\add* twelve cities¦190325 from¦190317 the¦190317 Re'uven¦190318, Gad¦190321, and¦190322 Zevulun¦190323 tribes¦190317.
-\v 64 \add ≈The Israeli¦190333 leaders allotted those\add* towns¦190337 and¦190330 the¦190331 nearby pasturelands¦190340 to¦190334 the Levites¦190334.
-\v 65 They¦190343 also allotted¦190344 them the¦190357 cities¦190357 from¦190345 the¦190345 Yehudah¦190348 \add !(Judah¦190348)\add*, Shim'on¦190352 \add !(Simeon¦190352)\add*, and¦190353 Benyamin¦190355 tribes¦190345 that¦190359 were listed above.
+\v 64 \add ≈The Israeli¦190331+190333 leaders allotted those\add* towns¦190337 and¦190330 the nearby pasturelands¦190340 to¦190334 the Levites¦190334.
+\v 65 They¦190343 also allotted¦190344 them the¦190357 cities¦190357 from¦190345 the¦190345 Yehudah¦190346+190348 \add !(Judah¦190346+190348)\add*, Shim'on¦190350+190352 \add !(Simeon¦190350+190352)\add*, and¦190353 Benyamin¦190354+190355 tribes¦190345 that¦190359 were listed above.
 \v 66 Some¦190367 of¦190367 Kohat's¦190369 descendants¦190368 received cities¦190371 from¦190373 the¦190373 Efrayim¦190374 \add !(Ephraim¦190374)\add* tribe¦190373.
 \v 67 They¦190377 \add also\add* gave¦190377 them¦190378 these cities¦190381 with the surrounding pasturelands: Shekem¦190385 (a refuge¦190382 city), Gezer¦190393,
 \v 68 Yakemeam¦190401, Beyt¦190407-Horon¦190408,
@@ -507,7 +507,7 @@
 \v 1 Yisakar's¦190649 \add !(Issachar's¦190649)\add* four¦190655 sons¦190648 were Tola¦190650, Puah¦190651, Yashuv¦190652, and¦190654 Shimron¦190654.
 \v 2 Tola's¦190659 sons¦190658 were Uzi¦190660, Refayah¦190661, Yeriel¦190662, Yahmay¦190663, Yivsam¦190664, and¦190665 Shmuel¦190665 \add !(Samuel¦190665)\add*, \add who all became\add* leaders of their clans. \add ≈There were strong warriors in the record of Tola's¦190670 descendants in each generation¦190673\add*. (During¦190675 the¦190675 time¦190675 when David¦190676 was Yisrael's \add !(Israel's)\add* king, there were 22,600 such men.)
 \p
-\v 3 Uzi's¦190686 son was¦190687 Yizrahyah¦190687. Yizrahyah's¦190689 five¦190694 sons¦190688 were Mika'el¦190690, Ovadyah¦190691, Yoel¦190692, and Yishiyah¦190693. They were all¦190696 \add ≈leaders¦190695 of¦190696 their clans\add*.
+\v 3 Uzi's¦190685+190686 son was¦190687 Yizrahyah¦190687. Yizrahyah's¦190689 five¦190694 sons¦190688 were Mika'el¦190690, Ovadyah¦190691, Yoel¦190692, and Yishiyah¦190693. They were all¦190696 \add ≈leaders¦190695 of¦190696 their clans\add*.
 \v 4 Along with¦190698 them¦190698, according to¦190699 their¦190699 \add ≈family¦190700 records\add*, were 36,000 troops¦190702 in the army, because¦190708 they¦190710 \add ≈had¦190710 numerous\add* wives¦190711 and¦190712 sons¦190712.
 \v 5 Altogether, Yisakar's¦190717 clans¦190716 had 87,000 \add ≈strong\add* warriors listed in their¦190723 genealogy¦190723.
 \s1 Benyamin's descendants
@@ -516,24 +516,24 @@
 \v 6 Benyamin's¦190727 three¦190731 \add ≡sons\add* were Bela¦190728, Beker¦190729, and¦190730 Yedieael¦190730.
 \v 7 Bela's¦190734 five¦190740 sons¦190733 were Etsbon¦190735, Uzi¦190736, Uziel¦190737, Yerimot¦190738, and¦190739 Iri¦190739, who were leaders of¦190741 their clans. According to their family¦190742 records¦190746, they had 22,034 \add ≈strong\add* warriors.
 \p
-\v 8 Beker's¦190755 sons were Zemirah¦190756, Yoash¦190757, Eliezer¦190758, Elyehoeynay¦190759, Omri¦190760, Yerimot¦190761, Aviyah¦190762, Anatot¦190763, and¦190764 Alemet¦190764.
+\v 8 Beker's¦190755 sons¦190754 were Zemirah¦190756, Yoash¦190757, Eliezer¦190758, Elyehoeynay¦190759, Omri¦190760, Yerimot¦190761, Aviyah¦190762, Anatot¦190763, and¦190764 Alemet¦190764.
 \v 9 Altogether, their clans had 20,200 \add ≈strong\add* warriors listed in their genealogy.
 \p
-\v 10 Yedieael's¦190785 son was¦190786 Bilhan¦190786. Bilhan's¦190788 sons were Ye'ush¦190789, Benyamin¦190791, Ehud¦190792, Kena'anah¦190793, Zeytan¦190794, Tarshish¦190795, and¦190796 Ahishahar¦190796.
+\v 10 Yedieael's¦190784+190785 son was¦190786 Bilhan¦190786. Bilhan's¦190788 sons¦190787 were Ye'ush¦190789, Benyamin¦190791, Ehud¦190792, Kena'anah¦190793, Zeytan¦190794, Tarshish¦190795, and¦190796 Ahishahar¦190796.
 \v 11 All¦190798 those¦190800 descendants¦190801 of¦190801 Yedieael¦190802 were \add ≈clan leaders\add* and¦190811 \add ≈strong\add* warriors, having 17,200 men ready to go¦190812 to war¦190813.
 \p
 \v 12 The Shupim¦190816 and¦190817 Hupim¦190817 were descendants¦190818 of¦190818 Ir¦190819, \add and\add* the Hushim¦190820 were descendants¦190821 of¦190821 Aher¦190822.
 \s1 The descendants of Naftali/Naphtali
 \rem /s1 Descendants of Naphtali; The Descendants of Naphtali; Naphtali
 \p
-\v 13 Naftali's¦190825 \add !(Naphtali's¦190825)\add* sons were Yahtsiel¦190826, Guni¦190827, Yetser¦190828, and¦190829 Shalum¦190829. (\add They were\add* descendants¦190830 of¦190830 \add Ya'akov's\add* \add !(Jacob's)\add* \add slave-wife\add* Bilhah¦190831.)
+\v 13 Naftali's¦190825 \add !(Naphtali's¦190825)\add* sons¦190824 were Yahtsiel¦190826, Guni¦190827, Yetser¦190828, and¦190829 Shalum¦190829. (\add They were\add* descendants¦190830 of¦190830 \add Ya'akov's\add* \add !(Jacob's)\add* \add slave-wife\add* Bilhah¦190831.)
 \s1 Menasheh's descendants
 \rem /s1 The Descendants of Manasseh; Manasseh; Descendants of Manasseh
 \p
 \v 14 Menasheh¦190835 \add !(Manasseh¦190835)\add* had sons¦190834 by his¦190839 \add ≈Arami\add* \add !(Syrian,\add* Heb. Aramean¦190840) slave-wife. She¦190841 gave birth¦190841 to Asriel¦190836 and Makir¦190844 (\add ≈who fathered¦190845\add* Gilead¦190846).
 \v 15 Makir¦190848 \add ≈married\add* a¦190850 wife¦190850 from the Hupim¦190851 and¦190852 Shupim¦190852. (His¦190854 sister's¦190854 name was Ma'akah¦190855.) \add ≈Another\add* descendant was Tselofehad¦190858, and¦190859 he had daughters¦190861.
 \v 16 Makir's¦190867 wife¦190865 (\add also called\add* Ma'akah¦190864) bore¦190863 a¦190868 son¦190868 and¦190869 named¦190869 him Peresh¦190871 (and¦190872 named¦190872 his¦190873 brother¦190873 Sheresh¦190874) and¦190875 his¦190875 sons¦190875 were Ulam¦190876 and¦190877 Rekem¦190877.
-\v 17 Ulam's¦190880 son was¦190881 Bedan¦190881. Those¦190882 were the¦190883 descendants¦190883 of¦190883 Gilead¦190884 (Makir's¦190887 son¦190888 and Menasheh's¦190890 grandson).
+\v 17 Ulam's¦190879+190880 son was¦190881 Bedan¦190881. Those¦190882 were the¦190883 descendants¦190883 of¦190883 Gilead¦190884 (Makir's¦190887 son¦190888 and Menasheh's¦190890 grandson).
 \p
 \v 18 \add @Gilead's\add* sister¦190892 was Hamoleket¦190893. She¦190894 was the mother of Ishehod¦190897, Aviezer¦190900, and¦190901 Mahlah¦190903.
 \p
@@ -543,7 +543,7 @@
 \p
 \v 20 These are Efrayim's \add !(Ephraim's)\add* descendants¦190914:
 \p One of¦190915 Efrayim's¦190915 sons¦190914 was¦190916 Shutelah¦190916. \add @Shutelah's\add* son was Bered¦190917. \add @Bered's¦190918\add* son¦190918 was Tahat¦190919. \add @Tahat's¦190920\add* son¦190920 was Eleadah¦190921. \add @Eleadah's\add* son \add was also named\add* Tahat¦190923.
-\v 21 \add @Tahat's\add* son was Zavad¦190926. \add @Zavad's¦190927\add* son¦190927 was Shutelah¦190928. Efrayim's other sons¦190929, Ezer¦190930 and¦190931 Elead¦190931, went¦190939 to Gat¦190935 \add city\add* to¦190940 steal some cattle¦190943 but¦190932 were killed¦190932 by \add ≈some of¦190933 the¦190937 natives of¦190943 that area\add*.
+\v 21 \add @Tahat's\add* son was Zavad¦190926. \add @Zavad's¦190927\add* son¦190927 was Shutelah¦190928. Efrayim's other sons¦190929, Ezer¦190930 and¦190931 Elead¦190931, went¦190939 to Gat¦190933+190935 \add city\add* to¦190940 steal some cattle¦190943 but¦190932 were killed¦190932 by \add ≈some of the¦190937 natives of¦190943 that area\add*.
 \v 22 Their¦190947 father¦190947 Efrayim¦190946 mourned¦190945 for \add ≈quite some time¦190948\add*, and his relatives¦190951 came¦190950 to¦190952 comfort¦190952 him¦190952.
 \v 23 Then¦190954 he¦190954 \add ≈slept with\add* his¦190957 wife¦190957 and¦190958 she¦190958 \add ≈got¦190958 pregnant¦190958\add* and¦190959 \add ≈gave¦190959 birth¦190959 to\add* a¦190960 son¦190960. \add @Efrayim\add* \add ≈named¦190964 him\add* Beriah¦190965 \add (which sounds like the Hebrew word for ‘trouble’)\add*, because¦190966 \add ≈of the recent tragedy in their family¦190969\add*.
 \p
@@ -555,7 +555,7 @@
 \p
 \v 28 \add This is a list of\add* \add ≈the cities and areas where Efrayim's descendants lived¦191008\add*: Beyt¦191009-El¦191011 \add !(Bethel¦191009)\add* and¦191012 the nearby villages, Na'aran¦191014 to¦191013 the east¦191013, Gezer¦191016 to¦191015 the west¦191015 and¦191017 the nearby villages, and¦191018 Shekem¦191018 and¦191019 the nearby villages extending \add north\add* as far as Ayah¦191022 and¦191023 its¦191023 villages.
 \p
-\v 29 Along the¦191027 border of¦191027 the¦191028 area where Menasheh's¦191030 \add !(Manasseh's¦191030)\add* descendants lived were these¦191041 towns: Beyt¦191031-Shean¦191033, Ta'anak¦191035, Megidon¦191037, Dor¦191039, and¦191040 all the nearby villages. The people who lived in¦191041 all those¦191041 places were descendants¦191043 of¦191043 Ya'akov's \add !(Jacob's)\add* son¦191045 Yosef¦191044 \add !(Joseph¦191044)\add*.
+\v 29 Along the¦191027 border of¦191027 the area where Menasheh's¦191030 \add !(Manasseh's¦191030)\add* descendants¦191028 lived were these¦191041 towns: Beyt¦191031-Shean¦191033, Ta'anak¦191035, Megidon¦191037, Dor¦191039, and¦191040 all the nearby villages. The people who lived in¦191041 all those¦191041 places were descendants¦191043 of¦191043 Ya'akov's \add !(Jacob's)\add* son¦191045 Yosef¦191044 \add !(Joseph¦191044)\add*.
 \s1 Asher's descendants
 \rem /s1 Asher; The Descendants of Asher
 \p
@@ -564,7 +564,7 @@
 \v 31 Beriah's¦191060 sons¦191059 were Hever¦191061 and¦191062 Malkiel¦191062. \add @Malkiel¦191063\add* was the¦191064 father¦191064 of¦191064 Birzot¦191065.
 \p
 \v 32 Hever¦191068 was the father¦191069 of Yaflet¦191072, Shomer¦191075, Hotam¦191078, and¦191079 their¦191081 sister¦191081 Shua¦191080.
-\v 33 Yaflet's¦191084 sons were Pasak¦191085, Bimhal¦191086, and¦191087 Ashvat¦191087.
+\v 33 Yaflet's¦191084 sons¦191083 were Pasak¦191085, Bimhal¦191086, and¦191087 Ashvat¦191087.
 \p
 \v 34 Shomer's sons¦191092 were Ahi¦191094, Rohagah¦191095, Yehubah¦191097, and¦191099 Aram¦191099.
 \p
@@ -635,7 +635,7 @@
 \v 39 \add @Atsel¦191520\add* had a brother¦191520, Eshek. Eshek's oldest son¦191518 was Ulam¦191521. His¦191522 other \add ≡sons\add* were¦191523 Ye'ush¦191523 and¦191525 Elifelet¦191525.
 \p
 \v 40 Ulam's¦191531 sons¦191529 were¦191528 powerful warriors who¦191536 were also¦191538 archers. Altogether they had¦191538 150 sons¦191540 and¦191543 grandsons.
-\p All¦191544 those¦191546 were Benyamin's¦191548 descendants.
+\p All¦191544 those¦191546 were Benyamin's¦191548 descendants¦191547.
 \c 9
 \s1 Those who returned from captivity
 \rem /s1 The restored community; The People Who Returned from Captivity
@@ -645,11 +645,11 @@
 \p Then¦191562 Yehudah¦191562 \add !(Judah¦191562)\add* was¦191563 taken¦191563 into¦191563 exile¦191563 to¦191564 Bavel¦191564 \add !(Babylon¦191564)\add* because of¦191565 their¦191565 unfaithfulness¦191565.
 \v 2 The¦191569 first¦191569 \add ≈to return and resettle their¦191571 land and\add* their¦191572 cities¦191572 were \add some\add* priests¦191574, Levites¦191575, temple¦191576 servants¦191576, and \add other\add* Israelis¦191573.\x + \xo 9:2-3: \xt Ezr 2:70; Neh 7:73.\x*
 \rem /s1 Inhabitants of Jerusalem after the Exile
-\v 3 \add Some from the\add* Yehudah¦191583, Benyamin¦191587, Efrayim¦191591 \add !(Ephraim¦191591)\add*, and¦191592 Menasheh¦191592 \add !(Manasseh¦191592)\add* \add tribes also returned and\add* lived¦191579 in Yerushalem¦191578 \add !(Jerusalem¦191578)\add*, \add including the following:\add*
+\v 3 \add Some from the\add* Yehudah¦191582+191583, Benyamin¦191586+191587, Efrayim¦191590+191591 \add !(Ephraim¦191590+191591)\add*, and¦191592 Menasheh¦191592 \add !(Manasseh¦191592)\add* \add tribes also returned and\add* lived¦191579 in Yerushalem¦191578 \add !(Jerusalem¦191578)\add*, \add including the following:\add*
 \p
 \v 4 Utay¦191594 son¦191595 of¦191595 Amihud (Amihud was Omri's son¦191598, Omri¦191600 was Imri's son¦191601, Imri¦191603 was Bani's son¦191604, Bani was a \add #descendant¦191609\add* of¦191609 Perets, Perets was Yehudah's¦191614 son),
 \v 5 Asayah¦191619 and¦191621 his¦191621 sons¦191621 (descendants of¦191621 Shilon—Asayah was the oldest),
-\v 6 and¦191623 Ye'uel¦191628 and¦191629 690 other relatives¦191629 from Zerah's¦191627 clan.
+\v 6 and¦191623 Ye'uel¦191628 and¦191629 690 other relatives¦191629 from Zerah's¦191627 clan¦191625.
 \p
 \v 7 From¦191635 Benyamin's¦191638 descendants¦191637, Salu¦191639 (who was Meshulam's son, Meshulam was Hodavyah's son, Hodavyah was Senuah's¦191648 son),
 \v 8 Yivneyah¦191650 (Yeroham's¦191653 son), Elah¦191654 (who was Uzi's son, Uzi was Mikri's¦191660 son), and¦191661 Meshulam¦191661 (who was Shefatyah's son, Shefatyah was Re'uel's son, Re'uel was Yivniyah's¦191670 son).
@@ -726,7 +726,7 @@
 \p
 \v 8 The next¦192335 day¦192335, \add ≈when¦192336\add* the Pelishtim¦192337 came¦192336 to¦192338 strip¦192338 the¦192341 dead¦192341, they¦192342 found¦192342 Sha'ul¦192345 and¦192346 his¦192348 sons'¦192348 \add ≈bodies\add* on¦192350 Mt¦192350. Gilboa¦192351.
 \v 9 They¦192353 stripped¦192353 him¦192353 and¦192354 carried¦192354 away his¦192357 head¦192357 and¦192358 his¦192360 armour¦192360. Then¦192361 they¦192361 sent¦192361 \add messengers\add* all¦192366 around¦192366 the Pelishti \add !(Philistine)\add* \add ≈regions¦192362\add* to¦192367 take¦192354 the¦192367 news¦192367 to their¦192370 idols¦192370 and¦192371 the¦192373 people¦192373.
-\v 10 They¦192375 put¦192375 his¦192378 armour¦192378 in the¦192379 \add ≈temple¦192379\add* of¦192379 their¦192380 gods¦192380, and¦192381 they hung his head in \add their god\add* Dagon's¦192386 \add ≈temple\add*.
+\v 10 They¦192375 put¦192375 his¦192378 armour¦192378 in the¦192379 \add ≈temple¦192379\add* of¦192379 their¦192380 gods¦192380, and¦192381 they hung his head in \add their god\add* Dagon's¦192385+192386 \add ≈temple\add*.
 \v 11 \add ≈When¦192389\add* everyone¦192390 who lived \add back\add* in Yavesh¦192391 in the Gilead¦192392 \add region\add* heard¦192389 about¦192394 everything the Pelishtim¦192399 had¦192398 done¦192398 to¦192400 Sha'ul¦192400,
 \v 12 all¦192403 the \add ≈strong¦192406\add* \add #men¦192405\add* \add ≈took¦192407 action\add* and \add ≈retrieved\add* the¦192410 corpses¦192410 of¦192410 Sha'ul¦192411 and¦192412 his¦192414 sons¦192414, and¦192415 brought¦192415 them¦192415 \add back\add* to¦192416 Yavesh¦192416. Then¦192417 they¦192417 buried¦192417 \add ≈them\add* under¦192421 the¦192422 large tree¦192422 in¦192423 Yavesh¦192423, and¦192424 they¦192424 fasted¦192424 for seven¦192425 days¦192426.
 \v 13 \add ≈So¦192428\add* Sha'ul¦192429 died¦192428 because of¦192430 his¦192430 \add ≈disobedience\add*—when he¦192432 was unfaithful¦192432 to Yahweh¦192433 \add ≈by not following Yahweh's¦192437 instructions\add*,\x + \xo 10:13: \xt 1Sam 13:8-14; 15:1-24.\x* and¦192442 also¦192442 \add ≈because he consulted¦192446 a medium¦192445\add* \add for guidance\add*\x + \xo 10:13: \xt Lev 19:31; 20:6; 1Sam 28:7-8.\x*
@@ -803,7 +803,7 @@
 \p
 \v 1 These¦193146 were the¦193147 men who¦193147 joined David¦193150 in Tsiklag¦193151, when he¦193153 was \add ≈banished\add* from¦193154 Kish's¦193158 son¦193156 Sha'ul's¦193155 \add !(Saul's¦193155)\add* presence¦193154. (They¦193159 were among¦193160 the warriors¦193160 who¦193161 assisted¦193161 \add @David\add* in battle¦193162
 \v 2 armed with bows¦193165. \add Some\add* \add ≈used¦193166 slings\add* right-handed¦193166 and \add some\add* left-handed, as well as \add ≈shooting\add* arrows¦193169 with¦193170 a bow¦193170. \add They were\add* from¦193173 \add the\add* Benyamin¦193173 \add tribe\add*, Sha'ul's¦193172 relatives¦193171.)
-\v 3 \add &Their¦193175\add* leader¦193175 was Ahiezer¦193176, then¦193177 next was Yoash¦193177, both Shema'ah's¦193179 sons from Giveah \add city\add*. \add Others were:\add* Yeziel¦193181 and¦193183 Pelet¦193183 (Azmavet's¦193185 sons), Berakah¦193186, Yehu¦193187 (from Anatot¦193188 \add city\add*),
+\v 3 \add &Their¦193175\add* leader¦193175 was Ahiezer¦193176, then¦193177 next was Yoash¦193177, both Shema'ah's¦193179 sons¦193178 from Giveah \add city\add*. \add Others were:\add* Yeziel¦193181 and¦193183 Pelet¦193183 (Azmavet's¦193185 sons¦193184), Berakah¦193186, Yehu¦193187 (from Anatot¦193188 \add city\add*),
 \rem /s1 David's Followers from the Tribe of Gad
 \v 4 Yishmaeyah¦193190 (\add ≈from Giveon\add* \add city\add*, who \add ≈was the¦193191 leader of\add* the¦193196 thirty¦193196 greatest \add ≡warriors\add*), Yirmiyah¦193199, Yahaziel¦193200, Yohanan¦193201, Yozavad¦193202 (\add ≈from Gederah\add* \add city\add*),
 \v 5 Eleuzay¦193206, Yerimot¦193207, Be'alyah¦193208, Shemaryah¦193209, Shefatyah¦193210 (from Haruf \add city\add*),
@@ -817,11 +817,11 @@
 \v 12 Yohanan¦193280, Elzavad¦193282,
 \v 13 \add another\add* Yirmiyah¦193286, then the¦193287 eleventh was Makbanay¦193289.
 \p
-\v 14 Those¦193294 men from¦193295 the¦193295 Gad¦193297 \add ≈tribe\add* were army¦193299 leaders¦193298—\add ≈each leading somewhere between\add* a¦193301 hundred¦193301 and¦193303 a¦193304 thousand¦193304 \add ≡men\add*.
+\v 14 Those¦193294 men from¦193295 the Gad¦193297 \add ≈tribe¦193295\add* were army¦193299 leaders¦193298—\add ≈each leading somewhere between\add* a¦193301 hundred¦193301 and¦193303 a¦193304 thousand¦193304 \add ≡men\add*.
 \v 15 They crossed¦193310 to the west¦193331 side of the¦193313 Yarden¦193313 \add !(Jordan¦193313)\add* \add river\add* \add ≈during¦193314 the spring, at the time of¦193320 the year when¦193324 the river floods¦193317\add*. They \add ≈drove out all¦193327 the people who¦193309 lived in the valleys¦193329 on both sides\add* \add of the river\add*.
 \rem /s1 Followers from Benjamin and Judah
 \p
-\v 16 \add Some other men\add* \add ≈from the¦193338 tribes\add* of¦193338 Benyamin¦193339 and¦193340 Yehudah¦193340 \add !(Judah¦193340)\add* also went¦193335 to¦193344 David¦193344 in \add &his\add* fortress¦193343.
+\v 16 \add Some other men\add* \add ≈from the tribes\add* of Benyamin¦193338+193339 and¦193340 Yehudah¦193340 \add !(Judah¦193340)\add* also went¦193335 to¦193344 David¦193344 in \add &his\add* fortress¦193343.
 \v 17 David¦193348 went¦193347 out¦193347 \add of the cave\add* \add ≈to meet them¦193349\add*, and he told¦193351 them¦193352: “If¦193353 you've¦193356 come¦193356 to¦193357 me¦193357 in peace¦193355, to¦193358 help¦193358 me¦193358, \add ≈then I'll be happy to¦193361 cooperate with\add* you¦193362 \add men\add*. \add ≈But¦193365\add* if¦193365 \add you men plan\add* to¦193367 betray¦193367 me¦193367 to¦193368 my enemies¦193368 \add ≈even though I've done you no harm\add*, may¦193372 the¦193373 god¦193373 of¦193373 our¦193374 ancestors¦193374 see¦193372 \add your motives\add* and¦193375 judge¦193375.”
 \p
 \v 18 Then¦193379 \add the\add* spirit¦193379 \add ≈empowered\add* Amasay¦193383, the¦193384 head¦193384 of¦193384 the¦193385 thirty, \add and he said\add*: “To¦193387 you, David¦193388, and¦193389 with¦193389 you¦193389, son¦193390 of¦193390 Yishay¦193392 \add !(Jesse¦193392)\add*: peace¦193393. Peace¦193395 to¦193396 you and¦193397 peace¦193397 to¦193398 the¦193398 one¦193398 who¦193398 helps¦193398 you¦193398, because¦193399 your¦193401 god¦193401 has¦193400 helped¦193400 you¦193400.” And¦193402 David¦193403 received¦193402 them¦193402 and¦193404 appointed¦193404 them¦193404 as the¦193405 heads¦193405 of¦193405 the¦193406 troop.
@@ -835,23 +835,23 @@
 \p
 \v 23 \add ≈The following are\add* the¦193498 numbers¦193498 of¦193498 the¦193499 leaders¦193499 of¦193499 those¦193497 equipped¦193500 for¦193501 war¦193501. They¦193502 came¦193502 to¦193503 David¦193505 at Hevron¦193506 to¦193507 \add ≈help him obtain Sha'ul's¦193509 kingdom¦193508 as Yahweh¦193512 had promised\add*.
 \li1
-\v 24 From¦193517 Yehudah¦193517 \add !(Judah¦193517)\add*: 6,800 \add warriors\add* ready for battle¦193526 with \add #shields¦193519\add* and¦193520 \add #spears¦193520\add*.
+\v 24 From¦193517 Yehudah¦193516+193517 \add !(Judah¦193516+193517)\add*: 6,800 \add warriors\add* ready for battle¦193526 with \add #shields¦193519\add* and¦193520 \add #spears¦193520\add*.
 \li1
-\v 25 From¦193533 Shim'on¦193533 \add !(Simeon¦193533)\add*: 7,100 powerful \add warriors\add* ready for¦193536 battle¦193536.
+\v 25 From¦193533 Shim'on¦193532+193533 \add !(Simeon¦193532+193533)\add*: 7,100 powerful \add warriors\add* ready for¦193536 battle¦193536.
 \li1
-\v 26 From Levi¦193546: 4,600.
+\v 26 From Levi¦193545+193546: 4,600.
 \li1
 \v 27 Yehoyada¦193554 (a leader¦193555 \add descended\add* from Aharon¦193556 \add !(Aaron¦193556)\add*) brought 3,700 with¦193557 him¦193557.
 \li1
 \v 28 Tsadok¦193565, a¦193566 \add ≈strong\add* young¦193566 man¦193566, \add brought\add* twenty-two leaders \add ≈from his¦193571 clan\add*.
 \li1
-\v 29 From¦193578 Benyamin¦193581 (Sha'ul's¦193583 \add !(Saul's¦193583)\add* tribe): 3,000 (\add ≈most of whom had previously served\add* \add King\add* Sha'ul¦193593).
+\v 29 From¦193578 Benyamin¦193580+193581 (Sha'ul's¦193583 \add !(Saul's¦193583)\add* tribe): 3,000 (\add ≈most of whom had previously served\add* \add King\add* Sha'ul¦193592+193593).
 \li1
-\v 30 From¦193597 Efrayim¦193600 \add !(Ephraim¦193600)\add*: 20,800 \add ≈powerful warriors¦193607 who were admired within their¦193610 own clans\add*.
+\v 30 From¦193597 Efrayim¦193599+193600 \add !(Ephraim¦193599+193600)\add*: 20,800 \add ≈powerful warriors¦193607 who were admired within their¦193610 own clans\add*.
 \li1
 \v 31 From the Menasheh¦193616 \add !(Manasseh¦193616)\add* half-tribe: 18,000 who¦193620 were¦193621 \add ≈known¦193621 by¦193622 name¦193622\add* came¦193623 to¦193624 make¦193624 David¦193627 king¦193624.
 \li1
-\v 32 From¦193632 Yisakar¦193632 \add !(Issachar¦193632)\add*: 200 leaders¦193641 (\add ≈with a good understanding¦193634 of¦193635 the times¦193635 and the right thing to¦193636 do¦193639\add*) along with their¦193641 relatives¦193645 that they commanded.
+\v 32 From¦193632 Yisakar¦193631+193632 \add !(Issachar¦193631+193632)\add*: 200 leaders¦193641 (\add ≈with a good understanding¦193634 of¦193635 the times¦193635 and the right thing to¦193636 do¦193639\add*) along with their¦193641 relatives¦193645 that they commanded.
 \li1
 \v 33 From Zevulun¦193652: 50,000 \add ≈experienced warriors with each¦193657 kind of weapon¦193659\add*, and \add ?≈stoic in attitude, yet loyal\add*.
 \li1
@@ -888,7 +888,7 @@
 \p
 \v 12 David¦194014 \add ≈was afraid¦194013 of\add* God that¦194019 day¦194018 \add ≈and asked¦194020 himself\add*, “How¦194021 can I¦194022 \add possibly\add* bring¦194022 God's box¦194025 to where I am \add in Yerushalem\add* \add !(Jerusalem)\add*?”
 \v 13 \add ≈So¦194028\add* David¦194031 \add ≈gave up on bringing the¦194034 box¦194034 to where he was\add* in David's¦194039 city¦194038, and¦194040 \add instead\add* he¦194040 took¦194040 it¦194040 into¦194041 the¦194043 \add nearby\add* house¦194043 belonging to Oved¦194044-Edom¦194046 the¦194047 Giti¦194047.
-\v 14 \add ≈So¦194049\add* God's box¦194050 stayed¦194049 at Oved¦194055-Edom's¦194056 house¦194057 for three¦194058 months¦194059, and¦194060 Yahweh¦194061 blessed¦194060 Oved¦194065-Edom's¦194067 home and¦194068 everything that¦194072 belonged to¦194074 him¦194074.\x + \xo 13:14: \xt 1Ch 26:4-5.\x*
+\v 14 \add ≈So¦194049\add* God's box¦194050 stayed¦194049 at Oved¦194054+194055-Edom's¦194056 house¦194057 for three¦194058 months¦194059, and¦194060 Yahweh¦194061 blessed¦194060 Oved¦194064+194065-Edom's¦194067 home and¦194068 everything that¦194072 belonged to¦194074 him¦194074.\x + \xo 13:14: \xt 1Ch 26:4-5.\x*
 \c 14
 \s1 David ‘expansion’ in Yerushalem
 \rem /s1 David's Palace and Family; David Established at Jerusalem; David's House and Family; David's Activities in Jerusalem
@@ -977,7 +977,7 @@
 \p
 \v 1 Then¦194778 they¦194778 brought¦194778 in God's box¦194781 and¦194783 put¦194783 it¦194784 in¦194785 the¦194785 middle¦194785 of¦194786 the¦194786 tent¦194786 that¦194787 David¦194791 had¦194788 \add ≈erected\add* for it¦194790, and¦194792 they¦194792 offered burnt¦194793 offerings¦194793 and¦194794 peace¦194794 offerings¦194794 \add ≈in¦194795 front¦194795\add* of¦194795 God.
 \v 2 \add ≈When¦194798\add* David¦194799 finished¦194798 \add ≈presenting\add* the¦194801 burnt¦194801 offering¦194801 and¦194802 the¦194802 peace¦194802 offerings¦194802, he¦194803 blessed¦194803 the¦194806 people¦194806 in¦194807 Yahweh's¦194808 name¦194807.
-\v 3 Then¦194810 he¦194810 distributed¦194810 a¦194820 loaf¦194820 of¦194820 bread¦194822, a¦194823 date cake, and¦194824 a¦194824 raisin¦194824 cake to each man¦194815 and¦194816 woman¦194818 in Yisrael¦194814 \add !(Israel¦194814)\add*.
+\v 3 Then¦194810 he¦194810 distributed¦194810 a¦194820 loaf¦194820 of¦194820 bread¦194822, a¦194823 date cake, and¦194824 a¦194824 raisin¦194824 cake to each man¦194815 and¦194816 woman¦194818 in Yisrael¦194813+194814 \add !(Israel¦194813+194814)\add*.
 \p
 \v 4 Then¦194826 \add @David¦194826\add* appointed¦194826 \add ≈some¦194830 Levites¦194832 to¦194827 minister in¦194827 front¦194827\add* of¦194827 Yahweh's¦194829 box¦194828 and¦194834 to¦194834 commemorate and¦194835 to¦194835 thank¦194835 and¦194836 to¦194836 praise¦194836 Yisrael's¦194839 god¦194838 Yahweh.
 \v 5 Asaf¦194842 was their leader¦194843, with Zekaryah¦194845 as his assistant. The other Levites who helped were¦194844 Yeiel¦194846, Shemiramot¦194847, Yehiel¦194848, Matityah¦194849, Eliav¦194850, Benayah¦194851, Oved¦194852-Edom, and¦194854 Yeiel¦194854. \add ≈They played\add* harps¦194856 and¦194857 lyres¦194857, and¦194858 Asaf¦194858 played cymbals¦194859.
@@ -1047,7 +1047,7 @@
 \v 25 \z2 because¦195036 Yahweh¦195038 is great¦195037 and¦195039 deserves a lot of praise¦195039,
 \q1 ≈and¦195041 he¦195042 should be¦195041 revered¦195041 more than any other god¦195047.
 \q1
-\v 26 All¦195050 those gods¦195052 of¦195052 the¦195053 \add other\add* people¦195053 groups are worthless¦195054,
+\v 26 All¦195050 those gods¦195052 of¦195052 the¦195053 \add other\add* \add ≈people¦195053 groups\add* are worthless¦195054,
 \q1 ^\add ≈but¦195055 it was Yahweh¦195055 who created¦195057\add* the heavens¦195056.
 \q1
 \v 27 \add ≈His¦195061 presence emanates splendour¦195059 and¦195060 grandeur\add*,
@@ -1132,7 +1132,7 @@
 \v 18 What¦195610 more can \add %I¦195612\add*, David¦195614, say to¦195615 you¦195615 \add about how\add* you've honoured¦195616 your¦195619 servant¦195623? You¦195624 \add ≈certainly know¦195624 me well\add*.
 \v 19 Yahweh¦195626, you've¦195630 done¦195630 all¦195632 these \add ≈great¦195634 things\add* for the sake of¦195639 your¦195628 servant¦195628, and¦195629 \add ≈done just¦195635 what you wanted in order to reveal your greatness¦195641\add*.
 \v 20 Yahweh¦195643, there's¦195644 no one else like¦195645 you¦195645, and¦195646 no god¦195647 except¦195648 you¦195648, \add ≈as we've¦195652 all¦195649 heard¦195652 for ourselves\add*.
-\v 21 \add ≈There's no other country\add* like¦195656 your people, Yisrael¦195657 \add !(Israel¦195657)\add*—the only nation¦195658 in the¦195660 world¦195660 where \add you\add*, God, rescued the¦195663 people¦195666 in order to¦195667 make¦195667 them your own. That made you famous, and¦195671 also¦195671 feared¦195671, as you drove¦195672 the people groups out ahead of your people who¦195655 you ransomed out¦195672 of Mitsrayim¦195678 \add !(Egypt¦195678)\add*.
+\v 21 \add ≈There's no other country\add* like¦195656 your people, Yisrael¦195657 \add !(Israel¦195657)\add*—the only nation¦195658 in the¦195660 world¦195660 where \add you\add*, God, rescued the¦195663 people¦195666 in order to¦195667 make¦195667 them your own. That made you famous, and¦195671 also¦195671 feared¦195671, as you drove¦195672 the \add ≈people groups\add* out ahead of your people who¦195655 you ransomed out¦195672 of Mitsrayim¦195678 \add !(Egypt¦195678)\add*.
 \v 22 You took your people, Yisrael¦195686, to¦195688 be your people¦195689 forever¦195692, and¦195693 you¦195693, Yahweh¦195694, became¦195695 our god¦195697.
 \p
 \v 23 “And¦195699 now¦195699, Yahweh¦195700, may \add ≈what you¦195703 said¦195703\add* about¦195706 your¦195706 servant¦195706 and¦195707 his¦195709 \add ≈family¦195709\add* be¦195710 confirmed forever¦195713, and¦195714 \add ≈come to pass\add* just¦195715 like¦195715 you've¦195716 said¦195716.
@@ -1207,7 +1207,7 @@
 \p
 \v 1 \add ≈Then¦196483, in the spring, when kings¦196490 often march¦196489 out¦196489 to war\add*, Yoav¦196492 \add !(Joab¦196492)\add* led¦196491 the¦196495 army¦196495 out for war¦196496, and¦196497 he¦196497 devastated¦196497 the¦196501 Amonim land¦196501. Then¦196505 he¦196505 reached¦196505 \add the capital,\add* Rabah, and¦196506 he¦196506 besieged¦196506 it while David¦196510 stayed¦196511 in¦196512 Yerushalem¦196512 \add !(Jerusalem¦196512)\add*.\x + \xo 20:1: \xt 2Sam 11:1.\x* Yoav¦196514 \add ≈defeated¦196513\add* Rabah¦196517 and¦196518 \add ≈demolished the city\add*.
 \v 2 Then¦196520 David¦196521 took¦196520 their¦196526 king's¦196526 crown¦196524 off his¦196528 head¦196528—it¦196529 was gold¦196534 with a valuable gemstone set in¦196535 it¦196535, and¦196538 \add $weighed¦196531 thirty kilograms\add*. He put \add @the¦196538 crown¦196538\add* on¦196539 \add *his\add* own head¦196541, plus¦196543 he¦196545 took¦196545 a very¦196547 large amount of plunder¦196543 out¦196545 of¦196543 the¦196544 city¦196544.
-\v 3 Then¦196549 they took¦196555 all the¦196551 people¦196551 out¦196555 of the city and¦196560 \add ≈forced them to work\add* with¦196560 saws¦196560, iron¦196559 picks¦196558, and¦196561 axes. David¦196563 did¦196562 that¦196552 to¦196564 the people from all¦196564 the¦196565 Amoni cities¦196565, then¦196569 \add *he¦196570\add* returned¦196569 to Yerushalem¦196574 with his army.
+\v 3 Then¦196549 they took¦196555 all the¦196551 people¦196551 out¦196555 of the city and¦196560 \add ≈forced them to work\add* with¦196560 saws¦196560, iron¦196559 picks¦196558, and¦196561 axes. David¦196563 did¦196562 that¦196552 to¦196564 the people from all¦196564 the¦196565 Amoni cities¦196565, then¦196569 \add *he¦196570\add* returned¦196569 to Yerushalem¦196573+196574 with his army.
 \s1 Battles against Gitim
 \rem /s1 Battles against the Philistines; Battles against Philistine Giants; War With the Philistines; Exploits against the Philistines
 \s4 Full kingdom
@@ -1282,7 +1282,7 @@
 \rem /s1 Preparations for the Temple; Preparation for the temple; Preparations for Building the Temple; David Prepares to Build the Temple
 \s4 Full kingdom
 \p
-\v 2 Then¦197291 David¦197292 said¦197291 to¦197293 gather¦197293 the¦197296 foreigners who¦197297 \add ≈lived\add* in¦197298 Yisrael¦197299 \add !(Israel¦197299)\add*, and¦197300 he¦197300 assigned¦197300 \add ≈them the job of\add* hewing¦197304 out cut¦197302 stones¦197303 to¦197305 build¦197305 the¦197306 residence for God.
+\v 2 Then¦197291 David¦197292 said¦197291 to¦197293 gather¦197293 the¦197296 foreigners who¦197297 \add ≈lived\add* in¦197298 Yisrael¦197298+197299 \add !(Israel¦197298+197299)\add*, and¦197300 he¦197300 assigned¦197300 \add ≈them the job of\add* hewing¦197304 out cut¦197302 stones¦197303 to¦197305 build¦197305 the¦197306 residence for God.
 \v 3 \add *He\add* prepared¦197316 a large quantity of iron¦197309 for the¦197313 door¦197313 \add ≈hinges and¦197315 fittings\add*, so¦197318 much brass that it couldn't be¦197320 weighed¦197321,
 \v 4 and¦197323 innumerable cedar¦197324 logs that the¦197329 Tsidonim¦197329 \add !(Sidonians¦197329)\add* and¦197330 the¦197330 Tsorim¦197330 \add !(Tyrians¦197330)\add* brought¦197328 in¦197333 for David¦197334.
 \v 5 David¦197338 said¦197337, “My¦197340 son¦197340 Shelomoh¦197339 \add !(Solomon¦197339)\add* is young¦197341 and¦197342 not capable, and¦197343 the¦197343 house¦197343 to¦197344 be built¦197344 for¦197345 Yahweh¦197345 must be¦197346 \add ≈impressive for¦197349 the sake of his reputation¦197349\add* and¦197350 honour¦197350 everywhere¦197351, \add so\add* I'll¦197354 prepare¦197354 for it¦197356 now.” \add ≈So¦197357\add* David¦197358 did a lot of¦197360 \add ≈preparation¦197357\add* before¦197360 \add ≈he died¦197361\add*.
@@ -1325,7 +1325,7 @@
 \v 7 The Gershonim \add included\add* Laedan¦197721 and¦197722 Shimei¦197722.
 \v 8 Laedan's¦197726 three¦197731 sons¦197725 were: Yehiel¦197728 (the oldest), Zetam¦197729, and¦197730 Yoel¦197730.
 \v 9 Shimei's¦197735\f + \fr 23:9 \ft Possibly the wrong name got into the Hebrew here, because it disagrees with v10.\f* three¦197740 sons¦197734 were: Shelomot, Haziel¦197738, and¦197739 Haran¦197739. (They were leaders of¦197744 Laedan's¦197744 clans.)
-\v 10 Shimei's¦197748 four¦197757 sons were: Yahat¦197749, Zina¦197750,\f + \fr 23:10 \ft Some ancient translations have Zizah here, which would seem to fit better with v11.\f* Ye'ush¦197751, and¦197752 Beriah¦197752.
+\v 10 Shimei's¦197747+197748 four¦197757 sons were: Yahat¦197749, Zina¦197750,\f + \fr 23:10 \ft Some ancient translations have Zizah here, which would seem to fit better with v11.\f* Ye'ush¦197751, and¦197752 Beriah¦197752.
 \v 11 (Yahat¦197761 was the¦197762 head¦197762, and¦197763 Zizah¦197763 was second¦197764. Ye'ush¦197765 and¦197766 Beriah¦197766 were¦197771 \add ≈grouped¦197774 together as one¦197775 family¦197772 unit because they¦197769 didn't¦197767 have¦197769 many¦197769 descendants¦197770\add*.)
 \s2 The Kohatites
 \rem /s1 Kohathites; The Kohathites
@@ -1335,7 +1335,7 @@
 \v 14 Mosheh¦197812 \add was known as\add* \add ≈a man¦197813 who served\add* God, and his¦197815 descendants¦197815 were¦197816 included with the \add other\add* Levites¦197820.
 \v 15 Mosheh's¦197823 sons¦197822 were Gereshom¦197824 and¦197825 Eliezer¦197825.
 \v 16 Gereshom's¦197828 eldest \add #son¦197827\add* was¦197829 Shevuel¦197829.
-\v 17 Eliezer's only son¦197833 was¦197832 Rehavyah¦197836, but Rehavyah¦197845 \add went on to\add* have many¦197846 sons.
+\v 17 Eliezer's only son¦197833 was¦197832 Rehavyah¦197836, but Rehavyah¦197844+197845 \add went on to\add* have many¦197846 sons.
 \p
 \v 18 Yitshar's¦197850 eldest \add #son¦197849\add* was¦197851 Shelomot.
 \v 19 Hevron's¦197856 sons¦197855 \add ≈from oldest to youngest\add* were: Yeriyah¦197857, Amaryah¦197859, Yahaziel¦197861, and¦197863 Yekameam¦197863.
@@ -1343,14 +1343,14 @@
 \s2 The Merarim
 \rem /s1 The Merarites; Merarites
 \p
-\v 21 Merari's¦197875 sons were Mahli¦197876 and¦197877 Mushi¦197877, \add and\add* Mahli's¦197879 sons were Eleazar¦197880 and¦197881 Kish¦197881.
-\v 22 Eleazar¦197884 died¦197883 without having any sons, \add so\add* his brother Kish's¦197897 sons married his daughters¦197893 \add (to continue the family name)\add*.
+\v 21 Merari's¦197875 sons¦197874 were Mahli¦197876 and¦197877 Mushi¦197877, \add and\add* Mahli's¦197879 sons¦197878 were Eleazar¦197880 and¦197881 Kish¦197881.
+\v 22 Eleazar¦197884 died¦197883 without having any sons, \add so\add* his brother Kish's¦197897 sons¦197895 married his daughters¦197893 \add (to continue the family name)\add*.
 \v 23 Mushi¦197901 had three¦197905 sons¦197900: Mahli¦197902, Eder¦197903, and¦197904 Yerimot¦197904.
 \p
 \v 24 Those¦197907 were Levi's¦197910 descendants¦197908 \add ≈by¦197916 their clans and their appointments, who did the work¦197920 of serving¦197921 in Yahweh's¦197923 residence once they reached twenty¦197925 years¦197926 old\add*,
 \v 25 because¦197929 David¦197931 had¦197930 said¦197930, “Yisrael's¦197936 \add !(Israel's¦197936)\add* god¦197934 Yahweh¦197933 has¦197932 given¦197932 peace to¦197937 his¦197937 people¦197937, and¦197938 he'll¦197938 \add now\add* live¦197938 forever¦197942 in¦197939 Yerushalem¦197939 \add !(Jerusalem¦197939)\add*,
 \v 26 \add ≈so¦197944\add* the Levites¦197945 won't¦197946 need to¦197948 carry¦197948 the¦197951 \add ≈sacred¦197951 tent¦197951\add* anymore, along with all¦197954 its equipment¦197956.”\x + \xo 23:26: \xt Deu 10:8.\x*
-\v 27 \add ≈So one of¦197960 David's¦197961 final¦197962 instructions had been¦197964 to count¦197964 the¦197965 Levite¦197967 men who were twenty¦197969 years¦197970 old and¦197971 over\add*,
+\v 27 \add ≈So one of¦197960 David's¦197961 final¦197962 instructions had been¦197964 to count¦197964 the Levite¦197967 men¦197965 who were twenty¦197969 years¦197970 old and¦197971 over\add*,
 \v 28 because¦197973 their¦197974 work was to¦197975 \add ≈assist\add* Aharon's¦197978 \add !(Aaron's¦197978)\add* descendants¦197977 in their work¦197979 in Yahweh's¦197981 residence.\x + \xo 23:28-32: \xt Num 3:5-9.\x* They \add ≈were in charge\add* of the¦197984 courtyards¦197984 and¦197985 siderooms, \add ≈in charge of the¦197987 purification¦197990 ceremonies\add*, and¦197994 did other work¦197994 at God's¦197993 residence.
 \v 29 \add ≡They were also in charge of\add* the¦197999 \add sacred\add* bread¦197999, as well as the¦198000 fine¦198001 flour¦198001 for¦198002 the offering¦198002, the¦198003 wafers¦198003 of¦198003 bread without raising agent, the¦198004 baking pans, and \add ≈all¦198007 the measuring¦198009 and¦198010 mixing of ingredients\add*.
 \p
@@ -1362,10 +1362,10 @@
 \rem /s1 The Work Assigned to the Priests; Duties of the Priests; Divisions of the Priests; The Divisions of Priests
 \s4 Full kingdom
 \p
-\v 1 Aharon's¦198055 \add !(Aaron's¦198055)\add* sons¦198057 were: Nadav¦198059, Avihu¦198060, Eleazar¦198061, and¦198062 Itamar¦198062,
+\v 1 Aharon's¦198054+198055 \add !(Aaron's¦198054+198055)\add* sons¦198057 were: Nadav¦198059, Avihu¦198060, Eleazar¦198061, and¦198062 Itamar¦198062,
 \v 2 \add ≈but¦198064\add* Nadav¦198065 and¦198066 Avihu¦198066 died¦198064 \add ≈before¦198067 their father¦198068\add* and¦198069 \add ≈without having any children¦198069,\x + \xo 24:2: \xt Lev 10:1-2.\x* so¦198074\add* \add only\add* Eleazar¦198075 and¦198076 Itamar¦198076 became priests¦198074.
-\v 3 David¦198079 \add ≈gave Eleazar's¦198084 descendant Tsadok¦198080, and¦198085 Itamar's¦198089 descendant Ahimelek¦198085 two different sets of duties to¦198090 perform\add*.
-\v 4 \add ≈There were¦198093 more¦198100 leaders among Eleazar's¦198096 descendants than¦198100 there were among Itamar's¦198103 descendants, so¦198104 they¦198104 appointed sixteen leaders from Eleazar's¦198106 descendants and eight¦198117 from Itamar's¦198114 descendants\add*.
+\v 3 David¦198079 \add ≈gave Eleazar's¦198083+198084 descendant Tsadok¦198080, and¦198085 Itamar's¦198088+198089 descendant Ahimelek¦198085 two different sets of duties to¦198090 perform\add*.
+\v 4 \add ≈There were¦198093 more¦198100 leaders among Eleazar's¦198096 descendants¦198094 than¦198100 there were among Itamar's¦198103 descendants¦198102, so¦198104 they¦198104 appointed sixteen leaders from Eleazar's¦198106 descendants¦198105 and eight¦198117 from Itamar's¦198114 descendants¦198113\add*.
 \v 5 They¦198119 divided¦198119 up \add ≈the duties by¦198120 a process of¦198128 choosing randomly, so¦198131 some of the¦198131 leaders¦198131 from¦198133 each of¦198131 the¦198132 two groups served the¦198133 facility and¦198135 others served God directly\add*. DOUBLE-CHECK, along with verse 3 as well.
 \v 6 Netanel's¦198143 son Shemayah¦198140 was the Levite scribe¦198144 who recorded¦198139 all that in¦198148 front¦198148 of¦198148 the¦198149 king¦198149 and¦198150 the¦198150 leaders¦198150, Tsadok¦198151 the¦198152 priest¦198152 and¦198153 Evyatar's¦198156 son Ahimelek¦198153, and¦198157 the¦198157 clan leaders of¦198157 the¦198158 priests¦198159 and¦198160 the Levites¦198160. (One¦198164 \add ≈family¦198161\add* from Eleazar's¦198166 group was randomly assigned a duty, and¦198167 then one from Itamar's¦198170 group, and so on.)
 \p
@@ -1386,9 +1386,9 @@
 \s2 Other Levites
 \rem /s1 The List of the Levites; Other Levites; Family Leaders among the Levites; The Rest of the Levites
 \p
-\v 20 This is a list of some of¦198267 Levi's¦198268 other descendants¦198270:
-\li1 From Amram's¦198271 sons: Shuvael¦198272.
-\li1 From Shuvael's¦198274 sons: Yehdiyah¦198275.
+\v 20 This is a list of some of Levi's¦198267+198268 other descendants¦198270:
+\li1 From Amram's¦198271 sons¦198270: Shuvael¦198272.
+\li1 From Shuvael's¦198274 sons¦198273: Yehdiyah¦198275.
 \li1
 \v 21 From Rehavyah's¦198277 sons¦198278: Yishiyah¦198281, the¦198280 leader¦198280.
 \li1
@@ -1397,13 +1397,13 @@
 \li1
 \v 23 \add Hevron's\add*\f + \fr 24:23 \ft Missing here in the Hebrew, but see \xt 1 Chr. 23:19\ft .\f* sons¦198289 \add ≈(in order)\add*: Yeriyah¦198290, Amaryah¦198291, Yahaziel¦198293, Yekameam¦198295
 \li1
-\v 24 From Uziel's¦198299 sons: Mikah¦198300.
-\li1 From Mikah's¦198302 sons: Shamir¦198303.
+\v 24 From Uziel's¦198299 sons¦198298: Mikah¦198300.
+\li1 From Mikah's¦198302 sons¦198301: Shamir¦198303.
 \li1
 \v 25 Mikah's¦198307 younger brother¦198306: Yishiyah¦198308.
 \li1 From Yishiyah's¦198310 sons¦198309: Zekaryah¦198311.
 \li1
-\v 26 Merari's¦198314 sons: Mahli¦198315 and¦198316 Mushi¦198316.
+\v 26 Merari's¦198314 sons¦198313: Mahli¦198315 and¦198316 Mushi¦198316.
 \li1 Ya'aziyah's¦198318 son¦198317: Beno¦198319.
 \li1
 \v 27 Merari's¦198322 descendants¦198321 through Ya'aziyah¦198323: Beno¦198324, Shoham¦198325, Zakur¦198326, and¦198327 Ivri¦198327.
@@ -1412,7 +1412,7 @@
 \li1
 \v 29 Kish's¦198337 \add #son¦198338\add*: Yerahme'el¦198341.
 \li1
-\v 30 Mushi's¦198344 sons: Mahli¦198345, Eder¦198346, and¦198347 Yerimot¦198347.
+\v 30 Mushi's¦198344 sons¦198343: Mahli¦198345, Eder¦198346, and¦198347 Yerimot¦198347.
 \p Those¦198348 were the Levites¦198350 listed by their¦198352 ancestors'¦198352 families.
 \v 31 They, too, used \add ≈a process of¦198359 choosing randomly\add*, just like Aharon's¦198364 \add !(Aaron's¦198364)\add* descendants¦198362 (their relatives¦198361), \add to determine their specific duties\add* irrespective of¦198361 where they came in their¦198361 families. That was done in¦198365 front¦198365 of¦198365 King¦198367 David¦198366, Tsadok¦198368 and¦198369 Ahimelek¦198369, the clan leaders, and the \add other\add* priests¦198372 and¦198373 Levites¦198373.
 \c 25
@@ -1422,7 +1422,7 @@
 \p
 \v 1 Then¦198381 David¦198382 and¦198383 the¦198384 army¦198384 chiefs allocated the \add musical\add* service¦198385 to¦198386 the¦198386 sons¦198386 of¦198386 Asaf¦198387, Heyman¦198388, and¦198389 Yedutun¦198389—the ones prophesying¦198390 with¦198393 harps¦198393, with¦198394 lyres¦198394, and¦198395 with¦198395 cymbals¦198395. \add ≈This is¦198396 a list¦198397 of¦198397 the men¦198398 they chose for¦198400 that work¦198400\add*:
 \li1
-\v 2 From Asaf's¦198403 sons: Zakur¦198404, Yosef¦198405, Netanyah¦198406, and¦198407 Asarelah¦198407. They were supervised by Asaf¦198413, who¦198414 prophesied¦198414 \add ≈under the king's¦198418 direction\add*.
+\v 2 From Asaf's¦198403 sons¦198402: Zakur¦198404, Yosef¦198405, Netanyah¦198406, and¦198407 Asarelah¦198407. They were supervised by Asaf¦198413, who¦198414 prophesied¦198414 \add ≈under the king's¦198418 direction\add*.
 \li1
 \v 3 Six¦198428 from Yedutun's family: Gedalyah¦198423, Tseri¦198424, Yeshayah¦198425 \add !(Isaiah¦198425)\add*, Hashavyah¦198426, and¦198427 Matityah¦198427. They were supervised by Yedutun¦198432, who¦198434 prophesied¦198434 with a harp¦198433, and thanked¦198437 and¦198438 praised¦198438 Yahweh¦198439.
 \li1
@@ -1495,7 +1495,7 @@
 \v 5 Amiyel¦198761, Yisakar¦198763, and Pe'uletay¦198765. (God¦198769 had¦198768 blessed¦198768 him¦198768.)
 \li1
 \v 6 \add @Oved-Edom's\add* son¦198773 Shemayah¦198772 also¦198772 had sons¦198775. (They were¦198774 leaders¦198776 in their¦198778 father's¦198778 \add ≈family¦198777\add* because¦198779 they were capable warriors¦198781.)
-\v 7 Shemayah's¦198786 sons were: Otni¦198787, Refael¦198788, Oved¦198789, and Elzavad¦198790. His¦198791 relatives¦198791 Elihu¦198795 and¦198796 Semakyah¦198796 were also capable men.
+\v 7 Shemayah's¦198786 sons¦198785 were: Otni¦198787, Refael¦198788, Oved¦198789, and Elzavad¦198790. His¦198791 relatives¦198791 Elihu¦198795 and¦198796 Semakyah¦198796 were also capable men.
 \p
 \v 8 All¦198798 those¦198800 descendants¦198801 of¦198803 Oved¦198803-Edom¦198804 and¦198806 their sons and¦198807 relatives¦198807 were capable \add #people¦198808\add* and \add ≈strong¦198811\add* workers. Altogether there were 62 of them.
 \li1
@@ -1511,7 +1511,7 @@
 \v 16 Shupim's¦198905 and¦198906 Hosah's¦198906 groups were allocated the¦198909 western gate¦198909, along¦198914 with the Shaleket¦198910 gate on¦198911 the uphill road¦198911, with \add ≈side-by-side guards\add*.
 \v 17 Every day there were six¦198919 Levites¦198918 on duty in the east¦198917, four in the north¦198920, four¦198922 in the south¦198923, and¦198926 two at the storehouses¦198926.
 \v 18 There were four¦198932 on the road¦198933 by the western courtyard, and two¦198934 in the courtyard.
-\v 19 Those¦198937 were the¦198938 groups¦198938 of men who were Korah's and¦198942 Merari's¦198943 descendants who guarded the \add temple\add* gates.
+\v 19 Those¦198937 were the¦198938 groups¦198938 of men who were Korah's and¦198942 Merari's¦198943 descendants¦198942 who guarded the \add temple\add* gates.
 \s1 The guards of things/objects
 \rem /s1 Other Temple Duties; The Treasurers and Other Officials; Treasurers and Other Officials; The Treasurers, Officers, and Judges
 \s4 Full kingdom
@@ -1541,7 +1541,7 @@
 \rem /s1 The Military Divisions; Army Divisions; Military and Civil Organization; Military Commanders and Divisions
 \s4 Full kingdom
 \p
-\v 1 This is a list¦199146 of the¦199143 Israeli¦199144 men who¦199154 served the¦199147 king¦199157 \add in the army\add*. Some were leaders of¦199147 families, some were commanders¦199149 of¦199149 divisions of a thousand¦199150, some were \add ≡commanders¦199149\add* of divisions of a hundred¦199152, and¦199153 some were other officers¦199153. There were twenty-four thousand men in each¦199158 group, and¦199163 each group served one month each¦199166 year¦199168.
+\v 1 This is a list¦199146 of the Israeli¦199143+199144 men who¦199154 served the¦199147 king¦199157 \add in the army\add*. Some were leaders of¦199147 families, some were commanders¦199149 of¦199149 divisions of a thousand¦199150, some were \add ≡commanders¦199149\add* of divisions of a hundred¦199152, and¦199153 some were other officers¦199153. There were twenty-four thousand men in each¦199158 group, and¦199163 each group served one month each¦199166 year¦199168.
 \li1
 \v 2 Zavdiyel's¦199184 son¦199182 Yashaveam¦199181 was \add ≈in charge of\add* the¦199177 group that served during the¦199178 first¦199178 month¦199179 each year.
 \rem /s1 Administration of the Tribes of Israel
@@ -1642,7 +1642,7 @@
 \v 2 Then¦199708 King¦199710 David¦199709 stood¦199708 up¦199708 and¦199714 spoke¦199714, “Listen¦199715 to¦199715 me¦199715, my¦199716 brothers¦199716 and¦199717 my¦199717 people¦199717, I¦199718 wanted in my¦199721 heart¦199721 to¦199722 put up a¦199723 building for¦199725 the¦199725 box¦199725 containing Yahweh's¦199728 agreement¦199726 to rest¦199724 in. It's the¦199729 footstool¦199729 for our¦199731 god's¦199731 feet, and¦199732 I've¦199732 made preparations¦199732 to¦199733 start building¦199733,\x + \xo 28:2-7: \xt 2Sam 7:1-16; 1Ch 17:1-14.\x*
 \v 3 but¦199735 God¦199735 told¦199736 me¦199737 that \add %I¦199740\add* wouldn't be the one to build¦199740 a¦199741 house¦199741 to \add ≈honour him\add*, because¦199742 \add %I've¦199742\add* \add ≈been¦199744 involved in a¦199744 lot of¦199744 war¦199745 and¦199747 killings\add*.
 \p
-\v 4 “Yet Yisrael's god¦199752 Yahweh¦199751 chose¦199750 me¦199754 from¦199755 all¦199755 of¦199756 my¦199758 father's¦199758 \add ≈family\add* to¦199759 be¦199759 king¦199760 over¦199761 Yisrael¦199763 forever¦199764, because¦199765 he¦199767 chose¦199767 a leader¦199768 from the¦199769 Yehudah¦199770 \add !(Judah¦199770)\add* \add tribe\add*, my¦199772 father's¦199772 tribe, and¦199773 among¦199773 my¦199774 father's¦199774 sons¦199773, he¦199776 was pleased¦199776 to¦199777 make¦199777 me¦199777 king¦199777 over¦199778 all¦199780 of¦199780 Yisrael¦199782.
+\v 4 “Yet Yisrael's god¦199752 Yahweh¦199751 chose¦199750 me¦199754 from¦199755 all¦199755 of¦199756 my¦199758 father's¦199758 \add ≈family\add* to¦199759 be¦199759 king¦199760 over¦199761 Yisrael¦199763 forever¦199764, because¦199765 he¦199767 chose¦199767 a leader¦199768 from the Yehudah¦199770 \add !(Judah¦199770)\add* \add tribe¦199769\add*, my¦199772 father's¦199772 tribe, and¦199773 among¦199773 my¦199774 father's¦199774 sons¦199773, he¦199776 was pleased¦199776 to¦199777 make¦199777 me¦199777 king¦199777 over¦199778 all¦199780 of¦199780 Yisrael¦199782.
 \v 5 Then¦199784 out of the many¦199788 sons¦199789 that \add *he's¦199792\add* given¦199790 me¦199791, he¦199793 chose¦199793 my¦199795 son¦199795 Shelomoh¦199794 \add !(Solomon¦199794)\add* to¦199796 \add ≈be the next king to rule his kingdom¦199800 of¦199800\add* Yisrael¦199804.
 \p
 \v 6 “Then¦199806 he¦199806 told¦199806 me¦199807, ‘Your son Shelomoh¦199808 is the one who'll build¦199812 my¦199813 temple¦199813 and¦199814 the courtyards¦199814 \add around it\add*, because¦199815 I've¦199817 chosen¦199817 him¦199818 to be like my son¦199820, and¦199821 I'll¦199822 be like a¦199825 father¦199825 to him.

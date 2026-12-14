@@ -1,4 +1,4 @@
-\id ISA - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.2.28
+\id ISA - Open English Translation—Explorers' Edition—Readers' Version (OET-EE-RV) v0.2.30
 \usfm 3.0
 \ide UTF-8
 \rem ESFM v0.7 ISA
@@ -189,12 +189,12 @@
 \b
 \rem /s1 Judgment Pronounced on Arrogance
 \q1
-\v 5 \add ≈You descendants\add* of¦284157 Ya'akov¦284158 \add !(Jacob¦284158)\add*,
+\v 5 \add ≈You descendants\add* of Ya'akov¦284157+284158 \add !(Jacob¦284157+284158)\add*,
 \q1 come¦284159 and¦284160 walk¦284160 in¦284161 Yahweh's¦284162 light¦284161.
 \s1 The day of Yahweh's judging
 \rem /s1 The Day of the Lord; A Warning of Judgment; Arrogance Will Be Destroyed
 \q1
-\v 6 \add ≈Yes,\add* you've¦284165 abandoned¦284165 your¦284166 people¦284166, Ya'akov's¦284168 \add !(Jacob's¦284168)\add* \add ≈descendants\add*,
+\v 6 \add ≈Yes,\add* you've¦284165 abandoned¦284165 your¦284166 people¦284166, Ya'akov's¦284168 \add !(Jacob's¦284168)\add* \add ≈descendants¦284167\add*,
 \q1 because¦284169 they're¦284170 \add ≈too influenced by eastern¦284171 ideas\add*
 \q1 and¦284172 they practice divination like¦284173 the Pelishtim¦284173 \add !(Philistines¦284173)\add*,
 \q1 and¦284174 they \add ≈make deals\add* with¦284174 sons¦284174 of¦284174 foreigners¦284175.
@@ -398,7 +398,7 @@
 \b
 \p
 \v 3 \add ≈So¦284815\add* now¦284815, you who lives¦284816 in Yerushalem¦284817 \add !(Jerusalem¦284817)\add*
-\q1 ≈and¦284818 man from Yehudah¦284819 \add !(Judah¦284819)\add*,
+\q1 ≈and¦284818 man from Yehudah¦284818+284819 \add !(Judah¦284818+284819)\add*,
 \q1 judge¦284820, please¦284822, between¦284823 me¦284823 and¦284824 between¦284824 my¦284825 vineyard¦284825.
 \q1
 \v 4 What¦284827 more could have been¦284829 done¦284829 for¦284831 my¦284831 vineyard¦284831,
@@ -417,8 +417,8 @@
 \q1 Then¦284871 I'll¦284873 command¦284873 the¦284872 clouds¦284872 not to rain¦284874 on¦284875 it¦284875 \add any more\add*.
 \b
 \q1
-\v 7 \add ≈Yes,\add* Commander-in-chief Yahweh's¦284880 vineyard¦284879 is Yisrael¦284883 \add !(Israel¦284883)\add*,
-\q1 and¦284884 the people from Yehudah¦284885 \add !(Judah¦284885)\add* are¦284886 his¦284887 nice plants¦284886.
+\v 7 \add ≈Yes,\add* Commander-in-chief Yahweh's¦284880 vineyard¦284879 is Yisrael¦284882+284883 \add !(Israel¦284882+284883)\add*,
+\q1 and¦284884 the people from Yehudah¦284884+284885 \add !(Judah¦284884+284885)\add* are¦284886 his¦284887 nice plants¦284886.
 \q1 Then¦284888 he¦284888 waited¦284888 for¦284889 justice¦284889, but¦284890 look¦284890, slaughter \add came\add*.
 \q1 ≈\add ≡He¦284888 waited¦284888\add* for¦284892 \add ≈people to do what's right¦284892\add*, but¦284893 listen¦284893, screaming \add came\add*.
 \s1 People's bad activities
@@ -580,7 +580,7 @@
 \rem /s1 A Message for King Ahaz; Isaiah Reassures King Ahaz; A Message for Ahaz; The Sign of Immanuel; Isaiah and King Ahaz
 \p
 \v 1 \add ≈During¦285459 the¦285459 reign\add* of¦285459 King Ahaz¦285460 (son¦285461 of¦285461 Yotam¦285463 \add !(Jotham¦285463)\add*, son¦285464 of¦285464 Uziyah¦285466) in Yehudah¦285468 \add !(Judah¦285468)\add*, King Retsin¦285470 from Aram¦285473 \add !(Syria¦285473)\add* and¦285474 King Pekah¦285474 (son¦285475 of¦285475 Remalyah¦285477) from Yisrael¦285480 \add !(Israel¦285480)\add*, went¦285469 up¦285469 to Yerushalem¦285481 \add !(Jerusalem¦285481)\add* \add ≈attack¦285486\add* it, but¦285484 they \add ≈weren't able¦285485 to conquer\add* it¦285487.\x + \xo 7:1: \xt 2Ki 16:5; 2Ch 28:5-6.\x*
-\v 2 It¦285489 was¦285489 reported¦285489 to¦285490 David's¦285491 \add ≈descendants\add* that Aram¦285494 stands¦285493 by with¦285495 \add ≈Yisrael¦285497\add* \add !(Israel¦285497; Heb. Efrayim¦285497)\add*, and¦285498 \add @the¦285498 king¦285498\add* and¦285500 the¦285500 people¦285501 trembled just like¦285502 the trees¦285503 in the forest¦285505 shaking¦285502 in¦285506 the wind¦285508.
+\v 2 It¦285489 was¦285489 reported¦285489 to¦285490 David's¦285491 \add ≈descendants¦285490\add* that Aram¦285494 stands¦285493 by with¦285495 \add ≈Yisrael¦285497\add* \add !(Israel¦285497; Heb. Efrayim¦285497)\add*, and¦285498 \add @the¦285498 king¦285498\add* and¦285500 the¦285500 people¦285501 trembled just like¦285502 the trees¦285503 in the forest¦285505 shaking¦285502 in¦285506 the wind¦285508.
 \p
 \v 3 Then¦285510 Yahweh¦285511 told¦285510 Yeshayah¦285514 \add !(Isaiah¦285514)\add*, “Please¦285517 go¦285515 out¦285515 with your¦285523 son¦285523 She'ar¦285521-Yashuv to¦285518 meet¦285518 Ahaz¦285519 at the¦285526 end¦285526 of¦285526 the¦285527 channel from the¦285528 upper¦285529 pool¦285528, \add ≈near\add* the road¦285532 to¦285530 the field¦285533 \add ≈where they wash¦285534 clothes\add*,
 \v 4 and¦285536 tell¦285536 him¦285537, ‘Be careful¦285538 and¦285539 calm \add and\add* don't¦285540 be¦285542 afraid¦285542. \add ≈Don't¦285544 let¦285546 your courage¦285543 melt away because\add* of these¦285551 two¦285547 tails of smoldering firebrands¦285549, \add ≈i.e., by¦285552 the anger¦285554\add* of¦285555 Retsin¦285555 and¦285556 Aram¦285556 and¦285557 Remalyah's¦285559 son¦285557.
@@ -607,14 +607,14 @@
 \p
 \v 12 “\add No,\add* I¦285653 won't ask¦285653,” Ahaz¦285650 \add ≈replied¦285649\add*. “I¦285656 \add ^refuse\add* \add ≈to¦285656\add* test¦285656 Yahweh¦285659.”
 \p
-\v 13 Then¦285661 \add @Yeshayah¦285661\add* \add !(Isaiah¦285661)\add* said¦285661, “\add ≈You descendants\add* of¦285665 David¦285666 \add ≈need to¦285669 listen¦285662\add*. \add ≈It's¦285661 bad enough that you're¦285668 wearing out the people¦285670, but why are you¦285672 also¦285673 annoying\add* my¦285676 god¦285676?
+\v 13 Then¦285661 \add @Yeshayah¦285661\add* \add !(Isaiah¦285661)\add* said¦285661, “\add ≈You descendants\add* of David¦285665+285666 \add ≈need to¦285669 listen¦285662\add*. \add ≈It's¦285661 bad enough that you're¦285668 wearing out the people¦285670, but why are you¦285672 also¦285673 annoying\add* my¦285676 god¦285676?
 \v 14 \add ≈Because¦285678 of that\add*, my¦285680 master¦285680 will \add ≈take the initiative himself to¦285682 choose\add* a¦285683 sign¦285683: listen, a young¦285685, virgin woman¦285685\f + \fr 7:14 \ft See https://textandcanon.org/does-isaiah-predict-the-virgin-birth.\f* will \add ≈become pregnant¦285686\add* and¦285687 give¦285679 birth¦285687 to a¦285688 son¦285688, and¦285689 will¦285689 name¦285690 him ‘Imanu¦285691-El¦285692’ \add (which means ‘God is with us’.)\add*.\x + \xo 7:14: \xt Mat 1:23.\x*
 \v 15 ⇔He'll¦285696 know¦285697 how to¦285698 refuse¦285698 evil¦285699 and¦285700 do good¦285701 \add ≈by the time that he can\add* eat¦285696 yoghurt and honey¦285695.
 \v 16 \add ≈However,\add* before¦285704 the¦285706 child \add ≈is old enough to do that\add*, the¦285712 \add ≈countries\add* of¦285716 the¦285717 two¦285717 kings¦285718 that you're afraid of¦285718, will¦285711 become deserted¦285711.
 \p
 \v 17 \add But instead,\add* Yahweh¦285721 will¦285720 bring¦285720 the Assyrian king¦285742 to \add attack\add* you¦285722 and¦285723 your¦285725 people¦285725, and¦285726 \add ≈David's dynasty will be under¦285739 its greatest stress\add* since \add ≈Yisrael¦285738\add* \add !(Israel¦285738; Heb. Efrayim¦285738)\add* broke away from¦285739 Yehudah¦285740 \add !(Judah¦285740)\add*.”
 \p
-\v 18 \add ≈When¦285746 that¦285749 happens,\add* Yahweh¦285751 will¦285750 whistle¦285750 for¦285752 a fly¦285752 that's¦285753 in Mitsrayim's¦285756 \add !(Egypt's¦285756)\add* distant streams, and¦285757 for¦285757 a bee¦285757 that's¦285758 in¦285759 Ashur¦285760 \add !(Assyria¦285760)\add*.
+\v 18 \add ≈When¦285746 that¦285749 happens,\add* Yahweh¦285751 will¦285750 whistle¦285750 for¦285752 a fly¦285752 that's¦285753 in Mitsrayim's¦285756 \add !(Egypt's¦285756)\add* distant streams, and¦285757 for¦285757 a bee¦285757 that's¦285758 in¦285759 Ashur¦285759+285760 \add !(Assyria¦285759+285760)\add*.
 \v 19 They'll¦285762 all come¦285762 and¦285763 settle¦285763 down in¦285765 deserted valleys¦285765 and¦285767 cracks¦285767 in¦285767 the¦285768 rocks¦285768, and¦285769 in all¦285769 the¦285770 thornbushes¦285770 and¦285771 watering holes.
 \p
 \v 20 \add ≈At that¦285775 time¦285774,\add* my¦285777 master¦285777 will¦285776 use a¦285778 hired¦285779 razor¦285778 from beyond the \add ≈Perat\add* \add !(Euphrates)\add* to shave¦285776 the¦285786 head¦285786 and¦285787 legs of¦285787 the¦285788 Assyrian king¦285782, and¦285790 to remove \add &his¦285793\add* beard¦285793.
@@ -661,7 +661,7 @@
 \rem /s1 Disciples of Isaiah; Warning against Consulting the Dead
 \p
 \v 16 Tie¦286116 up¦286116 this report and seal¦286118 up¦286118 these \add #instructions¦286119\add* for my¦286120 apprentices¦286120.
-\v 17 I'll¦286122 wait¦286122 for¦286123 Yahweh¦286123 \add to act\add*. He's \add ≈distanced himself\add* from¦286126 Ya'akov's¦286127 \add !(Jacob's¦286127)\add* descendants, \add ≈but¦286128 I'll¦286128 continue to¦286130 expect his help\add*.\x + \xo 8:17: \xt Heb 2:13.\x*
+\v 17 I'll¦286122 wait¦286122 for¦286123 Yahweh¦286123 \add to act\add*. He's \add ≈distanced himself\add* from¦286126 Ya'akov's¦286127 \add !(Jacob's¦286127)\add* descendants¦286126, \add ≈but¦286128 I'll¦286128 continue to¦286130 expect his help\add*.\x + \xo 8:17: \xt Heb 2:13.\x*
 \p
 \v 18 \add Both\add* I¦286133 \add myself,\add* and¦286134 the¦286134 children¦286134 that Yahweh¦286139 has¦286136 given¦286136 me¦286138,\x + \xo 8:18: \xt Heb 2:13.\x* are like directions and warning signs¦286140 for¦286141 Yisrael¦286142 \add !(Israel¦286142)\add*, that come from¦286143 Commander-in-chief Yahweh¦286144 who¦286146 lives¦286146 on¦286147 Mt¦286147. Tsiyon¦286148 \add !(Zion¦286148)\add*.
 \p
@@ -849,7 +849,7 @@
 \s1 Only a remnant will return
 \rem /s1 A Few Will Come Back; The Repentant Remnant of Israel; The Remnant of Israel; Hope for the Lord's People
 \p
-\v 20 \add ≈At that¦286891 time¦286890,\add* the¦286896 remnant¦286896 of¦286896 Yisrael¦286897 \add !(Israel¦286897)\add*, i.e., the¦286898 survivors¦286898 of Ya'akov's¦286901 \add !(Jacob's¦286901)\add* descendants, will¦286894 no longer rely on¦286903 that \add king\add* who¦286905 makes them suffer, but¦286906 instead will¦286906 rely on¦286907 Yahweh¦286909, Yisrael's¦286911 holy¦286910 one¦286905.
+\v 20 \add ≈At that¦286891 time¦286890,\add* the¦286896 remnant¦286896 of¦286896 Yisrael¦286897 \add !(Israel¦286897)\add*, i.e., the¦286898 survivors¦286898 of Ya'akov's¦286901 \add !(Jacob's¦286901)\add* descendants¦286899, will¦286894 no longer rely on¦286903 that \add king\add* who¦286905 makes them suffer, but¦286906 instead will¦286906 rely on¦286907 Yahweh¦286909, Yisrael's¦286911 holy¦286910 one¦286905.
 \v 21 A¦286914 remnant¦286914 of \add ≈Yisrael\add* will¦286915 return¦286915 to¦286918 their powerful¦286921 god¦286920.
 \v 22 Although¦286924 the \add ≈Israelis¦286928\add* are \add currently\add* very numerous, \add only\add* a¦286931 remnant¦286931 will¦286932 return¦286932.\x + \xo 10:22-23: \xt Rom 9:27.\x* Destruction has been¦286935 decreed¦286935 \add ≈because¦286923 justice must¦286926 prevail\add*
 \v 23 \add ≈Yes,\add* complete¦286940 destruction¦286940 has¦286941 been¦286941 decreed¦286941 by my¦286942 master¦286942 Yahweh¦286943 and he's about¦286945 to¦286945 apply it \add ≈throughout the country¦286949\add*.
@@ -947,7 +947,7 @@
 \q1 →and¦287336 divide¦287322 it¦287336 into¦287337 seven¦287337 streams that can be crossed in¦287340 sandals¦287340.\x + \xo 11:15: \xt Rev 16:12.\x*
 \q1
 \v 16 There'll be a¦287343 highway¦287343 for the¦287344 remnant¦287344 of¦287344 his¦287345 people¦287345 coming from¦287348 Ashur¦287348 \add !(Assyria¦287348)\add*,
-\q1 ≈just¦287349 like¦287349 when¦287342 Yisrael¦287351 \add !(Israel¦287351)\add* came¦287353 out of¦287354 Mitsrayim¦287355 \add !(Egypt¦287355)\add*.
+\q1 ≈just¦287349 like¦287349 when¦287342 Yisrael¦287351 \add !(Israel¦287351)\add* came¦287353 out of Mitsrayim¦287354+287355 \add !(Egypt¦287354+287355)\add*.
 \c 12
 \s1 Song of praise
 \rem /s1 Thanksgiving and Praise; Songs of Praise; Hymn of Thanksgiving; Songs of Praise for Salvation
@@ -966,7 +966,7 @@
 \q1
 \v 4 “Give¦287396 thanks¦287396 to¦287397 Yahweh¦287397,” you'll¦287393 say¦287393 at that¦287404 time¦287394.
 \q1 “\add ≈Ask him for help\add*.
-\q1 Tell all the¦287395 people¦287401 groups \add ≈what he's done\add*.
+\q1 Tell all the¦287395 \add ≈people¦287401 groups\add* \add ≈what he's done\add*.
 \q1 \add ≈Tell everyone how wonderful he is\add*.
 \q1
 \v 5 Sing¦287408 to¦287408 Yahweh¦287409 because¦287410 he's¦287412 done¦287412 amazing things.
@@ -1035,7 +1035,7 @@
 \q1
 \v 14 Then¦287609 like¦287610 a¦287610 gazelle¦287610 being hunted¦287611
 \q1 or sheep¦287612 \add ≈without a shepherd\add*,
-\q1 everyone¦287615 will¦287619 turn¦287619 to¦287621 their own¦287623 people¦287618 group
+\q1 everyone¦287615 will¦287619 turn¦287619 to¦287621 their own¦287623 people¦287618 \add group\add*
 \q1 and¦287620 they'll¦287624 all flee¦287624 back to their own \add ≈countries¦287623\add*.
 \q1
 \v 15 Everyone¦287628 who's¦287628 discovered¦287628 \add (in Bavel\add* \add !(Babylon)\add* \add )\add* will¦287629 be¦287629 run through¦287629 \add with a spear\add*,
@@ -1095,7 +1095,7 @@
 \v 5 Yahweh¦287820 has¦287819 broken¦287819 the wicked¦287822 \add >peoples'\add* staff¦287821,
 \q1 ≈the \add ≈golden rod\add* of the rulers¦287824.
 \q1
-\v 6 In your rage, you struck¦287826 the people¦287827 groups with never-ending \add #blows¦287829\add*,
+\v 6 In your rage, you struck¦287826 the \add ≈people¦287827 groups\add* with never-ending \add #blows¦287829\add*,
 \q1 ≈ruling¦287832 the nations¦287834 in¦287833 anger¦287833—\add ≈persecuting¦287835\add* them without restraint¦287837.
 \q1
 \v 7 \add Now\add* the whole¦287841 \add ≈world¦287843\add* is¦287840 in restful peace¦287840.
@@ -1232,7 +1232,7 @@
 \v 7 Because of that¦288313, they \add take\add* the wealth¦288312 they've made¦288313 and¦288314 their¦288314 \add ≈savings\add*,
 \q1 →\add and\add* they¦288318 carry¦288318 it away across¦288315 the¦288316 stream¦288316 with the¦288317 willows.
 \q1
-\v 8 \add ≈Yes,\add* the¦288323 cry¦288323 has¦288322 surrounded¦288322 the¦288326 Moav¦288327 \add !(Moab¦288327)\add* region,
+\v 8 \add ≈Yes,\add* the¦288323 cry¦288323 has¦288322 surrounded¦288322 the Moav¦288327 \add !(Moab¦288327)\add* region¦288326,
 \q1 and \add ≈her wailing¦288331\add* \add ≡has carried\add* as far as Eglayim¦288330 and¦288332 Be'er¦288332-Elim¦288333,
 \q1
 \v 9 because¦288336 the¦288337 Dimon¦288338 stream is¦288339 full¦288339 of blood¦288340,
@@ -1244,7 +1244,7 @@
 \rem /s1 Moab's Hopeless Situation
 \p
 \v 1 Send¦288354 a¦288356 ram to \add @Yehudah's\add* \add !(Judah's)\add* ruler¦288357
-\q1 from¦288360 Sela¦288360 in the wilderness¦288361 to¦288361 the¦288364 mountain¦288364 of¦288364 the¦288365 daughter¦288365 of¦288365 Tsiyon¦288367 \add !(Zion¦288367)\add*.
+\q1 from¦288360 Sela¦288359+288360 in the wilderness¦288361 to¦288361 the¦288364 mountain¦288364 of¦288364 the¦288365 daughter¦288365 of¦288365 Tsiyon¦288367 \add !(Zion¦288367)\add*.
 \q1
 \v 2 Then¦288369 just like¦288370 \add #birds¦288370\add* flutter¦288372 away¦288374 from a¦288373 nest¦288373 that's disturbed,
 \q1 \add so too\add* the¦288376 Moav¦288377 \add !(Moab¦288377)\add* women¦288376 \add will head to\add* the fords¦288378 at the Arnon¦288379 \add river\add*.
@@ -1464,10 +1464,10 @@
 \v 17 Yehudah¦289198 \add !(Judah¦289198,\add* the¦289197 land¦289197 of¦289197 \add Yehudah)\add* will¦289196 become¦289196 an¦289200 object¦289200 of¦289200 terror¦289200 to Mitsrayim¦289199 \add !(Egypt¦289199)\add*. Whenever they're reminded \add of Yehudah\add* they'll become afraid, because of what Commander-in-chief Yahweh¦289209 is planning¦289214 against them.
 \rem /s1 Egypt, Assyria, and Israel Blessed
 \p
-\v 18 \add ≈At that¦289219 time¦289218,\add* there'll be¦289220 five¦289221 cities¦289222 in¦289223 Mitsrayim¦289224 where they'll¦289220 speak¦289225 out in \add ≈Hebrew\add*, and¦289228 make¦289228 oaths¦289228 by Commander-in-chief Yahweh¦289229. (One¦289234 of those cities will be called ‘the¦289231 city¦289231 of¦289231 destruction¦289232’.)
+\v 18 \add ≈At that¦289219 time¦289218,\add* there'll be¦289220 five¦289221 cities¦289222 in¦289223 Mitsrayim¦289223+289224 where they'll¦289220 speak¦289225 out in \add ≈Hebrew\add*, and¦289228 make¦289228 oaths¦289228 by Commander-in-chief Yahweh¦289229. (One¦289234 of those cities will be called ‘the¦289231 city¦289231 of¦289231 destruction¦289232’.)
 \p
 \v 19 \add ≈At that¦289238 time¦289237,\add* there'll be¦289239 an¦289240 altar¦289240 to¦289241 Yahweh¦289241 in¦289242 the¦289242 middle¦289242 of¦289243 Mitsrayim¦289243+289244, and¦289245 a¦289245 \add stone\add* pillar¦289245 to¦289249 \add *him¦289249\add* on \add their shared\add* border¦289248.
-\v 20 It'll¦289251 be¦289251 for a¦289252 sign¦289252 in¦289256 Mitsrayim¦289257 and¦289253 a¦289253 witness¦289253 to¦289254 Commander-in-chief Yahweh¦289254, because¦289258 when they're¦289260 oppressed¦289265 \add and\add* cry¦289260 out¦289260 to¦289261 Yahweh¦289263 \add for help\add*, he'll¦289266 send¦289266 a¦289268 saviour¦289268 and¦289269 defender for them \add ≈who¦289269\add* will¦289270 rescue¦289270 them¦289270.
+\v 20 It'll¦289251 be¦289251 for a¦289252 sign¦289252 in¦289256 Mitsrayim¦289256+289257 and¦289253 a¦289253 witness¦289253 to¦289254 Commander-in-chief Yahweh¦289254, because¦289258 when they're¦289260 oppressed¦289265 \add and\add* cry¦289260 out¦289260 to¦289261 Yahweh¦289263 \add for help\add*, he'll¦289266 send¦289266 a¦289268 saviour¦289268 and¦289269 defender for them \add ≈who¦289269\add* will¦289270 rescue¦289270 them¦289270.
 \v 21 Then¦289272 Yahweh¦289273 will¦289272 become known¦289272 to¦289274 Mitsrayim¦289274, and¦289275 \add ≈the Mitsrim\add* will¦289275 know¦289275 Yahweh¦289279 that¦289281 day¦289280, and¦289282 they'll¦289282 worship¦289282 \add him\add* with \add #sacrifices¦289283\add* and¦289284 \add #offerings¦289284\add*, and¦289285 they'll¦289285 \add ≈make¦289272 a¦289287 commitment\add* to¦289288 Yahweh¦289288 and¦289289 then they'll¦289289 \add ≈honour¦289289\add* it.
 \v 22 Then¦289291 Yahweh¦289292 will¦289291 strike¦289291 Mitsrayim¦289295—striking¦289296 then¦289297 healing¦289297, and¦289298 they'll¦289298 turn¦289298 to¦289299 Yahweh¦289301 and¦289302 he¦289302 will¦289302 \add ≈take notice of their requests\add* and¦289304 will¦289304 heal¦289304 them¦289304.
 \p
@@ -1542,7 +1542,7 @@
 \q1 ≈like¦289688 the end of¦289688 the labourer's¦289689 \add ≈contract\add*,
 \q1 all¦289691 the¦289693 greatness of¦289693 Kedar¦289694 \add in Arav\add* \add !(Arabia)\add* will¦289690 \add ≈come to an end¦289690\add*.
 \q1
-\v 17 \add ≈Only a few¦289704\add* of Kedar's¦289703 archers will¦289704 remain from their warriors¦289700,
+\v 17 \add ≈Only a few¦289704\add* of Kedar's¦289701+289703 archers will¦289704 remain from their warriors¦289700,
 \q1 because¦289705 Yisrael's¦289709 \add !(Israel's¦289709)\add* god¦289707 Yahweh¦289706 has¦289710 spoken¦289710.
 \c 22
 \s1 A message about Yerushalem
@@ -1615,7 +1615,7 @@
 \q1 ≈and¦289992 he'll¦289993 pull¦289993 you¦289993 down¦289993 from your¦289992 position¦289992.
 \p
 \v 20 Then¦289995 at that¦289997 time¦289996, I'll¦289998 summon¦289998 my¦289999 servant¦289999 Elyakim¦290000 (Hilkiyah's¦290003 son¦290001)
-\v 21 and¦290005 I'll¦290005 put¦290011 your¦290006 robe and¦290007 sash¦290007 on¦290008 him¦290008, and¦290009 give him the authority¦290009 \add ≈that you had\add*. He'll be¦290013 like a¦290014 father¦290014 to those who live¦290015 in Yerushalem¦290016 \add !(Jerusalem¦290016)\add* and¦290017 \add right across\add* Yehudah¦290018 \add !(Judah¦290018)\add*.
+\v 21 and¦290005 I'll¦290005 put¦290011 your¦290006 robe and¦290007 sash¦290007 on¦290008 him¦290008, and¦290009 give him the authority¦290009 \add ≈that you had\add*. He'll be¦290013 like a¦290014 father¦290014 to those who live¦290015 in Yerushalem¦290016 \add !(Jerusalem¦290016)\add* and¦290017 \add right across\add* Yehudah¦290017+290018 \add !(Judah¦290017+290018)\add*.
 \v 22 Then¦290020 I'll¦290020 place¦290020 the¦290021 key¦290021 to David's¦290024 house¦290022 on¦290025 his¦290027 shoulder¦290027 and¦290028 he'll¦290028 open¦290028 \add <the door\add* that no one¦290030 will be able to shut¦290030. Then¦290031 he'll¦290031 shut¦290031 it, and¦290032 no one¦290033 will be able to open¦290033 it.\x + \xo 22:22: \xt Rev 3:7.\x*
 \v 23 I'll¦290035 fasten¦290035 him¦290035 in, like a¦290036 peg¦290036 into¦290037 something solid, and¦290039 he'll become a¦290040 \add ≈wonderful throne\add* for¦290042 his¦290043 father's¦290043 house¦290042.
 \p
@@ -1826,7 +1826,7 @@
 \s1 Yehudah's victory song
 \rem /s1 Judah's Song of Victory; God Will Give His People Victory; A Song of Praise to the Lord; A Song of Praise
 \p
-\v 1 A song¦290861 will¦290860 be¦290860 sung¦290860 in¦290864 Yehudah¦290865 \add !(Judah¦290865)\add* \add ≈at that¦290859 time¦290858\add*:
+\v 1 A song¦290861 will¦290860 be¦290860 sung¦290860 in¦290864 Yehudah¦290864+290865 \add !(Judah¦290864+290865)\add* \add ≈at that¦290859 time¦290858\add*:
 \q1 \add @Yerushalem\add* \add !(Jerusalem)\add* city¦290866 \add ≈is strong¦290867\add*.
 \q1 He¦290871 \add ≈gave us\add* walls¦290872 and¦290873 \add #ramparts¦290873\add* to keep us safe.
 \q1
@@ -1955,7 +1955,7 @@
 \q1 and¦291332 you¦291332 \add ≈Israelis¦291336+291337\add* will¦291333 be¦291333 gathered¦291333 \add in\add* one¦291334 by one¦291335.
 \q1
 \v 13 Then¦291340 on that¦291343 \add same\add* day¦291342, a¦291345 \add ≈loud\add* trumpet¦291345 will¦291344 be¦291344 blown¦291344,
-\q1 and¦291347 those¦291348 who¦291348 are¦291348 perishing in¦291349 Ashur¦291350 \add !(Assyria¦291350)\add* will¦291347 come¦291347
+\q1 and¦291347 those¦291348 who¦291348 are¦291348 perishing in¦291349 Ashur¦291349+291350 \add !(Assyria¦291349+291350)\add* will¦291347 come¦291347
 \q1 ≈along with those¦291351 who¦291351 were¦291351 banished¦291351 to Mitsrayim¦291352+291353,
 \q1 and¦291354 they¦291354 will¦291354 bow¦291354 down¦291354 to¦291355 Yahweh¦291355 on¦291356 Yerushalem's¦291358 \add !(Jerusalem's¦291358)\add* \add ≈sacred¦291357\add* mountain¦291356.
 \c 28
@@ -2357,7 +2357,7 @@
 \v 5 Just like¦292906 birds¦292906 do, Commander-in-chief Yahweh¦292910 will¦292909 protect¦292909 Yerushalem¦292914 \add !(Jerusalem¦292914)\add*.
 \q1 He'll¦292915 defend¦292915 and¦292916 rescue¦292916 it—passing¦292917 over¦292917 it and¦292918 saving it.”
 \p
-\v 6 ⇔\add ≈You Israeli¦292925\add* people, return¦292920 to¦292921 the \add >one\add* that you've \add ≈seriously rebelled¦292923 against\add*,
+\v 6 ⇔\add ≈You Israeli¦292924+292925\add* people, return¦292920 to¦292921 the \add >one\add* that you've \add ≈seriously rebelled¦292923 against\add*,
 \v 7 because¦292927 \add ≈at that¦292929 time¦292928\add*, \add ≈everyone¦292931\add* will¦292930 reject¦292930 their gold¦292935 and silver¦292933 idols¦292934 that¦292936 you've all made¦292937 with your \add ≈disobedient\add* hands¦292939.
 \q1
 \v 8 Then¦292942 Ashur¦292943 \add !(Assyria¦292943)\add* will¦292942 fall¦292942 from a¦292944 sword¦292944 (but not¦292945 a¦292947 human¦292947 one),
@@ -2730,7 +2730,7 @@
 \v 9 Then¦294615 \add @the¦294615 king¦294615\add* heard¦294615 that \add ≈Kush's¦294621\add* \add !(Ethiopia's¦294621)\add* King¦294619 Tirhakah¦294618 \add ≈was marching out¦294623 to¦294624 attack¦294624 him\add*, \add ≈so\add* he sent¦294627 messengers¦294628 \add back\add* to¦294629 Hizkiyah¦294631 \add !(Hezekiah¦294631)\add* \add ≈with instructions\add*,
 \v 10 “Tell¦294635 Yehudah's¦294641 \add !(Judah's¦294641)\add* King Hizkiyah¦294638: don't¦294643 let¦294645 your¦294646 god¦294646 that you¦294648 trust¦294649 in¦294650, deceive¦294645 you¦294645 by telling¦294651 \add <you\add* that Yerushalem¦294654 \add !(Jerusalem¦294654)\add* won't¦294652 be¦294653 \add ≈conquered by\add* the Assyrian king¦294656.
 \v 11 Listen, you've¦294662 heard¦294662 how that¦294663 the¦294665 Assyrian kings¦294665 have¦294664 destroyed¦294670 all¦294667 the¦294669 \add other\add* \add ≈regions\add*. \add ^Don't think\add* \add that\add* you'll be¦294672 saved¦294672.
-\v 12 Did¦294674 the¦294676 gods¦294676 of¦294676 those \add other\add* nations¦294677 save¦294674 them¦294675—\add places like\add* Gozan¦294683 and¦294684 Haran¦294686 and¦294687 Retsef¦294687, and¦294688 the¦294688 \add ≈people\add* of¦294690 Eden¦294690 who¦294691 \add lived\add* in¦294692 Telasar¦294692?
+\v 12 Did¦294674 the¦294676 gods¦294676 of¦294676 those \add other\add* nations¦294677 save¦294674 them¦294675—\add places like\add* Gozan¦294683 and¦294684 Haran¦294686 and¦294687 Retsef¦294687, and¦294688 the \add ≈people\add* of¦294690 Eden¦294688+294690 who¦294691 \add lived\add* in¦294692 Telasar¦294692?
 \v 13 \add ≈What happened to\add* the¦294695 kings¦294695 of¦294695 Hamat¦294697, Arpad¦294699, La'ir, Sefarvayim¦294702, Hena¦294703, and¦294704 Ivah¦294704?”
 \s1 Hizkiyah's Prayer
 \p
@@ -2787,7 +2787,7 @@
 \q1 ^But¦294995 in¦294995 the¦294996 third¦294996 year you must sow¦294997 and¦294998 harvest¦294998,
 \q1 and¦294999 plant¦294999 vineyards¦295000 and¦295001 eat¦295001 their¦295003 fruit¦295003.
 \q1
-\v 31 The \add >people\add* of Yehudah¦295009 \add !(Judah¦295009)\add* \add ≈who've remained¦295010\add* \add here\add*
+\v 31 The \add >people\add* of Yehudah¦295007+295009 \add !(Judah¦295007+295009)\add* \add ≈who've remained¦295010\add* \add here\add*
 \q1 will¦295005 \add ≈send their roots¦295011\add* down and¦295013 \add &their\add* fruit¦295014 \add ≈will grow\add* up,
 \q1
 \v 32 because¦295017 a¦295020 remnant¦295020 will¦295019 come¦295019 out¦295019 of Yerushalem¦295018 \add !(Jerusalem¦295018)\add*,
@@ -3691,8 +3691,8 @@
 \q1 and¦298166 they themselves have \add ≈been taken\add* into¦298167 captivity¦298167.
 \b
 \q1
-\v 3 Listen¦298171 to¦298172 me¦298172 \add you\add* \add ≈descendants\add* of¦298173 Ya'akov¦298174 \add !(Jacob¦298174)\add*,
-\q1 ≈and¦298175 all¦298175 the¦298177 remnant¦298177 of¦298177 Yisrael's¦298179 \add !(Israel's¦298179)\add* \add ≈families\add*—
+\v 3 Listen¦298171 to¦298172 me¦298172 \add you\add* \add ≈descendants\add* of Ya'akov¦298173+298174 \add !(Jacob¦298173+298174)\add*,
+\q1 ≈and¦298175 all¦298175 the¦298177 remnant¦298177 of¦298177 Yisrael's¦298178+298179 \add !(Israel's¦298178+298179)\add* \add ≈families\add*—
 \q1 carried¦298180 since \add ≈birth¦298184\add*,
 \q1 ≈\add ≈supported\add* since the womb¦298187.
 \q1
@@ -3811,7 +3811,7 @@
 \s1 Yahweh knows and controls the future
 \rem /s1 God Is Lord of the Future; God's Stubborn People; Stubborn Israel; God the Creator and Redeemer
 \q1
-\v 1 Listen¦298588 to¦298588 this¦298590 \add you\add* \add ≈descendants\add* of¦298591 Ya'akov¦298593 \add !(Jacob¦298593)\add*,
+\v 1 Listen¦298588 to¦298588 this¦298590 \add you\add* \add ≈descendants\add* of Ya'akov¦298591+298593 \add !(Jacob¦298591+298593)\add*,
 \q1 who¦298594 are¦298594 called¦298594 by the name¦298595 Yisrael¦298596 \add !(Israel¦298596)\add* and¦298597 \add ≈descended from¦298597\add* Yehudah¦298598 \add !(Judah¦298598)\add*.
 \q1 \add ≡You\add* \add ≈make¦298600 promises¦298600 using\add* Yahweh's¦298603 name,
 \q1 and¦298604 \add ≈mention\add* Yisrael's¦298605 god¦298604,
@@ -3981,7 +3981,7 @@
 \q1 ≈and¦299091 \add ≈I'll fill all the low spots\add* on my¦299091 highways¦299091.
 \q1
 \v 12 Look, they'll¦299098 come¦299098 from \add ≈far away\add*,
-\q1 and¦299099 look¦299099, some from¦299102 the north¦299102 and¦299103 from¦299103 the west¦299103, and¦299104 from¦299105 Sinim¦299106.
+\q1 and¦299099 look¦299099, some from¦299102 the north¦299102 and¦299103 from¦299103 the west¦299103, and¦299104 from¦299105 Sinim¦299105+299106.
 \b
 \q1
 \v 13 Shout¦299108 happily¦299108 \add you\add* sky¦299109 and¦299110 be¦299110 cheerful \add you\add* earth¦299111
@@ -4449,7 +4449,7 @@
 \q1 ≈the¦300723 reliable¦300723, loyal¦300721 commitment¦300721 \add shown to\add* David¦300722.\x + \xo 55:3: \xt Acts 13:34.\x*
 \q1
 \v 4 Listen, I've¦300728 made¦300728 him a¦300726 witness¦300726 to the nations¦300727—
-\q1 a¦300729 leader¦300729 and¦300730 commander of¦300731 the people¦300731 \add groups\add*.
+\q1 a¦300729 leader¦300729 and¦300730 commander of¦300731 the \add ≈people¦300731 groups\add*.
 \q1
 \v 5 Look, you'll¦300738 call¦300738 a¦300734 nation¦300734 that¦300735 you¦300737 didn't know¦300737,
 \q1 and¦300739 that nation¦300739 that¦300740 didn't¦300740 know¦300742 you \add either\add*, will¦300744 run¦300744 to you
@@ -4652,7 +4652,7 @@
 \v 1 \add ≈Shout¦301423 loudly\add*. Don't¦301425 hold back.
 \q1 ≈Raise¦301429 your¦301430 voice¦301430 like¦301428 a trumpet¦301428
 \q1 and¦301431 \add ≈confront\add* my¦301432 people¦301432 with their¦301433 wickedness,
-\q1 ≈and¦301434 Ya'akov's¦301435 \add !(Jacob's¦301435)\add* \add ≈descendants\add* with their¦301436 \add ≈disobedience\add*.
+\q1 ≈and¦301434 Ya'akov's¦301435 \add !(Jacob's¦301435)\add* \add ≈descendants¦301434\add* with their¦301436 \add ≈disobedience\add*.
 \q1
 \v 2 They search for me¦301438 \add ≈every\add* day
 \q1 and¦301442 want \add ≈to learn about¦301442\add* my¦301443 ways¦301443 like¦301445 a¦301445 nation¦301445 that¦301446 \add ≈does¦301449 what is right\add*,
@@ -4982,7 +4982,7 @@
 \q1 and¦302478 I'll¦302480 make¦302480 a permanent¦302479 agreement¦302478 with them¦302481.
 \q1
 \v 9 Then¦302483 their¦302485 descendants¦302486 will¦302483 be¦302483 known¦302483 among¦302484 the nations¦302484,
-\q1 ≈and their offspring¦302485 among the people¦302488 \add groups\add*.
+\q1 ≈and their offspring¦302485 among the \add ≈people¦302488 groups\add*.
 \q1 Everyone¦302489 who¦302491 sees¦302491 them¦302491 will¦302492 recognise¦302492 them¦302492
 \q1 because¦302493 they¦302494 are the \add ≈people\add* who¦302496 Yahweh¦302497 has¦302496 blessed¦302496.
 \b
@@ -5093,7 +5093,7 @@
 \q1
 \v 7 I'll¦302847 \add ≈tell others about¦302844\add* Yahweh's¦302845 loyal¦302844 commitment¦302844—
 \q1 praising¦302848 \add *him\add* \add ≈for his treatment of\add* us¦302854.
-\q1 \add ≈Yes,\add* for his \add ≈amazing\add* goodness¦302858 to¦302859 Yisrael's¦302860 \add !(Israel's¦302860)\add* \add ≈descendants\add*,
+\q1 \add ≈Yes,\add* for his \add ≈amazing\add* goodness¦302858 to¦302859 Yisrael's¦302859+302860 \add !(Israel's¦302859+302860)\add* \add ≈descendants\add*,
 \q1 which¦302861 he's¦302863 shown¦302863 \add %us¦302863\add* according¦302864 to¦302864 his¦302864 mercy¦302864,
 \q1 ≈and¦302865 according¦302865 to¦302865 his¦302866 \add ≈incredible\add* loyal¦302866 commitment¦302866,
 \p
@@ -5392,7 +5392,7 @@
 \q1 and those¦303958 who¦303958 eat¦303958 \add ≈pork\add*, \add ≈rats\add*, and¦303961 other detestable¦303961 \add #things¦303961\add*, will all¦303963 be destroyed together¦303963.
 \m That is Yahweh's¦303967 declaration¦303965.
 \p
-\v 18 I¦303969 \add know\add* their¦303970 thoughts¦303971 and \add ≈what they've done\add*. \add The time\add* is coming¦303972 to¦303973 gather¦303973 all¦303976 the¦303978 nations¦303978 and¦303979 the¦303979 language¦303979 \add groups\add*, and¦303980 they'll¦303980 come¦303980 and¦303981 see¦303981 my¦303984 glory¦303984.
+\v 18 I¦303969 \add know\add* their¦303970 thoughts¦303971 and \add ≈what they've done\add*. \add The time\add* is coming¦303972 to¦303973 gather¦303973 all¦303976 the¦303978 nations¦303978 and¦303979 the¦303979 \add ≈language¦303979 groups\add*, and¦303980 they'll¦303980 come¦303980 and¦303981 see¦303981 my¦303984 glory¦303984.
 \v 19 I'll¦303986 perform¦303986 a \add ≈miracle\add* among¦303987 them¦303987, and¦303989 will¦303989 send¦303989 survivors¦303992 from¦303990 them¦303990 to¦303993 the¦303995 nations¦303995: Tarshish¦303996, Put, Lud¦303998 (home of archers), Tuval¦304001, Yavan¦304002 \add !(Greece¦304002)\add*, and to the¦304004 distant¦304004 islands¦304003 where they¦304008 haven't heard¦304008 \add ≈about¦304011 me\add* or seen¦304014 my¦304017 \add ≈splendour\add*. They'll¦304018 tell¦304018 \add other\add* nations about¦304021 my¦304021 \add ≈greatness\add*.
 \v 20 Then¦304024 they'll¦304024 bring¦304024 all¦304027 your¦304029 relatives¦304029 back¦304024 from¦304030 all¦304030 the¦304032 nations¦304032 to¦304036 my¦304044 \add ≈sacred¦304044\add* mountain¦304043 Yerushalem¦304045 \add !(Jerusalem¦304045)\add*, on¦304037 horses¦304037, and¦304038 in¦304038 chariots¦304038 and¦304039 wagons, and¦304040 on¦304040 mules¦304040 and¦304041 camels¦304041, as an offering to¦304042 Yahweh¦304047 like¦304048 how the¦304050 \add ≈Israelis¦304050+304051\add* bring¦304049 a grain¦304054 offering¦304054 in¦304055 a¦304055 clean¦304056 vessel¦304055 into the¦304057 house¦304057 of¦304057 Yahweh.
 \m That's what Yahweh says¦304046.
