@@ -1,5 +1,8 @@
 # OpenEnglishTranslation (OET)
 
+[![Text licence: CC BY-SA 4.0](https://img.shields.io/badge/text%20licence-CC%20BY--SA%204.0-blue)](https://creativecommons.org/licenses/by-sa/4.0/)
+[![Scripts licence](https://img.shields.io/github/license/Freely-Given-org/OpenEnglishTranslation--OET?label=scripts%20licence)](https://github.com/Freely-Given-org/OpenEnglishTranslation--OET/blob/main/LICENSE)
+
 The **_Open English Translation_ of the Bible (OET)** -- a unique, exciting, completely free and open-licensed, new modern-English Bible translation
 
 The new website is at https://OpenEnglishTranslation.Bible. (The previous one was at https://Freely-Given.org/BibleTranslations/English/OET/.) The Bible text is also available at the [_Open Bible Data_](https://github.com/Freely-Given-org/OpenBibleData) website at https://Freely-Given.org/OBD/.
