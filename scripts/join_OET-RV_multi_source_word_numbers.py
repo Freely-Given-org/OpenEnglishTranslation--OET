@@ -21,6 +21,7 @@
 #
 # CHANGELOG:
 #   2026-12-08 v1.0.0 Created (converted 316 links in 33 books)
+#   2026-12-15 v1.0.1 Count Aramaic (RowType 'A') rows as words, so DAN 2–7, EZR 4–7, JER 10:11 aren't skipped
 import re, glob, os, sys, collections
 D=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../translatedTexts/ReadersVersion')
 APPLY='--apply' in sys.argv
@@ -33,7 +34,7 @@ def load(fn, nt):
         for i,l in enumerate(f,1):
             c=l.rstrip('\n').split('\t')
             if nt: rows[i]=dict(ref=c[0].split('w')[0], word=c[1], lemma=c[3], morph=c[9], isword='w' in c[0] and c[7]=='X') # Only words in the SR GNT text
-            else:  rows[i]=dict(ref=c[0].split('w')[0], word=c[6], lemma=c[7].replace(',',''), morph=c[5], isword=not c[1] and 'w' in c[0])
+            else:  rows[i]=dict(ref=c[0].split('w')[0], word=c[6], lemma=c[7].replace(',',''), morph=c[5], isword=c[1] in ('','A') and 'w' in c[0]) # RowType A = Aramaic word (K/AK ketiv rows are skipped)
     return rows
 NT=load('OET-LV_NT_word_table.tsv',True); OT=load('OET-LV_OT_word_table.tsv',False)
 def cons(s): return re.sub(r'[֑-ׇ]','',s)

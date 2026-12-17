@@ -4886,6 +4886,7 @@ SINGLE_WORD_MAPPINGS = (
     ('sensitive', 'delicate'), # DEU 28:54
     ('sent', 'dismissals'), # EXO 18:2
     ('sent', 'stretched'), # RV PSA 80:11 / LV PSA 80:12
+    ('sentry', 'watcher'), ('sentries', 'watchers'), # RV DAN 4
     ('sentence', 'condemning'), # MRK 10:33
     ('sentenced','condemned'), # Mrk 14:55,64
     ('sentenced','put'), # Mrk 14:55,64
