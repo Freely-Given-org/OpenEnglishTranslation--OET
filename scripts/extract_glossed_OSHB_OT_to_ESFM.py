@@ -42,6 +42,7 @@ preform_row_gloss(consecutive:bool, given_verse_row: Dict[str,str]) -> str: #, l
 
 
 CHANGELOG:
+    2026-12-17 Write \\usfm 3.1 header (was 3.0)
     2026-10-31 Preserve unchanged ESFM contents and timestamps, including build remarks.
     2026-10-22 Buffer complete subject phrases after verb prefixes and capitalise after gloss repairs.
     2025-01-19 Check the glosses a bit more (especially having no superfluous periods which cause a line break in the OET-LV)
@@ -85,10 +86,10 @@ import bos_books_codes_py
 from ot_gloss_fallbacks import fix_known_gloss_duplication, recover_missing_word_glosses, select_gloss
 
 
-LAST_MODIFIED_DATE = '2026-12-08' # by RJH
+LAST_MODIFIED_DATE = '2026-12-17' # by RJH
 SHORT_PROGRAM_NAME = "extract_glossed_OSHB_OT_to_ESFM"
 PROGRAM_NAME = "Extract glossed OSHB OT ESFM files"
-PROGRAM_VERSION = '1.0.12'
+PROGRAM_VERSION = '1.0.13'
 PROGRAM_NAME_VERSION = f'{SHORT_PROGRAM_NAME} v{PROGRAM_VERSION}'
 
 DEBUGGING_THIS_MODULE = False
@@ -342,7 +343,7 @@ def export_literal_English_gloss_esfm() -> bool:
             USFM_book_code = bos_books_codes_py.bos_book_code_to_usfm_abbrev( BBB ).upper() # USFM requires uppercase book IDs
             English_book_name = bos_books_codes_py.get_english_name_nr( BBB )
             esfm_text = f"""\\id {USFM_book_code}
-\\usfm 3.0
+\\usfm 3.1
 \\ide UTF-8
 \\rem ESFM v0.7 {BBB}
 \\rem WORDTABLE {final_table_filename}

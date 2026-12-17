@@ -26,6 +26,7 @@ Puts markers around one gloss word inserted near another:
 Changes periods in morphology to middle dots
 
 CHANGELOG:
+    2026-12-17 Write \\usfm 3.1 header (was 3.0)
     2026-10-31 Preserve unchanged ESFM contents and timestamps, including build remarks.
     2023-03-22 Added word numbers to refs in
     2023-07-24 Reduce columns in SR GNT source table
@@ -56,10 +57,10 @@ import BibleOrgSysGlobals
 from BibleOrgSysGlobals import fnPrint, vPrint, dPrint
 
 
-LAST_MODIFIED_DATE = '2026-12-08' # by RJH
+LAST_MODIFIED_DATE = '2026-12-17' # by RJH
 SHORT_PROGRAM_NAME = "Extract_VLT_NT_to_ESFM"
 PROGRAM_NAME = "Extract VLT NT ESFM files from TSV"
-PROGRAM_VERSION = '1.0.2'
+PROGRAM_VERSION = '1.0.3'
 PROGRAM_NAME_VERSION = f'{SHORT_PROGRAM_NAME} v{PROGRAM_VERSION}'
 
 DEBUGGING_THIS_MODULE = False
@@ -474,7 +475,7 @@ def export_esfm_literal_English_gloss() -> bool:
                     break  # all done!
                 USFM_book_code = USFM_BOOK_ID_MAP[book_number]
                 esfm_text = f"""\\id {USFM_book_code}
-\\usfm 3.0
+\\usfm 3.1
 \\ide UTF-8
 \\rem ESFM v0.7 {BOS_BOOK_ID_MAP[book_number]}
 \\rem WORDTABLE {final_NT_word_table_filename}

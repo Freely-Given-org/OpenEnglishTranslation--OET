@@ -83,7 +83,7 @@ assert TED_Dict_folderpath.is_dir()
 
 # Globals
 # Prepopulate the word set with our exceptions
-BIBLE_WORD_SET = set(['3.0','UTF','ESFM','v0.6','v0.7','Freely-Given.org',
+BIBLE_WORD_SET = set(['3.0','3.1','UTF','ESFM','v0.6','v0.7','Freely-Given.org',
                       'OET','WORDTABLE','LV_OT_word_table.tsv','LV_NT_word_table.tsv',
                       'b','c','d','e',
                       's1','s2','s3','s4','r','+','LXX','Grk',
