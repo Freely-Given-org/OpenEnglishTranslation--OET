@@ -1,8 +1,7 @@
 # Raw OSHB source tables for Open English Translation (OET)
 
 The source Open Scriptures Hebrew Bible (OSHB) files
-were taken from [here](https://github.com/Freely-Given-org/OS-morphhb)
-which is a fork of [this](https://github.com/openscriptures/morphhb).
+were taken from [here](https://github.com/openscriptures/morphhb).
 
 The last conversion was done on 2022-09-25.
 

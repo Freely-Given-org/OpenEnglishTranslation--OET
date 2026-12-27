@@ -27,7 +27,7 @@ We currently take the person, location, year, event, and timeline tags
     (see https://github.com/Freely-Given-org/Bible_speaker_identification/tree/main/outsideSources/TheographicBibleData).
 
 We determine pronoun referents from the Clear.Bible "lowfat" xml files
-    (see https://github.com/Freely-Given-org/macula-greek/tree/main/Nestle1904/lowfat
+    (see https://github.com/Clear-Bible/macula-greek/tree/main/Nestle1904/lowfat
         which is based on the 1904 Nestle Hebrew New Testament)
     but which we have preprocessed into easier-to-use TSV files
         using https://github.com/Freely-Given-org/OpenEnglishTranslation--OET/blob/main/scripts/convert_ClearMaculaNT_to_TSV.py.

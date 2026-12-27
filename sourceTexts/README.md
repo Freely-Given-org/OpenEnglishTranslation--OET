@@ -14,7 +14,7 @@ Open Scriptures Hebrew Bible (OSHB)
 The [rawOSHB folder](rawOSHB/) contains three files converted from the 39 OSHB
 XML files and hopefully containing all of the Scripture data.
 (They do not contain any of the attribution or other introductory data --
-to see that, go [here](https://github.com/Freely-Given-org/OS-morphhb/blob/master/wlc/Obad.xml) for example.)
+to see that, go [here](https://github.com/openscriptures/morphhb/blob/master/wlc/Obad.xml) for example.)
 
 ## "New Testament"
 

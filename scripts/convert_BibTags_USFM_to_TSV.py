@@ -40,7 +40,7 @@ PROGRAM_NAME_VERSION = f'{SHORT_PROGRAM_NAME} v{PROGRAM_VERSION}'
 DEBUGGING_THIS_MODULE = False
 
 
-USFM_INPUT_FOLDERPATH = Path( '../../Forked/bibletags-usfm/usfm/' )
+USFM_INPUT_FOLDERPATH = Path( '/mnt/SSDs/Programming/ExternalPrograms/bibletags-usfm/usfm/' )
 OT_USFM_INPUT_FOLDERPATH = USFM_INPUT_FOLDERPATH.joinpath( 'uhb/' )
 NT_USFM_INPUT_FOLDERPATH = USFM_INPUT_FOLDERPATH.joinpath( 'ugnt/' )
 USFM_FILENAME_TEMPLATE = 'nn-UUU.usfm'

@@ -69,7 +69,7 @@ PROGRAM_NAME_VERSION = f'{SHORT_PROGRAM_NAME} v{PROGRAM_VERSION}'
 DEBUGGING_THIS_MODULE = False
 
 
-MACULA_HEBREW_LOWFAT_XML_INPUT_FOLDERPATH = Path( '../../Forked/macula-hebrew/WLC/lowfat/' ) # In
+MACULA_HEBREW_LOWFAT_XML_INPUT_FOLDERPATH = Path( '/mnt/SSDs/Programming/ExternalPrograms/macula-hebrew/WLC/lowfat/' ) # In
 MACULA_HEBREW_LOWFAT_XML_INPUT_FILENAME_TEMPLATE = 'NN-Uuu-CCC-lowfat.xml' # In, e.g., 01-Gen-001-lowfat.xml
 EXPECTED_MACULA_HEBREW_LOWFAT_WORD_ATTRIBUTES = ('{http://www.w3.org/XML/1998/namespace}id', 'ref',
         'mandarin', 'english', 'gloss', 'compound',
@@ -79,7 +79,7 @@ EXPECTED_MACULA_HEBREW_LOWFAT_WORD_ATTRIBUTES = ('{http://www.w3.org/XML/1998/na
         'lang','lemma','stem','subjref','participantref',
         'sdbh','lexdomain','sensenumber','coredomain','frame',) # 'contextualdomain',
 assert len(set(EXPECTED_MACULA_HEBREW_LOWFAT_WORD_ATTRIBUTES)) == len(EXPECTED_MACULA_HEBREW_LOWFAT_WORD_ATTRIBUTES), "No duplicate attribute names"
-MACULA_HEBREW_NODES_XML_INPUT_FOLDERPATH = Path( '../../Forked/macula-hebrew/WLC/nodes/' ) # In
+MACULA_HEBREW_NODES_XML_INPUT_FOLDERPATH = Path( '/mnt/SSDs/Programming/ExternalPrograms/macula-hebrew/WLC/nodes/' ) # In
 MACULA_HEBREW_NODES_XML_INPUT_FILENAME_TEMPLATE = 'NN-Uuu-CCC.xml' # In, e.g., 01-Gen-001.xml
 EXPECTED_MACULA_HEBREW_NODES_WORD_ATTRIBUTES = ('word', '{http://www.w3.org/XML/1998/namespace}id', 'ref',
         'mandarin', 'english', 'gloss', 'compound',
@@ -90,7 +90,7 @@ EXPECTED_MACULA_HEBREW_NODES_WORD_ATTRIBUTES = ('word', '{http://www.w3.org/XML/
         'SDBH','LexDomain','sensenumber','CoreDomain','Frame',) # 'contextualdomain',
 assert len(set(EXPECTED_MACULA_HEBREW_NODES_WORD_ATTRIBUTES)) == len(EXPECTED_MACULA_HEBREW_NODES_WORD_ATTRIBUTES), "No duplicate attribute names"
 
-# MACULA_HEBREW_TSV_INPUT_FOLDERPATH = Path( '../../Forked/macula-hebrew/WLC/tsv/' ) # In
+# MACULA_HEBREW_TSV_INPUT_FOLDERPATH = Path( '/mnt/SSDs/Programming/ExternalPrograms/macula-hebrew/WLC/tsv/' ) # In
 # MACULA_HEBREW_TSV_INPUT_FILENAME = 'macula-hebrew.tsv' # In
 # MACULA_HEBREW_EXPECTED_COLUMN_HEADER = 'xml:id\tref\tclass\ttext\ttransliteration\tafter\tstrongnumberx\tstronglemma\tsensenumber\tgreek\tgreekstrong\tgloss\tenglish\tmandarin\tstem\tmorph\tlang\tlemma\tpos\tperson\tgender\tnumber\tstate\ttype\tlexdomain\tcontextualdomain\tcoredomain\tsdbh\textends\tframe\tsubjref\tparticipantref'
 # NUM_EXPECTED_MACULA_TSV_COLUMNS = MACULA_HEBREW_EXPECTED_COLUMN_HEADER.count( '\t' ) + 1

@@ -18,8 +18,8 @@ Script paths below are relative to `scripts/`; folders are relative to the repos
 | Step | Script | Reads | Writes |
 |---|---|---|---|
 | 1. Write draft ESFM from the CNTR data | [extract_VLT_NT_to_ESFM.py](../../scripts/extract_VLT_NT_to_ESFM.py) | `../CNTR-GNT/sourceExports/book.csv`, `collation.csv`, `word.csv`, `lemma_202602090922.csv` | `intermediateTexts/modified_source_VLT_ESFM/{BBB}_gloss.ESFM` and `OET-LV_NT_word_table.10columns.tsv` |
-| 2. Flatten Bible Tags | [convert_BibTags_USFM_to_TSV.py](../../scripts/convert_BibTags_USFM_to_TSV.py) | `../Forked/bibletags-usfm/usfm/ugnt/` (and `uhb/`) | `sourceTexts/BibleTagsOriginals/BibTags.{NT,OT}.words.tsv` |
-| 3. Flatten Macula Greek | [convert_ClearMaculaNT_to_TSV.py](../../scripts/convert_ClearMaculaNT_to_TSV.py) | `../Forked/macula-greek/SBLGNT/lowfat/*.xml`, step 2 | `intermediateTexts/Clear.Bible_derived_Macula_data/Clear.Bible_MaculaGreek_LowFatTrees.NT.words.tsv` (+ `.abbrev.tsv`) |
+| 2. Flatten Bible Tags | [convert_BibTags_USFM_to_TSV.py](../../scripts/convert_BibTags_USFM_to_TSV.py) | `ExternalPrograms/bibletags-usfm/usfm/ugnt/` (and `uhb/`) | `sourceTexts/BibleTagsOriginals/BibTags.{NT,OT}.words.tsv` |
+| 3. Flatten Macula Greek | [convert_ClearMaculaNT_to_TSV.py](../../scripts/convert_ClearMaculaNT_to_TSV.py) | `ExternalPrograms/macula-greek/SBLGNT/lowfat/*.xml`, step 2 | `intermediateTexts/Clear.Bible_derived_Macula_data/Clear.Bible_MaculaGreek_LowFatTrees.NT.words.tsv` (+ `.abbrev.tsv`) |
 | 4. Add OET glosses and tags | [add_tags_to_NT_word_table.py](../../scripts/add_tags_to_NT_word_table.py) | steps 1 and 3, `ScriptedVLTUpdates/`, Theographic data | `intermediateTexts/modified_source_VLT_ESFM/OET-LV_NT_word_table.tsv` |
 | 5. Scripted edits | ScriptedBibleEditor (Rust build in `../ScriptedBibleEditor/Rust/`) | step 1, [ScriptedVLTUpdates/](../../scripts/ScriptedVLTUpdates/) | this folder: `OET-LV_{BBB}.ESFM` |
 | 6. Version file | [write_OET-LV_version.py](../../scripts/write_OET-LV_version.py) | this folder | [version.json](version.json) |

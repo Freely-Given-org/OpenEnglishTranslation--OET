@@ -17,9 +17,9 @@ Script paths below are relative to `scripts/`; folders are relative to the repos
 
 | Step | Script | Reads | Writes |
 |---|---|---|---|
-| 1. Flatten the OSHB | [convert_OSHB_XML_to_TSV.py](../../scripts/convert_OSHB_XML_to_TSV.py) | `../Forked/OS-morphhb/wlc/*.xml` | `sourceTexts/rawOSHB/OSHB.parsedOriginal.flat.morphemes.tsv` |
+| 1. Flatten the OSHB | [convert_OSHB_XML_to_TSV.py](../../scripts/convert_OSHB_XML_to_TSV.py) | `ExternalPrograms/OS-morphhb/wlc/*.xml` | `sourceTexts/rawOSHB/OSHB.parsedOriginal.flat.morphemes.tsv` |
 | 2. Add our own glosses | [prepare_OSHB_for_glossing.py](../../scripts/prepare_OSHB_for_glossing.py) | step 1, [ourWLCHebrewGlosses.txt](../../scripts/ourWLCHebrewGlosses.txt) | `intermediateTexts/glossed_OSHB/our_WLC_glosses.morphemes.tsv` |
-| 3. Flatten Macula Hebrew and give it OSHB IDs | [convert_ClearMaculaOT_to_our_TSV.py](../../scripts/convert_ClearMaculaOT_to_our_TSV.py) | `../Forked/macula-hebrew/WLC/nodes/*.xml`, step 2 | `intermediateTexts/Clear.Bible_derived_Macula_data/Clear.Bible_MaculaHebrew.OT.morphemes.tsv` (+ `.abbrev.tsv`, `.lemmas.tsv`) |
+| 3. Flatten Macula Hebrew and give it OSHB IDs | [convert_ClearMaculaOT_to_our_TSV.py](../../scripts/convert_ClearMaculaOT_to_our_TSV.py) | `ExternalPrograms/macula-hebrew/WLC/nodes/*.xml`, step 2 | `intermediateTexts/Clear.Bible_derived_Macula_data/Clear.Bible_MaculaHebrew.OT.morphemes.tsv` (+ `.abbrev.tsv`, `.lemmas.tsv`) |
 | 4. Fill in Macula glosses | [apply_Clear_Macula_OT_glosses.py](../../scripts/apply_Clear_Macula_OT_glosses.py) | steps 2 and 3 | `intermediateTexts/glossed_OSHB/all_glosses.{morphemes,words,lemmas}.tsv` |
 | 5. Add tags, Role and Nesting | [add_tags_to_OT_word_table.py](../../scripts/add_tags_to_OT_word_table.py) | step 4, step 3, `ScriptedOTUpdates/`, Theographic data | `intermediateTexts/modified_source_glossed_OSHB_ESFM/OET-LV_OT_{word,morpheme,lemma}_table.tsv` |
 | 6. Write draft ESFM | [extract_glossed_OSHB_OT_to_ESFM.py](../../scripts/extract_glossed_OSHB_OT_to_ESFM.py) | `all_glosses.words.tsv` from step 4, step 3 | `intermediateTexts/modified_source_glossed_OSHB_ESFM/{BBB}_gloss.ESFM` |

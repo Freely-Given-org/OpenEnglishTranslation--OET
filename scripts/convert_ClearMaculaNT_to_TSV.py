@@ -53,8 +53,8 @@ MACULA_VERSIFICATION = 'org'
 BIBLE_TAGS_VERSIFICATION = 'BibleTagsNT'
 
 
-# LOWFAT_XML_INPUT_FOLDERPATH = Path( '../../Forked/macula-greek/Nestle1904/lowfat/' )
-LOWFAT_XML_INPUT_FOLDERPATH = Path( '../../Forked/macula-greek/SBLGNT/lowfat/' )
+# LOWFAT_XML_INPUT_FOLDERPATH = Path( '/mnt/SSDs/Programming/ExternalPrograms/macula-greek/Nestle1904/lowfat/' )
+LOWFAT_XML_INPUT_FOLDERPATH = Path( '/mnt/SSDs/Programming/ExternalPrograms/macula-greek/SBLGNT/lowfat/' )
 LOWFAT_XML_FILENAME_TEMPLATE = 'NN-wwww.xml' # e.g., 01-matthew.xml, 25-3john.xml
 EXPECTED_WORD_ATTRIBUTES = ('{http://www.w3.org/XML/1998/namespace}id', 'ref', 'role',
         'gloss', # 'mandarin', 'english',

@@ -46,7 +46,7 @@ available for external review around mid-2023.
 
 The OET is developed in full public view on [GitHub](https://github.com/Freely-Given-org/OpenEnglishTranslation--OET).
 But we also have our own software projects that we use,
-as well as maintaining forks of data that we use for this OET work in a _Forked_ subfolder.
+as well as clones of other people’s data that we use for this OET work in an _ExternalPrograms_ folder.
 If you want to replicate this work (most people wouldn’t need/want to bother),
 you’ll need to checkout the following repos side-by-side
 on your system:
@@ -54,9 +54,11 @@ on your system:
 - [OET](https://github.com/Freely-Given-org/OpenEnglishTranslation--OET)
 - [BibleOrgSys](https://github.com/Freely-Given-org/BibleOrgSys)
 - [ScriptedBibleEditor](https://github.com/Freely-Given-org/ScriptedBibleEditor)
-- And in _Forked/_ subfolder:
-  - [Open Scriptures Hebrew Bible](https://github.com/Freely-Given-org/OS-morphhb)
-  - [Clear.Bible Macula Hebrew](https://github.com/Freely-Given-org/macula-hebrew)
+- And in an _ExternalPrograms/_ folder (ours is _/mnt/SSDs/Programming/ExternalPrograms/_, so adjust the paths in the makefile and scripts):
+  - [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb) (as _OS-morphhb/_)
+  - [Clear.Bible Macula Hebrew](https://github.com/Clear-Bible/macula-hebrew)
+  - [Clear.Bible Macula Greek](https://github.com/Clear-Bible/macula-greek)
+  - [Bible Tags USFM](https://github.com/educational-resources-and-services/bibletags-usfm)
 
 All of our scripts are developed and run on an Ubuntu Linux computer.
 For very simple scripts we use Bash and use the .sh suffix for filenames.

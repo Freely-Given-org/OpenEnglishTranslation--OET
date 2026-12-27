@@ -105,14 +105,14 @@ CNTR_word_table = ../../CNTR-GNT/sourceExports/word.csv
 WLC_OT_TSV_table := ../intermediateTexts/glossed_OSHB/our_WLC_glosses.morphemes.tsv
 Clear_Bible_MaculaHebrew_OT_TSV := ../intermediateTexts/Clear.Bible_derived_Macula_data/Clear.Bible_MaculaHebrew.OT.morphemes.abbrev.tsv ../intermediateTexts/Clear.Bible_derived_Macula_data/Clear.Bible_MaculaHebrew.OT.lemmas.tsv
 Clear_Bible_NT_lowfat_TSV := ../intermediateTexts/Clear.Bible_derived_Macula_data/Clear.Bible_MaculaGreek_LowFatTrees.NT.words.abbrev.tsv
-Clear_Bible_OT_nodes_XML := $(wildcard ../../Forked/macula-hebrew/WLC/nodes/*.xml)
-Clear_Bible_NT_lowfat_XML := $(wildcard ../../Forked/macula-greek/SBLGNT/lowfat/*.xml)
-WLC_XML := $(wildcard ../../Forked/OS-morphhb/wlc/*.xml)
+Clear_Bible_OT_nodes_XML := $(wildcard /mnt/SSDs/Programming/ExternalPrograms/macula-hebrew/WLC/nodes/*.xml)
+Clear_Bible_NT_lowfat_XML := $(wildcard /mnt/SSDs/Programming/ExternalPrograms/macula-greek/SBLGNT/lowfat/*.xml)
+WLC_XML := $(wildcard /mnt/SSDs/Programming/ExternalPrograms/OS-morphhb/wlc/*.xml)
 BibleTags_TSV = ../sourceTexts/BibleTagsOriginals/BibTags.OT.words.tsv ../sourceTexts/BibleTagsOriginals/BibTags.NT.words.tsv
 BibleTags_OT_TSV_table = ../sourceTexts/BibleTagsOriginals/BibTags.OT.words.tsv
 BibleTags_NT_TSV_table = ../sourceTexts/BibleTagsOriginals/BibTags.NT.words.tsv
-BibleTags_OT_USFM := $(wildcard ../../Forked/bibletags-usfm/usfm/uhb/*.usfm)
-BibleTags_NT_USFM := $(wildcard ../../Forked/bibletags-usfm/usfm/ugnt/*.usfm)
+BibleTags_OT_USFM := $(wildcard /mnt/SSDs/Programming/ExternalPrograms/bibletags-usfm/usfm/uhb/*.usfm)
+BibleTags_NT_USFM := $(wildcard /mnt/SSDs/Programming/ExternalPrograms/bibletags-usfm/usfm/ugnt/*.usfm)
 short_OSHB_TSV := ../sourceTexts/rawOSHB/OSHB.parsedOriginal.flat.morphemes.tsv
 
 #=== Script declarations =======================

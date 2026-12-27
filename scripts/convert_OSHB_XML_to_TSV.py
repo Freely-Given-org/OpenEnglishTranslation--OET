@@ -49,7 +49,7 @@ DEBUGGING_THIS_MODULE = False
 
 
 BREAK_MORPHEMES = True
-OSHB_XML_INPUT_FOLDERPATH = Path( '../../Forked/OS-morphhb/wlc/' )
+OSHB_XML_INPUT_FOLDERPATH = Path( '/mnt/SSDs/Programming/ExternalPrograms/OS-morphhb/wlc/' )
 OSHB_TSV_OUTPUT_FILEPATH_STRING = '../../OpenEnglishTranslation--OET/sourceTexts/rawOSHB/OSHB.parsedOriginal.tsv' # str so we can adjust it later
 OSHB_JSON_OUTPUT_FILEPATH_STRING = '../../OpenEnglishTranslation--OET/sourceTexts/rawOSHB/OSHB.parsedOriginal.json'
 
@@ -119,7 +119,7 @@ def load_OSHB_XML_bookfile( BBB:str ) -> list:
     osis_book_code = bos_books_codes_py.bos_to_osis_book_code( BBB )
     filename = f'{osis_book_code}.xml'
 
-    # Adapted from https://github.com/Freely-Given-org/OS-morphhb/blob/master/morphhbXML-to-JSON.py
+    # Adapted from https://github.com/openscriptures/morphhb/blob/master/morphhbXML-to-JSON.py
     tree = ElementTree.parse( state.OSHB_XML_input_folderpath.joinpath( filename ) )
     namespaces = { 'osis': 'http://www.bibletechnologies.net/2003/OSIS/namespace' }
 
@@ -217,7 +217,7 @@ def load_OSHB_XML_bookfile( BBB:str ) -> list:
                     noteText = verse_element.text
                     # if readable_ref=='JER_48:44':
                     #     noteText = noteText.strip() # Need to strip multiline note
-                    #     # NOTE: This doesn't work! We had to edit Jer.xml in Forked/OS-morphhb/wlc/
+                    #     # NOTE: This doesn't work! We had to edit Jer.xml in ExternalPrograms/OS-morphhb/wlc/
                     #     while '  ' in noteText: noteText = noteText.replace( '  ', ' ' )
                     #     print( f"{readable_ref} {noteText=}" )
                     if (DEBUGGING_THIS_MODULE) or BibleOrgSysGlobals.verbosityLevel >= 4:
@@ -260,7 +260,7 @@ def load_OSHB_XML_bookfile( BBB:str ) -> list:
                         # We fixed the OSIS XML loader to handle this
                         # if readable_ref=='JER_48:44':
                         #     noteText = noteText.strip() # Need to strip multiline note
-                        #     # NOTE: This doesn't work! We had to edit Jer.xml in Forked/OS-morphhb/wlc/
+                        #     # NOTE: This doesn't work! We had to edit Jer.xml in ExternalPrograms/OS-morphhb/wlc/
                         #     while '  ' in noteText: noteText = noteText.replace( '  ', ' ' )
                         #     print( f"{readable_ref} {noteText=}" )
                         # if (DEBUGGING_THIS_MODULE) or BibleOrgSysGlobals.verbosityLevel >= 4:

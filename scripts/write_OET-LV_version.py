@@ -6,6 +6,7 @@ CHANGELOG:
     2026-11-05 Record release versions, content fingerprints and local build inputs.
     2026-11-30 Fingerprint the sources actually read: Macula Hebrew nodes, Macula Greek SBLGNT,
                the current CNTR lemma export, and the Theographic verse data.
+    2026-12-28 Find the third-party sources in ExternalPrograms/ (moved from Forked/).
 """
 import argparse
 import ast
@@ -20,7 +21,7 @@ import tomllib
 
 from oet_esfm_output import content_without_build_remarks
 
-PROGRAM_VERSION = '1.0.1'
+PROGRAM_VERSION = '1.0.2'
 FOLDERS = {'OT': 'auto_edited_OT_ESFM', 'NT': 'auto_edited_VLT_ESFM',
            'DC': 'auto_edited_DC_ESFM', 'names': ''}
 TABLES = {
@@ -41,12 +42,14 @@ SCRIPTS = {
 }
 # The files the build scripts actually read (keep in step with the makefile).
 THEOGRAPHIC_VERSES = 'outsideSources/TheographicBibleData/derivedFiles/normalised_Verses.json'
+# Other people's repositories are kept outside FreelyGiven/ (but local paths don't belong in the published manifests).
+EXTERNAL_PROGRAMS_PARENT = Path('/mnt/SSDs/Programming/')
 SOURCE_REPOS = {
-    'OT': {'Forked/OS-morphhb': ['wlc/*.xml'], 'Forked/macula-hebrew': ['WLC/nodes/*.xml'],
+    'OT': {'ExternalPrograms/OS-morphhb': ['wlc/*.xml'], 'ExternalPrograms/macula-hebrew': ['WLC/nodes/*.xml'],
            'Bible_speaker_identification': [THEOGRAPHIC_VERSES]},
     'NT': {'CNTR-GNT': ['sourceExports/lemma_202602090922.csv', 'sourceExports/book.csv',
                         'sourceExports/collation.csv', 'sourceExports/word.csv'],
-           'Forked/macula-greek': ['SBLGNT/lowfat/*.xml'], 'Forked/bibletags-usfm': ['usfm/ugnt/*.usfm'],
+           'ExternalPrograms/macula-greek': ['SBLGNT/lowfat/*.xml'], 'ExternalPrograms/bibletags-usfm': ['usfm/ugnt/*.usfm'],
            'Bible_speaker_identification': [THEOGRAPHIC_VERSES]},
     'DC': {}, 'names': {},
 }
@@ -98,10 +101,14 @@ def source_revision(path, patterns):
     return result
 
 
+def source_repo_path(root, name):
+    return (EXTERNAL_PROGRAMS_PARENT if name.startswith('ExternalPrograms/') else root.parent)/name
+
+
 def build_inputs(root, group, editor):
     scripts = root/'scripts'
     result = {'scripts': {name: file_record(scripts/name) for name in SCRIPTS[group]},
-              'source_repositories': {name: source_revision(root.parent/name, patterns)
+              'source_repositories': {name: source_revision(source_repo_path(root, name), patterns)
                                       for name, patterns in SOURCE_REPOS[group].items()}}
     tools = {}
     for name, relative, section in (
