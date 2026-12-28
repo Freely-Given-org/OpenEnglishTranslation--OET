@@ -77,7 +77,7 @@ OET_RV_NAMES_TSV_FILEPATH = project_folderpath.joinpath( 'translatedTexts/Reader
 assert OET_RV_NAMES_TSV_FILEPATH.is_file()
 EXPECTED_OET_RV_NAMES_TSV_HEADER = 'TraditionalName\tSegment\tSimplifiedTransliteration\tRVName\tNotesExplanation\tCanonicalExplanation\tComment'
 
-TED_Dict_folderpath = Path( '/srv/Programming/RobH123/TED_Dict/sourceDicts/')
+TED_Dict_folderpath = Path( '/mnt/SSDs/Programming/RobH123/TED_Dict/sourceDicts/')
 assert TED_Dict_folderpath.is_dir()
 
 

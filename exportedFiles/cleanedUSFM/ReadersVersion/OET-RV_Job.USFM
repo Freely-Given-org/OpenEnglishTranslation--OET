@@ -1,4 +1,4 @@
-\id JOB - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.2.15
+\id JOB - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.2.17
 \usfm 3.1
 \ide UTF-8
 \rem ESFM v0.7 JOB
@@ -10,7 +10,7 @@
 \mt1 Iyov
 \mt2 (Job)
 \is1 Introduction
-\ip \bk The account of Iyov\bk* (but commonly as known as ‘Iyov’ which is the English evolution of the Germanic adaptation of the Greek adaptation Ἰώβ (Iōb) of his actual Hebrew name ‘אִיּוֹב’) is an account about a godly man who was struck by a series of tragedies: all his children and their families were killed, all his extensive wealth was lost, and then he was struck with a terrible disease. By means of this seven-part account, the reader is informed about how Iyov and his friends react concerning those tragedies. Then finally, God reveals himself to Iyov and the others.
+\ip \bk The account of Iyov\bk* (but commonly known as ‘Job’ which is the English evolution of the Germanic adaptation of the Greek adaptation Ἰώβ (Iōb) of his actual Hebrew name ‘אִיּוֹב’) is an account about a godly man who was struck by a series of tragedies: all his children and their families were killed, all his extensive wealth was lost, and then he was struck with a terrible disease. By means of this seven-part account, the reader is informed about how Iyov and his friends react concerning those tragedies. Then finally, God reveals himself to Iyov and the others.
 \ip Near the beginning of this document, God is told by Satan that it’s not good governing of his people if he always rewards those who obey him. What if people only obey God because they’re after the material blessings that would always follow. This would mean that their obedience no longer comes from their hearts. Yes, that’s what Satan said about Iyov, so God allowed Satan to test Iyov’s heart to see if he’d continue to trust God in times of suffering and misery.
 \ip Iyov’s traditional friends assumed that he must be suffering because he sinned. Surely he wouldn’t suffer all that if he’d been honest and righteous. None of them could understand why God might allow sickness or disease to strike someone if he was truly a righteous person, but this is too simplistic for Iyov to accept. Therefore he challenges God to present his case. In all of that, Iyov’s faith in God isn’t lost, but he desires to regain his honour as an honest and godly person.
 \ip God doesn’t answer Iyov’s questions but he responds by displaying his own power and wisdom and knowledge. So then Iyov acknowledges God as the wise creator and requests forgiveness for his angry words.
@@ -96,7 +96,7 @@
 \v 13 Then they sat with him \add there\add* on the ground for seven days and seven nights without saying a \add single\add* word to \add Iyov\add* because they had seen that \add his\add* suffering was extreme.
 \c 3
 \ms1 SECTION TWO: Iyov talking with his friends
-\mr (3:1–27:33)
+\mr (3:1–27:23)
 \s1 Iyov’s complaint
 \p
 \v 1 After that, Iyov \add (Job)\add* spoke up and cursed \add the\add* day \add of\add* his \add conception\add*.\x + \xo 3:1-19: \xt Jer 20:14-18.\x*
@@ -204,7 +204,7 @@
 \v 6 Doesn’t your \add faith\add* give you confidence?
 \q1 \add What about\add* your hope and your integrity?
 \q1
-\v 7 Remember: Who has \add ever\add* perished when they were innocent?\f + \fr 4:7 \ft Don’t forget that this is Elifaz giving his opinions and advice, and not necessarily endorsed as theologically sound. See God’s disapproval of the words of Elifaz and his companions in Job 42:7-8.\f*
+\v 7 Remember: Who has \add ever\add* perished when they were innocent?\f + \fr 4:7 \ft Don’t forget that this is Elifaz giving his opinions and advice, and not necessarily endorsed as theologically sound. See God’s disapproval of the words of Elifaz and his companions in Iyov 42:7-8.\f*
 \q1 Or when were godly people \add ever\add* destroyed?
 \b
 \q1
@@ -587,7 +587,7 @@
 \sp Iyov
 \q1
 \v 2 \add Yes,\add* I certainly know that.
-\q1 \add But\add* how can a \add person be declared innocent\add* before God?\x + \xo 9:2: \xt Yob 4:17.\x*
+\q1 \add But\add* how can a \add person be declared innocent\add* before God?\x + \xo 9:2: \xt Iyov 4:17.\x*
 \q1
 \v 3 If someone wanted to argue with him,
 \q1 he wouldn’t answer \add them\add* once out of a thousand \add times\add*.
@@ -989,7 +989,7 @@
 \q1 and \add even recall\add* the \add errors\add* of my youth.
 \q1
 \v 27 You \add lock\add* my feet in stocks.
-\q1 You watch all my paths and mark the soles of my feet.\x + \xo 13:27: \xt Yob 33:11.\x*
+\q1 You watch all my paths and mark the soles of my feet.\x + \xo 13:27: \xt Iyov 33:11.\x*
 \q1
 \v 28 He decays like something \add rotten\add*.
 \q1 He’s like a garment that’s eaten by \add moths\add*.
@@ -1112,7 +1112,7 @@
 \q1 as your words \add pour\add* out of your mouth?
 \q1
 \v 14 What person \add could ever\add* be pure,
-\q1 and how could \add someone\add* born from a woman be righteous?\x + \xo 15:14-16: \xt Yob 25:4-6.\x*
+\q1 and how could \add someone\add* born from a woman be righteous?\x + \xo 15:14-16: \xt Iyov 25:4-6.\x*
 \q1
 \v 15 He doesn’t \add even\add* trust his holy \add ones\add*,
 \q1 and the heavens aren’t pure \add from his viewpoint\add*.
@@ -1243,7 +1243,7 @@
 \q1 Don’t \add just\add* become a hiding place for my cries.
 \q1
 \v 19 Even now, my witness is there in the heavens,
-\q1 and my advocate is \add up\add* on high.\x + \xo 16:19: \xt Yob 19:25.\x*
+\q1 and my advocate is \add up\add* on high.\x + \xo 16:19: \xt Iyov 19:25.\x*
 \q1
 \v 20 My friends scorn me.
 \q1 The \add tears of\add* my \add eyes\add* \add are directed\add* to God.
@@ -1682,7 +1682,7 @@
 \sp Elifaz
 \q1
 \v 2 Can a human be of use to God?
-\q1 Might a wise \add person\add* be of any use to him?\x + \xo 22:2-3: \xt Yob 35:6-8.\x*
+\q1 Might a wise \add person\add* be of any use to him?\x + \xo 22:2-3: \xt Iyov 35:6-8.\x*
 \q1
 \v 3 Does it give pleasure to the provider if you’re innocent?
 \q1 Will he benefit if you’re blameless in your actions?
@@ -2409,7 +2409,7 @@
 \v 27 and my heart was secretly enticed,
 \q1 and my hand \add threw kisses\add* from my mouth,
 \q1
-\v 28 this would also be an evil deserving judgement,\x + \xo 31:28a: \xt Yob 31:11b.\x*
+\v 28 this would also be an evil deserving judgement,\x + \xo 31:28a: \xt Iyov 31:11b.\x*
 \q1 because I would have denied the god above.
 \q1
 \v 29 If I’ve been happy at the ruin of someone who hated me,
@@ -2556,7 +2556,7 @@
 \q1 He considers me as his enemy.
 \q1
 \v 11 He locks my feet in shackles.
-\q1 He watches me wherever I go.’\x + \xo 33:11: \xt Yob 13:27.\x*
+\q1 He watches me wherever I go.’\x + \xo 33:11: \xt Iyov 13:27.\x*
 \b
 \q1
 \v 12 Listen, you’re not right about this.
@@ -2768,7 +2768,7 @@
 \q1 and see that the clouds are higher than you.
 \q1
 \v 6 If you disobey \add him\add*, what do effect \add could\add* it have on him?
-\q1 And if your disobedience accumulates, what \add could\add* that do to him?\x + \xo 35:6-8: \xt Yob 22:2-3.\x*
+\q1 And if your disobedience accumulates, what \add could\add* that do to him?\x + \xo 35:6-8: \xt Iyov 22:2-3.\x*
 \q1
 \v 7 If you’re innocent, what \add does he gain from that\add*,
 \q1 or what \add good thing will he receive due to that\add*?
@@ -3086,7 +3086,7 @@
 \b
 \q1
 \v 31 Can you tie together \bd the \+add stars\+add*\bd* of Pleiades,
-\q1 or loosen Orion’s belt?\x + \xo 38:31: \xt Yob 9:9; Amos 5:8.\x*
+\q1 or loosen Orion’s belt?\x + \xo 38:31: \xt Iyov 9:9; Amos 5:8.\x*
 \q1
 \v 32 Can you lead each constellation out in its season,
 \q1 and can you guide the Bear with her cubs?
@@ -3409,12 +3409,12 @@
 \q1 and no one can stop you from doing what you want.
 \q1
 \v 3 \add You asked,\add*
-\q2 ‘Who’s this concealing counsel without knowledge?’\x + \xo 42:3: \xt Yob 38:2.\x*
+\q2 ‘Who’s this concealing counsel without knowledge?’\x + \xo 42:3: \xt Iyov 38:2.\x*
 \q1 That’s why I spouted out things I didn’t understand—
 \q1 things that are too wonderful for me—that I didn’t know.
 \q1
 \v 4 Listen now, and I’ll speak.
-\q1 I’ll tell you my question and you can inform me.\x + \xo 42:4: \xt Yob 38:3.\x*
+\q1 I’ll tell you my question and you can inform me.\x + \xo 42:4: \xt Iyov 38:3.\x*
 \b
 \q1
 \v 5 I’d heard you with my \add ears\add*,
@@ -3432,7 +3432,7 @@
 \v 9 \add So\add* Elifaz (from Teyman) and Bildad (from Shuah) and Tsofar (from Na’amah) went and did what Yahweh had told them, and Yahweh accepted Iyov’s \add prayer\add*.
 \s1 Iyov’s doubled restoration
 \p
-\v 10 After Iyov \add (Job)\add* had prayed for his friends, Yahweh \add changed his situation\add* and \add gave\add* \add him\add* double \add what he had before\add*.\x + \xo 42:10: \xt Yob 1:1-3.\x*
+\v 10 After Iyov \add (Job)\add* had prayed for his friends, Yahweh \add changed his situation\add* and \add gave\add* \add him\add* double \add what he had before\add*.\x + \xo 42:10: \xt Iyov 1:1-3.\x*
 \v 11 Then all of his brothers and sisters and everyone who’d known him before, came to his house and \add had a meal\add* with him, and they comforted him and consoled him about all the \add troubles\add* that Yahweh had brought on him. Then they each gave him a \add silver coin\add* and a gold ring.
 \p
 \v 12 Then Yahweh blessed the second part of Iyov’s \add life\add* more than the first, and he \add ended up with\add* 14,000 sheep, 6,000 camels, 1,000 \add working\add* pairs of cows, and 1,000 female donkeys.

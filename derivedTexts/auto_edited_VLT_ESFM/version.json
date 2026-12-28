@@ -5,7 +5,7 @@
   "version": "v0.2.0",
   "version_policy": "manual release; independent of the content fingerprint",
   "content": {
-    "sha256": "e201c83879bff6ebbf3991bfed36272d3d1c4893854518c62d140f448eff8db6",
+    "sha256": "68dff6e5bf854478402ac8d7ab6f1c6eee637cd13df2be6fd77ca1e1565cb106",
     "files": {
       "OET-LV_ACT.ESFM": "87ed6a91b72ef6e808043dff50db244fd8022fda97c6d2e3873eac19896623d7",
       "OET-LV_CO1.ESFM": "27f145d884c30fa3c763533fddb2e5475ef5177392c115f5a0502cc082c98f88",
@@ -23,7 +23,7 @@
       "OET-LV_LUK.ESFM": "b98666bd8ba09c03be82d21305d27519a178bde33e5dac2c7655b7e91048addf",
       "OET-LV_MAT.ESFM": "10677ff1d1bb38469c009a253128fa5c8043d681ca15a6732f6932129a62b3da",
       "OET-LV_MRK.ESFM": "6e6e4e5da34430330d0c0d53c37167764d24a3b71ad27bf15f21bb457e3dff22",
-      "OET-LV_NT_word_table.tsv": "5bb12bf700a39dff86a6a2a0ea8b55a54e8b81fcab2e687848f579af46290d61",
+      "OET-LV_NT_word_table.tsv": "8dcee0df0d239a83e88fa864f4514be2e4ff6be69d76abc7cd4d0f6da0766573",
       "OET-LV_PE1.ESFM": "26b26223dc69ad92030f21bcb44f98604755c8764ca716efe47fc0214082fdb3",
       "OET-LV_PE2.ESFM": "a5394fe40f642c6131c00c72e9b24c4e1bd22c461dc3044fc2474aaeaf7598a8",
       "OET-LV_PHM.ESFM": "fa5385a6bb31520664b61726c61e3e81e5d1f054081b407be21ab7c1938a7b89",
@@ -45,15 +45,15 @@
         "version": "1.0.3"
       },
       "convert_BibTags_USFM_to_TSV.py": {
-        "sha256": "1e326fb6a0beeeaa66e3b0b766c686da7fdb89a34d3115538c476ca385fd8ca2",
+        "sha256": "265b72eff94be565c1f0616e999d26b90187f52db6e2e2f13c5c2e9d751ad2c9",
         "version": "0.51"
       },
       "convert_ClearMaculaNT_to_TSV.py": {
-        "sha256": "a66a69b393266fd5bdda10e85eb002c92bdbcb8254e606a3683ce8cab0cfbf62",
+        "sha256": "a743e9a90eeedc6b1013022b87a7421bbbdc9f490249f0ecab9af17f691938f8",
         "version": "0.25"
       },
       "add_tags_to_NT_word_table.py": {
-        "sha256": "657446b2474c5a9883df8f5a5d147850b0bb19d7851314f5ec05dce751e987db",
+        "sha256": "c39f4167a31a547b606055026360dcb384e2ec9a22731275a639430b4fb19fad",
         "version": "0.39"
       },
       "greek_word_alignment.py": {
@@ -85,7 +85,7 @@
         },
         "checkout_commit": "9dccc4a90c15a0751a6828f70fc6bf2b10290a40"
       },
-      "Forked/macula-greek": {
+      "ExternalPrograms/macula-greek": {
         "patterns": [
           "SBLGNT/lowfat/*.xml"
         ],
@@ -93,7 +93,7 @@
         "input_sha256": "b8a205bbcc9dfe4d0e76da744e8b236458f86a8ca8461ec9b0c2fb8c83209d46",
         "checkout_commit": "8423afe47b9e8f24b7772e808af45c7159a6fe7e"
       },
-      "Forked/bibletags-usfm": {
+      "ExternalPrograms/bibletags-usfm": {
         "patterns": [
           "usfm/ugnt/*.usfm"
         ],
@@ -107,12 +107,12 @@
         ],
         "input_file_count": 1,
         "input_sha256": "904b2a2dde14e4fa04f3294848fb279499ce6d8d0c91588742afa76b743cad91",
-        "checkout_commit": "db5244c2f339087ebe5b370ffccb4d8563ae688b"
+        "checkout_commit": "10bbb15a1504ca9757cb6495e2dd4293c940590c"
       }
     },
     "tools": {
       "BibleOrgSys": {
-        "version": "0.9.7",
+        "version": "0.16.1",
         "version_source": "BibleOrgSys/pyproject.toml"
       },
       "BibleTransliterations": {
@@ -121,7 +121,7 @@
       },
       "ScriptedBibleEditor": {
         "version": "0.8.3",
-        "sha256": "3bc4eb246ade8a603bb601f846ff65d6489b2f50ed297e72e85b20899e081bf2"
+        "sha256": "153005a3716889bf808d66196e3dc3f0558144c007a90c7646c71b0b5580e7db"
       }
     },
     "files": {
@@ -175,5 +175,5 @@
       }
     }
   },
-  "metadata_generator_version": "1.0.1"
+  "metadata_generator_version": "1.0.2"
 }

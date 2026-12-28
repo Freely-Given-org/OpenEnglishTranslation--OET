@@ -55,7 +55,7 @@
   "build_inputs": {
     "scripts": {
       "convert_OSHB_XML_to_TSV.py": {
-        "sha256": "0527e44e9379c47248ec8c8736c72fa533a0102df408ee03fca1c78eaf839647",
+        "sha256": "1d94b930a0886a9b15ded621a82acd1fb982a0b660c99417dfc785b01f953581",
         "version": "0.63"
       },
       "prepare_OSHB_for_glossing.py": {
@@ -63,7 +63,7 @@
         "version": "0.53"
       },
       "convert_ClearMaculaOT_to_our_TSV.py": {
-        "sha256": "a3a3024bf4e030a2c765bc06c5cb391feb40333b74d3c68a3525e718ac130135",
+        "sha256": "2ab1f85f154dc084a39311801020bf681c4ad26e30f1391da4ba5192d6b93a68",
         "version": "0.62"
       },
       "apply_Clear_Macula_OT_glosses.py": {
@@ -71,7 +71,7 @@
         "version": "0.79"
       },
       "add_tags_to_OT_word_table.py": {
-        "sha256": "0761e45e5b1f708e76f0da4b3b3bc1f736e37be26e5c98445545f046a8dc045a",
+        "sha256": "7a0a7130bbc20de80ea2d0c23193bec5a3e17d480ee5a40b7f1fb68b0f92d528",
         "version": "0.27"
       },
       "extract_glossed_OSHB_OT_to_ESFM.py": {
@@ -98,7 +98,7 @@
       }
     },
     "source_repositories": {
-      "Forked/OS-morphhb": {
+      "ExternalPrograms/OS-morphhb": {
         "patterns": [
           "wlc/*.xml"
         ],
@@ -106,7 +106,7 @@
         "input_sha256": "c64861c1a79fa501028c487ee683d58c8ac0e81bccce383e9793d49883bfe5ae",
         "checkout_commit": "db6c5c9b46b8f39346f10915ddb1a70dcd429901"
       },
-      "Forked/macula-hebrew": {
+      "ExternalPrograms/macula-hebrew": {
         "patterns": [
           "WLC/nodes/*.xml"
         ],
@@ -120,12 +120,12 @@
         ],
         "input_file_count": 1,
         "input_sha256": "904b2a2dde14e4fa04f3294848fb279499ce6d8d0c91588742afa76b743cad91",
-        "checkout_commit": "db5244c2f339087ebe5b370ffccb4d8563ae688b"
+        "checkout_commit": "10bbb15a1504ca9757cb6495e2dd4293c940590c"
       }
     },
     "tools": {
       "BibleOrgSys": {
-        "version": "0.9.7",
+        "version": "0.16.1",
         "version_source": "BibleOrgSys/pyproject.toml"
       },
       "BibleTransliterations": {
@@ -134,7 +134,7 @@
       },
       "ScriptedBibleEditor": {
         "version": "0.8.3",
-        "sha256": "3bc4eb246ade8a603bb601f846ff65d6489b2f50ed297e72e85b20899e081bf2"
+        "sha256": "153005a3716889bf808d66196e3dc3f0558144c007a90c7646c71b0b5580e7db"
       }
     },
     "files": {
@@ -173,5 +173,5 @@
       }
     }
   },
-  "metadata_generator_version": "1.0.1"
+  "metadata_generator_version": "1.0.2"
 }

@@ -21,7 +21,7 @@
     "source_repositories": {},
     "tools": {
       "BibleOrgSys": {
-        "version": "0.9.7",
+        "version": "0.16.1",
         "version_source": "BibleOrgSys/pyproject.toml"
       },
       "BibleTransliterations": {
@@ -50,5 +50,5 @@
       }
     }
   },
-  "metadata_generator_version": "1.0.1"
+  "metadata_generator_version": "1.0.2"
 }

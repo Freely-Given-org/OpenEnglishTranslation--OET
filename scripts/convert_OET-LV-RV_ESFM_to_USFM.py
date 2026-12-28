@@ -44,6 +44,7 @@ CHANGELOG:
     2026-09-14 Add warning about editing exported file
     2026-09-26 Handle new ! (alternate name) \\add format
     2026-11-25 Remove all four OET-RV line-start characters (≈ ^ → ⇔) after any paragraph marker and/or verse number
+    2026-12-27 Handle $ (updated measure) \\add format, and stop if any unknown \\add format character is left
 """
 from pathlib import Path
 import re
@@ -54,10 +55,10 @@ from BibleOrgSys.BibleOrgSysGlobals import vPrint, fnPrint, dPrint, BOOKLIST_OT3
 import bos_books_codes_py
 
 
-LAST_MODIFIED_DATE = '2026-11-25' # by RJH
+LAST_MODIFIED_DATE = '2026-12-27' # by RJH
 SHORT_PROGRAM_NAME = "convert_OET-LV-RV_ESFM_to_USFM"
 PROGRAM_NAME = "Convert OET LV & RV ESFM files to USFM"
-PROGRAM_VERSION = '0.72'
+PROGRAM_VERSION = '0.73'
 PROGRAM_NAME_VERSION = f'{SHORT_PROGRAM_NAME} v{PROGRAM_VERSION}'
 
 DEBUGGING_THIS_MODULE = False
@@ -80,6 +81,9 @@ ESFMNakedChapterRegex = re.compile( '\\\\c ([1-9][0-9]{0,2})\n\\\\v ', re.MULTIL
 # The OET-RV line-start characters (see above), after any paragraph/poetry marker and/or verse number
 #   Group 1 is the part of the line to keep (a line can't start with an '\\add ≈' or '\\add ^' span)
 lineStartCharacterRegex = re.compile( r'^((?:\\(?!add )[a-z]+[0-9]* )?(?:\\v [0-9]+\S* )?)[≈^→⇔]', re.MULTILINE )
+# After the known format characters have been removed, an \\add span should only start with a letter, digit, or normal punctuation (or 😀)
+#   so anything else is probably a new format character that needs to be handled below
+leftoverAddFormatRegex = re.compile( r'\\\+?add [^\w\s\\(),.;:‘’“”—–/😀-][^\\\n]{0,30}' )
 def main():
     """
     Main program to handle command line parameters and then run what they want.
@@ -134,6 +138,7 @@ def main():
                 assert '\\add ^' not in adjText, f"OET-LV {BBB} {adjText} UNEXPECTED ^" # TODO: Why???
                 assert '\\add ≈' not in adjText, f"OET-LV {BBB} {adjText} UNEXPECTED ≈"
                 assert '\\add !' not in adjText, f"OET-LV {BBB} {adjText} UNEXPECTED !"
+                assert '\\add $' not in adjText, f"OET-LV {BBB} {adjText} UNEXPECTED $"
             adjText = ( adjText
                             .replace( '\\add ?', '\\add ' ).replace( '\\+add ?', '\\+add ' ) # This one always comes first if there's two
                             .replace( '\\add +', '\\add ' ).replace( '\\+add +', '\\+add ' )
@@ -150,6 +155,7 @@ def main():
                             .replace( '\\add ^', '\\add ' ).replace( '\\+add ^', '\\+add ' )
                             .replace( '\\add ≈', '\\add ' ).replace( '\\+add ≈', '\\+add ' )
                             .replace( '\\add !', '\\add ' ).replace( '\\+add !', '\\+add ' )
+                            .replace( '\\add $', '\\add ' ).replace( '\\+add $', '\\+add ' )
                             .replace( '\\untr ', '' ).replace( '\\untr*', '' )
                         )
             if VV == 'LV': # remove LV specialised version of USFM \\add fields
@@ -189,6 +195,8 @@ def main():
                         newLines.append( line )
                 # assert not inESB
                 adjText = '\n'.join( newLines )
+            if (leftoverAddFormats := leftoverAddFormatRegex.findall( adjText )):
+                raise ValueError( f"OET-{VV} {BBB} has {len(leftoverAddFormats):,} unknown \\add format character(s) left: {leftoverAddFormats[:5]}" )
             if wordDeleteCount or esbCount or adjText!=vvESFMText:
                 if esbCount:
                     if (DEBUGGING_THIS_MODULE) or BibleOrgSysGlobals.verbosityLevel >= 2:

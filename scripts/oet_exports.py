@@ -51,7 +51,7 @@ def render_entries(verseData, VV, BBB):
         elif marker == 'q3': verseText += '₃ ' + cleanText
         elif marker == 'q4': verseText += '₄ ' + cleanText
         elif marker == 'm': verseText += '§ ' + cleanText
-        elif marker == 'mi': verseText = f'{verseText}{cleanText}'
+        elif marker in ('mi','mi1','mi2'): verseText = f'{verseText}{cleanText}'
         elif marker == 'pi1': verseText = f'{verseText}{cleanText}'
         elif marker == 'li1': verseText = f'{verseText}{cleanText}'
         elif marker == 'li2': verseText = f'{verseText}{cleanText}'
