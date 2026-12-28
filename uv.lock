@@ -8,7 +8,7 @@ source = { editable = "../BibleTransliterations/Rust" }
 
 [[package]]
 name = "bibleorgsys"
-version = "0.3.6"
+version = "0.16.1"
 source = { editable = "../BibleOrgSys" }
 dependencies = [
     { name = "bibleorgsys-rust" },
@@ -28,7 +28,12 @@ requires-dist = [
 ]
 
 [package.metadata.requires-dev]
-dev = [{ name = "ty", specifier = ">=0.0.18" }]
+dev = [
+    { name = "lxml", specifier = ">=6.0" },
+    { name = "pytest", specifier = ">=9.0" },
+    { name = "rnc2rng", specifier = ">=2.7" },
+    { name = "ty", specifier = ">=0.0.18" },
+]
 
 [[package]]
 name = "bibleorgsys-rust"
