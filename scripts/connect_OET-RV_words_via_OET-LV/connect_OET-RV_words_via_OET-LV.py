@@ -270,6 +270,7 @@ CHANGELOG:
     2026-12-12 Assert that OET-LV and OET-RV footnote '\\fr' and cross-reference '\\xo' origin references
         match the chapter:verse where the note actually is (see assertNoteOriginsMatch()),
         as BOS only logs these when loading (and they're easily missed when loading from pickles)
+    2026-12-29 Get the word numbers from BOS getTextWithWordNumbers(), because getCleanText() is going to lose them
 
 """
 from gettext import gettext as _
@@ -303,10 +304,10 @@ import bos_books_codes_py
 from bible_transliterations import transliterate_Hebrew, transliterate_Greek
 
 
-LAST_MODIFIED_DATE = '2026-12-12'
+LAST_MODIFIED_DATE = '2026-12-29'
 SHORT_PROGRAM_NAME = "connect_OET-RV_words_via_OET-LV"
 PROGRAM_NAME = "Connect OET-RV words to OET-LV word numbers"
-PROGRAM_VERSION = '2.4.0'
+PROGRAM_VERSION = '2.4.1'
 PROGRAM_NAME_VERSION = f'{SHORT_PROGRAM_NAME} v{PROGRAM_VERSION}'
 
 DEBUGGING_THIS_MODULE = False
@@ -1385,7 +1386,7 @@ def check_OET_RV_Verse(BBB:str, c:int, v:int, rvEntryList, lvEntryList) -> None:
     Excluded additions have already been cleaned from the live RV text.
     """
     allowed = {int(match[1:]) for entry in lvEntryList if entry.getMarker() in ('v~', 'd')
-               for match in wordLinkRegex.findall(entry.getCleanText())}
+               for match in wordLinkRegex.findall(entry.getTextWithWordNumbers())}
     invalid = {number for token in getLiveRVTokens(BBB, c, v)
                if token.number is not None and token.code not in UNLINKED_ADD_CODES
                for number in (token.number, *token.extra_numbers) if number not in allowed}
@@ -1404,7 +1405,7 @@ def summariseVerseAlignment(BBB, c, v, lvEntries):
     return dict(chapter=c, verse=v, **state.alignmentPassages[c, v].metadata(),
                 words=len(words), linked=sum('¦' in w for w in words),
                 rv=nonTextSpanRegex.sub('', rvText),
-                lv=' '.join(e.getCleanText() for e in lvEntries if e.getMarker() in ('v~', 'd')),
+                lv=' '.join(e.getTextWithWordNumbers() for e in lvEntries if e.getMarker() in ('v~', 'd')),
                 unlinked=[dict(word=t.text, code=t.code) for t in getLiveRVTokens(BBB,c,v)
                           if t.number is None and t.code not in UNLINKED_ADD_CODES])
 
@@ -1431,7 +1432,7 @@ def connect_OET_RV_Verse(BBB:str, c:int, v:int, rvEntryList, lvEntryList) -> Tup
     passage. Live RV lines retain add markers and occurrence offsets, unlike
     parsed clean text. Return inserted word-link and nomina-sacra counts.
     """
-    lvText = ' '.join(entry.getCleanText().replace('+', '') for entry in lvEntryList
+    lvText = ' '.join(entry.getTextWithWordNumbers().replace('+', '') for entry in lvEntryList
                       if entry.getMarker() in ('v~', 'd'))
     rvText = getLiveRVVerseText(BBB, c, v)
     if not rvText or not lvText:

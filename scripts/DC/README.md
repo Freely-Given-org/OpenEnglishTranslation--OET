@@ -55,8 +55,8 @@ the BOS LV profile still lacks DC, so all DC passages are reported as unlinked;
 the existing RV DC profile does not establish the LV source boundaries.
 
 The build uses the existing NT dependency `bible-transliterations`, calling its
-`transliterate_Greek` function directly. The makefile uses `scripts/.venv/bin/python`
-when present, otherwise the project's existing `uv run python` setup. Override
+`transliterate_Greek` function directly. The makefile uses `uv run python`, like the
+other steps. Override
 `DC_PYTHON` with another interpreter that has that dependency if needed. Source
 downloads themselves still use only the Python standard library.
 The DC target also depends on the same ScriptedBibleEditor executable as OT/NT;
@@ -68,8 +68,8 @@ The direct commands below require that executable to have been built already.
 make -C scripts DC_sources
 
 # Explicitly offline build/check, independent of the current working directory:
-scripts/.venv/bin/python scripts/build_OET-LV_DC.py build
-scripts/.venv/bin/python scripts/build_OET-LV_DC.py check
+uv run --offline --project scripts python scripts/build_OET-LV_DC.py build
+uv run --offline --project scripts python scripts/build_OET-LV_DC.py check
 ```
 
 `fetch` alone uses the network. A normal `make LV_DC` verifies the cache and only

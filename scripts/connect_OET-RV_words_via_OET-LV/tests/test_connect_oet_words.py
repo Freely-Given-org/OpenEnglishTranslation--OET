@@ -49,7 +49,8 @@ class BookPassTests(unittest.TestCase):
         def mapped_passage(source, refs, **kwargs):
             mapping = get_default_mapping_engine().convert('eng', 'org', refs)
             entries = [SimpleNamespace(getMarker=lambda: 'v~',
-                                       getCleanText=lambda: 'bread¦1 Beth¦2 El¦3')]
+                                       getCleanText=lambda: 'bread Beth El',
+                                       getTextWithWordNumbers=lambda: 'bread¦1 Beth¦2 El¦3')]
             return SimpleNamespace(mapping=mapping, portions=[SimpleNamespace(
                 reference=refs[0][:3], entries=entries)])
         return SimpleNamespace(
@@ -202,7 +203,7 @@ class SegmentTests(unittest.TestCase):
 
 class MatchingOrderTests(unittest.TestCase):
     def test_all_matching_goes_through_one_selection_boundary(self):
-        entries = [SimpleNamespace(getMarker=lambda: 'v~', getCleanText=lambda: 'head¦1 tail¦2')]
+        entries = [SimpleNamespace(getMarker=lambda: 'v~', getTextWithWordNumbers=lambda: 'head¦1 tail¦2')]
         for reverse in (False, True):
             with self.subTest(reverse=reverse), \
                  patch.object(connect, 'getLiveRVVerseText', return_value=('⇔' if reverse else '')+'head tail'), \
@@ -403,7 +404,7 @@ class EditingTests(unittest.TestCase):
     def test_range_check_uses_live_text_after_addition_cleanup(self):
         self.book(r'\c 1', r'\v 1 she¦1 \add >person¦99\add* went¦2')
         def entry(text):
-            return SimpleNamespace(getMarker=lambda:'v~', getCleanText=lambda:text)
+            return SimpleNamespace(getMarker=lambda:'v~', getTextWithWordNumbers=lambda:text)
         rv_entries = [entry('she¦1 >person¦99 went¦2')]
         lv_entries = [entry('she¦1 went¦2')]
         connect.removeWordNumbersInUnlinkedAddSpans('test',connect.state.rvESFMLines)

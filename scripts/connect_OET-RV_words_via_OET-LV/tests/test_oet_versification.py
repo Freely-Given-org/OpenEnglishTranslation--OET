@@ -44,7 +44,7 @@ class VersificationTests(unittest.TestCase):
         return passages, skipped
 
     def text(self, passage):
-        return ' '.join(e.getCleanText() for e in passage.lv_entries if e.getMarker() in ('v~', 'd'))
+        return ' '.join(e.getTextWithWordNumbers() for e in passage.lv_entries if e.getMarker() in ('v~', 'd'))
 
     def test_dc_links_follow_an_explicit_mapping_not_equal_verse_labels(self):
         engine = VersificationMappingEngine({'maxVerses': {'TOB': [2]}}, {

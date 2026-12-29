@@ -109,7 +109,7 @@ class MappingTests(unittest.TestCase):
         self.assertEqual(passage.absent_source_references,(ref('NEH',7,68),))
         self.assertEqual(passage.native_references,(ref('NEH',7,67),ref('NEH',7,68)))
         self.assertEqual(passage.mapping.requested_references,refs)
-        self.assertIn('camels¦22',' '.join(e.getCleanText() for p in passage.portions for e in p.entries))
+        self.assertIn('camels¦22',' '.join(e.getTextWithWordNumbers() for p in passage.portions for e in p.entries))
         with self.assertRaises(VersificationMappingError):
             bible.getMappedPassage('not-a-profile',refs,allowAbsent=True)
         self.assertIn('alignment unavailable',scripture_link('KJV','OET-LV','NEH','7','68','Neh 7:68'))

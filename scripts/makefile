@@ -176,7 +176,7 @@ RV: $(RV_HTML) $(RV_titles_table)
 # occurrence glosses. All 17 books share stable DC word numbers. This stage does
 # not add unreviewed lexical glosses to the existing HTML/USFM/VREF exports.
 # A cached, checksum-pinned build is offline; only missing source files download.
-DC_PYTHON ?= $(if $(wildcard .venv/bin/python),.venv/bin/python,$(UVrun) python)
+DC_PYTHON ?= $(UVrun) python
 .PHONY: LV_DC LV_DC_files DC_sources check_DC
 DC_sources: build_OET-LV_DC.py DC/source_manifest.json
 	@$(DC_PYTHON) build_OET-LV_DC.py fetch
