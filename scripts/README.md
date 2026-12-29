@@ -153,6 +153,16 @@ See [DC/README.md](DC/README.md) for sources, coverage, and the editing workflow
 
 - ./convert_OET-LV_to_simple_HTML.py # USFM files ➔ simple HTML (incl. index) files
 
+## OET markers
+
+As well as [ESFM](https://github.com/Freely-Given-org/ESFM), our source files use these custom markers.
+(USFM reserves markers starting with `z` for custom use.)
+They're all removed from our USFM exports.
+
+- `\zuntr …\zuntr*` (OET-LV): an original word that's not normally translated, e.g., `\zuntr DOM\zuntr*`. (It was `\untr` before 29-12-2026.)
+- `\zalt_s1 …` (OET-RV): additional section headings from other translations, or at a different place, separated by semicolons. Also `\zalt_s2`, `\zalt_s3`, `\zalt_r`, and `\zalt_d`. They're used in the OpenBibleData section lists. (They were `\rem /s1`, etc. before 29-12-2026.)
+- `\z0` to `\z5`, `\zr`, `\z1hilite …\z1hilite*`, etc. (OET-RV): colours for parallel lines in poetry.
+
 ## To Do
 
 Although the above scripts form plain-text USFM and HTML files,

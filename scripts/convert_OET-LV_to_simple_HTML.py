@@ -27,6 +27,7 @@ CHANGELOG:
     2025-12-08 Add character marker checks incl. nesting order
     2026-04-14 Handle /ie markers
     2026-05-08 Upgraded to bos_books_codes_py
+    2026-12-29 Rename the \\untr (untranslated word) marker to \\zuntr, because USFM reserves \\z… for custom markers
 """
 from gettext import gettext as _
 from typing import List, Tuple, Set, Optional
@@ -50,10 +51,10 @@ import bos_books_codes_py
 from bible_transliterations import transliterate_Greek
 
 
-LAST_MODIFIED_DATE = '2026-10-22' # by RJH
+LAST_MODIFIED_DATE = '2026-12-29' # by RJH
 SHORT_PROGRAM_NAME = "Convert_OET-LV_to_simple_HTML"
 PROGRAM_NAME = "Convert OET-LV ESFM to simple HTML"
-PROGRAM_VERSION = '0.90'
+PROGRAM_VERSION = '0.91'
 PROGRAM_NAME_VERSION = f'{SHORT_PROGRAM_NAME} v{PROGRAM_VERSION}'
 
 DEBUGGING_THIS_MODULE = False
@@ -133,7 +134,7 @@ span.dom { color:Gainsboro; }
 span.schwa { font-size:0.75em; }
 span.nominaSacra { font-weight:bold; }
 span.nd { font-weight:bold; }
-span.untr { font-size:0.8em; color:grey; text-decoration:line-through; }
+span.zuntr { font-size:0.8em; color:grey; text-decoration:line-through; }
 
 p.rem { font-size:0.8em; color:grey; }
 p.id + p.rem, p.rem + p.rem { margin-top:-1.1em; }
@@ -963,7 +964,7 @@ def convert_ESFM_to_simple_HTML( BBB:str, usfm_text:str, word_table:Optional[Lis
     # Add our various spans to special text features
     book_html = book_html.replace( '\\nd ', '<span class="nominaSacra">' ).replace( '\\nd*', '</span>' ) \
                 .replace( '\\sup ', '<sup>' ).replace( '\\sup*', '</sup>' ) \
-                .replace( '\\untr ', '<span class="untr">' ).replace( '\\untr*', '</span>' ) # untranslated words
+                .replace( '\\zuntr ', '<span class="zuntr">' ).replace( '\\zuntr*', '</span>' ) # untranslated words
     assert '\\add -' not in book_html
     # .replace( '\\add ¿', '<span class="unusedArticle">' ) \
     book_html = book_html.replace( '\\add +', '<span class="addArticle">' ) \
@@ -985,9 +986,9 @@ def convert_ESFM_to_simple_HTML( BBB:str, usfm_text:str, word_table:Optional[Lis
     # count = 0
     searchStartIndex = 0
     for _safetyCount in range( 1000 ):
-        ix = book_html.find( '<span class="untr"><a title="', searchStartIndex )
+        ix = book_html.find( '<span class="zuntr"><a title="', searchStartIndex )
         if ix == -1: break # all done
-        ixEnd = book_html.index( '"><', ix+29 )
+        ixEnd = book_html.index( '"><', ix+30 )
         book_html = f'{book_html[:ixEnd]} (untranslated){book_html[ixEnd:]}'
         # count += 1
         searchStartIndex = ixEnd + 5

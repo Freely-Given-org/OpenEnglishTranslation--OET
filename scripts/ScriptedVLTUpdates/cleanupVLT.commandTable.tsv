@@ -18,25 +18,25 @@ Tags	IBooks	EBooks	IMarkers	EMarkers	IRefs	ERefs	PreText	SCase	Search	PostText	R
 
 #										NOTE: Some untranslated words have already been put back into OET-LV_NT_word_table.10columns.tsv by extract_VLT_NT_to_ESFM.py
 #											They will already be something like '¬the' or '¬of_the'
-									¬the¦			 \untr the¦\untr*	tagUnusedArticles	Mark untranslated Greek articles with this (non-standard USFM)
-									¬The¦			 \untr The¦\untr*	tagUnusedCapsArticles	Mark untranslated Greek articles with this (non-standard USFM)
-									¬which¦			 \untr which¦\untr*	tagUnusedRelativeArticles	Mark untranslated Greek articles with this (non-standard USFM)
-									¬Which¦			 \untr Which¦\untr*	tagUnusedCapsRelativeArticles	Mark untranslated Greek articles with this (non-standard USFM)
-#									¬of_the¦			 \untr of_the¦\untr*	tagUnusedGenitiveArticles	Mark untranslated Greek articles with this (non-standard USFM)
-#									¬to/from_the¦			 \untr to/from_the¦\untr*	tagUnusedDativeArticles	Mark untranslated Greek articles with this (non-standard USFM)
-									¬that¦			 \untr that¦\untr*	tagUnusedThat	Mark untranslated Greek words with this (non-standard USFM)
-									¬That¦			 \untr That¦\untr*	tagCapsUnusedThat	Mark untranslated Greek words with this (non-standard USFM)
-									¬if¦			 \untr if¦\untr*	tagUnusedConditionals	Mark untranslated Greek words with this (non-standard USFM)
-									¬wishfully¦			 \untr wishfully¦\untr*	tagUnusedOptatives	Mark untranslated Greek words with this (non-standard USFM)
-									¬not/lest¦			 \untr not/lest¦\untr*	tagUnusedWords	Mark untranslated Greek words with this (non-standard USFM)
-									¬or/than¦			 \untr or/than¦\untr*	tagUnusedWords	Mark untranslated Greek words with this (non-standard USFM)
-									¬who/which/what/that¦			 \untr who/which/what/that¦\untr*	tagUnusedWords	Mark untranslated Greek words with this (non-standard USFM)
-									¬no/not¦			 \untr no/not¦\untr*	tagUnusedNegatives	Mark untranslated Greek words with this (non-standard USFM)
-									¬down/against/according_to¦			 \untr down/against/according¦_to¦\untr*	tagUnusedWords	Mark untranslated Greek words with this (non-standard USFM)
-									¬and/both¦			 \untr and/both¦\untr*	tagUnusedConjunctions	Mark untranslated Greek words with this (non-standard USFM)
-									¬/anxiety/¦			 \untr /anxiety/¦\untr*	tagUnusedParticles	Mark untranslated Greek words with this (non-standard USFM)
-									¬neither/nor¦			 \untr neither/nor¦\untr*	tagUnusedWords	Mark untranslated Greek words with this (non-standard USFM)
-#									-¦			 \untr ¬¦XXXXXX\untr*	tagUnusedWords	SHOULDN'T EVER OCCUR Mark untranslated Greek words with this (non-standard USFM)
+									¬the¦			 \zuntr the¦\zuntr*	tagUnusedArticles	Mark untranslated Greek articles with this (non-standard USFM)
+									¬The¦			 \zuntr The¦\zuntr*	tagUnusedCapsArticles	Mark untranslated Greek articles with this (non-standard USFM)
+									¬which¦			 \zuntr which¦\zuntr*	tagUnusedRelativeArticles	Mark untranslated Greek articles with this (non-standard USFM)
+									¬Which¦			 \zuntr Which¦\zuntr*	tagUnusedCapsRelativeArticles	Mark untranslated Greek articles with this (non-standard USFM)
+#									¬of_the¦			 \zuntr of_the¦\zuntr*	tagUnusedGenitiveArticles	Mark untranslated Greek articles with this (non-standard USFM)
+#									¬to/from_the¦			 \zuntr to/from_the¦\zuntr*	tagUnusedDativeArticles	Mark untranslated Greek articles with this (non-standard USFM)
+									¬that¦			 \zuntr that¦\zuntr*	tagUnusedThat	Mark untranslated Greek words with this (non-standard USFM)
+									¬That¦			 \zuntr That¦\zuntr*	tagCapsUnusedThat	Mark untranslated Greek words with this (non-standard USFM)
+									¬if¦			 \zuntr if¦\zuntr*	tagUnusedConditionals	Mark untranslated Greek words with this (non-standard USFM)
+									¬wishfully¦			 \zuntr wishfully¦\zuntr*	tagUnusedOptatives	Mark untranslated Greek words with this (non-standard USFM)
+									¬not/lest¦			 \zuntr not/lest¦\zuntr*	tagUnusedWords	Mark untranslated Greek words with this (non-standard USFM)
+									¬or/than¦			 \zuntr or/than¦\zuntr*	tagUnusedWords	Mark untranslated Greek words with this (non-standard USFM)
+									¬who/which/what/that¦			 \zuntr who/which/what/that¦\zuntr*	tagUnusedWords	Mark untranslated Greek words with this (non-standard USFM)
+									¬no/not¦			 \zuntr no/not¦\zuntr*	tagUnusedNegatives	Mark untranslated Greek words with this (non-standard USFM)
+									¬down/against/according_to¦			 \zuntr down/against/according¦_to¦\zuntr*	tagUnusedWords	Mark untranslated Greek words with this (non-standard USFM)
+									¬and/both¦			 \zuntr and/both¦\zuntr*	tagUnusedConjunctions	Mark untranslated Greek words with this (non-standard USFM)
+									¬/anxiety/¦			 \zuntr /anxiety/¦\zuntr*	tagUnusedParticles	Mark untranslated Greek words with this (non-standard USFM)
+									¬neither/nor¦			 \zuntr neither/nor¦\zuntr*	tagUnusedWords	Mark untranslated Greek words with this (non-standard USFM)
+#									-¦			 \zuntr ¬¦XXXXXX\zuntr*	tagUnusedWords	SHOULDN'T EVER OCCUR Mark untranslated Greek words with this (non-standard USFM)
 
 # Punctuation and spaces
 #				id					 -¦ 			 	removeHyphenSpaces	Remove hyphen (untranslated article) surrounded by spaces
@@ -63,11 +63,11 @@ l									  			 	reduceDoubleSpaces	Reduce double spaces in entire file
 									 the these			 these
 
 # Doubled articles from upstream VLT (Greek article plus a gloss that also adds an article, e.g., MAT 28:16 'the ˓the˒ eleven')
-#   Applied after tagUnusedArticles so '\untr the¦…\untr*' is never matched. Should become no-ops once fixed upstream.
+#   Applied after tagUnusedArticles so '\zuntr the¦…\zuntr*' is never matched. Should become no-ops once fixed upstream.
 									 the¦ \add +the\add*_			 the¦ 	removeDoubledAddedThe	e.g., MAT 28:16, ACT 3:13
 									_the¦ \add +the\add*_			_the¦ 	removeDoubledAddedThe2	e.g., ACT 15:11 of_the the Lord
 									 the¦ \add +a\add*_			 the¦ 	removeAddedAAfterThe	ACT 16:22
 									 the¦ \add +an\add*_			 the¦ 	removeAddedAnAfterThe	ACT 20:32
-									 the¦ the¦ 			 the¦ \untr the¦\untr* 	untrSecondAttributiveArticle	Article–noun–article–adjective reordered without ¬, e.g., MAT 8:12 the the outer darkness
-									_the¦ the¦ 			_the¦ \untr the¦\untr* 	untrSecondAttributiveArticle2	LUK 8:29 to_the the spirit
+									 the¦ the¦ 			 the¦ \zuntr the¦\zuntr* 	untrSecondAttributiveArticle	Article–noun–article–adjective reordered without ¬, e.g., MAT 8:12 the the outer darkness
+									_the¦ the¦ 			_the¦ \zuntr the¦\zuntr* 	untrSecondAttributiveArticle2	LUK 8:29 to_the the spirit
 									\add +a\add*_ \add +a\add*_			\add +a\add*_ 	removeDoubledAddedA	Split gloss doubles 'a', e.g., MAT 27:32, LUK 10:38

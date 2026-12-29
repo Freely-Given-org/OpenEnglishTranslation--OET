@@ -46,6 +46,8 @@ CHANGELOG:
     2026-11-25 Remove all four OET-RV line-start characters (≈ ^ → ⇔) after any paragraph marker and/or verse number
     2026-12-27 Handle $ (updated measure) \\add format, and stop if any unknown \\add format character is left
     2026-12-28 Also write USFM files with Strong's numbers into exportedFiles/strongsUSFM/
+    2026-12-29 Rename the \\untr (untranslated word) marker to \\zuntr, because USFM reserves \\z… for custom markers
+                    and the additional headings are now \\zalt_s1, etc. instead of \\rem /s1, etc.
 """
 from pathlib import Path
 import re
@@ -56,10 +58,10 @@ from BibleOrgSys.BibleOrgSysGlobals import vPrint, fnPrint, dPrint, BOOKLIST_OT3
 import bos_books_codes_py
 
 
-LAST_MODIFIED_DATE = '2026-12-28' # by RJH
+LAST_MODIFIED_DATE = '2026-12-29' # by RJH
 SHORT_PROGRAM_NAME = "convert_OET-LV-RV_ESFM_to_USFM"
 PROGRAM_NAME = "Convert OET LV & RV ESFM files to USFM"
-PROGRAM_VERSION = '0.74'
+PROGRAM_VERSION = '0.75'
 PROGRAM_NAME_VERSION = f'{SHORT_PROGRAM_NAME} v{PROGRAM_VERSION}'
 
 DEBUGGING_THIS_MODULE = False
@@ -216,7 +218,7 @@ def cleanESFMText( VV:str, BBB:str, adjText:str ) -> str:
                     .replace( '\\add ≈', '\\add ' ).replace( '\\+add ≈', '\\+add ' )
                     .replace( '\\add !', '\\add ' ).replace( '\\+add !', '\\+add ' )
                     .replace( '\\add $', '\\add ' ).replace( '\\+add $', '\\+add ' )
-                    .replace( '\\untr ', '' ).replace( '\\untr*', '' )
+                    .replace( '\\zuntr ', '' ).replace( '\\zuntr*', '' )
                 )
     if VV == 'LV': # remove LV specialised version of USFM \\add fields
         adjText = adjText.replace( '\\add ¿\\add*', '' ) # Remove those added hyphens
@@ -235,7 +237,7 @@ def cleanESFMText( VV:str, BBB:str, adjText:str ) -> str:
         inESB = False
         newLines = []
         for line in adjText.split( '\n' ):
-            if line.startswith( '\\rem /' ): # our additional section headings, etc.
+            if line.startswith( '\\zalt_' ): # our additional section headings, etc.
                 continue # drop these
             if line == '\\ie': # introduction end
                 newLines.append( '\\rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.' )
