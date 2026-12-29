@@ -12,6 +12,7 @@ import tempfile
 import unittest
 from unittest.mock import MagicMock, Mock, patch
 from BibleOrgSys.Reference.BibleVersificationMappings import get_default_mapping_engine
+from bible_organisational_system import InternalBibleEntryList
 
 CONNECTOR_DIR = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(CONNECTOR_DIR))
@@ -178,14 +179,17 @@ class SegmentTests(unittest.TestCase):
             bibles = [MagicMock() for _ in sources]
             for (segment, _), bible in zip(sources, bibles):
                 filename = f'OET-LV_{segment}_word_table.tsv'
-                bible.books = {dict(OT='RUT', DC='TOB', NT='MRK')[segment]: True}
+                bible.books = {dict(OT='RUT', DC='TOB', NT='MRK')[segment]:
+                                   SimpleNamespace(_processedFlag=True, _processedLines=InternalBibleEntryList())}
                 bible.__getitem__.return_value = SimpleNamespace(ESFMWordTableFilename=filename)
                 bible.ESFMWordTables = {filename: [
                     'Ref\tMorphology\tGlossStatus\tOETGlossWords', f'{segment}\tN-NSM\teditorial\tbread']}
+            rv = MagicMock()
             options = SimpleNamespace(books=None, report=None, dry_run=True, output_dir=None)
             with patch.object(connect, 'state', connect.State()), \
                  patch.object(connect, 'alignmentSources', return_value=sources), \
-                 patch.object(connect, 'loadAlignmentBible', side_effect=[MagicMock(), *bibles]), \
+                 patch.object(connect, 'loadAlignmentBible', side_effect=[rv, *bibles]), \
+                 patch.object(connect, 'assertNoteOriginsMatch', wraps=connect.assertNoteOriginsMatch) as checkNotes, \
                  patch.object(connect, 'loadOETRVNameTable'), \
                  patch.object(connect, 'loadHebGrkNameTables'), \
                  patch.object(connect, 'loadOETRVWordPhraseTable'), \
@@ -195,6 +199,7 @@ class SegmentTests(unittest.TestCase):
                  patch.object(connect.BibleOrgSysGlobals, 'introduceProgram'), \
                  patch.object(connect.BibleOrgSysGlobals, 'commandLineArguments', options):
                 connect.main()
+                self.assertEqual([call.args[0] for call in checkNotes.call_args_list], [rv, *bibles])
                 self.assertEqual([call.args[-1] for call in run.call_args_list], ['OT', 'DC', 'NT'])
                 self.assertEqual({key: rows[1][0] for key, rows in connect.state.wordTable.items()},
                                  {'OT': 'OT', 'DC': 'DC', 'NT': 'NT'})
