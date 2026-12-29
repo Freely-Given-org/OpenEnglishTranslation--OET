@@ -1,0 +1,562 @@
+\id MIC - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.2.11
+\usfm 3.1
+\ide UTF-8
+\rem ESFM v0.7 MIC
+\rem WORDTABLE OET-LV_OT_word_table.tsv
+\h Mikah
+\toc1 Mikah (Micah)
+\toc2 Mikah
+\toc3 Mik
+\mt1 Mikah
+\mt2 (Micah)
+\is1 Introduction
+\ip The prophets Mikah/Micah and Yeshayah/Isaiah lived at the same time—Mikah came from a town in the southern Yehudah kingdom. God revealed to Mikah the coming destruction to Yehudah that had been prophesied by the prophet Amos concerning the northern kingdom. Yahweh would punish the people due to their disobedient actions and due to his anger over their biased court decisions, but the account of prophet Mikah also talks about a hopeful future.
+\ip Now there are famous prophecies included in this document : Yahweh’s announcement about ruling the entire world and bringing of peace/prosperity (4:1-4), the prophesying concerning the coming king from David’s descendants bringing of peace/prosperity (5:2-5a); and the vital command taught by prophet Mikah there to Yisrael: “[Yahweh] has told \add humanity\add* what is good, and what [he] requires from you: Act justly, love kindness, and walk humbly with your god.” (6:8)
+\iot Main components of this document
+\io1 The punishment of Yisrael and Yehudah \ior 1:1–3:12\ior*
+\io1 The arrival of promised teacher of Yisrael bringing good living \ior 4:1–5:15\ior*
+\io1 The warning and telling of hopefulness \ior 6:1–7:20\ior*
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
+\rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
+\c 1
+\p
+\v 1 This is \w Yahweh’s|strong="H3068"\w* \w message|strong="H1697"\w* \w that|strong="H834"\w* \w came|strong="H1961"\w* \w to|strong="H413"\w* \w Mikah|strong="H4318"\w* (from \w Morashet|strong="H4183"\w*) \w in the days of|strong="H3117"\w* \w Yehudah’s|strong="H3063"\w* \add \+w (Judah’s|strong="H3063"\+w*)\add* \w kings|strong="H4428"\w* \w Yotam|strong="H3147"\w* \add \+w (Jotham|strong="H3147"\+w*)\add*,\x + \xo 1:1: \xt 2Ki 15:32-38; 2Ch 27:1-9.\x* \w Ahaz|strong="H271"\w*,\x + \xo 1:1: \xt 2Ki 16:1-20; 2Ch 28:1-27.\x* and \w Hizkiyah|strong="H2396"\w* \add \+w (Hezekiah|strong="H2396"\+w*)\add*,\x + \xo 1:1: \xt 2Ki 18:1–20:21; 2Ch 29:1–32:33.\x* \w that|strong="H834"\w* \w he saw|strong="H2372"\w* concerning \w Shomron|strong="H8111"\w* \add \+w (Samaria|strong="H8111"\+w*)\add* \w and Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add*.
+\s1 Shomron and Yerushalem’s mourning
+\s4 Both kingdoms
+\q1
+\v 2 \w Listen|strong="H8085"\w*, \w all|strong="H3605"\w* you \w peoples|strong="H5971"\w*.
+\q1 Let the \w world|strong="H776"\w* and everything in it \w pay attention|strong="H7181"\w*.
+\q1 \w Let|strong="H1961"\w* \w my master|strong="H136"\w* \w Yahweh|strong="H3069"\w* be against you as \w a witness|strong="H5707"\w*,
+\q1 \w my master|strong="H136"\w* from his \add \+w sacred|strong="H6944"\+w*\add* \w temple|strong="H1964"\w*
+\q1
+\v 3 \w because|strong="H3588"\w* wow, \w Yahweh|strong="H3068"\w* \w comes out|strong="H3318"\w* \w of his place|strong="H4725"\w*.
+\q1 \w He will come down|strong="H3381"\w* \w and tread|strong="H1869"\w* \w on|strong="H5921"\w* \w the high places|strong="H1116"\w*\f + \fr 1:3 \ft Possibly referring to the pagan temples which were often constructed on hilltops.\f* of the \w earth|strong="H776"\w*.
+\q1
+\v 4 \w The mountains|strong="H2022"\w* \w will melt|strong="H4549"\w* \w under him|strong="H8478"\w*.
+\q1 \w The valleys|strong="H6010"\w* \w will break|strong="H1234"\w* apart,
+\q1 \w like wax|strong="H1749"\w* \add that’s near a\add* \w fire|strong="H784"\w*,
+\q1 like \add \+w waters|strong="H4325"\+w*\add* that are \w poured out|strong="H5064"\w* from \w a steep|strong="H4174"\w* place.
+\b
+\q1
+\v 5 \w All|strong="H3605"\w* \w that|strong="H2063"\w* is because of \w Ya’akov’s|strong="H3290"\w* \add \+w (Jacob’s|strong="H3290"\+w*)\add* disobedience,
+\q1 and because of \w the sins of|strong="H2403"\w* the \add \+w Israeli|strong="H1004,H3478"\+w* people\add*.
+\q1 What \w was|strong="H6588"\w* \w Ya’akov’s|strong="H3290"\w* transgression? \w Isn’t|strong="H3808"\w* it \w Shomron|strong="H8111"\w* \add \+w (Samaria|strong="H8111"\+w*)\add*?
+\q1 What \w is|strong="H1116"\w* \w Yehudah’s|strong="H3063"\w* \add \+w (Judah’s|strong="H3063"\+w*)\add* \w high|strong="H1116"\w* \add \+w place|strong="H1116"\+w*\add*? \w Isn’t|strong="H3808"\w* it \w Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add*?
+\q1
+\v 6 “\w I will make|strong="H7760"\w* \w Shomron|strong="H8111"\w* a \w heap of ruins|strong="H5856"\w* in \w the countryside|strong="H7704"\w*—
+\q1 a \w place|strong="H4302"\w* for \w planting|strong="H4302"\w* \add \+w vineyards|strong="H3754"\+w*\add*.
+\q1 \w Then I’ll pour|strong="H5064"\w* the \w stones|strong="H68"\w* \add from her buildings\add* \w down|strong="H5064"\w* into the \w valley|strong="H1516"\w*
+\q1 and \w I’ll uncover|strong="H1540"\w* her \w foundations|strong="H3247"\w*.
+\q1
+\v 7 \w All|strong="H3605"\w* her carved statues \w will be smashed|strong="H3807"\w* into pieces,
+\q1 \w and all|strong="H3605"\w* her wages \w will be burnt|strong="H8313"\w*.
+\q1 \add Yes,\add* \w I’ll|strong="H7760"\w* totally destroy \w all|strong="H3605"\w* her \w idols|strong="H6091"\w*.
+\q1 \w Since|strong="H3588"\w* \add she used \+w prostitutes’|strong="H2181"\+w* wages to pay for\add* them,
+\q1 the \add crushed pieces of\add* idols \w will|strong="H7725"\w* become prostitutes’ wages again.”
+\p
+\v 8 Because of \w that|strong="H2063"\w*, \w I’ll mourn|strong="H5594"\w* \w and wail|strong="H3213"\w*.
+\q1 \w I’ll go|strong="H3212"\w* \w barefoot|strong="H7758"\w* and undressed.
+\q1 \w I’ll|strong="H6213"\w* wail like the \w jackals|strong="H8577"\w*
+\q1 \w and mourn|strong="H60"\w* like owls
+\q1
+\v 9 \w because|strong="H3588"\w* her \add \+w wound|strong="H4347"\+w*\add* is \w incurable|strong="H605"\w*.
+\q1 Yes, \w it’s come|strong="H935"\w* \w to|strong="H5704"\w* \w Yehudah|strong="H3063"\w* \add \+w (Judah|strong="H3063"\+w*)\add*.
+\q1 \w It’s reached|strong="H5060"\w* \w the gate of|strong="H8179"\w* \w my people|strong="H5971"\w*—\add \+w reached|strong="H5060"\+w*\add* \w Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add*.
+\s1 War is coming to Yerushalem
+\s4 Southern kingdom
+\q1
+\v 10 \w Don’t|strong="H408"\w* \w tell|strong="H5046"\w* \w about|strong="H1036"\w* it \w in Gat|strong="H1661"\w*.
+\q1 \w Don’t|strong="H408"\w* weep \w at all|strong="H1058"\w*.
+\q1 I \w roll|strong="H6428"\w* myself in the \w dust|strong="H6083"\w* at Beyt-Le’afrah \add (the house of dust)\add*.
+\q1
+\v 11 \w Pass|strong="H5674"\w* by undressed and humiliated, \w inhabitants of|strong="H3427"\w* \w Shafir|strong="H8208"\w*.
+\q1 \w Don’t|strong="H3808"\w* \w come out|strong="H3318"\w*, \w inhabitants of|strong="H3427"\w* \w Tsa’anan|strong="H6630"\w*.
+\q1 \w Beyt|strong="H1018"\w*\w -Haetsel|strong="H1018"\w* mourns—its place to \w stand|strong="H5979"\w* is \w taken|strong="H3947"\w* \w from you|strong="H4480"\w*
+\q1
+\v 12 \w because|strong="H3588"\w* \w the inhabitants of|strong="H3427"\w* \w Marot|strong="H4796"\w* wait anxiously \w for good|strong="H2896"\w*,
+\q1 \w because|strong="H3588"\w* \w disaster|strong="H7451"\w* \w has come down|strong="H3381"\w* \w from|strong="H854"\w* \w Yahweh|strong="H3068"\w* to \w Yerushalem’s|strong="H3389"\w* \add \+w (Jerusalem’s|strong="H3389"\+w*)\add* \add \+w gates|strong="H8179"\+w*\add*.
+\q1
+\v 13 \w Harness|strong="H7573"\w* \w the chariot|strong="H4818"\w* to the team of \w horses|strong="H7409"\w*, \w inhabitants of|strong="H3427"\w* \w Lakish|strong="H3923"\w*.
+\q1 She was the \w beginning of|strong="H7225"\w* \w sin|strong="H2403"\w* \w for the daughter of|strong="H1323"\w* \w Tsiyon|strong="H6726"\w* \add \+w (Zion|strong="H6726"\+w*)\add*,
+\q1 \w because|strong="H3588"\w* \w Yisrael’s|strong="H3478"\w* \add \+w (Israel’s|strong="H3478"\+w*)\add* \w transgressions|strong="H6588"\w* \w were|strong="H4672"\w* \add first\add* \w found|strong="H4672"\w* in you.
+\q1
+\v 14 \w So|strong="H3651"\w* \w you’ll give|strong="H5414"\w* \w parting gifts|strong="H7964"\w* \w to|strong="H5921"\w* \w Moreshet|strong="H4182"\w*\w -Gat|strong="H4182"\w*.
+\q1 The \add town\add* of \w Akziv|strong="H392"\w* \w will deceive|strong="H391"\w* \w Yisrael’s|strong="H3478"\w* \w kings|strong="H4428"\w*.
+\b
+\q1
+\v 15 \w I will|strong="H935"\w* \w again|strong="H5750"\w* \w bring|strong="H935"\w* a \w conqueror|strong="H3423"\w* to you, \w inhabitants of|strong="H3427"\w* \w Mareshah|strong="H4762"\w*.
+\q1 \w Yisrael’s|strong="H3478"\w* \add best\add* \w will come|strong="H935"\w* \w to|strong="H5704"\w* \w Adulam|strong="H5725"\w*.
+\q1
+\v 16 \w Shave|strong="H1494"\w* your head
+\q1 and cut off your hair
+\q1 for \w the children|strong="H1121"\w* who you \w delight|strong="H8588"\w* in.
+\q1 \w Make|strong="H7337"\w* yourselves as \w bald|strong="H7139"\w* as \add \+w eagles|strong="H5404"\+w*\add*,
+\q1 \w because|strong="H3588"\w* \w they’ll|strong="H1540"\w* be \w taken|strong="H1540"\w* from you \add and\add* \w into exile|strong="H1540"\w*.
+\c 2
+\s1 Punishing the oppressors
+\q1
+\v 1 \w Woe to|strong="H1945"\w* \w those who plan|strong="H2803"\w* to do \add \+w wicked|strong="H205"\+w*\add* things—
+\q1 to \w those who do|strong="H6466"\w* \w evil|strong="H7451"\w* \w on|strong="H5921"\w* \w their beds|strong="H4904"\w*.
+\q1 \w They do it|strong="H6213"\w* in \w the morning|strong="H1242"\w* \w light|strong="H216"\w*
+\q1 \w because|strong="H3588"\w* they \add make use of their\add* \w power|strong="H410"\w*.
+\q1
+\v 2 They \add see \+w fields|strong="H7704"\+w* that they’d like\add* \w and seize them|strong="H1497"\w*,
+\q1 \w and houses|strong="H1004"\w* and they \add just\add* \w take them|strong="H5375"\w*.
+\q1 \w They’ll oppress|strong="H6231"\w* \w a man|strong="H1397"\w* \w and his household|strong="H1004"\w*—
+\q1 \add even\add* \add taking property handed down in the family\add*.
+\b
+\q1
+\v 3 Therefore \w Yahweh|strong="H3068"\w* \w says|strong="H559"\w*,
+\q1 “Listen, \w I’m|strong="H2005"\w* \w planning|strong="H2803"\w* to bring \w disaster|strong="H7451"\w* against \w this|strong="H2063"\w* \w clan|strong="H4940"\w*,
+\q1 \w which|strong="H834"\w* you \w won’t|strong="H3808"\w* \add be able to avoid\add*.
+\q1 You won’t \w walk|strong="H3212"\w* \add so\add* proudly,
+\q1 \w because|strong="H3588"\w* it’ll \w be a|strong="H6256"\w* \add terrible\add* \w time|strong="H6256"\w* \add for you all\add*.
+\q1
+\v 4 In \w that|strong="H1931"\w* \w day|strong="H3117"\w* \add \+w someone will|strong="H5375"\+w* sing\add* a song against \w you|strong="H5921"\w* all.
+\q1 and mourn with a song of \w wailing|strong="H5092"\w*,
+\q1 and \w say|strong="H559"\w*, ‘\w We’re|strong="H7703"\w* completely ruined.
+\q1 \add Yahweh\add* \w changes|strong="H4171"\w* \w my people’s|strong="H5971"\w* territory.
+\q1 \w How|strong="H349"\w* can \w he remove|strong="H4185"\w* \add the land\add* from me?
+\q1 He divides \w our fields|strong="H7704"\w* \w up|strong="H5375"\w* \add to give to\add* traitors.’ ”
+\b
+\q1
+\v 5 Therefore, there’ll be no \w one|strong="H7993"\w* in \w Yahweh’s|strong="H3068"\w* \w assembly|strong="H6951"\w*
+\q1 who’ll \add have authority\add* \add to measure you out any more land\add*.
+\b
+\q1
+\v 6 “\w Don’t|strong="H408"\w* \add tell us that\add*,”
+\q1 they \add \+w tell us|strong="H5197"\+w*\add*!
+\q1 “They shouldn’t \w preach|strong="H5197"\w* \w those|strong="H428"\w* \add things\add*—
+\q1 \add that sort of\add* \w disgrace|strong="H3639"\w* \w will|strong="H5253"\w* never \add happen to us\add*.”
+\q1
+\v 7 Do \add \+w Ya’akov’s|strong="H3290"\+w*\add* \add \+w (Jacob’s|strong="H3290"\+w*)\add* \add \+w descendants|strong="H1004"\+w*\add* \add really\add* \add \+w ask|strong="H559"\+w*\add*,
+\q1 “\w Is|strong="H7114"\w* \w Yahweh’s|strong="H3068"\w* \w spirit|strong="H7307"\w* \w impatient|strong="H7114"\w*?
+\q1 Are \w these|strong="H428"\w* \w his actions|strong="H4611"\w*?”
+\q1 \w Don’t|strong="H3808"\w* \w my words|strong="H1697"\w* \w do good|strong="H3190"\w* to anyone who \add obeys them\add*?
+\b
+\q1
+\v 8 Lately \w my people|strong="H5971"\w* have \w risen up|strong="H6965"\w* \add against me\add* like \w an enemy|strong="H341"\w*.
+\q1 \w You strip|strong="H6584"\w* the rich \w robe|strong="H8008"\w* \w off|strong="H6584"\w* those who are \add innocently\add* going past,
+\q1 \add like a soldier on the battlefield might have done to his enemy\add*.
+\q1
+\v 9 \w You’ve driven|strong="H1644"\w* our \add widows\add* \w out|strong="H1644"\w* of their \w pleasant|strong="H8588"\w* \add \+w houses|strong="H1004"\+w*\add*.
+\q1 \add \+w You’ve|strong="H3947"\+w* \+w forever|strong="H5769"\+w* deprived their young \+w children|strong="H5768"\+w* of what I’d blessed them with\add*.
+\q1
+\v 10 \add Get ready\add* \w and leave|strong="H3212"\w* \w because|strong="H3588"\w* \w this|strong="H2063"\w* \w isn’t|strong="H3808"\w* a \w place|strong="H4496"\w* for \w resting|strong="H4496"\w*.
+\q1 \add \+w It’s|strong="H2254"\+w* about to \+w be|strong="H4834"\+w* completely destroyed because of its disobedience\add*.
+\b
+\q1
+\v 11 \w If|strong="H3863"\w* \w someone|strong="H376"\w* comes to you \add full of talk\add* \w and lies|strong="H8267"\w* and \w says|strong="H3576"\w*,
+\q1 “\w I’ll prophesy|strong="H5197"\w* to you \w about|strong="H3196"\w* \add enjoying\add* \w wine|strong="H3196"\w* and strong \w drink|strong="H7941"\w*,”
+\q1 he’d be considered to be a \w prophet|strong="H5197"\w* for \w this|strong="H2088"\w* \w people|strong="H5971"\w*.
+\q1
+\v 12 \w I will|strong="H622"\w* certainly \w gather|strong="H622"\w* \w all of you|strong="H3605"\w*, \w Ya’akov|strong="H3290"\w* \add \+w (Jacob|strong="H3290"\+w*)\add*.
+\q1 \w I’ll|strong="H6908"\w* definitely \w assemble|strong="H6908"\w* \w the remnant of|strong="H7611"\w* \w Yisrael|strong="H3478"\w* \add \+w (Israel|strong="H3478"\+w*)\add*.
+\q1 \w I’ll bring|strong="H7760"\w* them \w together|strong="H3162"\w* \w like sheep|strong="H6629"\w* in a pen—
+\q1 \w like a flock|strong="H5739"\w* \w in the middle|strong="H8432"\w* of their \w pasture|strong="H1699"\w*.
+\q1 \add Noisy because there’ll \+w be|strong="H1949"\+w* so many\add* \w people|strong="H120"\w*.
+\b
+\q1
+\v 13 \w Someone|strong="H6555"\w* \w will go|strong="H5927"\w* \add \+w in front of|strong="H6440"\+w*\add* them to \w break|strong="H6555"\w* open the way.
+\q1 \w They’ll|strong="H5674"\w* force open the \w gate|strong="H8179"\w* \w and go out|strong="H3318"\w*.
+\q1 \w Their king|strong="H4428"\w* will \w pass|strong="H5674"\w* on \w ahead|strong="H6440"\w* of them.
+\q1 \w Yahweh|strong="H3068"\w* \w will be at their head|strong="H7218"\w*.
+\c 3
+\s1 Scolding Yisrael’s leaders and prophets
+\s4 Both kingdoms
+\q1
+\v 1 \w Then I said|strong="H559"\w*, “Now \w listen|strong="H8085"\w*,
+\q1 you \w leaders of|strong="H7218"\w* \w Ya’akov|strong="H3290"\w* \add \+w (Jacob|strong="H3290"\+w*)\add*,
+\q1 \w and rulers of|strong="H7101"\w* \w the house of|strong="H1004"\w* \w Yisrael|strong="H3478"\w* \add \+w (Israel|strong="H3478"\+w*)\add*:
+\q1 \w Isn’t|strong="H3808"\w* it \add your responsibility\add* to \w understand|strong="H3045"\w* \w justice|strong="H4941"\w*?
+\q1
+\v 2 Those \w who hate|strong="H8130"\w* \w good|strong="H2896"\w*
+\q1 \w and love|strong="H157"\w* \w evil|strong="H7451"\w*,
+\q1 those \w who tear|strong="H1497"\w* \w their skin|strong="H5785"\w* off \w them|strong="H5921"\w*
+\q1 \w and their flesh|strong="H7607"\w* \w from|strong="H5921"\w* \w their bones|strong="H6106"\w*,
+\q1
+\v 3 those who \w eat|strong="H398"\w* \w the flesh of|strong="H7607"\w* \w my people|strong="H5971"\w*,
+\q1 \w and their skin|strong="H5785"\w* \w that|strong="H834"\w* \w they’ve stripped off|strong="H6584"\w* them,
+\q1 \w they break|strong="H6476"\w* \w their bones|strong="H6106"\w*,
+\q1 \w and chop them|strong="H6566"\w* \w into pieces|strong="H6476"\w*,
+\q1 \w just like|strong="H834"\w* \add soup\add* in a \w pot|strong="H5518"\w*—
+\q1 \w like meat|strong="H1320"\w* in a cauldron.
+\q1
+\v 4 \w Then|strong="H227"\w* \w they’ll call out|strong="H2199"\w* \w to|strong="H413"\w* \w Yahweh|strong="H3068"\w* \add for help\add*,
+\q1 \w but|strong="H3808"\w* he \w won’t|strong="H3808"\w* \w answer|strong="H6030"\w* \w them|strong="H853"\w*.
+\q1 \w He’ll hide|strong="H5641"\w* \add himself\add* from them at \w that|strong="H1931"\w* \w time|strong="H6256"\w*,
+\q1 because \w they’ve done evil|strong="H7489"\w* \add things\add*.”
+\b
+\q1
+\v 5 \w So|strong="H3541"\w* \w Yahweh|strong="H3068"\w* speaks \add out\add* against the ‘\w prophets|strong="H5030"\w*’ who lead \add his\add* \w people|strong="H5971"\w* \w astray|strong="H8582"\w*:
+\q1 “They \add lie through\add* \w their teeth|strong="H8127"\w* \w and declare|strong="H7121"\w*, ‘\w Peace|strong="H7965"\w*.’
+\q1 \w They’re|strong="H7121"\w* \add \+w fighting|strong="H4421"\+w* against the one who never \+w put|strong="H5414"\+w* a single word\add* into their \add \+w mouths|strong="H6310"\+w*\add*.
+\q1
+\v 6 Therefore, \w it’ll|strong="H935"\w* be \w night|strong="H3915"\w* for you \add prophets\add*, without \add any \+w visions|strong="H2377"\+w*\add*.
+\q1 \w It will|strong="H2821"\w* be \w dark|strong="H2821"\w* for you all, without \add any prophesying\add*.
+\q1 \w The sun|strong="H8121"\w* will \w go|strong="H935"\w* down \w on|strong="H5921"\w* the ‘\w prophets|strong="H5030"\w*’,
+\q1 and \w the day|strong="H3117"\w* \w will be|strong="H6937"\w* black for \w them|strong="H5921"\w*.
+\q1
+\v 7 The \add tellers of the future\add* \w will be|strong="H954"\w* put to shame,
+\q1 and the \w diviners|strong="H7080"\w* \w will be|strong="H2659"\w* disgraced.
+\q1 \w They will cover|strong="H5844"\w* their lips, \w all of them|strong="H3605"\w*,
+\q1 \w because|strong="H3588"\w* \w there’ll|strong="H369"\w* be no \w answer|strong="H4617"\w* from \w God|strong="H430"\w*.”
+\b
+\q1
+\v 8 \w But|strong="H199"\w* \w I’m full|strong="H4390"\w* of \w power|strong="H3581"\w* from \w Yahweh’s|strong="H3068"\w* \w spirit|strong="H7307"\w*,
+\q1 and \add full of\add* \w justice|strong="H4941"\w* and strength,
+\q1 \w to declare|strong="H5046"\w* \w to Ya’akov|strong="H3290"\w* \add \+w (Jacob|strong="H3290"\+w*)\add* his \w disobedience|strong="H6588"\w*,
+\q1 \w and to Yisrael|strong="H3478"\w* \add \+w (Israel|strong="H3478"\+w*)\add* his \w sin|strong="H2403"\w*.
+\q1
+\v 9 Now \w listen|strong="H8085"\w* to \w this|strong="H2063"\w*,
+\q1 you \w leaders of|strong="H7218"\w* \w the house of|strong="H1004"\w* \w Ya’akov|strong="H3290"\w*,
+\q1 \w and rulers of|strong="H7101"\w* \w the house of|strong="H1004"\w* \w Yisrael|strong="H3478"\w*,
+\q1 you all who detest \w justice|strong="H4941"\w*,
+\q1 \w and|strong="H853"\w* who take \w everything|strong="H3605"\w* that’s \w right|strong="H3477"\w* and \w make|strong="H6140"\w* it \w crooked|strong="H6140"\w*.
+\q1
+\v 10 You \w build|strong="H1129"\w* \w Tsiyon|strong="H6726"\w* \add \+w (Zion|strong="H6726"\+w*)\add* \w with blood|strong="H1818"\w*
+\q1 \w and Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add* with \add evil\add*.
+\q1
+\v 11 Her \w leaders|strong="H7218"\w* \w judge|strong="H8199"\w* \w for a bribe|strong="H7810"\w*,
+\q1 her \w priests|strong="H3548"\w* \w teach|strong="H3384"\w* \w for a price|strong="H4242"\w*,
+\q1 and her \w prophets|strong="H5030"\w* do \add \+w divination|strong="H7080"\+w*\add* \w for money|strong="H3701"\w*.
+\q1 Yet they \add claim to\add* \w depend|strong="H8172"\w* \w on|strong="H5921"\w* \w Yahweh|strong="H3068"\w*, \add and they \+w say|strong="H559"\+w*\add*,
+\q1 “\w Isn’t|strong="H3808"\w* \w Yahweh|strong="H3068"\w* \add right here with us\add*?
+\q1 \add Nothing bad can happen to\add* us.”
+\b
+\q1
+\v 12 Therefore, \w because|strong="H3651"\w* of you all,
+\q1 \w Tsiyon|strong="H6726"\w* \add \+w (Zion|strong="H6726"\+w*)\add* will become a \w ploughed|strong="H2790"\w* \w field|strong="H7704"\w*,
+\q1 \w Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add* will become a \add \+w heap|strong="H5856"\+w*\add* of rubble,
+\q1 and the \w temple|strong="H1004"\w* \w hill|strong="H2022"\w* will become \add covered with scrub\add*.\x + \xo 3:12: \xt Jer 26:18.\x*
+\c 4
+\s1 Yahweh’s mountain
+\s4 Both kingdoms
+\r (Isa. 2:2-4)
+\q1
+\v 1 In the last \w days|strong="H3117"\w* \w it’ll|strong="H1961"\w* come about
+\q1 that \w the mountain|strong="H2022"\w* \add where \+w Yahweh’s|strong="H3068"\+w* residence is\add*
+\q1 will \add become \+w more|strong="H1389"\+w* important than\add* \add other\add* \w mountains|strong="H2022"\w*.
+\q1 Then \w it’ll|strong="H1931"\w* \w be lifted|strong="H5375"\w* \w above|strong="H5921"\w* the \w hills|strong="H1389"\w*,
+\q1 and \w peoples|strong="H5971"\w* \w will stream|strong="H5102"\w* to it.
+\q1
+\v 2 \w Many|strong="H7227"\w* \w nations|strong="H1471"\w* \w will|strong="H1980"\w* \add \+w go|strong="H1980"\+w*\add* \w and say|strong="H559"\w*,
+\q1 “\w Come|strong="H3212"\w*, \w let’s go up|strong="H5927"\w* \w to|strong="H413"\w* \w Yahweh’s|strong="H3068"\w* \w mountain|strong="H2022"\w*,
+\q1 \w to|strong="H413"\w* \w the house of|strong="H1004"\w* the \w Ya’akov’s|strong="H3290"\w* \add \+w (Jacob’s|strong="H3290"\+w*)\add* \w god|strong="H430"\w*
+\q1 so that he will \w teach us|strong="H3384"\w* \w his ways|strong="H1870"\w*,
+\q1 and we will \w walk|strong="H3212"\w* on \w his paths|strong="H734"\w*.”
+\q1 \w Because|strong="H3588"\w* the law \w will go out|strong="H3318"\w* \w from Tsiyon|strong="H6726"\w* \add \+w (Zion|strong="H6726"\+w*)\add*,
+\q1 and \w Yahweh’s|strong="H3068"\w* \w message|strong="H1697"\w* \w from Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add*.
+\b
+\q1
+\v 3 \w He’ll judge|strong="H8199"\w* \w among|strong="H996"\w* \w many|strong="H7227"\w* \w peoples|strong="H5971"\w*
+\q1 \w and will arbitrate|strong="H3198"\w* for \w strong|strong="H6099"\w* countries \w far away|strong="H7350"\w*.
+\q1 \w They’ll beat|strong="H3807"\w* \w their swords|strong="H2719"\w* into plough blades
+\q1 \w and their spears|strong="H2595"\w* \w into pruning hooks|strong="H4211"\w*.
+\q1 \add Nations\add* \w won’t|strong="H3808"\w* \add attack\add* \add other\add* \add \+w nations|strong="H1471"\+w*\add*,
+\q1 nor \w will|strong="H5375"\w* \w they train|strong="H3925"\w* for \w war|strong="H4421"\w* any longer.
+\q1
+\v 4 Then every person \w will|strong="H3427"\w* \add be able to\add* \w sit|strong="H3427"\w* \w under|strong="H8478"\w* their \w grapevine|strong="H1612"\w*
+\q1 \w and under|strong="H8478"\w* their \w fig tree|strong="H8384"\w*.
+\q1 No \w one|strong="H2729"\w* will make them afraid,\x + \xo 4:4: \xt Zech 3:10.\x*
+\q1 \w because|strong="H3588"\w* Commander-in-chief \w Yahweh|strong="H3068"\w* \w has spoken|strong="H1696"\w*.
+\b
+\q1
+\v 5 \w All|strong="H3605"\w* \add various \+w people|strong="H5971"\+w* groups \+w follow|strong="H3212"\+w* their own\add* \w god|strong="H430"\w*,
+\q1 \add \+w but|strong="H587"\+w*\add* we \w will|strong="H3212"\w* \add obey\add* our god \w Yahweh’s|strong="H3068"\w* \add instructions\add*
+\q1 \w forever|strong="H5769"\w* \w and ever|strong="H5703"\w*.
+\s1 Yisrael will return from exile
+\s4 Both kingdoms
+\q1
+\v 6 \w Yahweh|strong="H3068"\w* \add \+w declares|strong="H5002"\+w*\add*: “\add At \+w that|strong="H1931"\+w* \+w time|strong="H3117"\+w*\add*, \w I’ll gather|strong="H622"\w* \w the lame|strong="H6760"\w* \add people\add*
+\q1 and \w assemble|strong="H6908"\w* \add those \+w who were|strong="H5080"\+w* scattered\add*—those who \w I’ve|strong="H7489"\w* \add \+w done harm to|strong="H7489"\+w*\add*.
+\q1
+\v 7 \w And I will turn|strong="H7760"\w* \add those\add* \w lame|strong="H6760"\w* \add people\add* into a \add growing\add* \add group\add*,
+\q1 and \add those\add* scattered ones into a \w strong|strong="H6099"\w* \w nation|strong="H1471"\w*,
+\q1 and \w Yahweh|strong="H3068"\w* \w will reign|strong="H4427"\w* \w over them|strong="H5921"\w* on \w Mt|strong="H2022"\w*. \w Tsiyon|strong="H6726"\w* \add \+w (Zion|strong="H6726"\+w*)\add*,
+\q1 \w from now|strong="H6258"\w* \w and|strong="H5704"\w* until \w forever|strong="H5769"\w*.
+\b
+\q1
+\v 8 \w And you|strong="H859"\w*, watchtower for the flock,
+\q1 \w hill of|strong="H6076"\w* \w the daughter of|strong="H1323"\w* \w Tsiyon|strong="H6726"\w*—
+\q1 \w to you|strong="H5704"\w* \w it will come|strong="H857"\w*—\add your\add* \w former|strong="H7223"\w* \w dominion|strong="H4475"\w* will arrive—
+\q1 the \w kingdom|strong="H4467"\w* that belongs \w to the daughter of|strong="H1323"\w* \w Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add*.
+\q1
+\v 9 \w Now|strong="H6258"\w*, why \w do you shout|strong="H7321"\w* so loudly?
+\q1 Is \add it because you \+w don’t|strong="H369"\+w* have \+w a king|strong="H4428"\+w*\add*?
+\q1 Is it because your advisor \add passed away\add*
+\q1 \w that|strong="H3588"\w* pain’s \w gripping you|strong="H2388"\w* like that of a woman in \w labour|strong="H3205"\w*.
+\q1
+\v 10 Be \w in pain|strong="H2342"\w* and labour \w daughter of|strong="H1323"\w* \w Tsiyon|strong="H6726"\w*,
+\q1 like a woman \w giving birth|strong="H3205"\w*.
+\q1 \w For|strong="H3588"\w* \w now|strong="H6258"\w*, you need to \w go out|strong="H3318"\w* of the \w city|strong="H7151"\w*
+\q1 \w and live|strong="H7931"\w* \w in the countryside|strong="H7704"\w*.
+\q1 \w Then you’ll go|strong="H935"\w* \w to|strong="H5704"\w* \w Bavel|strong="H894"\w* \add \+w (Babylon|strong="H894"\+w*)\add* and \w be rescued|strong="H5337"\w* from there.
+\q1 There \w Yahweh|strong="H3068"\w* \w will redeem you|strong="H1350"\w* from \w your enemies’|strong="H341"\w* \add control\add*.
+\q1
+\v 11 \w Now|strong="H6258"\w* \w many|strong="H7227"\w* \w nations|strong="H1471"\w* \w have assembled|strong="H622"\w* against \w you|strong="H5921"\w*.
+\q1 They \w say|strong="H559"\w*, ‘\w Let her be|strong="H2610"\w* \add overrun\add*.
+\q1 \w Let|strong="H2372"\w* \w our eyes|strong="H5869"\w* gloat over \w Tsiyon’s|strong="H6726"\w* \add fall\add*.’
+\q1
+\v 12 \add \+w But|strong="H1992"\+w*\add* \add \+w those enemies|strong="H1992"\+w*\add* \w don’t|strong="H3808"\w* \w know|strong="H3045"\w* \w Yahweh’s|strong="H3068"\w* \w thoughts|strong="H4284"\w*,
+\q1 \w and|strong="H3808"\w* they don’t \w understand|strong="H995"\w* his plans,
+\q1 \w because|strong="H3588"\w* \w he’s gathered them|strong="H6908"\w* \add up\add* like bundles of \w grain|strong="H5995"\w* \add ready\add* \add to be broken on\add* the \w threshing floor|strong="H1637"\w*.
+\b
+\q1
+\v 13 \add Get going\add* \w and thresh|strong="H1758"\w*, \w daughter of|strong="H1323"\w* \w Tsiyon|strong="H6726"\w*,
+\q1 \w because|strong="H3588"\w* \w I’ll make|strong="H7760"\w* \w your horn|strong="H7161"\w* into \w iron|strong="H1270"\w*,
+\q1 and \w I’ll make|strong="H7760"\w* \w your hooves|strong="H6541"\w* into \w bronze|strong="H5154"\w*.
+\q1 \w And you’ll break|strong="H1854"\w* \w many|strong="H7227"\w* \w peoples|strong="H5971"\w* into pieces
+\q1 and you’ll \add confiscate\add* \w their unjust|strong="H1215"\w* earnings \w to devote|strong="H2763"\w* \w to Yahweh|strong="H3068"\w*—
+\q1 \w their wealth|strong="H2428"\w* \add will be for\add* \w the master of|strong="H113"\w* the \w whole|strong="H3605"\w* \w world|strong="H776"\w*.”
+\c 5
+\q1
+\v 1 \w Now|strong="H6258"\w* come together in battle ranks, \w daughter of|strong="H1323"\w* \w soldiers|strong="H1416"\w*.
+\q1 \w A siege|strong="H4692"\w* \w has|strong="H7760"\w* been \w set|strong="H7760"\w* up against \w us|strong="H5921"\w*.
+\q1 \w They strike|strong="H5221"\w* \w Yisrael’s|strong="H3478"\w* \add \+w (Israel’s|strong="H3478"\+w*)\add* \w judge|strong="H8199"\w* \w on|strong="H5921"\w* \w the cheek|strong="H3895"\w* with a \w rod|strong="H7626"\w*.
+\s1 God promises a ruler from Beyt-Lehem
+\s4 Southern kingdom
+\q1
+\v 2 \w But you|strong="H859"\w*, \w Beyt|strong="H1035"\w*\w -Lehem|strong="H1035"\w* \add \+w (Bethlehem|strong="H1035"\+w*)\add* \w Efratah|strong="H672"\w*,
+\q1 even though you’re \w insignificant|strong="H6810"\w* \w among|strong="H505"\w* \w Yehudah’s|strong="H3063"\w* \add \+w (Judah’s|strong="H3063"\+w*)\add* clans,
+\q1 \w out|strong="H3318"\w* of \w you|strong="H4480"\w*, \w one will come|strong="H3318"\w* to me to \w rule|strong="H4910"\w* in \w Yisrael|strong="H3478"\w* \add \+w (Israel|strong="H3478"\+w*)\add*,
+\q1 whose \w beginning|strong="H4163"\w* is from \w ancient|strong="H5769"\w* times—
+\q1 from everlasting.\x + \xo 5:2: \xt Mat 2:6; Yhn 7:42.\x*
+\b
+\q1
+\v 3 Therefore \add \+w God|strong="H5414"\+w*\add* \w will|strong="H5414"\w* \add \+w hand them|strong="H5414"\+w* over\add* \add to their enemies\add*,
+\q1 \w until|strong="H5704"\w* the \w time|strong="H6256"\w* when \add \+w the woman|strong="H3205"\+w*\add* in labour \w gives birth|strong="H3205"\w*,
+\q1 \w and the rest of|strong="H3499"\w* \w his brothers|strong="H251"\w* \w return|strong="H7725"\w* to \w the people of|strong="H1121"\w* \w Yisrael|strong="H3478"\w*.
+\q1
+\v 4 \w He’ll stand|strong="H5975"\w* \w and shepherd|strong="H7462"\w* his flock with \w Yahweh’s|strong="H3068"\w* \w strength|strong="H5797"\w*,
+\q1 in \w the majesty of|strong="H1347"\w* \w the name of|strong="H8034"\w* \w his god|strong="H430"\w* Yahweh.
+\q1 \w They’ll remain|strong="H3427"\w*, \w because|strong="H3588"\w* then \w he will be famous|strong="H1431"\w* \w to|strong="H5704"\w* the \w ends of|strong="H657"\w* the \w earth|strong="H776"\w*.
+\q2
+\v 5 \w That|strong="H2088"\w* \add one\add* will \w be|strong="H1961"\w* \add our\add* \w peace|strong="H7965"\w*.
+\q1 When the Assyrians \w come|strong="H935"\w* \w into our land|strong="H776"\w*
+\q1 \w and when|strong="H3588"\w* they \w march|strong="H1869"\w* against \w our fortresses|strong="H759"\w*,
+\q1 \w then we’ll raise|strong="H6965"\w* \w seven|strong="H7651"\w* \w shepherds|strong="H7462"\w* against them
+\q1 \w and eight|strong="H8083"\w* \w leaders of|strong="H5257"\w* \w men|strong="H120"\w*.
+\s1 God’s salvation and his vengeance
+\q1
+\v 6 \w They’ll shepherd|strong="H7462"\w* \w Ashur|strong="H776,H804"\w* \add \+w (Assyria|strong="H776,H804"\+w*)\add* with the \w sword|strong="H2719"\w*—
+\q1 \add that \+w country|strong="H776"\+w* founded by\add* \w Nimrod|strong="H5248"\w* in \w its entrances|strong="H6607"\w*.\x + \xo 5:6: \xt Gen 10:8-11.\x*
+\q1 \w He’ll rescue us|strong="H5337"\w* from the Assyrians,
+\q1 when they \w come|strong="H935"\w* into our land,
+\q1 \w when|strong="H3588"\w* they \w march|strong="H1869"\w* inside our borders.
+\b
+\q1
+\v 7 \w The remnant of|strong="H7611"\w* \w Ya’akov|strong="H3290"\w* \add \+w (Jacob|strong="H3290"\+w*)\add* will \add end up \+w among|strong="H7130"\+w*\add* \w many|strong="H7227"\w* \w peoples|strong="H5971"\w*,
+\q1 \w like dew|strong="H2919"\w* \w from|strong="H854"\w* \w Yahweh|strong="H3068"\w*,
+\q1 \w like showers|strong="H7241"\w* \w on|strong="H5921"\w* the \w grass|strong="H6212"\w*,
+\q1 \w that|strong="H834"\w* \w don’t|strong="H3808"\w* \add need help from any person\add*,
+\q1 \w and|strong="H3808"\w* they \w don’t|strong="H3808"\w* \add rely on \+w human|strong="H120"\+w* intervention\add*.
+\q1
+\v 8 \w The remnant of|strong="H7611"\w* \w Ya’akov|strong="H3290"\w* will be \w among|strong="H1471"\w* the \w nations|strong="H1471"\w*,
+\q1 \w among|strong="H7130"\w* \w many|strong="H7227"\w* \w peoples|strong="H5971"\w*,
+\q1 \w like a lion|strong="H738"\w* \w among|strong="H929"\w* the \w animals of|strong="H929"\w* the \w forest|strong="H3293"\w*,
+\q1 \w like a young lion|strong="H3715"\w* \w among|strong="H5739"\w* the \w flocks of|strong="H5739"\w* \w sheep|strong="H6629"\w*.
+\q1 As he \w passes through|strong="H5674"\w* them,
+\q1 he’ll \w trample|strong="H7429"\w* over them \w and tear|strong="H2963"\w* them to pieces,
+\q1 \w and there’ll be|strong="H369"\w* no one to \w save|strong="H5337"\w* them.
+\q1
+\v 9 \add You’ll use your power\add* against your \w enemies|strong="H341"\w*,
+\q1 and \w they’ll be destroyed|strong="H3772"\w*.
+\b
+\q1
+\v 10 \w Yahweh|strong="H3068"\w* \add \+w declares|strong="H5002"\+w*\add*: “\add At \+w that|strong="H1931"\+w* \+w time|strong="H3117"\+w*\add*,
+\q1 \w I’ll|strong="H3772"\w* \add \+w wipe out|strong="H3772"\+w*\add* \w your horses|strong="H5483"\w*
+\q1 \w and demolish|strong="H6"\w* \w your chariots|strong="H4818"\w*.
+\q1
+\v 11 \w I’ll destroy|strong="H3772"\w* \w the cities|strong="H5892"\w* in your \add \+w country|strong="H776"\+w*\add*
+\q1 \w and tear down|strong="H2040"\w* \w all|strong="H3605"\w* \w your fortresses|strong="H4013"\w*.
+\q1
+\v 12 \w I’ll destroy|strong="H3772"\w* the witchcraft \add that you practise\add*,
+\q1 and you’ll no longer have any \w diviners|strong="H6049"\w*.
+\q1
+\v 13 \w I’ll destroy|strong="H3772"\w* your carved statues,
+\q1 and the \add engraved\add* \add stone\add* \w pillars|strong="H4676"\w* \w from among|strong="H7130"\w* you.
+\q1 You’ll no longer \w worship|strong="H7812"\w* \w the workmanship of|strong="H4639"\w* \w your hands|strong="H3027"\w*.
+\q1
+\v 14 \w I’ll|strong="H5428"\w* \add \+w topple|strong="H5428"\+w*\add* \w your Asherah poles|strong="H842"\w* \add where you worship\add*,
+\q1 \w and I’ll destroy|strong="H8045"\w* \w your cities|strong="H5892"\w*.
+\q1
+\v 15 In \add my\add* \w anger|strong="H639"\w*, \w I’ll|strong="H6213"\w* execute \w vengeance|strong="H5359"\w*
+\q1 on \w the nations|strong="H1471"\w* \w that|strong="H834"\w* haven’t \w obeyed|strong="H8085"\w*.
+\c 6
+\s1 Yahweh’s challenge to Yisrael
+\s4 Full kingdom
+\q1
+\v 1 Now \w listen|strong="H8085"\w* to what \w Yahweh|strong="H3068"\w* \w says|strong="H559"\w*,
+\q1 “\add \+w Take|strong="H7378"\+w* action\add*, present \add your\add* \w case|strong="H7378"\w* to \w the mountains|strong="H2022"\w*.
+\q1 \w and let|strong="H8085"\w* \w the hills|strong="H1389"\w* \w hear|strong="H8085"\w* \w your voice|strong="H6963"\w*.
+\q1
+\v 2 \w Listen|strong="H8085"\w* to \w Yahweh’s|strong="H3068"\w* lawsuit, you \w mountains|strong="H2022"\w*,
+\q1 and you \w enduring|strong="H386"\w* \w foundations of|strong="H4146"\w* the \w earth|strong="H776"\w*,
+\q1 \w because|strong="H3588"\w* Yahweh has \w a lawsuit|strong="H7379"\w* \w with|strong="H5973"\w* \w his people|strong="H5971"\w*,
+\q1 \w and|strong="H5973"\w* \w he’ll|strong="H3198"\w* \add \+w present evidence|strong="H3198"\+w*\add* against \w Yisrael|strong="H3478"\w* \add \+w (Israel|strong="H3478"\+w*)\add*.”
+\q1
+\v 3 “\w My people|strong="H5971"\w*, \w what|strong="H4100"\w* \w have I done|strong="H6213"\w* to you?
+\q1 How \w have I|strong="H3811"\w* \add \+w worn you|strong="H3811"\+w* down\add*?
+\q1 \add Present your case\add* against me.
+\q1
+\v 4 I rescued you out of \add \+w slavery|strong="H5650"\+w*\add*
+\q1 and \w brought you|strong="H5927"\w* out of \w Mitsrayim|strong="H776,H4714"\w* \add \+w (Egypt|strong="H776,H4714"\+w*)\add*.\x + \xo 6:4: \xt Exo 12:50-51.\x*
+\q1 I \w sent|strong="H7971"\w* \w Mosheh|strong="H4872"\w* \add \+w (Moses|strong="H4872"\+w*)\add*, \w Aharon|strong="H175"\w* \add \+w (Aaron|strong="H175"\+w*)\add*,\x + \xo 6:4: \xt Exo 4:10-16.\x* \w and Miryam|strong="H4813"\w* \add \+w (Miriam|strong="H4813"\+w*)\add*\x + \xo 6:4: \xt Exo 15:20.\x* to you.
+\q1
+\v 5 \w My people|strong="H5971"\w*, \w remember|strong="H2142"\w* \w what|strong="H4100"\w* \w Moav’s|strong="H4124"\w* \add \+w (Moab’s|strong="H4124"\+w*)\add* \w King|strong="H4428"\w* \w Balak|strong="H1111"\w* devised,
+\q1 \w and|strong="H4100"\w* how \w Be’or’s|strong="H1160"\w* \w son|strong="H1121"\w* \w Bil’am|strong="H1109"\w* \add \+w (Balaam|strong="H1109"\+w*)\add* \w answered|strong="H6030"\w* \add \+w that king|strong="H853"\+w*\add*\x + \xo 6:5: \xt Num 22:2–24:25.\x*
+\q1 as you went \w from|strong="H4480"\w* \w Shitim|strong="H7851"\w* \w to|strong="H5704"\w* \w Gilgal|strong="H1537"\w*.\x + \xo 6:5: \xt Josh 3:1–4:19.\x*
+\q1 \add Think about that\add* \w so|strong="H4616"\w* you can \w know|strong="H3045"\w* \w Yahweh’s|strong="H3068"\w* \add \+w righteous|strong="H6666"\+w*\add* actions.”
+\s1 The desire of Master God
+\q1
+\v 6 \w What|strong="H4100"\w* should I bring to \w Yahweh|strong="H3068"\w*,
+\q1 as \w I bow down|strong="H3721"\w* to the \w high|strong="H4791"\w* \w God|strong="H430"\w*?
+\q1 Should \w I come to him|strong="H6923"\w* \w with burnt offerings|strong="H5930"\w*,
+\q1 with year-old \w calves|strong="H5695"\w*?
+\q1
+\v 7 \w Will|strong="H7521"\w* \w Yahweh|strong="H3068"\w* be \w pleased|strong="H7521"\w* with \w thousands of|strong="H505"\w* \w rams|strong="H352"\w*,
+\q1 or with \w ten thousand|strong="H7233"\w* rivers of \w oil|strong="H8081"\w*?
+\q1 Should I \add sacrifice my \+w oldest|strong="H1060"\+w* child\add* \add to pay\add* for my \w disobedience|strong="H6588"\w*—
+\q1 \add my biological offspring\add* \add to pay\add* for my own \w sin|strong="H2403"\w*?
+\q1
+\v 8 \w He has told|strong="H5046"\w* \add \+w humanity|strong="H120"\+w*\add* \w what|strong="H4100"\w* is \w good|strong="H2896"\w*,
+\q1 \w and what|strong="H4100"\w* \w Yahweh|strong="H3068"\w* \w requires|strong="H1875"\w* \w from you|strong="H4480"\w*:
+\q1 Act justly,
+\q1 \w love|strong="H160"\w* \w kindness|strong="H2617"\w*,
+\q1 and \w walk|strong="H3212"\w* \w humbly|strong="H6800"\w* \w with|strong="H5973"\w* \w your god|strong="H430"\w*.\x + \xo 6:8: \xt Deu 10:12-13.\x*
+\b
+\q1
+\v 9 \w Yahweh|strong="H3068"\w* is \add making an announcement\add* to the \w city|strong="H5892"\w*—
+\q1 even now wisdom \add is \+w calling out|strong="H7121"\+w* to you\add*:
+\q1 “\add Pay attention\add* to the rod \add of punishment\add*,
+\q1 and to the one who has put it in place.
+\q1
+\v 10 \w There’s|strong="H786"\w* dishonest wealth in \w wicked|strong="H7563"\w* \add people’s\add* \add \+w houses|strong="H1004"\+w*\add*,
+\q1 along with hated false \add weights and\add* measures.
+\q1
+\v 11 Should \w I consider|strong="H2135"\w* \add people\add* to \w be|strong="H2135"\w* innocent if \add they use\add* \add fraudulent\add* \w scales|strong="H3976"\w*
+\q1 or \w a bag of|strong="H3599"\w* deceptive \w weights|strong="H68"\w*?
+\q1
+\v 12 \add \+w The city’s|strong="H6223"\+w*\add* \w rich|strong="H6223"\w* \add men\add* \w are full|strong="H4390"\w* of \w violence|strong="H2555"\w*,
+\q1 the \w inhabitants|strong="H3427"\w* have \w spoken|strong="H1696"\w* \w lies|strong="H8267"\w*,
+\q1 and \add you can’t believe a word \+w that|strong="H834"\+w* they say\add*.
+\q1
+\v 13 \add Therefore\add* \w I’ll|strong="H2470"\w* \w strike you|strong="H5221"\w* with a terrible blow,
+\q1 and \w I’ll make|strong="H8074"\w* you \add into a \+w desolate|strong="H8074"\+w* country\add* because \w of your sins|strong="H2403"\w*.
+\q1
+\v 14 \w You’ll eat|strong="H398"\w* \w but not|strong="H3808"\w* \w be satisfied|strong="H7646"\w*—\w your emptiness|strong="H3445"\w* \w will|strong="H7130"\w* remain \w inside|strong="H7130"\w* you.
+\q1 You’ll store goods \w away|strong="H5253"\w* \w but not|strong="H3808"\w* \add be able to save them\add*, \w and|strong="H834"\w* what you do \w save|strong="H6403"\w* \w I will|strong="H5414"\w* \add be \+w taken|strong="H5253"\+w* by force\add*.
+\q1
+\v 15 \w You’ll sow|strong="H2232"\w*, \w but not|strong="H3808"\w* \w harvest|strong="H7114"\w*.
+\q1 \w You’ll tread|strong="H1869"\w* the \w olives|strong="H2132"\w*, \w but not|strong="H3808"\w* \w anoint|strong="H5480"\w* yourselves with \add their\add* \w oil|strong="H8081"\w*.
+\q1 You’ll press grapes, but \w not|strong="H3808"\w* \w drink|strong="H8354"\w* the \w wine|strong="H3196"\w*.
+\q1
+\v 16 \add As a city,\add* you’ve \w kept|strong="H8104"\w* \w the regulations|strong="H2708"\w* made by \add King\add* \w Omri|strong="H6018"\w*,\x + \xo 6:16: \xt 1Ki 16:23-28.\x*
+\q1 and \add behaved similarly\add* to \w Ahav’s|strong="H1004,H256"\w* \add evil\add* \add descendants\add*.\x + \xo 6:16: \xt 1Ki 16:29-34; 21:25-26.\x*
+\q1 \w You walk|strong="H3212"\w* by their advice, \w so|strong="H4616"\w* \w I’ll make|strong="H5414"\w* \w you|strong="H853"\w* into a ruin.
+\q1 \add \+w People|strong="H3427"\+w* will \+w hiss|strong="H8322"\+w* at\add* your \w inhabitants|strong="H3427"\w*,
+\q1 and \w my people|strong="H5971"\w* \add will mock you\add*.”
+\c 7
+\s1 Dysfunctional society
+\q1
+\v 1 \add I’m miserable\add* \w because|strong="H3588"\w* \w I’ve become|strong="H1961"\w* like the \w gathering of|strong="H625"\w* \add left-over\add* \w fruit|strong="H7019"\w*,
+\q1 and like the \w grapes|strong="H1210"\w* that have already been gleaned.
+\q1 \w There’s|strong="H369"\w* no grape \add \+w clusters|strong="H811"\+w*\add* \w to eat|strong="H398"\w*,
+\q1 \add and\add* none of the ripe \w early|strong="H1063"\w* \add \+w figs|strong="H1063"\+w*\add* that \add I really felt like\add*.
+\q1
+\v 2 The \w faithful|strong="H2623"\w* \add people\add* \w have|strong="H6"\w* disappeared \w from|strong="H4480"\w* \w the land|strong="H776"\w*.
+\q1 \w There|strong="H369"\w* is no godly person \w among|strong="H120"\w* \w all|strong="H3605"\w* mankind.
+\q1 They all \w lie in wait|strong="H693"\w* to shed \w blood|strong="H1818"\w*—
+\q1 \w each|strong="H376"\w* one \w hunts|strong="H6679"\w* his own \add fellow countryman\add* with \w a net|strong="H2764"\w*.
+\q1
+\v 3 They’re very good at \w doing|strong="H3190"\w* harm:
+\q1 the leader \w asks|strong="H7592"\w* for money,
+\q1 \w the judge|strong="H8199"\w* is ready for \add \+w bribes|strong="H7966"\+w*\add*,
+\q1 \w and the powerful|strong="H1419"\w* \add man\add* is \w telling|strong="H1696"\w* others what \w he|strong="H1931"\w* \w wants|strong="H1942"\w* to obtain,
+\q1 and so \w they scheme|strong="H5686"\w* together.
+\q1
+\v 4 The best of them is like a \add \+w thorn-bush|strong="H2312"\+w*\add*.
+\q1 The most \w upright|strong="H3477"\w* is worse than a \add prickly\add* \w hedge|strong="H4534"\w*.
+\b
+\q1 It’s \w the day|strong="H3117"\w* foretold by \w your watchmen|strong="H6822"\w*—
+\q1 the day \w of your punishment|strong="H6486"\w*.
+\q1 \w Now|strong="H6258"\w* is the time \w of their confusion|strong="H3998"\w*.
+\q1
+\v 5 \w Don’t|strong="H408"\w* \w trust|strong="H982"\w* any \w neighbour|strong="H7453"\w*.
+\q1 Put no \w confidence|strong="H982"\w* in any \w friend|strong="H441"\w*.
+\q1 \add Be careful about what you say\add*
+\q1 even to \w the woman who lies|strong="H7901"\w* in your arms,
+\q1
+\v 6 \w because|strong="H3588"\w* \add \+w sons|strong="H1121"\+w* dishonour their \+w fathers|strong="H1"\+w*\add*,
+\q1 \add \+w daughters|strong="H1323"\+w* \+w rise|strong="H6965"\+w* up against their \+w mothers|strong="H517"\+w*\add*,
+\q1 and \add daughters-in-law against their mothers-in-law\add*.
+\q1 \w A person’s|strong="H376"\w* \w enemies|strong="H341"\w* are \w the people|strong="H376"\w* in their \w own|strong="H1004"\w* \add \+w household|strong="H1004"\+w*\add*.\x + \xo 7:6: \xt Mat 10:35-36; Luk 12:53.\x*
+\b
+\q1
+\v 7 \w But|strong="H589"\w* as for me, \w I’ll|strong="H589"\w* \w look|strong="H6822"\w* out \w for Yahweh|strong="H3068"\w*.
+\q1 I’ll \w wait|strong="H3176"\w* \w for the god|strong="H430"\w* \add who saves me\add*.
+\q1 My \w god|strong="H430"\w* \w will hear me|strong="H8085"\w*.
+\s1 The saving/explaining of Master God
+\q1
+\v 8 \w Don’t|strong="H408"\w* \add be \+w happy|strong="H8055"\+w* \+w about|strong="H341"\+w*\add* \add what happened to\add* me, \w my enemy|strong="H341"\w*.
+\q1 After \w I fall|strong="H5307"\w*, \w I’ll|strong="H6965"\w* \add get up and \+w stand|strong="H6965"\+w*\add* \add again\add*.
+\q1 When \w I sit|strong="H3427"\w* \w in darkness|strong="H2822"\w*, \w Yahweh|strong="H3068"\w* will \w be|strong="H216"\w* a \w light|strong="H216"\w* for me.
+\q1
+\v 9 \w Because|strong="H3588"\w* \w I sinned|strong="H2398"\w* against \w Yahweh|strong="H3068"\w*, \w I’ll endure|strong="H5375"\w* his \w rage|strong="H2197"\w*
+\q1 \w until|strong="H5704"\w* \w he pleads|strong="H7378"\w* my cause \add on my behalf\add*, and executes judgement for me.
+\q1 He’ll \w bring me|strong="H3318"\w* \w to the light|strong="H216"\w*, and \w I’ll see|strong="H7200"\w* him rescue me in his \w justice|strong="H4941"\w*.
+\q1
+\v 10 Then \w my enemy|strong="H341"\w* \w will see|strong="H7200"\w* it,
+\q1 and \w shame|strong="H955"\w* \w will cover|strong="H3680"\w* the one \w who said|strong="H559"\w* \w to me|strong="H413"\w*,
+\q1 “\w Where|strong="H346"\w* is \w Yahweh|strong="H3068"\w* \w your god|strong="H430"\w*?”
+\q1 \w My eyes|strong="H5869"\w* \w will look|strong="H7200"\w* at her;
+\q1 \w she’ll|strong="H1961"\w* be \w trampled|strong="H4823"\w* down like the \w mud|strong="H2916"\w* in the \w streets|strong="H2351"\w*.
+\b
+\q1
+\v 11 \add The \+w time|strong="H3117"\+w* will come for rebuilding\add* \w your walls|strong="H1447"\w*.
+\q1 On \w that|strong="H1931"\w* \w day|strong="H3117"\w* \add \+w your|strong="H1931"\+w*\add* \add \+w boundaries|strong="H2706"\+w*\add* \w will be|strong="H7368"\w* \add greatly expanded\add*.
+\q1
+\v 12 On \w that|strong="H1931"\w* \w day|strong="H3117"\w* \add your people\add* \w will come|strong="H935"\w* \w to|strong="H4480"\w* you,
+\q1 \w from|strong="H4480"\w* \w Ashur|strong="H804"\w* \add \+w (Assyria|strong="H804"\+w*)\add* \w and the cities|strong="H5892"\w* in \w Mitsrayim|strong="H4692"\w* \add \+w (Egypt|strong="H4692"\+w*)\add*,
+\q1 \w from|strong="H4480"\w* \w Mitsrayim|strong="H4693"\w* \w to|strong="H5704"\w* the \add Perat\add* \add (Euphrates)\add* \w river|strong="H5104"\w*,
+\q1 from sea to sea,
+\q1 and from \w mountain|strong="H2022"\w* to \w mountain|strong="H2022"\w*.
+\q1
+\v 13 But \w the land|strong="H776"\w* \add will be \+w desolate|strong="H8077"\+w*\add*
+\q1 because of the people who are living there,
+\q1 because of \w the fruit|strong="H6529"\w* \w of their actions|strong="H4611"\w*.
+\s1 God’s mercy towards Yisrael
+\q1
+\v 14 \w Shepherd|strong="H7462"\w* \w your people|strong="H5971"\w* \w with your staff|strong="H7626"\w*—
+\q1 \w the flock of|strong="H6629"\w* \w your inheritance|strong="H5159"\w*.
+\q1 They \w live|strong="H7931"\w* \w alone|strong="H910"\w* in \w a forest|strong="H3293"\w*,
+\q1 \add surrounded by\add* pastureland.
+\q1 \w Let them graze|strong="H7462"\w* in \w Bashan|strong="H1316"\w* \w and Gilead|strong="H1568"\w* as in the old \w days|strong="H3117"\w*.
+\p
+\v 15 Just like in \w the days|strong="H3117"\w* when you \add were rescued\add* \w out|strong="H3318"\w* of \w Mitsrayim|strong="H776,H4714"\w* \add \+w (Egypt|strong="H776,H4714"\+w*)\add*,
+\q1 \w I’ll display|strong="H7200"\w* \w miracles|strong="H6381"\w* to them.
+\q1
+\v 16 The \w nations|strong="H1471"\w* \w will see|strong="H7200"\w* \w and be ashamed|strong="H954"\w* of \w all|strong="H3605"\w* \w their power|strong="H1369"\w*.
+\q1 \w They’ll put|strong="H7760"\w* \add their\add* \add \+w hands|strong="H3027"\+w*\add* \w over|strong="H5921"\w* their \add \+w mouths|strong="H6310"\+w*\add*—
+\q1 \add and act like\add* \w their ears|strong="H241"\w* \w are deaf|strong="H2790"\w*.
+\q1
+\v 17 \w They’ll lick|strong="H3897"\w* the \w dust|strong="H6083"\w* like a \w snake|strong="H5175"\w*—
+\q1 like creatures \w that crawl|strong="H2119"\w* on the \w earth|strong="H776"\w*.
+\q1 They’ll be trembling as \w they come out|strong="H7264"\w* \w of their fortresses|strong="H4526"\w*.
+\q1 They’ll come with fear \w to|strong="H413"\w* you, \w our god|strong="H430"\w* \w Yahweh|strong="H3068"\w*,
+\q1 \w and they’ll be afraid|strong="H3372"\w* because of \w you|strong="H4480"\w*.
+\b
+\q1
+\v 18 \add What other\add* \w God|strong="H410"\w* \add is there\add* \w like you|strong="H3644"\w*, who takes away sin?
+\q1 Who \add \+w forgives|strong="H5375"\+w*\add* the \add \+w disobedience|strong="H6588"\+w*\add* of \w the remnant of|strong="H7611"\w* his \add \+w inherited|strong="H5159"\+w*\add* \add people\add*?
+\q1 He doesn’t \add stay \+w angry|strong="H639"\+w*\add* \w forever|strong="H5703"\w*,
+\q1 \w because|strong="H3588"\w* \w he|strong="H1931"\w* \add happily demonstrates\add* his \w loyal commitment|strong="H2617"\w*.
+\q1
+\v 19 You’ll \w have compassion on us|strong="H7355"\w* \add yet\add* again.
+\q1 You’ll \add wipe away our disobedience\add*.
+\q1 \w You will throw|strong="H7993"\w* \w all|strong="H3605"\w* our \w sins|strong="H2403"\w* into the \add deepest parts\add* of the \w sea|strong="H3220"\w*.
+\q1
+\v 20 \w You’ll give|strong="H5414"\w* \w truth|strong="H571"\w* \w to Ya’akov|strong="H3290"\w* \add \+w (Jacob|strong="H3290"\+w*)\add*
+\q1 and \w loyal commitment|strong="H2617"\w* \w to Avraham|strong="H85"\w*,
+\q1 as \w you promised|strong="H7650"\w* \w to our ancestors|strong="H1"\w* \add long ago\add*.

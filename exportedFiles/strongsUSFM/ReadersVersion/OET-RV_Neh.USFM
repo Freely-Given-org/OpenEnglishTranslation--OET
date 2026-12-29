@@ -1,0 +1,751 @@
+\id NEH - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.2.18
+\usfm 3.1
+\ide UTF-8
+\rem ESFM v0.7 NEH
+\rem WORDTABLE OET-LV_OT_word_table.tsv
+\h Nehemyah
+\toc1 Nehemyah (Nehemiah)
+\toc2 Nehemyah
+\toc3 Neh
+\mt1 Nehemyah
+\mt2 (Nehemiah)
+\mt3 rebuilds Yerushalem’s walls
+\is1 Introduction
+\ip \bk Nehemyah/Nehemiah\bk* was a servant of Persian King Artahshashta/Artaxerxes in Shushan city. While he was there, he heard an account from some Israelis who’d been allowed to return back to Yerushalem/Jerusalem about how hard it was to live there. Yahweh’s temple had been rebuilt, however the city wall hadn’t been fixed yet, so their enemies who surrounded them were easily able to ambush and attack them.
+\ip Because of that, Nehemyah requested permission from the king to go personally to Yerushalem to supervise the rebuilding of the city walls.
+\ip In this document we read how God helped Nehemyah of organise the rebuild of the city wall in the middle of the opposition from their enemies around them.
+\iot Main components of this account
+\io1 Nehemyah’s returning back to Yerushalem \ior 1:1–2:20\ior*
+\io1 The rebuilding of Yerushalem’s city wall \ior 3:1–7:73\ior*
+\io1 The reading of the law and the renewal of their agreement \ior 8:1–10:39\ior*
+\io1 Nehemyah’s other achievements \ior 11:1–13:31\ior*
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
+\rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
+\c 1
+\p
+\v 1 The account by \w Hakalyah’s|strong="H2446"\w* \w son|strong="H1121"\w* \w Nehemyah|strong="H5166"\w* \add \+w (Nehemiah|strong="H5166"\+w*)\add*.
+\s1 Nehemyah’s prayer for Yerushalem
+\p \w In the month of|strong="H2320"\w* \w Kislev|strong="H3691"\w* during the twentieth \w year|strong="H8141"\w* \add of the reign of King Artahshashta\add* \add (Artaxerxes)\add* \add over the Persian Empire\add*, I \w was|strong="H1961"\w* in the capital city of \w Shushan|strong="H7800"\w* \add \+w (Susa|strong="H7800"\+w*)\add*.
+\v 2 \w Hanani|strong="H2607"\w*, \w one|strong="H259"\w* \w of my brothers|strong="H251"\w*, \w came|strong="H935"\w* \add with some other\add* \w men|strong="H376"\w* \w from Yehudah|strong="H3063"\w* \add \+w (Judah|strong="H3063"\+w*)\add*, \w and I asked them|strong="H7592"\w* about \w the Yehudim|strong="H3064"\w* \add \+w (Jews|strong="H3064"\+w*)\add* who’d \w escaped|strong="H6413"\w* \add and managed to avoid being exiled\add*, and about \w Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add*,
+\v 3 and he \w told|strong="H559"\w* me, “The ones \w left|strong="H7604"\w* behind in the \add \+w provinces|strong="H4082"\+w*\add* and \w who|strong="H834"\w* \add avoided\add* \w the captivity|strong="H7628"\w*, are in \add a bad way and feeling depressed\add*. \w The wall|strong="H2346"\w* around \w Yerushalem|strong="H3389"\w* \w was torn down|strong="H6555"\w*, \w and its gates|strong="H8179"\w* \w were burnt|strong="H3341"\w*.”
+\p
+\v 4 When \w I heard|strong="H8085"\w* \add all that\add*, \w I sat down|strong="H3427"\w* and I \add was upset for \+w days|strong="H3117"\+w*\add*. I \w fasted|strong="H6684"\w* and \w cried|strong="H1058"\w* \w and prayed|strong="H6419"\w* to \w the god of|strong="H430"\w* \w the heavens|strong="H8064"\w*,
+\v 5 \w and I said|strong="H559"\w*, “\w Oh Yahweh|strong="H3068"\w*, \w God of|strong="H430"\w* \w the heavens|strong="H8064"\w*, \w the great|strong="H1419"\w* \w and awesome|strong="H3372"\w* God, \w who keeps|strong="H8104"\w* \add his\add* \w agreement|strong="H1285"\w* and \add is \+w determinedly loyal|strong="H2617"\+w*\add* \w to those who love him|strong="H157"\w* and \add obey \+w his instructions|strong="H4687"\+w*\add*:
+\v 6 \w Please|strong="H4994"\w* \w listen|strong="H8085"\w* \add carefully\add* \w to|strong="H413"\w* \w your servant’s|strong="H5650"\w* \w prayer|strong="H8605"\w* \w that|strong="H834"\w* \w I’m|strong="H595"\w* \add presenting to you\add* today, day \w and night|strong="H3915"\w*, \w on|strong="H5921"\w* account of \w your servants|strong="H5650"\w* the \add \+w Israelis|strong="H1121,H3478"\+w*\add*. \add \+w On|strong="H5921"\+w* behalf of all \+w Israelis|strong="H1121,H3478"\+w*\add*, \w I’m confessing|strong="H3034"\w* \w that|strong="H834"\w* \w we’ve sinned|strong="H2398"\w* against you—\add both my generation and previous generations\add*.
+\v 7 \w We’ve acted|strong="H2254"\w* \w extremely|strong="H2254"\w* \w corruptly|strong="H2254"\w*—\add disobeying\add* you by \w not|strong="H3808"\w* \add obeying your\add* \w commands|strong="H4687"\w*, \w statutes|strong="H2706"\w*, \w and|strong="H853"\w* \w judgements|strong="H4941"\w* \w that|strong="H834"\w* you \add \+w instructed|strong="H6680"\+w* through\add* \w your servant|strong="H5650"\w* \w Mosheh|strong="H4872"\w* \add \+w (Moses|strong="H4872"\+w*)\add*.
+\v 8 \w Please|strong="H4994"\w* \w remember|strong="H2142"\w* \add \+w that|strong="H834"\+w* \+w you told|strong="H6680"\+w*\add* \w your servant|strong="H5650"\w* \w Mosheh|strong="H4872"\w* \add that if we \+w act unfaithfully|strong="H4603"\+w*, you yourself \+w would scatter|strong="H6327"\+w* us\add* \w among|strong="H5971"\w* the \w nations|strong="H5971"\w*,\x + \xo 1:8: \xt Lev 26:33.\x*
+\v 9 \add but if we’d \+w return|strong="H7725"\+w* \+w to|strong="H413"\+w* you \+w and obey|strong="H6213"\+w* your \+w instructions|strong="H4687"\+w*, then even \+w if|strong="H518"\+w* we had \+w been|strong="H1961"\+w* \+w banished|strong="H5080"\+w* to \+w the ends of|strong="H7097"\+w* the earth, you’d \+w gather|strong="H6908"\+w* us back up \+w and bring|strong="H935"\+w* us back \+w to|strong="H413"\+w* \+w the place|strong="H4725"\+w* \+w where|strong="H834"\+w* you’ve established your \+w name|strong="H8034"\+w* and reputation\add*.\x + \xo 1:9: \xt Deu 30:1-5.\x*
+\p
+\v 10 “\add We’re your\add* \w servants|strong="H5650"\w* \w and your people|strong="H5971"\w* that you \add \+w rescued from slavery|strong="H6299"\+w*\add* with your \add \+w incredible|strong="H1419"\+w* \+w power|strong="H2389"\+w*\add*.
+\v 11 Oh, \w my master|strong="H136"\w*, \w please|strong="H4994"\w* \add \+w listen|strong="H7183"\+w* carefully\add* \w to|strong="H413"\w* \w your servant’s|strong="H5650"\w* prayer, \w and to|strong="H413"\w* \w the prayer of|strong="H8605"\w* your \add other\add* \w servants|strong="H5650"\w* who \w delight|strong="H2655"\w* to \add \+w honour|strong="H3372"\+w*\add* \w your name|strong="H8034"\w*. \w Please|strong="H4994"\w* cause your servant to \w succeed|strong="H6743"\w* today, \w and give|strong="H5414"\w* \add me favour in the king’s eyes\add*.”
+\p Now as for me, I \w was|strong="H1961"\w* the \w king’s|strong="H4428"\w* cupbearer.
+\c 2
+\s1 Nehemyah gets sent to Yerushalem
+\p
+\v 1 In the \add spring\add* of the twentieth \w year of|strong="H8141"\w* \w King Artahshashta’s|strong="H783"\w* \add \+w (Artaxerxes’|strong="H783"\+w*)\add* reign, I \add was serving\add* \w wine|strong="H3196"\w* \w to the king|strong="H4428"\w*. \add \+w I’d|strong="H1961"\+w* never looked \+w sad|strong="H7451"\+w* \+w before|strong="H6440"\+w* in his presence\add*,
+\v 2 and \w the king|strong="H4428"\w* \add \+w asked|strong="H559"\+w*\add* me, “\w Why|strong="H4069"\w* \add do \+w you|strong="H859"\+w* look unhappy\add*? \add I know \+w that|strong="H2088"\+w*\add* you’re \w not|strong="H369"\w* \w sick|strong="H2470"\w* \add so something must \+w be|strong="H369"\+w* upsetting you\add*.”
+\p \w I was|strong="H3372"\w* \w very|strong="H3966"\w* scared
+\v 3 and I \add \+w answered|strong="H559"\+w*\add* \w the king|strong="H4428"\w*, “May \w the king|strong="H4428"\w* \w live|strong="H2421"\w* \w forever|strong="H5769"\w*. \add I \+w can’t|strong="H3808"\+w* help but look unhappy when \+w the city|strong="H5892"\+w* containing \+w my ancestors’|strong="H1"\+w* \+w graves|strong="H6913"\+w* has had its \+w gates|strong="H8179"\+w* \+w burnt|strong="H784"\+w* down and it’s now abandoned\add*.”\x + \xo 2:3: \xt 2Ki 25:8-10; 2Ch 36:19; Jer 52:12-14.\x*
+\v 4 “\add So \+w what|strong="H4100"\+w* would you like to happen\add*?” \w the king|strong="H4428"\w* \add \+w asked|strong="H1245"\+w*\add*.
+\p \w Then I prayed|strong="H6419"\w* \w to|strong="H413"\w* \w the god of|strong="H430"\w* \add \+w heaven|strong="H8064"\+w*\add*
+\v 5 and \add \+w answered|strong="H559"\+w*\add* \w the king|strong="H4428"\w*, “\w If|strong="H518"\w* \add I have your favour, \+w and if|strong="H518"\+w* it seems\add* \w good|strong="H3190"\w* to the king, \add maybe\add* \w you’d send me|strong="H7971"\w* \w to|strong="H413"\w* \w Yehudah|strong="H3063"\w* \add \+w (Judah|strong="H3063"\+w*)\add*—\w to|strong="H413"\w* \w the city of|strong="H5892"\w* \w my ancestors’|strong="H1"\w* \w graves|strong="H6913"\w* \add so I could\add* \w rebuild it|strong="H1129"\w*.”
+\p
+\v 6 Then \w the king|strong="H4428"\w* \w said|strong="H559"\w* to me, with \w the queen|strong="H7694"\w* \w sitting|strong="H3427"\w* \w beside him|strong="H681"\w*, “\add How long \+w would|strong="H1961"\+w*\add* \w your journey|strong="H4109"\w* be? \w And when|strong="H4970"\w* \w would you return|strong="H7725"\w*?” \add So \+w I gave|strong="H5414"\+w* him a date and he seemed happy with it, because \+w he released me|strong="H7971"\+w* to go\add*.
+\p
+\v 7 \add Then I made another request\add*, “\w If|strong="H518"\w* it \add \+w pleases|strong="H2895"\+w*\add* \w the king|strong="H4428"\w*, \w let|strong="H5414"\w* \w letters|strong="H107"\w* be \w given|strong="H5414"\w* to me for \w the governors of|strong="H6346"\w* \add the provinces across the Perat\add* \add (Euphrates)\add* \add \+w river|strong="H5104"\+w* to \+w ask|strong="H559"\+w* them \+w to|strong="H413"\+w* help me in my \+w travel|strong="H5674"\+w* towards\add* \w Yehudah|strong="H3063"\w*.
+\v 8 \add Also\add* \w a letter|strong="H107"\w* \w to|strong="H413"\w* \w Asaf|strong="H623"\w*, \w the keeper of|strong="H8104"\w* the king’s \w forest|strong="H6508"\w*, so \w he’ll give|strong="H5414"\w* me \w timber|strong="H6086"\w* for the \w beams|strong="H7136"\w* of \w the gates of|strong="H8179"\w* \w the fortress|strong="H1002"\w* \add near the \+w temple|strong="H1004"\+w*\add*, and for \w the city|strong="H5892"\w* \w wall|strong="H2346"\w*, and for the \w house|strong="H1004"\w* \add \+w that|strong="H834"\+w* \+w I’ll|strong="H935"\+w* live in\add*.” Then \w the king|strong="H4428"\w* \add granted those requests, thanks to \+w God’s|strong="H430"\+w* help \+w on|strong="H5921"\+w* what I was doing\add*.
+\p
+\v 9 \w Then I went|strong="H935"\w* \w to|strong="H413"\w* \w the governors of|strong="H6346"\w* \add the provinces across the Perat\add*, \w and I gave|strong="H5414"\w* them the king’s \w letters|strong="H107"\w*. \w The king|strong="H4428"\w* \w had sent|strong="H7971"\w* \w army|strong="H2428"\w* officers \w and horsemen|strong="H6571"\w* with me.
+\v 10 When \w Sanvalat|strong="H5571"\w* \w the Horoni|strong="H2772"\w* and \w the servant|strong="H5650"\w* \w Toviyah|strong="H2900"\w* \w the Amoni|strong="H5984"\w* \w heard|strong="H8085"\w* \add my plans\add*, \add they \+w were|strong="H7489"\+w* very angry \+w that|strong="H834"\+w* \+w someone|strong="H120"\+w* would \+w come|strong="H935"\+w* to help the \+w Israelis|strong="H1121,H3478"\+w*\add*.
+\p
+\v 11 \add So\add* I \add got\add* \w to|strong="H413"\w* \w Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add* \w and was|strong="H1961"\w* \w there|strong="H8033"\w* for \w three|strong="H7969"\w* \w days|strong="H3117"\w*,
+\v 12 \add One \+w night|strong="H3915"\+w*, \+w I|strong="H589"\+w* got up and took \+w a few|strong="H4592"\+w* \+w men|strong="H376"\+w* \+w with me|strong="H5973"\+w*, without \+w having told|strong="H5046"\+w* anyone \+w what|strong="H4100"\+w* I felt that my \+w god|strong="H430"\+w* had \+w been|strong="H430"\+w* telling me\add* \w to|strong="H413"\w* \w do|strong="H6213"\w* \w for Yerushalem|strong="H3389"\w*. \add We only had the one horse\add* \w that|strong="H834"\w* \w I|strong="H589"\w* was \w riding|strong="H7392"\w*,
+\v 13 and we \w went out|strong="H3318"\w* \add in the \+w dark|strong="H3915"\+w*\add* through \w the Valley|strong="H1516"\w* gate \w and|strong="H413"\w* past the Dragon \w well|strong="H5869"\w* \w to|strong="H413"\w* \w the Dung|strong="H830"\w* gate. \w I was|strong="H1961"\w* \add carefully \+w inspecting|strong="H7663"\+w*\add* the \add city\add* \w walls|strong="H2346"\w*—\add noting\add* where they were broken down and \w which|strong="H834"\w* \w gates|strong="H8179"\w* \w had been|strong="H398"\w* \w burnt|strong="H784"\w* out.
+\v 14 \w Then I crossed|strong="H5674"\w* \w to|strong="H413"\w* the \w Fountain|strong="H5869"\w* \w gate|strong="H8179"\w* \w and|strong="H413"\w* the Royal \w pool|strong="H1295"\w*, \w but there|strong="H369"\w* was nowhere that we could get my mount through \add the rubble\add*.
+\v 15 \add So\add* I \w went up|strong="H5927"\w* the creek bed \add in the \+w dark|strong="H3915"\+w*, carefully \+w inspecting|strong="H7663"\+w*\add* the \w wall|strong="H2346"\w*, before \w turning back|strong="H7725"\w* \w and returning|strong="H935"\w* \add quietly\add* through \w the Valley|strong="H1516"\w* \w gate|strong="H8179"\w*.
+\p
+\v 16 \add None of the city \+w officials|strong="H5461"\+w*\add* \w knew|strong="H3045"\w* \w where|strong="H575"\w* \w I’d gone|strong="H1980"\w* or \w what|strong="H4100"\w* \w I|strong="H589"\w* was \w doing|strong="H6213"\w*, and \add up until that point\add* I hadn’t yet \w told|strong="H5046"\w* \add my plans\add* to the \w Jewish|strong="H3064"\w* \add leaders\add* or the \w priests|strong="H3548"\w* or \add \+w leading citizens|strong="H2715"\+w*\add* or \add city\add* \w officials|strong="H5461"\w*, or \add hired any \+w workers|strong="H6213"\+w*\add*.
+\v 17 \add So now\add* \w I told|strong="H559"\w* \w them|strong="H413"\w*, “\w You|strong="H859"\w* call all \w see|strong="H7200"\w* the \add desperate situation\add* \w that|strong="H834"\w* \w we’re|strong="H587"\w* in: \w Yerushalem|strong="H3389"\w* is \add in \+w ruins|strong="H2717"\+w*\add* \w and its gates|strong="H8179"\w* \w have been burnt|strong="H3341"\w* out. \add So now,\add* \w let’s rebuild|strong="H1129"\w* the \add city\add* \w wall|strong="H2346"\w* \w and|strong="H3808"\w* then \w we’ll|strong="H1961"\w* no longer \w be|strong="H1961"\w* \add mocked by others\add*.”
+\v 18 \w I told|strong="H5046"\w* them how \w God|strong="H430"\w* \add \+w had|strong="H2896"\+w* helped\add* \w me|strong="H5921"\w* \add so far\add* \w and|strong="H637"\w* what \w the king|strong="H4428"\w* \w had|strong="H559"\w* \add given me permission to do\add*.
+\p “\add Well,\add* \add \+w let’s get|strong="H6965"\+w* started on the \+w rebuilding|strong="H1129"\+w*\add*,” \w they said|strong="H559"\w*, and \add got ready to work together\add*.
+\v 19 \add But then\add* \w Sanvalat|strong="H5571"\w* \w the Horoni|strong="H2772"\w*, and \w the Amoni|strong="H5984"\w* \w servant|strong="H5650"\w* \w Toviyah|strong="H2900"\w*, \w and Geshem|strong="H1654"\w* \w the Aravi|strong="H6163"\w* \w heard|strong="H8085"\w*, \w and they mocked|strong="H3932"\w* \w and despised|strong="H959"\w* \w us|strong="H5921"\w*, \w saying|strong="H559"\w*, “\w What|strong="H4100"\w* \add \+w are|strong="H1697"\+w* \+w you|strong="H859"\+w* guys all up to\add*? Are \w you|strong="H859"\w* all \w rebelling|strong="H4775"\w* against \w the king|strong="H4428"\w*?”
+\p
+\v 20 I \add \+w answered|strong="H559"\+w* them by explaining\add*, “\w The god of|strong="H430"\w* \w the heavens|strong="H8064"\w* \w will|strong="H6743"\w* \add help\add* us to \w succeed|strong="H6743"\w*, \w and we|strong="H587"\w* ourselves, \w his servants|strong="H5650"\w*, will \add do the \+w rebuilding|strong="H1129"\+w* work\add*, but you all will have \add no \+w part|strong="H2506"\+w* in it, and no \+w rights|strong="H6666"\+w*\add* \w in Yerushalem|strong="H3389"\w*.”
+\c 3
+\s1 Rebuilding Yerushalem’s wall
+\p
+\v 1 The high \w priest|strong="H3548"\w* \w Elyashiv|strong="H475"\w* \add worked together\add* with \w his brothers|strong="H251"\w* \w the priests|strong="H3548"\w*, \w and they rebuilt|strong="H1129"\w* \w the Sheep|strong="H6629"\w* \w gate|strong="H8179"\w*. They themselves \w dedicated it|strong="H6942"\w* and installed the \w doors|strong="H1817"\w* on it. \add In addition,\add* they dedicated \add \+w the section of the wall|strong="H1817"\+w*\add* as far as the \w Hundred|strong="H3968"\w* \w tower|strong="H4026"\w* and \add beyond that \+w to|strong="H5704"\+w*\add* the \w Hananel|strong="H2606"\w* \w tower|strong="H4026"\w*.
+\p
+\v 2 \w The men|strong="H376"\w* from \w Yeriho|strong="H3405"\w* \add \+w (Jericho|strong="H3405"\+w*)\add* \w rebuilt|strong="H1129"\w* \add the section beside them\add*, \w and|strong="H5921"\w* \w Imri’s|strong="H566"\w* \w son|strong="H1121"\w* \w Zakur|strong="H2139"\w* \w rebuilt|strong="H1129"\w* \add the next section again\add*.
+\v 3 Hasena’ah’s \add \+w son|strong="H1121"\+w*\add* \w rebuilt|strong="H1129"\w* the \w Fish|strong="H1709"\w* \w gate|strong="H8179"\w*—laying the \w beams|strong="H7136"\w* \w then installing|strong="H5975"\w* the \w doors|strong="H1817"\w* with their \w bolts|strong="H4514"\w* \w and bars|strong="H1280"\w*.
+\p
+\v 4 Uriyah’s son \w Meremot|strong="H4822"\w* (the son of \w Hakots’s|strong="H6976"\w* son Uriyah) \add rebuilt a section, as did\add* \w Meshulam|strong="H4918"\w* \w (son of|strong="H1121"\w* \w Mesheyzavel’s|strong="H4898"\w* son \w Berekyah|strong="H1296"\w*) \w and|strong="H5921"\w* \w Ba’ana’s|strong="H1195"\w* son \w Tsadok|strong="H6659"\w*.
+\v 5 \w The Tekoim|strong="H8621"\w* \add worked next to them\add*, but their \add leaders wouldn’t actually help with \+w the work|strong="H5656"\+w*\add*.
+\p
+\v 6 \w Paseah’s|strong="H6454"\w* son \w Yoyada|strong="H3111"\w* and \w Besodeyah’s|strong="H1152"\w* son \w Meshulam|strong="H4918"\w* rebuilt the \w Yeshanah|strong="H3465"\w* gate—laying the \w beams|strong="H7136"\w* \w then installing|strong="H5975"\w* the \w doors|strong="H1817"\w* with their \w bolts|strong="H4514"\w* \w and bars|strong="H1280"\w*.
+\v 7 \add Next to them was\add* \w Melatyah|strong="H4424"\w* the Givoni, \w Yadon|strong="H3036"\w* \w the Meronoti|strong="H4824"\w*, and \w men of|strong="H376"\w* \w Giveon|strong="H1391"\w* \w and Mitspah|strong="H4709"\w* \add rebuilding the section\add* to the \add residence of \+w the governor of|strong="H6346"\+w* the regions that \+w side of|strong="H5676"\+w* the Perat\add* \add (Euphrates)\add*.
+\p
+\v 8 \add Next again was\add* \w Harhayah’s|strong="H2736"\w* son \w Uziel|strong="H5816"\w* (one of the \w goldsmiths|strong="H6884"\w*), \w then|strong="H5921"\w* \w Hananyah|strong="H2608"\w* (who was a \w son of|strong="H1121"\w* \w the perfumers|strong="H7546"\w*) rebuilt as far as \w the Broad|strong="H7342"\w* \w Wall|strong="H2346"\w*.
+\v 9 \add \+w Then|strong="H5921"\+w* it was\add* \w Hur’s|strong="H2354"\w* \w son|strong="H1121"\w* \w Refayah|strong="H7509"\w*, the administrator for \w half of|strong="H2677"\w* the \w Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add* \w district|strong="H6418"\w*.
+\v 10 \w Harumaf’s|strong="H2739"\w* son \w Yedayah|strong="H3042"\w* \add repaired the section\add* \add \+w in front of|strong="H5048"\+w*\add* \w his house|strong="H1004"\w*, \w then|strong="H5921"\w* \w Hashavneyah’s|strong="H2813"\w* son \w Hatush|strong="H2407"\w* \add made the next \+w repairs|strong="H2388"\+w*\add*.
+\p
+\v 11 \w Harim’s|strong="H2766"\w* son \w Malkiyah|strong="H4441"\w* and \w Pahat|strong="H6355"\w*\w -Moav’s|strong="H6355"\w* son \w Hashuv|strong="H2815"\w* \w repaired|strong="H2388"\w* a section, as well as the \w Ovens|strong="H8574"\w* \w tower|strong="H4026"\w*.
+\v 12 \add Next to them was\add* \w Halohesh’s|strong="H3873"\w* \w son|strong="H1121"\w* \w Shalum|strong="H7967"\w*, the administrator for \add another\add* \w half of|strong="H2677"\w* the \w Yerushalem|strong="H3389"\w* \w district|strong="H6418"\w*, helped by \w his daughters|strong="H1323"\w*.
+\p
+\v 13 \w Hanun|strong="H2586"\w* \w and the inhabitants of|strong="H3427"\w* \w Zanoah|strong="H2182"\w* \w rebuilt|strong="H1129"\w* \w the Valley|strong="H1516"\w* gate—\w installing|strong="H5975"\w* the \w doors|strong="H1817"\w* with their \w bolts|strong="H4514"\w* \w and bars|strong="H1280"\w*, as well as \w repairing|strong="H2388"\w* 500m of \w wall|strong="H2346"\w* along \w to|strong="H5704"\w* \w the Dung|strong="H830"\w* gate.
+\v 14 \w Rekav’s|strong="H7394"\w* \w son|strong="H1121"\w* \w Malkiyah|strong="H4441"\w*, the administrator for the \w Beyt|strong="H1021"\w*-Hakerem \w district|strong="H6418"\w*, \w rebuilt|strong="H1129"\w* \w the Dung|strong="H830"\w* \w gate|strong="H8179"\w*—\w installing|strong="H5975"\w* the \w doors|strong="H1817"\w* with their \w bolts|strong="H4514"\w* \w and bars|strong="H1280"\w*.
+\p
+\v 15 \w Kal|strong="H3626"\w*\w -Hozeh’s|strong="H3626"\w* \w son|strong="H1121"\w* \w Shalun|strong="H7968"\w*, the administrator for \w the Mitspah|strong="H4709"\w* \w district|strong="H6418"\w*, \w rebuilt|strong="H1129"\w* the \w Fountain|strong="H5869"\w* \w gate|strong="H8179"\w*—he \w built|strong="H1129"\w* \w and covered it|strong="H2926"\w*, \w installing|strong="H5975"\w* the \w doors|strong="H1817"\w* with their \w bolts|strong="H4514"\w* \w and bars|strong="H1280"\w*, \w and|strong="H853"\w* \add repaired\add* \w the wall of|strong="H2346"\w* \w the Shelah|strong="H7975"\w* \w pool|strong="H1295"\w* from \w the king’s|strong="H4428"\w* \w garden|strong="H1588"\w* as far as \w the stairs|strong="H4609"\w* \w that come down|strong="H3381"\w* from \w David’s|strong="H1732"\w* \w city|strong="H5892"\w*.
+\v 16 \add Next to\add* \w him|strong="H310"\w* was \w Azbuk’s|strong="H5802"\w* \w son|strong="H1121"\w* \w Nehemyah|strong="H5166"\w*, the administrator for \w half of|strong="H2677"\w* the \w Beyt|strong="H1049"\w*\w -Tsur|strong="H1049"\w* \w district|strong="H6418"\w*
+\p
+\v 17 \add Next to\add* \w him|strong="H310"\w* were some \w Levites|strong="H3881"\w*: \w Bani’s|strong="H1137"\w* \w son|strong="H1121"\w* \w Rehum|strong="H7348"\w*, then \w Hashavyah|strong="H2811"\w* (the administrator for \w half of|strong="H2677"\w* the \w Ke’ilah|strong="H7084"\w* \w district|strong="H6418"\w*) did his district,
+\v 18 \add then\add* \w Henadad’s|strong="H2582"\w* \w son|strong="H1121"\w* \w Bavay|strong="H942"\w* the administrator for \add the other\add* \w half of|strong="H2677"\w* the \w Ke’ilah|strong="H7084"\w* \w district|strong="H6418"\w*.
+\p
+\v 19 \add Then there was\add* \w Yeshua’s|strong="H3442"\w* \w son|strong="H1121"\w* \w Ezer|strong="H5829"\w* (the administrator of \w Mitspah|strong="H4709"\w*) \w repaired|strong="H2388"\w* a section opposite the steps \w up|strong="H5927"\w* to \w the armoury|strong="H5402"\w* where the wall turned at an angle.
+\p
+\v 20 \add Then\add* Zakay’s \w son|strong="H1121"\w* \w Baruk|strong="H1263"\w* enthusiastically \w repaired|strong="H2388"\w* another section \w from|strong="H4480"\w* that angle \w to|strong="H5704"\w* \w the entrance|strong="H6607"\w* to \w the house of|strong="H1004"\w* the high \w priest|strong="H3548"\w* \w Elyashiv|strong="H475"\w*.
+\v 21 \add Next to \+w him|strong="H310"\+w* was\add* \w Meremot|strong="H4822"\w* \w (son of|strong="H1121"\w* \w Hakots’|strong="H6976"\w* son \w Uriyah|strong="H223"\w*) who \w repaired|strong="H2388"\w* another section \w from the doorway of|strong="H6607"\w* \w Elyashiv’s|strong="H475"\w* \w house|strong="H1004"\w* \w to|strong="H5704"\w* \w the end of|strong="H8503"\w* \add it\add*.
+\p
+\v 22 \add Next to them\add*, some \w priests|strong="H3548"\w* from \w the surrounding area|strong="H3603"\w* \add made \+w repairs|strong="H2388"\+w*\add*.
+\p
+\v 23 \w After|strong="H310"\w* them \w Benyamin|strong="H1144"\w* \w and Hashuv|strong="H2815"\w* \w repaired|strong="H2388"\w* a section \add \+w in front of|strong="H5048"\+w*\add* their house, then \w Azaryah|strong="H5838"\w* (son of \w Ananyah’s|strong="H6055"\w* son \w Ma’aseyah|strong="H4641"\w*) \w repaired|strong="H2388"\w* \w beside|strong="H681"\w* his house,
+\v 24 \w Henadad’s|strong="H2582"\w* \w son|strong="H1121"\w* \w Binuy|strong="H1131"\w* \w repaired|strong="H2388"\w* another section from \w Azaryah’s|strong="H5838"\w* \w house|strong="H1004"\w* \w to|strong="H5704"\w* \w the corner|strong="H6438"\w*,
+\v 25 \w Uzay’s|strong="H186"\w* son \w Palal|strong="H6420"\w* did opposite the corner \w and the tower|strong="H4026"\w* above the \add \+w palace|strong="H1004"\+w*\add* by the \w guards’|strong="H4307"\w* \w courtyard|strong="H2691"\w*, \add and\add* then \w Par’osh’s|strong="H6551"\w* son \w Pedayah|strong="H6305"\w*.
+\p
+\v 26 \w The temple servants|strong="H5411"\w* who \w lived|strong="H3427"\w* in \w Ofel|strong="H6077"\w* \add repaired\add* as far as \add the \+w eastern|strong="H4217"\+w* side\add* of \w the Water|strong="H4325"\w* \w gate|strong="H8179"\w* and \add its\add* \w tower|strong="H4026"\w*.
+\v 27 \w After|strong="H310"\w* \add them\add*, the men from \w Tekoa|strong="H8621"\w* \w repaired|strong="H2388"\w* another section \w from|strong="H5048"\w* opposite that tall \w tower|strong="H4026"\w* \w to|strong="H5704"\w* \w the Ofel|strong="H6077"\w* \w wall|strong="H2346"\w*.
+\p
+\v 28 \w The priests|strong="H3548"\w* \w repaired|strong="H2388"\w* \add the section past\add* the \w Horse|strong="H5483"\w* \w gate|strong="H8179"\w*—\w each|strong="H376"\w* of them \add repairing the section\add* \add \+w in front of|strong="H5048"\+w*\add* \w his own house|strong="H1004"\w*.
+\v 29 \add Next to them\add*, \w Imer’s|strong="H564"\w* son \w Tsadok|strong="H6659"\w* \w repaired|strong="H2388"\w* opposite \w his house|strong="H1004"\w*, \w then|strong="H310"\w* \w Shekanyah’s|strong="H7935"\w* son \w Shemayah|strong="H8098"\w* the gatekeeper at the \w Eastern|strong="H4217"\w* \w gate|strong="H8179"\w* \add \+w repaired|strong="H2388"\+w*\add* \add the next section\add*.
+\p
+\v 30 \w After him|strong="H310"\w* was \w Shelemyah’s|strong="H8018"\w* \w son|strong="H1121"\w* \w Hananyah|strong="H2608"\w* with \w Tsalaf’s|strong="H6764"\w* \w sixth|strong="H8345"\w* son \w Hanun|strong="H2586"\w* working on a \w second|strong="H8145"\w* section, then \w Berekyah’s|strong="H1296"\w* sib \w Meshulam|strong="H4918"\w* \w repairing|strong="H2388"\w* a section \add \+w in front of|strong="H5048"\+w*\add* \w his quarters|strong="H5393"\w*.
+\v 31 \add Next was\add* \w the goldsmiths’|strong="H6885"\w* \w son|strong="H1121"\w* \w Malkiyah|strong="H4441"\w* who \w repaired|strong="H2388"\w* as far as \w the house of|strong="H1004"\w* \w the temple servants|strong="H5411"\w* \w and the merchants|strong="H7402"\w*, opposite the Inspection \w gate|strong="H8179"\w*, \w and|strong="H5704"\w* up \w to|strong="H5704"\w* the upper room in \w the corner|strong="H6438"\w*,
+\v 32 \w and|strong="H996"\w* the other \w goldsmiths|strong="H6884"\w* and some \w merchants|strong="H7402"\w* \w repaired|strong="H2388"\w* \add the last section of the wall\add* from the upper room in \w the corner|strong="H6438"\w* to \w the Sheep|strong="H6629"\w* \w gate|strong="H8179"\w*.
+\c 4
+\s1 The opposition to Nehemyah
+\p
+\v 1 When \w Sanvalat|strong="H5571"\w* \w heard|strong="H8085"\w* \w that|strong="H3588"\w* \w we|strong="H587"\w* were \w rebuilding|strong="H1129"\w* \w the wall|strong="H2346"\w*, he got really \w angry|strong="H3707"\w*. \w He mocked|strong="H3932"\w* \w the Yehudim|strong="H3064"\w* \add \+w (Jews|strong="H3064"\+w*)\add*
+\v 2 \w and he spoke|strong="H559"\w* before \add \+w in front|strong="H6440"\+w*\add* of \w his brothers|strong="H251"\w* \w and the army of|strong="H2426"\w* \w Shomron|strong="H8111"\w* \add \+w (Samaria|strong="H8111"\+w*)\add*, “\w What|strong="H4100"\w* are those \w feeble|strong="H537"\w* \w Yehudim|strong="H3064"\w* \w doing|strong="H6213"\w*? \add Do they think they’ll be able to rebuild that place\add* themselves? \w Will they sacrifice|strong="H2076"\w*? \w Will they|strong="H3615"\w* \add get \+w finished|strong="H3615"\+w* one\add* \w day|strong="H3117"\w*? \w Will they form|strong="H2421"\w* \w the stones|strong="H68"\w* \add back together\add* \w from piles of|strong="H6194"\w* \w dust|strong="H6083"\w*, \w when they’ve|strong="H1992"\w* \w been|strong="H8313"\w* \add weakened by the heat of the fires\add*?”
+\p
+\v 3 \w Toviyah|strong="H2900"\w* \w the Amoni|strong="H5984"\w* was \add standing \+w beside him|strong="H681"\+w* and confirmed\add*, “Yes, even \w if|strong="H518"\w* \w a fox|strong="H7776"\w* \add walked over\add* \w that|strong="H834"\w* \w stone|strong="H68"\w* \w wall|strong="H2346"\w* \w that|strong="H834"\w* \w they’re|strong="H1992"\w* \w building|strong="H1129"\w*, \w it would make|strong="H5927"\w* \add it fall \+w down|strong="H6555"\+w*\add*.”
+\p
+\v 4 \add I prayed,\add* “\w Our god|strong="H430"\w*, \add \+w listen|strong="H8085"\+w* to how \+w we’re|strong="H1961"\+w* \+w mocked|strong="H939"\+w*\add* and cause their \add \+w words|strong="H2781"\+w*\add* \w to|strong="H413"\w* \w return|strong="H7725"\w* on their \add own\add* \add \+w heads|strong="H7218"\+w*\add* and \add send them away as \+w captives|strong="H7633"\+w* to become the \+w plunder|strong="H961"\+w* for another \+w country|strong="H776"\+w*\add*.
+\v 5 \w Don’t|strong="H408"\w* just \w cover|strong="H3680"\w* \w over|strong="H5921"\w* \w their evil|strong="H5771"\w*, and don’t \add just ignore their \+w sin|strong="H2403"\+w*\add*, \w because|strong="H3588"\w* \w they’ve|strong="H3707"\w* \add repeatedly\add* \add made the workers get \+w angry|strong="H3707"\+w*\add*.”
+\p
+\v 6 \add So we kept on at \+w building|strong="H1129"\+w*\add* \w the wall|strong="H2346"\w*, and \add eventually\add* \w all|strong="H3605"\w* the \add segments of\add* \w wall|strong="H2346"\w* \w were joined|strong="H7194"\w* up \w together|strong="H7194"\w* \add up \+w to|strong="H5704"\+w* \+w about|strong="H2677"\+w* half its full height\add*, and \add so\add* the \w people|strong="H5971"\w* \add \+w were|strong="H1961"\+w* encouraged to keep persevering\add*.
+\p
+\v 7 \add Now\add* \w when|strong="H834"\w* \w Sanvalat|strong="H5571"\w*, \w and Toviyah|strong="H2900"\w*, \w and the Aravim|strong="H6163"\w*, \w and the Amonim|strong="H5984"\w*, \w and the Ashdodim|strong="H796"\w* \w heard|strong="H8085"\w* \w that|strong="H3588"\w* the \w Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add* \w walls|strong="H2346"\w* \add were getting \+w repaired|strong="H724"\+w*\add* and \w the breaks|strong="H6555"\w* were \w beginning|strong="H2490"\w* \w to be|strong="H5640"\w* closed \w up|strong="H5640"\w*, it \add made them \+w extremely|strong="H3966"\+w* angry\add*
+\v 8 and they \w all|strong="H3605"\w* got \w together|strong="H3162"\w* \w to come|strong="H935"\w* to \add \+w attack|strong="H3898"\+w*\add* \w Yerushalem|strong="H3389"\w* and \add to throw us into \+w confusion|strong="H8442"\+w*\add*.
+\v 9 \add So\add* \w we prayed|strong="H6419"\w* \w to|strong="H413"\w* \w our god|strong="H430"\w*, \add as well as setting up a 24-hour \+w guard|strong="H4929"\+w* to watch out for\add* them.
+\p
+\v 10 \add People around \+w Yehudah|strong="H3063"\+w*\add* \add \+w (Judah|strong="H3063"\+w*)\add* \w said|strong="H559"\w*, “The \add workers are running out of\add* \w strength|strong="H3581"\w* and there’s \add a lot of\add* \w rubble|strong="H6083"\w* \add still to be moved\add*. \add Maybe \+w we’re|strong="H587"\+w* \+w not|strong="H3808"\+w* up \+w to building|strong="H1129"\+w* this\add* \w wall|strong="H2346"\w*.”
+\p
+\v 11 Then \add those against us\add* \w said|strong="H559"\w*, “\add We’ll rush \+w in|strong="H413"\+w* \+w among|strong="H8432"\+w* them \+w and|strong="H3808"\+w* \+w kill|strong="H2026"\+w* some of them before they even \+w see|strong="H7200"\+w* us or \+w know|strong="H3045"\+w* \+w that|strong="H834"\+w* \+w we’re coming|strong="H935"\+w*\add*, then \add that will bring \+w the work|strong="H4399"\+w* to an \+w end|strong="H7673"\+w*\add*.”
+\v 12 \add After\add* \w that|strong="H834"\w*, whenever \w the Yehudim|strong="H3064"\w* \add \+w (Jews|strong="H3064"\+w*)\add* \w living|strong="H3427"\w* \w close|strong="H681"\w* to \w them|strong="H681"\w* \w came|strong="H935"\w*, they \add repeatedly warned us\add*, “\add They’re going to attack us \+w from all|strong="H3605"\+w* directions\add*.”
+\v 13 \add So\add* \w I stationed|strong="H5975"\w* \add guards\add* \w behind|strong="H310"\w* the \w lowest|strong="H8482"\w* \w places|strong="H4725"\w* along the \w wall|strong="H2346"\w* \add and where there were still gaps\add*. I \add also\add* \add made sure that the \+w families|strong="H4940"\+w* stood guard\add* \w with|strong="H5973"\w* \w their swords|strong="H2719"\w*, \w spears|strong="H7420"\w*, \w and bows|strong="H7198"\w*.
+\p
+\v 14 \w I looked|strong="H7200"\w* then I \add got organised\add* \w and told|strong="H559"\w* the \add \+w leading citizens|strong="H2715"\+w*\add* \w and|strong="H413"\w* \w the prefects|strong="H5461"\w*, \w and|strong="H413"\w* \w the rest of|strong="H3499"\w* \w the people|strong="H5971"\w*, “\w Don’t|strong="H408"\w* \w be afraid|strong="H3372"\w* of their \add threats\add*. \w Remember|strong="H2142"\w* my \add \+w powerful|strong="H1419"\+w*\add* \w and fearsome|strong="H3372"\w* \w master|strong="H136"\w*, \w and fight|strong="H3898"\w* for your \w brothers|strong="H251"\w*, your \w sons|strong="H1121"\w* and your \w daughters|strong="H1323"\w*, your \w wives|strong="H802"\w*, \w and your houses|strong="H1004"\w*.”
+\v 15 \add After all that\add*, \w when|strong="H834"\w* \w our enemies|strong="H341"\w* \add realised \+w that|strong="H3588"\+w* we \+w were aware|strong="H3045"\+w* of their intentions and that God \+w had frustrated|strong="H6565"\+w* their surprise attack plan\add*, \add we all \+w returned|strong="H7725"\+w* \+w to|strong="H413"\+w* our work on\add* \w the wall|strong="H2346"\w*.
+\p
+\v 16 \add So \+w from|strong="H4480"\+w* \+w that|strong="H1931"\+w* \+w day|strong="H3117"\+w* onwards\add*, \w half of|strong="H2677"\w* \w my young men|strong="H5288"\w* would \add \+w work|strong="H4399"\+w* on the rebuilding, while the other half stood guard with\add* \w spears|strong="H7420"\w*, \w shields|strong="H4043"\w*, and breastplates, and the officials \add encouraged them \+w all|strong="H3605"\+w* from \+w behind|strong="H310"\+w*\add*.
+\v 17 \add Both\add* those \w who were|strong="H1129"\w* \add placing the stones on\add* the \w wall|strong="H2346"\w* \w and those who were carrying|strong="H5375"\w* the heavy \w loads|strong="H5447"\w* \add to them\add*, \add always\add* \add had their \+w weapons|strong="H7973"\+w* with them\add* \add in case of an attack\add*.
+\v 18 \w The builders|strong="H1129"\w* \add had their \+w swords|strong="H2719"\+w* \+w strapped|strong="H631"\+w* to their sides as they worked\add*, and \add \+w the man who|strong="H8628"\+w* would sound the \+w trumpet|strong="H7782"\+w* stayed with\add* \w me|strong="H681"\w*.
+\v 19 \w Then I told|strong="H559"\w* the \add \+w leading citizens|strong="H2715"\+w*\add* \w and|strong="H413"\w* \w prefects|strong="H5461"\w*, \w and|strong="H413"\w* \w the rest of|strong="H3499"\w* \w the people|strong="H5971"\w*, “\add This job is so large \+w and extensive|strong="H7342"\+w* that \+w we’re|strong="H587"\+w* all \+w separated|strong="H6504"\+w* from \+w each|strong="H376"\+w* other when we \+w work|strong="H4399"\+w* \+w on|strong="H5921"\+w*\add* \w the wall|strong="H2346"\w*,
+\v 20 \add so\add* whenever you all \w hear|strong="H8085"\w* the \w trumpet|strong="H7782"\w* blast, join \w us|strong="H413"\w* at that \w place|strong="H4725"\w*. \w Our god|strong="H430"\w* \w will fight|strong="H3898"\w* for us.”
+\v 21 \add \+w So|strong="H587"\+w*\add* \w we|strong="H587"\w* \add continued the \+w work|strong="H4399"\+w* with\add* \w half of them|strong="H2677"\w* \w keeping|strong="H2388"\w* their hands on \add their\add* \w spears|strong="H7420"\w* from the \add beginning of the day\add* \w until|strong="H5704"\w* \w the stars|strong="H3556"\w* \w came out|strong="H3318"\w* \add at night\add*.
+\p
+\v 22 \w Also|strong="H1571"\w* at \w that|strong="H1931"\w* \w time|strong="H6256"\w*, \w I told|strong="H559"\w* the \w people|strong="H5971"\w*, “\add Every worker \+w including servants|strong="H5288"\+w* \+w should spend the night|strong="H3885"\+w* inside the city, so they double as workers during the \+w day|strong="H3117"\+w* and \+w guards|strong="H4929"\+w* at\add* night.”
+\v 23 \add During that period of construction,\add* none of us, \w not|strong="H369"\w* even our \w servants|strong="H5288"\w*, \add stayed \+w undressed|strong="H6584"\+w*\add* or \add separated from our \+w weapons|strong="H7973"\+w*, even when washing\add*.
+\c 5
+\s1 The resolution of Nehemyah of problem
+\p
+\v 1 \add However\add* \add around then,\add* there was a \add widespread complaint from\add* \w the people|strong="H5971"\w* \w and their wives|strong="H802"\w* \w against|strong="H413"\w* \add what their fellow \+w Yehudim|strong="H3064"\+w*\add* \add \+w (Jews|strong="H3064"\+w*)\add* \add were doing\add*.
+\v 2 \add Some of them complained\add*, “\add \+w There’s|strong="H3426"\+w* a lot of us when we include\add* \w our sons|strong="H1121"\w* \w and daughters|strong="H1323"\w*. \add \+w We|strong="H587"\+w* need\add* \w grain|strong="H1715"\w* so we can \w eat|strong="H398"\w* and \add stay \+w alive|strong="H2421"\+w*\add*.”
+\p
+\v 3 \add Others\add* \w said|strong="H559"\w*, “\w We|strong="H587"\w* are \w mortgaging|strong="H6148"\w* \w our fields|strong="H7704"\w* \w and vineyards|strong="H3754"\w*, \w and our houses|strong="H1004"\w* so we can \w get|strong="H3947"\w* \w grain|strong="H1715"\w* \w during|strong="H7458"\w* this \w famine|strong="H7458"\w*.”
+\p
+\v 4 \add Yet others\add* \w said|strong="H559"\w*, “\w We’ve borrowed|strong="H3867"\w* silver \add to pay the tax\add* on \w our fields|strong="H7704"\w* \w and our vineyards|strong="H3754"\w* \add that goes to \+w the tribute|strong="H4060"\+w* to be paid to\add* the \add foreign\add* \w king|strong="H4428"\w*.
+\v 5 \add We’re Yehudim just like \+w our countrymen|strong="H251"\+w*, \+w but|strong="H2009"\+w* \+w we’re|strong="H587"\+w* having to commit our children into bondage as \+w slaves|strong="H5650"\+w*—yes, even\add* \w our daughters|strong="H1323"\w*. \add \+w Now|strong="H6258"\+w* we own nothing at all—\+w not|strong="H369"\+w* even\add* our \w fields|strong="H7704"\w* \w and vineyards|strong="H3754"\w*.
+\p
+\v 6 I \add got \+w very|strong="H3966"\+w* angry\add* when \w I heard|strong="H8085"\w* their \add complaints \+w and|strong="H853"\+w* desperation\add*,
+\v 7 and \add I couldn’t get it out of my \+w mind|strong="H3820"\+w*\add*. I \add \+w protested|strong="H7378"\+w*\add* to the \add \+w leading citizens|strong="H2715"\+w*\add* \w and|strong="H854"\w* \w the officials|strong="H5461"\w*, “You guys are \add charging \+w interest|strong="H4855"\+w* against your own countrymen\add*.”\x + \xo 5:7: \xt Exo 22:25; Lev 25:35-37; Deu 23:19-20.\x*
+\p \add So I called for a \+w gathering|strong="H6952"\+w* of all the people to deal with\add* \w them|strong="H5921"\w*,
+\v 8 \w and I told|strong="H559"\w* them, “Our brothers, \w the Yehudim|strong="H3064"\w*, were \w sold|strong="H4376"\w* to \add other\add* \w countries|strong="H1471"\w* \add as slaves\add* \add and \+w we’ve|strong="H7069"\+w* done all we can to bring them back here\add*. \w But|strong="H1571"\w* now even you yourselves are \w buying|strong="H7069"\w* and \w selling|strong="H4376"\w* your own countrymen \add to make a profit\add*.” They \add couldn’t argue against that, \+w so they were|strong="H2790"\+w* just\add* \w silent|strong="H2790"\w*.
+\p
+\v 9 “It’s \w not|strong="H3808"\w* \w good|strong="H2896"\w* what \w you’re|strong="H859"\w* \w doing|strong="H6213"\w*,” I \add \+w continued|strong="H559"\+w*\add*. “\w Shouldn’t|strong="H3808"\w* you all \add \+w respect|strong="H3374"\+w* and obey\add* \w our god|strong="H430"\w*, because \add otherwise we’ll \+w be|strong="H3212"\+w* despised by the other\add* \w nations|strong="H1471"\w*, \w our enemies|strong="H341"\w*.
+\v 10 \w I|strong="H589"\w* myself have \w lent|strong="H5383"\w* them \w money|strong="H3701"\w* \w and grain|strong="H1715"\w*, as have \w my brothers|strong="H251"\w* and my young men, \add but\add* \w please|strong="H4994"\w* \w let’s|strong="H5800"\w* forgo charging \w interest|strong="H4855"\w*.
+\v 11 \w Please|strong="H4994"\w*, even today, \w return|strong="H7725"\w* their \w fields|strong="H7704"\w* to them, and their \w vineyards|strong="H3754"\w* and \w olive|strong="H2132"\w* orchards, \w their houses|strong="H1004"\w*, and \add the interest on\add* \w the money|strong="H3701"\w* \w and the grain|strong="H1715"\w*, \w the new wine|strong="H8492"\w*, \w and the oil|strong="H3323"\w* \w that|strong="H834"\w* \w you|strong="H859"\w* are charging against them.”
+\p
+\v 12 “\add Okay, we’ll do what you’re asking\add*,” they \add \+w responded|strong="H559"\+w*\add*. “\w We’ll return|strong="H7725"\w* \add their property\add* and we \add \+w won’t|strong="H3808"\+w* impose any more charges on\add* them.”
+\p \add \+w So|strong="H3651"\+w*\add* \w I called|strong="H7121"\w* \w the priests|strong="H3548"\w* \add to witness those leading citizens and officials \+w making an oath|strong="H7650"\+w* to do what they’d \+w said|strong="H559"\+w* they would \+w do|strong="H6213"\+w*\add*.
+\v 13 \w Also|strong="H1571"\w* \w I shook|strong="H5287"\w* \add the folds of my robe\add* \w and told|strong="H559"\w* \add them\add*, “\w May|strong="H5287"\w* God \w shake|strong="H5287"\w* you \w all|strong="H3605"\w* \w out|strong="H6965"\w* \w of his house|strong="H1004"\w* like that, and \add \+w shake|strong="H5287"\+w*\add* \add \+w every|strong="H3605"\+w* \+w man’s|strong="H376"\+w* business if he doesn’t do what he \+w just|strong="H2088"\+w* promised\add*—\w may he be|strong="H1961"\w* \w shaken out|strong="H5287"\w* like that and \add lose everything\add*.”
+\s1 Nehemyah’s generosity
+\p
+\v 14 \w Also|strong="H1571"\w*, from the \w day|strong="H3117"\w* that I was \w appointed|strong="H6680"\w* \w to be|strong="H1961"\w* their governor in the \w Yehudah|strong="H3063"\w* \add \+w (Judah|strong="H3063"\+w*)\add* \w region|strong="H776"\w* (for the twelve \w years|strong="H8141"\w* from \add the Persian\add* \w King|strong="H4428"\w* \w Artahshashta’s|strong="H783"\w* \add \+w (Artaxerxes’|strong="H783"\+w*)\add* 20th year until his 32nd year), \w I|strong="H589"\w* myself \w didn’t|strong="H3808"\w* \add accept the governor’s \+w food|strong="H3899"\+w* allowance\add*, nor did my \add \+w relatives|strong="H251"\+w*\add*.
+\v 15 \w The governors|strong="H6346"\w* \w who|strong="H834"\w* preceded me had been very \add \+w hard|strong="H3513"\+w*\add* \w on|strong="H5921"\w* \w the people|strong="H5971"\w*—\add demanding\add* \w bread|strong="H3899"\w* \w and wine|strong="H3196"\w* and \w forty|strong="H705"\w* \w silver|strong="H3701"\w* coins. Even \w their servants|strong="H5288"\w* \add oppressed\add* \w the people|strong="H5971"\w*. \add In contrast,\add* \w I|strong="H589"\w* \w didn’t|strong="H3808"\w* \w do|strong="H6213"\w* that \add due to desire to \+w honour|strong="H3374"\+w*\add* \w God|strong="H430"\w*.
+\v 16 \w Also|strong="H1571"\w* I \add remained focused on rebuilding the\add* \w wall|strong="H2346"\w*, and we \add \+w didn’t|strong="H3808"\+w* invest in a farm property\add*, \w and all|strong="H3605"\w* \w my servants|strong="H5288"\w* \add also contributed\add* to \w the work|strong="H4399"\w*.
+\v 17 \add I regularly fed a \+w hundred|strong="H3967"\+w* \+w and fifty|strong="H2572"\+w* \+w Jewish|strong="H3064"\+w* leaders and city \+w officials|strong="H5461"\+w*, as well as visitors \+w from|strong="H4480"\+w* other \+w countries|strong="H1471"\+w*\add* \w around us|strong="H5439"\w*,
+\v 18 \add \+w so|strong="H834"\+w* in one \+w day|strong="H3117"\+w* we needed\add* \w one|strong="H259"\w* \w bull|strong="H7794"\w*, \w six|strong="H8337"\w* choice \w sheep|strong="H6629"\w*, \add and various kinds of \+w poultry|strong="H6833"\+w*\add*, as well as various types of \add \+w wines|strong="H3196"\+w*\add* every \w ten|strong="H6235"\w* \w days|strong="H3117"\w*. \add I \+w didn’t|strong="H3808"\+w* demand any of \+w that|strong="H834"\+w* from the \+w people|strong="H5971"\+w* \+w because|strong="H3588"\+w* it would have \+w been|strong="H3513"\+w* a \+w heavy|strong="H3513"\+w* burden for them\add*.
+\mi
+\v 19 \w My god|strong="H430"\w*, \w remember|strong="H2142"\w* me for the \w good|strong="H2896"\w* \w that|strong="H834"\w* \w I’ve done|strong="H6213"\w* for these \w people|strong="H5971"\w*.
+\c 6
+\s1 The plan of killing Nehemyah
+\p
+\v 1 Although we \w didn’t|strong="H3808"\w* yet have any \w doors|strong="H1817"\w* in the \w gates|strong="H8179"\w*, \w when|strong="H834"\w* \w Sanvalat|strong="H5571"\w* \w and Toviyah|strong="H2900"\w* \w and Geshem|strong="H1654"\w* \w the Aravi|strong="H6163"\w* \w and the rest of|strong="H3499"\w* \w our enemies|strong="H341"\w* \w heard|strong="H8085"\w* \w that|strong="H3588"\w* we’d finished \w building|strong="H1129"\w* \w the wall|strong="H2346"\w* \w so|strong="H3808"\w* it didn’t have any gaps \w left|strong="H3498"\w* in it,
+\v 2 \w Sanvalat|strong="H5571"\w* \w and Geshem|strong="H1654"\w* \add invited\add* me, “We’d like to arrange to \w meet|strong="H3259"\w* with you in one of the villages on the \w Ono|strong="H207"\w* \w plain|strong="H1237"\w*.” \add \+w But|strong="H1992"\+w*\add* \w they|strong="H1992"\w* were \add intending to \+w harm|strong="H7451"\+w*\add* me.
+\v 3 \add So\add* \w I sent|strong="H7971"\w* \w messengers|strong="H4397"\w* \add back\add* to them, “\add This \+w work|strong="H4399"\+w* \+w is|strong="H6213"\+w* important \+w and|strong="H3808"\+w* extensive, so I \+w can’t|strong="H3808"\+w* afford to abandon it and have \+w the work|strong="H4399"\+w* \+w stop|strong="H7673"\+w* if I travelled \+w down|strong="H3381"\+w* \+w to you|strong="H413"\+w* on the plain\add*.”
+\p
+\v 4 They \add tried \+w four|strong="H702"\+w* \+w times|strong="H6471"\+w* to get me to go, but I kept refusing \+w them|strong="H853"\+w* for those same reasons\add*.
+\p
+\v 5 Then \w Sanvalat|strong="H5571"\w* \w sent|strong="H7971"\w* \w his servant|strong="H5288"\w* \w to me|strong="H413"\w* a \w fifth|strong="H2549"\w* time \add with the same request, but \+w this|strong="H2088"\+w* \+w time|strong="H6471"\+w* in an unsealed, \+w open|strong="H6605"\+w* \+w letter|strong="H107"\+w*\add*
+\v 6 \w saying|strong="H559"\w*, “\add There’s rumours flying around in nearby\add* \w countries|strong="H1471"\w*, and Geshem \add confirms it\add*, that \w you|strong="H859"\w* \w and the Yehudim|strong="H3064"\w* \add \+w (Jews|strong="H3064"\+w*)\add* are \w building|strong="H1129"\w* \w the wall|strong="H2346"\w* because \w you’re|strong="H859"\w* all plotting thinking \w to rebel|strong="H4775"\w*. Then you’d \w become|strong="H1933"\w* their \w king|strong="H4428"\w*, \w according|strong="H1697"\w* to \add what we’re \+w hearing|strong="H8085"\+w*\add*.
+\v 7 \add We’ve \+w also|strong="H1571"\+w* heard that\add* \w you’ve set up|strong="H5975"\w* ‘\w prophets|strong="H5030"\w*’ to \w speak|strong="H1697"\w* out \w in Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add* \w to say|strong="H559"\w* about you, ‘There’s \w a king|strong="H4428"\w* \w in Yehudah|strong="H3063"\w* \add \+w (Judah|strong="H3063"\+w*)\add*.’ By \w now|strong="H6258"\w*, all of that \w will|strong="H8085"\w* have \w been heard|strong="H8085"\w* by the \add Persian\add* \w king|strong="H4428"\w*. \add \+w So|strong="H6258"\+w*\add* \w now|strong="H6258"\w*, \w come|strong="H3212"\w* \w and let’s|strong="H3289"\w* \add discuss this\add* \w together|strong="H3162"\w*.”
+\p
+\v 8 \w I sent|strong="H7971"\w* \add a \+w message|strong="H1697"\+w* straight back\add*, “\add None of what \+w you’re|strong="H859"\+w* \+w saying|strong="H559"\+w* is true. It’s simply your own imagination at work\add*.”
+\p
+\v 9 \add We knew that\add* they were just trying to \w frighten|strong="H3372"\w* \w us|strong="H853"\w* \add so that we’d stop the repairs \+w and|strong="H3808"\+w* \+w it would|strong="H6213"\+w* never get finished\add*.
+\mi \add My god,\add* \w strengthen|strong="H2388"\w* my hands.
+\p
+\v 10 \add After that,\add* I \w entered|strong="H935"\w* \w Shemayah’s|strong="H8098"\w* \w house|strong="H1004"\w* \w (the son of|strong="H1121"\w* \w Meheytavel’s|strong="H4105"\w* son \w Delayah|strong="H1806"\w*) who was confined \add to his house\add*, \w and he said|strong="H559"\w*, “\w Let’s|strong="H3259"\w* set a time to \w meet|strong="H3259"\w* in \w the temple|strong="H1004"\w*—we’ll \w shut|strong="H6113"\w* \w the temple|strong="H1964"\w* \w doors|strong="H1817"\w* \w because|strong="H3588"\w* they’ll \w be coming|strong="H935"\w* \w to kill you|strong="H2026"\w*—\add probably\add* in the \w night|strong="H3915"\w*.”
+\p
+\v 11 \add But I disagreed\add*, “Would \w a man|strong="H376"\w* \w like me|strong="H3644"\w* \w run|strong="H1272"\w* away? \add Besides \+w that|strong="H4310"\+w*, \+w who’s|strong="H834"\+w* allowed \+w to|strong="H413"\+w* \+w live|strong="H2425"\+w* inside \+w the temple|strong="H1964"\+w*\add*? I \w won’t|strong="H3808"\w* \add do that\add*.”
+\p
+\v 12 \add Then I suddenly realised that \+w God|strong="H430"\+w* hadn’t \+w told|strong="H1696"\+w* him to say that, but rather he was working against \+w me|strong="H5921"\+w* \+w because|strong="H3588"\+w* he’d been paid by\add* \w Toviyah|strong="H2900"\w* \w and Sanvalat|strong="H5571"\w*.
+\v 13 \add They must have \+w hired|strong="H7936"\+w* him\add* \w so that|strong="H4616"\w* \w I’d be afraid|strong="H3372"\w* and \add take that advice\add* \w and sin|strong="H2398"\w*. \add Then \+w they could|strong="H2778"\+w* have ruined my \+w reputation|strong="H8034"\+w* and discredited\add* me.
+\mi
+\v 14 \w My god|strong="H430"\w*, \w remember|strong="H2142"\w* what \w Toviyah|strong="H2900"\w* \w and Sanvalat|strong="H5571"\w* have \w done|strong="H4639"\w*, \w and also|strong="H1571"\w* \w the prophetess|strong="H5031"\w* \w Noadyah|strong="H5129"\w* and the other \w prophets|strong="H5030"\w* who’ve \w been|strong="H1961"\w* \add trying to scare \+w me|strong="H853"\+w*\add*.
+\s1 The completion of wall
+\p
+\v 15 \add So\add* \add the rebuilding of\add* \w the wall|strong="H2346"\w* \w was finished|strong="H7999"\w* on the 25th of September in \add just\add* fifty-two \w days|strong="H3117"\w*,
+\v 16 and when \w our enemies|strong="H341"\w* \w heard|strong="H8085"\w* \add about it\add*, the \w surrounding|strong="H5439"\w* \w countries|strong="H1471"\w* were afraid \add and discouraged\add* \w because|strong="H3588"\w* they \w realised|strong="H3045"\w* \w that|strong="H3588"\w* \w our god|strong="H430"\w* \add must \+w have|strong="H6213"\+w* helped us\add*.
+\p
+\v 17 \add \+w During|strong="H3117"\+w* that \+w time|strong="H3117"\+w*\add*, \w the|strong="H1992"\w* \w Yehudah|strong="H3063"\w* \add \+w (Judah|strong="H3063"\+w*)\add* \add \+w leading citizens|strong="H2715"\+w*\add* were \add sending \+w many|strong="H7235"\+w*\add* \w letters|strong="H107"\w* \w to|strong="H5921"\w* \w Toviyah|strong="H2900"\w*, \w and|strong="H834"\w* \add \+w letters|strong="H107"\+w*\add* from \w Toviyah|strong="H2900"\w* were \add also\add* \w coming|strong="H935"\w* \w to them|strong="H413"\w*,
+\v 18 \w because|strong="H3588"\w* \w many|strong="H7227"\w* \add people\add* \w in Yehudah|strong="H3063"\w* \add had ties with him\add* \w because|strong="H3588"\w* he was the \w son-in-law|strong="H2860"\w* of \w Arah’s|strong="H733"\w* son \w Shekanyah|strong="H7935"\w*, \w plus|strong="H3076"\w* \w his son|strong="H1121"\w* \w Yehohanan|strong="H3076"\w* \w had|strong="H3947"\w* \add married\add* \w Berekyah’s|strong="H1296"\w* \w daughter|strong="H1323"\w* \w Meshulam|strong="H4918"\w*.
+\v 19 \add Those leading citizen\add* kept \w telling|strong="H559"\w* me \add \+w about|strong="H2896"\+w* the \+w good|strong="H2896"\+w* things he was doing\add*, and they reported my \w words|strong="H1697"\w* \add back\add* to him. \w Toviyah|strong="H2900"\w* \add also\add* \w sent|strong="H7971"\w* \w letters|strong="H107"\w* to \add try to\add* \w frighten me|strong="H3372"\w*.
+\c 7
+\p
+\v 1 \add Once\add* \w the wall|strong="H2346"\w* \w had been rebuilt|strong="H1129"\w* and \w the doors|strong="H1817"\w* \add hung\add* in the gates, \w the gatekeepers|strong="H7778"\w* \w and the singers|strong="H7891"\w* \w and the Levites|strong="H3881"\w* \w had been appointed|strong="H6485"\w*.
+\v 2 I put \w my brother|strong="H251"\w* \w Hanani|strong="H2607"\w* \w and|strong="H853"\w* the \w fortress|strong="H1002"\w* \w commander|strong="H8269"\w* \w Hananyah|strong="H2608"\w* in \w charge|strong="H6680"\w* \w over|strong="H5921"\w* \w Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add*. (\add \+w Hananyah|strong="H1931"\+w*\add* was a \add \+w faithful|strong="H571"\+w*\add* \w man|strong="H376"\w* and \add \+w respected|strong="H3372"\+w*\add* God \w more than many|strong="H7227"\w* \add others do\add*.)
+\v 3 \w I told|strong="H559"\w* them, “\w Don’t|strong="H3808"\w* \w open|strong="H6605"\w* \w Yerushalem’s|strong="H3389"\w* \w gates|strong="H8179"\w* \w until|strong="H5704"\w* \add broad daylight\add*, \w and|strong="H5704"\w* then \w shut|strong="H1479"\w* and bar them again while \add \+w the guards|strong="H4931"\+w* are still on full alert\add*. And \add \+w assign|strong="H5975"\+w* neighbourhood watch groups among \+w the inhabitants|strong="H3427"\+w* to keep an eye on their own areas\add*.”
+\s1 The list of returned exiles
+\r (Ezra 2:1-70)
+\p
+\v 4 \add Now\add* Yerushalem \add (Jerusalem)\add* \add covered a \+w large|strong="H1419"\+w* area but not many \+w people|strong="H5971"\+w* had returned to live there yet, and the \+w houses|strong="H1004"\+w* hadn’t yet \+w been rebuilt|strong="H1129"\+w*\add*.
+\p
+\v 5 \add So\add* \w God|strong="H430"\w* \add \+w gave|strong="H5414"\+w* me the idea of\add* gathering the \add \+w leaders|strong="H5461"\+w* \+w and|strong="H853"\+w* \+w the people|strong="H5971"\+w* grouped by their ancestors\add*. \w I found|strong="H4672"\w* the \add register of \+w those who’d returned|strong="H5927"\+w*\add* \add from exile to Yerushalem\add*, with this \w written|strong="H3789"\w* in it:
+\p
+\v 6 “\w These|strong="H428"\w* are \w the descendants|strong="H1121"\w* of \add the people \+w exiled|strong="H1473"\+w* by the Babylonian \+w King|strong="H4428"\+w* \+w Nevukadnetsar|strong="H5019"\+w*\add* \add (Nebuchadnezzar)\add* \add , who \+w returned|strong="H7725"\+w* to \+w Yehudah|strong="H3063"\+w*\add* \add \+w (Judah|strong="H3063"\+w*)\add* \add and to \+w Yerushalem|strong="H3389"\+w*—\+w each|strong="H376"\+w* family returning to their \+w own|strong="H5892"\+w* ancestral \+w town|strong="H5892"\+w*\add*.
+\v 7 \add Their leaders were\add* \w Zerubavel|strong="H2216"\w*, \w Yeshua|strong="H3442"\w*, \w Nehemyah|strong="H5166"\w*, \w Azaryah|strong="H5838"\w*, \w Ra’amyah|strong="H7485"\w*, \w Nahamani|strong="H5167"\w*, \w Mordekai|strong="H4782"\w*, \w Bilshan|strong="H1114"\w*, \w Misperet|strong="H4559"\w*, \w Bigvay|strong="H902"\w*, \w Nehum|strong="H5149"\w*, and \w Ba’anah|strong="H1196"\w*.
+\p \w The number of|strong="H4557"\w* \w Israeli|strong="H5971,H3478"\w* \w men|strong="H376"\w*:
+\li1
+\v 8 2,172 \w descendants of|strong="H1121"\w* \w Par’osh|strong="H6551"\w*,
+\li1
+\v 9 372 \w descendants of|strong="H1121"\w* \w Shefatyah|strong="H8203"\w*,
+\li1
+\v 10 652 \w descendants of|strong="H1121"\w* \w Arah|strong="H733"\w*,
+\li1
+\v 11 2,818 \w descendants of|strong="H1121"\w* \w Pahat|strong="H6355"\w*\w -Moav|strong="H6355"\w* \w (descendants|strong="H1121"\w* of \w Yeshua|strong="H3442"\w* \w and Yoav|strong="H3097"\w*),
+\li1
+\v 12 1,254 \w descendants of|strong="H1121"\w* \w Eylam|strong="H5867"\w*,
+\li1
+\v 13 845 \w descendants of|strong="H1121"\w* \w Zatu|strong="H2240"\w*,
+\li1
+\v 14 760 \w descendants of|strong="H1121"\w* \w Zakay|strong="H2140"\w*,
+\li1
+\v 15 648 \w descendants of|strong="H1121"\w* \w Binuy|strong="H1131"\w*,
+\li1
+\v 16 628 \w descendants of|strong="H1121"\w* \w Bevay|strong="H893"\w*,
+\li1
+\v 17 2,322 \w descendants of|strong="H1121"\w* \w Azgad|strong="H5803"\w*,
+\li1
+\v 18 667 \w descendants of|strong="H1121"\w* \w Adonikam|strong="H140"\w*,
+\li1
+\v 19 2,067 \w descendants of|strong="H1121"\w* \w Bigvay|strong="H902"\w*,
+\li1
+\v 20 655 \w descendants of|strong="H1121"\w* \w Adin|strong="H5720"\w*,
+\li1
+\v 21 98 \w descendants of|strong="H1121"\w* \w Ater|strong="H333"\w* (from \w Hizkiyah|strong="H2396"\w*),
+\li1
+\v 22 328 \w descendants of|strong="H1121"\w* \w Hashum|strong="H2828"\w*,
+\li1
+\v 23 324 \w descendants of|strong="H1121"\w* \w Betsay|strong="H1209"\w*,
+\li1
+\v 24 112 \w descendants of|strong="H1121"\w* \w Harif|strong="H2756"\w*,
+\li1
+\v 25 \add and\add* 95 \w descendants of|strong="H1121"\w* \w Giveon|strong="H1391"\w*.
+\m
+\v 26 \add Other men from these towns:\add*
+\li1 188 from \w Beyt|strong="H376,H1035"\w*\w -Lehem|strong="H1035"\w* \add \+w (Bethlehem|strong="H1035"\+w*)\add* \w and Netofah|strong="H5199"\w*,
+\li1
+\v 27 128 from \w Anatot|strong="H376,H6068"\w*,
+\li1
+\v 28 42 from \w Beyt|strong="H376,H1041"\w*\w -Azmavet|strong="H1041"\w*,
+\li1
+\v 29 743 from \w Kiryat|strong="H7157"\w*-Yearim, \w Kefirah|strong="H3716"\w*, \w and Be’erot|strong="H881"\w*,
+\li1
+\v 30 621 from \w Ramah|strong="H376,H7414"\w* \w and Geva|strong="H1387"\w*,
+\li1
+\v 31 122 from \w Mikmas|strong="H376,H4363"\w*,
+\li1
+\v 32 123 from \w Beyt|strong="H376,H1008"\w*\w -El|strong="H1008"\w* \add \+w (Bethel|strong="H1008"\+w*)\add* \w and Ay|strong="H5857"\w*,
+\li1
+\v 33 52 from \w Nevo|strong="H376,H5015"\w*,
+\li1
+\v 34 1,254 \w descendants of|strong="H1121"\w* the \w other|strong="H312"\w* \w Eylam|strong="H5867"\w*,
+\li1
+\v 35 320 \w descendants of|strong="H1121"\w* \w Harim|strong="H2766"\w*,
+\li1
+\v 36 345 \w descendants of|strong="H1121"\w* \w Yeriho|strong="H3405"\w* \add \+w (Jericho|strong="H3405"\+w*)\add*,
+\li1
+\v 37 721 \w descendants of|strong="H1121"\w* \w Lod|strong="H3850"\w*, \w Hadid|strong="H2307"\w*, \w and Ono|strong="H207"\w*,
+\li1
+\v 38 \add and\add* 3,930 \w descendants of|strong="H1121"\w* \w Sena’ah|strong="H5570"\w*.
+\m
+\v 39 \w The priests|strong="H3548"\w* who returned:
+\li1 973 \w descendants of|strong="H1121"\w* \w Yedayah|strong="H3048"\w* (a descendant of \w Yeshua|strong="H1004,H3442"\w*),
+\li1
+\v 40 1,052 \w descendants of|strong="H1121"\w* \w Imer|strong="H564"\w*,
+\li1
+\v 41 1,247 \w descendants of|strong="H1121"\w* \w Pashhur|strong="H6583"\w*,
+\li1
+\v 42 \add and\add* 1,017 \w descendants of|strong="H1121"\w* \w Harim|strong="H2766"\w*.
+\m
+\v 43 \w The Levites|strong="H3881"\w* \add who returned\add*:
+\li1 74 \w descendants of|strong="H1121"\w* \w Yeshua|strong="H3442"\w* and \w Kadmiel|strong="H6934"\w* \w (descendants of|strong="H1121"\w* Hodevah).
+\m
+\v 44 \w The singers|strong="H7891"\w*:
+\li1 148 \w descendants of|strong="H1121"\w* \w Asaf|strong="H623"\w*.
+\m
+\v 45 \w The gatekeepers|strong="H7778"\w*:
+\li1 138 \w descendants of|strong="H1121"\w* \w Shalum|strong="H7967"\w*, \w Ater|strong="H1121,H333"\w*, \w Talmon|strong="H1121,H2929"\w*, \w Akuv|strong="H1121,H6126"\w*, \w Hatita|strong="H1121,H2410"\w*, and \w Shovay|strong="H1121,H7630"\w*.
+\m
+\v 46 \w The temple servants|strong="H5411"\w*:
+\li1 \w the descendants of|strong="H1121"\w* \w Tsiha|strong="H6727"\w*, \w Hasufa|strong="H1121,H2817"\w*, and \w Tabaeot|strong="H1121,H2884"\w*,
+\li1
+\v 47 \w the descendants of|strong="H1121"\w* \w Keyros|strong="H7026"\w*, \w Siea|strong="H1121,H5517"\w*, and \w Padon|strong="H1121,H6303"\w*,
+\li1
+\v 48 \w the descendants of|strong="H1121"\w* \w Levana|strong="H3838"\w*, \w Hagava|strong="H1121,H2286"\w*, and \w Shalmay|strong="H1121,H8014"\w*,
+\li1
+\v 49 \w the descendants of|strong="H1121"\w* \w Hanan|strong="H2605"\w*, \w Gidel|strong="H1121,H1435"\w*, and \w Gahar|strong="H1121,H1515"\w*,
+\li1
+\v 50 \w the descendants of|strong="H1121"\w* \w Reayah|strong="H7211"\w*, \w Retsin|strong="H1121,H7526"\w*, and \w Nekoda|strong="H1121,H5353"\w*,
+\li1
+\v 51 \w the descendants of|strong="H1121"\w* \w Gazam|strong="H1502"\w*, \w Uza|strong="H1121,H5798"\w*, and \w Paseah|strong="H1121,H6454"\w*,
+\li1
+\v 52 \w the descendants of|strong="H1121"\w* \w Besay|strong="H1153"\w*, \w Meunim|strong="H4586"\w*, and Nefisim,
+\li1
+\v 53 \w the descendants of|strong="H1121"\w* \w Bakbuk|strong="H1227"\w*, \w Hakufa|strong="H1121,H2709"\w*, and \w Harhur|strong="H1121,H2744"\w*,
+\li1
+\v 54 \w the descendants of|strong="H1121"\w* \w Batslut|strong="H1213"\w*, \w Mehida|strong="H1121,H4240"\w*, and \w Harsha|strong="H1121,H2797"\w*,
+\li1
+\v 55 \w the descendants of|strong="H1121"\w* \w Barkos|strong="H1302"\w*, \w Sisera|strong="H1121,H5516"\w*, and \w Temah|strong="H1121,H8547"\w*,
+\li1
+\v 56 \add and\add* \w the descendants of|strong="H1121"\w* \w Netsiah|strong="H5335"\w* and \w Hatifa|strong="H1121,H2412"\w*.
+\m
+\v 57 \w The descendants of|strong="H1121"\w* \w Shelomoh’s|strong="H8010"\w* \add \+w (Solomon’s|strong="H8010"\+w*)\add* \w servants|strong="H5650"\w* \add who returned\add*:
+\li1 \w the descendants of|strong="H1121"\w* \w Sotay|strong="H5479"\w*, \w Soferet|strong="H1121,H5618"\w*, and \w Perida|strong="H1121,H6514"\w*,
+\li1
+\v 58 \w the descendants of|strong="H1121"\w* \w Ya’ala|strong="H3279"\w*, \w Darkon|strong="H1121,H1874"\w*, and \w Gidel|strong="H1121,H1435"\w*,
+\li1
+\v 59 \add and\add* \w the descendants of|strong="H1121"\w* \w Shefatyah|strong="H8203"\w*, \w Hatil|strong="H1121,H2411"\w*, \w Pokeret|strong="H1121,H6380"\w*\w -Hatsvayim|strong="H6380"\w*, and \w Amon|strong="H1121,H526"\w*.
+\m
+\v 60 Altogether, there were 392 \w descendants|strong="H1121"\w* of the \add temple\add* workers and \add conscripted\add* labourers.
+\p
+\v 61 \add There were \+w also|strong="H428"\+w* some\add* \add who returned\add* \w from Tel|strong="H8528"\w*\w -Melah|strong="H8528"\w*, \w Tel|strong="H8521"\w*\w -Harsha|strong="H8521"\w*, \w Keruv|strong="H3743"\w*, \w Adan|strong="H114"\w*, \w and Imer|strong="H564"\w*, \add even though they couldn’t prove who \+w their ancestors|strong="H1"\+w* were, or even that they were \+w descendants of|strong="H2233"\+w* \+w Israelis|strong="H3478"\+w*\add*:
+\p
+\v 62 There were \add also\add* 642 \w descendants of|strong="H1121"\w* \w Delayah|strong="H1806"\w*, \w Toviyah|strong="H1121,H2900"\w*, and \w Nekoda|strong="H1121,H5353"\w*,
+\v 63 \w plus|strong="H4480"\w* some \w priests|strong="H3548"\w*:
+\li1 \w the descendants of|strong="H1121"\w* \w Havayah|strong="H2252"\w*, \w Hakots|strong="H1121,H6976"\w*, and \w Barzilay|strong="H1121,H1271"\w*. (\add \+w Barzilay|strong="H3947"\+w*\add* \w had|strong="H3947"\w* married a descendant of a \w man|strong="H1323"\w* named \w Barzilay|strong="H1271"\w* from Gilead, and had \w taken|strong="H3947"\w* his \w wife’s|strong="H802"\w* family \w name|strong="H8034"\w*.)
+\m
+\v 64 They had \w search|strong="H1245"\w* the genealogical records for their family histories, \w but didn’t|strong="H3808"\w* \w find|strong="H4672"\w* them, \add \+w so they were|strong="H1351"\+w* ineligible to serve as \+w priests|strong="H3550"\+w*\add*.
+\v 65 \w The governor|strong="H8660"\w* \add had disallowed them from \+w eating|strong="H398"\+w* the priests’ food\add* \w until|strong="H5704"\w* a \add recognised\add* \w priest|strong="H3548"\w* \add could consult\add* the \w Urim|strong="H224"\w* \w and Tumim|strong="H8550"\w*.\x + \xo 7:65: \xt Exo 28:30; Deu 33:8.\x*
+\m
+\v 66 \add Altogether\add*, 42,360 people \add returned to Yehudah\add* \add (Judah)\add*,
+\v 67 \add not counting\add* \add their\add* 7,337 \w male|strong="H5650"\w* \w and female servants|strong="H519"\w*, and 245 \w male|strong="H7891"\w* \w and female singers|strong="H7891"\w*.
+\v 68 \add They had\add* 736 horses, 245 mules,
+\v 69 435 \w camels|strong="H1581"\w*, and 6,720 \w donkeys|strong="H2543"\w*.
+\v 70 \add Some of the leaders of the ancestral clans\add* \w gave|strong="H5414"\w* to the \w work|strong="H4399"\w*. \w The governor|strong="H8660"\w* donated \add eight kilograms\add* of \w gold|strong="H2091"\w*, 50 \w bowls|strong="H4219"\w*, and 530 \w robes|strong="H3801"\w* for the \w priests|strong="H3548"\w*,
+\v 71 \w and some of|strong="H7218"\w* the leaders donated \add 150 kilograms\add* of \w gold|strong="H2091"\w* and \add 1,500 kilograms\add* of \w silver|strong="H3701"\w*.
+\v 72 \w The rest of|strong="H7611"\w* \w the people|strong="H5971"\w* donated \add 150 kilograms\add* of \w gold|strong="H2091"\w*, \add 1,300 kilograms\add* of \w silver|strong="H3701"\w*, and 67 \w robes|strong="H3801"\w* for the \w priests|strong="H3548"\w*.
+\p
+\v 73 \add So\add* \w the priests|strong="H3548"\w* \w and the Levites|strong="H3881"\w*, \w the gatekeepers|strong="H7778"\w* \w and the singers|strong="H7891"\w*, \w the temple|strong="H5411"\w* workers and the rest of the \w Israelis|strong="H1121,H3478"\w*, \w all|strong="H3605"\w* \add \+w settled|strong="H3427"\+w*\add* in their \add various ancestral\add* cities.\x + \xo 7:73: \xt 1Ch 9:2; Neh 11:3.\x*
+\c 8
+\s1 Ezra reads God’s instructions to the people
+\p
+\v 1 \w All|strong="H3605"\w* \w the people|strong="H5971"\w* \w gathered|strong="H622"\w* \add together in the plaza near\add* \w the Water|strong="H4325"\w* \w gate|strong="H8179"\w* and \add \+w asked|strong="H559"\+w*\add* \w Ezra|strong="H5830"\w* \w the scribe|strong="H5608"\w* \w to bring|strong="H935"\w* \w the scroll|strong="H5612"\w* with \add \+w Yahweh’s|strong="H3068"\+w* \+w instructions|strong="H6680"\+w* to \+w Yisrael|strong="H3478"\+w*\add* \add \+w (Israel|strong="H3478"\+w*)\add* \add given through\add* \w Mosheh|strong="H4872"\w* \add \+w (Moses|strong="H4872"\+w*)\add*.
+\v 2 \add So it was the beginning of October when\add* \w Ezra|strong="H5830"\w* \w the priest|strong="H3548"\w* \w brought|strong="H935"\w* the \add scroll\add* to the \w gathering|strong="H6951"\w* of \add \+w men|strong="H376"\+w*\add* \w and|strong="H5704"\w* \add \+w women|strong="H802"\+w*\add* and everyone who wanted to \w understand|strong="H995"\w* it,
+\v 3 and he \add \+w read|strong="H7121"\+w* it aloud in the plaza near\add* the \w Water|strong="H4325"\w* \w gate|strong="H8179"\w*—reading \w from|strong="H4480"\w* dawn \w until|strong="H5704"\w* \w the middle of|strong="H4276"\w* \w the day|strong="H3117"\w* \w in front of|strong="H5048"\w* those \w men|strong="H376"\w* \w and women|strong="H802"\w* and \add interested \+w people|strong="H5971"\+w*, who \+w all|strong="H3605"\+w* listened intently\add*.
+\p
+\v 4 \w Ezra|strong="H5830"\w* \w the scribe|strong="H5608"\w* \w stood|strong="H5975"\w* \w on|strong="H5921"\w* a raised \w wooden|strong="H6086"\w* \w platform|strong="H4026"\w* \w that|strong="H834"\w* they \w had made|strong="H6213"\w* \add especially for that purpose\add*. \w Standing|strong="H5975"\w* on \w his right|strong="H3225"\w* were \w Matityah|strong="H4993"\w*, \w Shema|strong="H8087"\w*, \w Anayah|strong="H6043"\w*, \w Uriyah|strong="H223"\w*, \w Hilkiyah|strong="H2518"\w*, \w and Ma’aseyah|strong="H4641"\w*, and \w on|strong="H5921"\w* \w his left|strong="H8040"\w* \add \+w stood|strong="H5975"\+w*\add* \w Pedayah|strong="H6305"\w*, \w Mishael|strong="H4332"\w*, \w Malkiyah|strong="H4441"\w*, \w Hashum|strong="H2828"\w*, \w Hashbadanah|strong="H2806"\w*, \w Zekaryah|strong="H2148"\w*, and \w Meshulam|strong="H4918"\w*.
+\p
+\v 5 \add Up on the platform,\add* \w Ezra|strong="H5830"\w* \w opened|strong="H6605"\w* the \add \+w scroll|strong="H5612"\+w* in front\add* of all the people, and \add as he did so\add*, \w all|strong="H3605"\w* \w the people|strong="H5971"\w* \w stood up|strong="H5975"\w*.
+\v 6 \w Ezra|strong="H5830"\w* \w blessed|strong="H1288"\w* \w the great|strong="H1419"\w* God Yahweh and \w the people|strong="H5971"\w* \add \+w raised|strong="H4607"\+w* \+w their arms|strong="H3027"\+w* and \+w responded|strong="H6030"\+w*\add*, “May it be so.” Then they knelt \w down and bowed|strong="H7812"\w* \w to Yahweh|strong="H3068"\w* \add with their \+w faces|strong="H639"\+w*\add* to the \w ground|strong="H776"\w*.
+\p
+\v 7 \w Then Yeshua|strong="H3442"\w*, \w Bani|strong="H1137"\w*, \w Shereveyah|strong="H8274"\w*, \w Yamin|strong="H3226"\w*, \w Akuv|strong="H6126"\w*, \w Shabtay|strong="H7678"\w*, \w Hodiyah|strong="H1941"\w*, \w Ma’aseyah|strong="H4641"\w*, \w Kelita|strong="H7042"\w*, \w Azaryah|strong="H5838"\w*, \w Yozavad|strong="H3107"\w*, \w Hanan|strong="H2605"\w*, \w Pelayah|strong="H6411"\w*, who were all \w Levites|strong="H3881"\w*, \add explained what had \+w been|strong="H995"\+w* read\add* to the people standing there.
+\v 8 \w They read|strong="H7121"\w* the \w scroll|strong="H5612"\w* containing God’s \w instructions|strong="H8451"\w*, \add explaining how it applied so\add* the people could \w understand|strong="H995"\w* \add it\add*.
+\p
+\v 9 Then \w Nehemyah|strong="H5166"\w* \add \+w (Nehemiah|strong="H5166"\+w*)\add* \w the governor|strong="H8660"\w* \w and Ezra|strong="H5830"\w* \w the priest|strong="H3548"\w* & \w scribe|strong="H5608"\w*, \w and the Levites|strong="H3881"\w* \w who were|strong="H995"\w* \add explaining it\add*, \w said|strong="H559"\w* \w to all|strong="H3605"\w* \w the people|strong="H5971"\w*, “Today is a \w sacred|strong="H6918"\w* \w day|strong="H3117"\w*—\w it|strong="H1931"\w* belongs to \w your god|strong="H430"\w* \w Yahweh|strong="H3068"\w*. \w Don’t|strong="H408"\w* \w mourn|strong="H56"\w* or \w weep|strong="H1058"\w*.” \add That was\add* \w because|strong="H3588"\w* \w all|strong="H3605"\w* \w the people|strong="H5971"\w* were \w weeping|strong="H1058"\w* after \w they heard|strong="H8085"\w* \add Yahweh’s \+w instructions|strong="H8451"\+w* to them\add*.
+\v 10 Then \add \+w Nehemyah|strong="H559"\+w*\add* \w told|strong="H559"\w* them, “\w Go|strong="H3212"\w* \add home and\add* \w eat|strong="H398"\w* \add some special \+w food|strong="H4924"\+w* with \+w sweet|strong="H4477"\+w* \+w drink|strong="H8354"\+w*\add*, and \add share some with\add* those \add who \+w can’t|strong="H369"\+w* afford such \+w things|strong="H4477"\+w*\add* \w because|strong="H3588"\w* today is \add a \+w sacred|strong="H6918"\+w* \+w day|strong="H3117"\+w* that\add* belongs \w to our master|strong="H136"\w*. \w And don’t|strong="H408"\w* \w grieve|strong="H6087"\w*, \w because|strong="H3588"\w* \add the happiness from \+w Yahweh|strong="H3068"\+w* will make you all strong\add*.”
+\p
+\v 11 \w The Levites|strong="H3881"\w* \add told \+w the people|strong="H5971"\+w* to quieten down\add*, \w saying|strong="H559"\w*, “\add \+w Don’t|strong="H408"\+w* \+w grieve|strong="H6087"\+w* today \+w because|strong="H3588"\+w* it’s a \+w sacred|strong="H6918"\+w* \+w day|strong="H3117"\+w*. Stay \+w quiet|strong="H2814"\+w*.\add*”
+\v 12 \add So\add* \w all|strong="H3605"\w* \w the people|strong="H5971"\w* \w went|strong="H3212"\w* \w to eat|strong="H398"\w* \w and drink|strong="H8354"\w* and to \add take plates of food to others\add*, and to \add have a \+w big|strong="H1419"\+w* celebration\add* \w because|strong="H3588"\w* \w they understood|strong="H995"\w* what \add \+w had|strong="H3045"\+w* been read\add* to them.
+\s1 The celebration in shelters
+\p
+\v 13 The \add next\add* \w day|strong="H3117"\w*, \add \+w all|strong="H3605"\+w* the clan leaders\add*, and \w the priests|strong="H3548"\w* \w and Levites|strong="H3881"\w*, \w met|strong="H622"\w* with \w Ezra|strong="H5830"\w* \w the scribe|strong="H5608"\w* to \add \+w study|strong="H7919"\+w* the \+w instructions|strong="H8451"\+w*\add* \add on the scroll\add*.
+\v 14 They \add \+w discovered|strong="H4672"\+w* \+w that|strong="H834"\+w* it was\add* \w written|strong="H3789"\w* in the \add \+w instructions|strong="H8451"\+w* \+w that|strong="H834"\+w* \+w Yahweh|strong="H3068"\+w* \+w had|strong="H6680"\+w* given through \+w Mosheh|strong="H4872"\+w*\add* \add \+w (Moses|strong="H4872"\+w*)\add*, \w that|strong="H834"\w* the \w Israelis|strong="H1121,H3478"\w* should \w live|strong="H3427"\w* in \add temporary\add* shelters during the \w celebration|strong="H2282"\w* in \add their\add* \w seventh|strong="H7637"\w* \w month|strong="H2320"\w* \add (our September-October)\add*.\x + \xo 8:14-15: \xt Lev 23:33-36,39-43; Deu 16:13-15.\x*
+\v 15 They should \add publicly \+w declare|strong="H8085"\+w*\add* \w in Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add* and \w in all|strong="H3605"\w* \w their towns|strong="H5892"\w* \add \+w that|strong="H834"\+w* the \+w people|strong="H559"\+w* should \+w go|strong="H3318"\+w* into \+w the hills|strong="H2022"\+w* \+w and bring|strong="H935"\+w* back branches from olive or wild olive \+w trees|strong="H6086"\+w*, \+w myrtle|strong="H1918"\+w* or \+w palm trees|strong="H8558"\+w*, and/or other\add* \w leafy|strong="H5687"\w* trees \w to make|strong="H6213"\w* shelters as it’s \w written|strong="H3789"\w*.
+\p
+\v 16 \add So\add* \w the people|strong="H5971"\w* \w went out|strong="H3318"\w* \w and brought|strong="H935"\w* \add back branches\add* to \w make|strong="H6213"\w* shelters for themselves \w on|strong="H5921"\w* their \add \+w roofs|strong="H1406"\+w*\add* or in their courtyards, or in the \w temple|strong="H1004,H430"\w* \w courtyard|strong="H2691"\w* or in the plazas near the \w Water|strong="H4325"\w* \w gate|strong="H8179"\w* and the \w Efrayim|strong="H669"\w* gate.
+\v 17 Then the \w whole|strong="H3605"\w* \w assembly|strong="H6951"\w* \add of people\add* who’d \w come|strong="H7725"\w* back \w from|strong="H4480"\w* \w captivity|strong="H7628"\w* \w made|strong="H6213"\w* shelters \w and lived|strong="H3427"\w* in them \add for one week\add*. The \add \+w Israelis|strong="H1121,H3478"\+w*\add* hadn’t \w done|strong="H6213"\w* \w that|strong="H1931"\w* \w since the|strong="H3117"\w* \add \+w time of|strong="H3117"\+w* Yehoshua’s\add* \add (Joshua’s)\add* \add leadership\add*, and \add they did it with a lot of celebration\add*.
+\v 18 \add \+w Ezra|strong="H7121"\+w*\add* \w read|strong="H7121"\w* aloud from \w the scroll of|strong="H5612"\w* God’s \w instructions|strong="H8451"\w* each day of the \w seven|strong="H7651"\w* \w days|strong="H3117"\w* of celebration, then on \w the eighth|strong="H8066"\w* day they all \w gathered|strong="H6116"\w* together as per the instructions.
+\c 9
+\s1 The people confess their sins
+\p
+\v 1 On the 24th of \w that|strong="H2088"\w* \w month|strong="H2320"\w*, the \add \+w Israelis|strong="H1121,H3478"\+w* dressed in coarse, abrasive \+w sackcloth|strong="H8242"\+w*, put dust on their heads, \+w fasted|strong="H6685"\+w*, and \+w gathered|strong="H622"\+w* together\add*.
+\v 2 Those of \add Jewish descent \+w stood|strong="H5975"\+w* \+w separately|strong="H914"\+w*\add* from the \w descendants of|strong="H1121"\w* \add \+w foreigners|strong="H5236"\+w*\add*, \w and they confessed|strong="H3034"\w* their \add own\add* \w sins|strong="H2403"\w*, as well as those of \w their ancestors|strong="H1"\w*.
+\v 3 \w They stood|strong="H6965"\w* and \add listened to \+w the scroll|strong="H5612"\+w* with \+w Yahweh’s|strong="H3068"\+w* \+w instructions|strong="H8451"\+w* being \+w read|strong="H7121"\+w* for three hours\add*, then for \add another three hours\add* \w they confessed|strong="H3034"\w* \w and bowed down|strong="H7812"\w* \w to Yahweh|strong="H3068"\w* their god.
+\v 4 Then \w Yeshua|strong="H3442"\w* went \w up|strong="H6965"\w* the \w Levites’|strong="H3881"\w* stairs with \w Bani|strong="H1137"\w*, \w Kadmiel|strong="H6934"\w*, \w Shevanyah|strong="H7645"\w*, \w Buni|strong="H1138"\w*, \w Shereveyah|strong="H8274"\w*, \add another\add* \w Bani|strong="H1137"\w*, \add and\add* \w Kenani|strong="H3662"\w*, \w and they called out|strong="H2199"\w* loudly \w to|strong="H413"\w* \w their god|strong="H430"\w* \w Yahweh|strong="H3068"\w*.
+\p
+\v 5 Then \add some\add* \w Levites|strong="H3881"\w* \w (Yeshua|strong="H3442"\w*, \w Kadmiel|strong="H6934"\w*, \w Bani|strong="H1137"\w*, \w Hashavneyah|strong="H2813"\w*, \w Shereveyah|strong="H8274"\w*, \w Hodiyah|strong="H1941"\w*, \w Shevanyah|strong="H7645"\w*, and \w Petahyah|strong="H6611"\w*) \w said|strong="H559"\w*, “\add Stand\add* up \add and\add* \w bless|strong="H1288"\w* your \add \+w eternal|strong="H5769"\+w*\add* \w God|strong="H430"\w* \w Yahweh|strong="H3068"\w*: \w May|strong="H1288"\w* \add the peoples\add* \w bless|strong="H1288"\w* your \add wonderful \+w reputation|strong="H8034"\+w*\add* which \w is|strong="H7311"\w* \add greater than anything else that we \+w bless|strong="H1293"\+w* or \+w praise|strong="H8416"\+w*\add*.
+\v 6 \w Yahweh|strong="H3068"\w*, \w you alone|strong="H905"\w* are \add \+w God|strong="H859"\+w*\add*. You yourself \w made|strong="H6213"\w* \w the heavens|strong="H8064"\w*, the \add galaxies in\add* \w the heavens|strong="H8064"\w* \w and all|strong="H3605"\w* their \add stars\add*, \w the earth|strong="H776"\w* \w and all|strong="H3605"\w* \w that|strong="H834"\w* is \w on|strong="H5921"\w* it, \w the seas|strong="H3220"\w* \w and all|strong="H3605"\w* \w that|strong="H834"\w* is in them. \w You|strong="H859"\w* \add give \+w life|strong="H2421"\+w* to everything\add*, and \add all the stars \+w bow down|strong="H7812"\+w*\add* to you.
+\p
+\v 7 “\w You|strong="H859"\w* are \w Yahweh|strong="H3068"\w*, the god \w who|strong="H834"\w* \w chose|strong="H977"\w* \w Avram|strong="H87"\w*. \w Then you brought him out|strong="H3318"\w* \w from Ur|strong="H218"\w* in the \add Chaldean region\add*, then you \add renamed him to\add* \w Avraham|strong="H85"\w* \add (meaning ‘father of many’)\add*.
+\v 8 You \add \+w discovered|strong="H4672"\+w* that he was sincere and \+w faithful|strong="H539"\+w* to you, and \+w made|strong="H3772"\+w* an \+w agreement|strong="H1285"\+w* \+w with him|strong="H5973"\+w*\add*—\w to give|strong="H5414"\w* \w the Kena’ani|strong="H3669"\w* \add \+w (Canaanite|strong="H3669"\+w*)\add*, \w Hiti|strong="H2850"\w*, \w Amori|strong="H567"\w*, \w Perizi|strong="H6522"\w*, \w Yevusi|strong="H2983"\w*, \w and the Girgashi|strong="H1622"\w* \add \+w regions|strong="H776"\+w*\add* to \w his descendants|strong="H2233"\w*,\x + \xo 9:8: \xt Gen 15:18-21.\x* and you have \add ensured that it’s all come to be\add* \w because|strong="H3588"\w* you’re \w righteous|strong="H6662"\w*.
+\v 9 You \add \+w noticed|strong="H7200"\+w* \+w the suffering|strong="H6040"\+w*\add* of \w our ancestors|strong="H1"\w* \add enslaved\add* \w in Mitsrayim|strong="H4714"\w* \add \+w (Egypt|strong="H4714"\+w*)\add*, \w and|strong="H853"\w* then \w you heard|strong="H8085"\w* their cry \add for help\add* \add \+w at|strong="H5921"\+w* the edge of\add* the Red \w sea|strong="H3220"\w*.
+\p
+\v 10 “You \add displayed miracles\add* to \w Par’oh|strong="H6547"\w* \add \+w (Pharaoh|strong="H6547"\+w*)\add*, and to \w all|strong="H3605"\w* \w his servants|strong="H5650"\w* and to \w all|strong="H3605"\w* the \add Mitsri\add* \add (Egyptian)\add* \w people|strong="H5971"\w*, \w because|strong="H3588"\w* \w you knew|strong="H3045"\w* \w that|strong="H3588"\w* they were \w acting|strong="H2102"\w* \add as if you weren’t real\add*, \add so you got yourself \+w a reputation|strong="H8034"\+w* which you still have to\add* \w this|strong="H2088"\w* \w day|strong="H3117"\w*.\x + \xo 9:10: \xt Exo 7:8–12:32.\x*
+\v 11 Then \w you split|strong="H1234"\w* the sea \w open|strong="H1234"\w* the sea \add right \+w in front of|strong="H6440"\+w* their eyes\add*, and they \add \+w walked|strong="H5674"\+w*\add* through \w the middle of|strong="H8432"\w* \add it\add* on dry \w land|strong="H3004"\w*.\x + \xo 9:11: \xt Exo 14:21-29.\x* \add After that,\add* you \add drowned\add* \w their pursuers|strong="H7291"\w* into the \add deep sea\add* \w like|strong="H3644"\w* \w a stone|strong="H68"\w* in \add a huge lake\add*.\x + \xo 9:11: \xt Exo 15:4-5.\x*
+\v 12 \w You led|strong="H5148"\w* them \add \+w during|strong="H5982"\+w* the\add* \w day|strong="H3119"\w* with \w a pillar of|strong="H5982"\w* \w cloud|strong="H6051"\w*, and \add \+w during|strong="H5982"\+w* the\add* \w night|strong="H3915"\w* with \w a pillar of|strong="H5982"\w* \w fire|strong="H784"\w* \w to illuminate|strong="H215"\w* \w the way|strong="H1870"\w* \w that|strong="H834"\w* they should \w go|strong="H3212"\w*.\x + \xo 9:12: \xt Exo 13:21-22.\x*
+\p
+\v 13 “\w Then|strong="H5921"\w* \w you came down|strong="H3381"\w* to \w Mt|strong="H2022"\w*. \w Sinay|strong="H5514"\w* \w and spoke|strong="H1696"\w* \w with them|strong="H5973"\w* from the \w sky|strong="H8064"\w*, and you \w gave|strong="H5414"\w* to them \add principles of \+w justice|strong="H4941"\+w*\add* \w and laws of|strong="H8451"\w* \w truth|strong="H571"\w*—\w good|strong="H2896"\w* \w statutes|strong="H2706"\w* \w and instructions|strong="H4687"\w*.\x + \xo 9:13-14: \xt Exo 19:18–23:33.\x*
+\v 14 You \add revealed the concept of a rest day\add* to them, and you \add gave\add* them rules \w and instructions|strong="H2706"\w* and \add \+w laws|strong="H8451"\+w*\add* via \w your servant|strong="H5650"\w* \w Mosheh|strong="H4872"\w* \add \+w (Moses|strong="H4872"\+w*)\add*.
+\p
+\v 15 “\w You gave|strong="H5414"\w* them \w bread|strong="H3899"\w* from the \w sky|strong="H8064"\w* \add when they were \+w hungry|strong="H7458"\+w*\add*,\x + \xo 9:15: \xt Exo 16:4-15.\x* and you \add made\add* \w water|strong="H4325"\w* \add come out of \+w a rock|strong="H5553"\+w* when they were \+w thirsty|strong="H6772"\+w*\add*,\x + \xo 9:15: \xt Exo 17:1-7.\x* then \add eventually\add* you \w told|strong="H559"\w* them \w to go|strong="H935"\w* \add ahead\add* to \add \+w possess|strong="H3423"\+w*\add* \w the land|strong="H776"\w* \w that|strong="H834"\w* \w you had|strong="H5375"\w* \add \+w said|strong="H559"\+w* \+w that|strong="H834"\+w* you’d\add* \w give|strong="H5414"\w* to them.\x + \xo 9:15: \xt Deu 1:21.\x*
+\p
+\v 16 “\add But\add* \w our ancestors|strong="H1"\w* \add were proud and stubborn\add* \w and|strong="H3808"\w* they \add refused \+w to|strong="H413"\+w* obey \+w your instructions|strong="H4687"\+w*\add*.\x + \xo 9:16-17: \xt Num 14:1-4; Deu 1:26-33.\x*
+\v 17 \add Not only did \+w they refuse|strong="H3985"\+w* \+w to listen|strong="H8085"\+w*\add*, they \add forgot\add* \add about all the \+w miracles|strong="H6381"\+w* \+w that|strong="H834"\+w* \+w you’d done|strong="H6213"\+w* for\add* \w them|strong="H5973"\w* and they \add \+w became stubborn|strong="H7185"\+w*\add* \w and appointed|strong="H5414"\w* \w a leader|strong="H7218"\w* \w to take|strong="H7725"\w* them back to their \w slavery|strong="H5659"\w*. \add \+w But|strong="H859"\+w*\add* \w you|strong="H859"\w* are \w a god of|strong="H433"\w* \w forgiveness|strong="H5547"\w*—\w gracious|strong="H2587"\w* \w and compassionate|strong="H7349"\w*, \add slow to get \+w angry|strong="H639"\+w*\add* and \add generously showing loyal affection\add*, and you didn’t \w abandon them|strong="H5800"\w*.\x + \xo 9:17: \xt Exo 34:6; Num 14:18.\x*
+\v 18 \w Even|strong="H637"\w* when they \add molded a \+w metal|strong="H4541"\+w*\add* \w calf|strong="H5695"\w* for themselves \w and said|strong="H559"\w*, ‘\w This|strong="H2088"\w* is \w your god|strong="H430"\w* \w who|strong="H834"\w* \w brought you|strong="H5927"\w* \add out of\add* \w Mitsrayim|strong="H4714"\w*’ \add \+w (Egypt|strong="H4714"\+w*)\add*,\x + \xo 9:18: \xt Exo 32:1-4.\x* and they \add badly insulted you\add*,
+\v 19 \w you|strong="H859"\w* \w didn’t|strong="H3808"\w* \w abandon them|strong="H5800"\w* in the \w wilderness|strong="H4057"\w* \add because you’re so merciful\add*. \add You didn’t remove\add* \w the pillar of|strong="H5982"\w* \w cloud|strong="H6051"\w* that \w led them|strong="H5148"\w* on \w the way|strong="H1870"\w* \add during the\add* \w day|strong="H3119"\w*, or \add remove\add* \w the pillar of|strong="H5982"\w* \w fire|strong="H784"\w* that shone \w at night|strong="H3915"\w* for them \add to show them\add* \w which|strong="H834"\w* way they should \w go|strong="H3212"\w*.\x + \xo 9:19-21: \xt Deu 8:2-4.\x*
+\v 20 You gave them your \w good|strong="H2896"\w* \w spirit|strong="H7307"\w* to give them insight. You \w didn’t|strong="H3808"\w* \w withhold|strong="H4513"\w* \w your manna|strong="H4478"\w* \add for them to eat\add*, and you \add still\add* \w gave|strong="H5414"\w* them \w water|strong="H4325"\w* \add to drink\add*,
+\v 21 \add yes,\add* \w you sustained them|strong="H3557"\w* in the \w wilderness|strong="H4057"\w* for \w forty|strong="H705"\w* \w years|strong="H8141"\w*—they \add had everything they needed\add*—\w their clothes|strong="H8008"\w* \w didn’t|strong="H3808"\w* \w wear out|strong="H1086"\w*, \w and their feet|strong="H7272"\w* \w didn’t|strong="H3808"\w* \w swell|strong="H1216"\w*.
+\p
+\v 22 “Then you \add \+w handed|strong="H5414"\+w* \+w kingdoms|strong="H4467"\+w* \+w and people|strong="H5971"\+w* groups over to\add* them, and you \add let them settle in even the far \+w corners|strong="H6285"\+w* of the regions\add*. \w They took possession of|strong="H3423"\w* the King \w Sihon’s|strong="H776,H5511"\w* \w Heshbon|strong="H2809"\w* \add region\add*, \w and|strong="H853"\w* King \w Og’s|strong="H776,H5747"\w* \w Bashan|strong="H1316"\w* \add region\add*.\x + \xo 9:22: \xt Num 21:21-35.\x*
+\v 23 You \add gave our ancestors lots of \+w children|strong="H1121"\+w* so\add* they were like the \add many\add* \w stars|strong="H3556"\w* in \w the sky|strong="H8064"\w*,\x + \xo 9:23: \xt Gen 15:5; 22:17.\x* \w then you brought them|strong="H935"\w* \w into|strong="H413"\w* this \w land|strong="H776"\w*\x + \xo 9:23: \xt Josh 3:14-17.\x* \w which|strong="H834"\w* \w you’d told|strong="H559"\w* their ancestors \w to enter|strong="H935"\w* and \add \+w take ownership of|strong="H3423"\+w*\add*.
+\v 24 \add Their\add* \w children|strong="H1121"\w* \w went|strong="H935"\w* in and \add \+w took|strong="H3423"\+w* over\add* \w the land|strong="H776"\w* \add after you went \+w ahead|strong="H6440"\+w* of them and\add* \w subdued|strong="H3665"\w* the \add previous\add* \w inhabitants|strong="H3427"\w*, \w the Kena’anim|strong="H3669"\w* \add \+w (Canaanites|strong="H3669"\+w*)\add*. You \add allowed them to defeat\add* them \w and|strong="H853"\w* \w their kings|strong="H4428"\w*, \w and|strong="H853"\w* the \add \+w people|strong="H5971"\+w* groups\add* in \w the land|strong="H776"\w*—\add letting them do whatever they wanted\add* to do with them.\x + \xo 9:24: \xt Josh 11:23.\x*
+\v 25 \w They captured|strong="H3920"\w* \w fortified|strong="H1219"\w* \w cities|strong="H5892"\w* and \add productive \+w land|strong="H127"\+w*\add*, and they \add \+w took|strong="H3423"\+w* over\add* \w houses|strong="H1004"\w* \w full|strong="H4392"\w* of all \w good|strong="H2898"\w* \add \+w things|strong="H2898"\+w*\add*, \add stone\add* cisterns, \w vineyards|strong="H3754"\w* \w and olive|strong="H2132"\w* orchards, and \add lots of\add* fruit \w trees|strong="H6086"\w*.\x + \xo 9:25: \xt Deu 6:10-11.\x* \w They ate|strong="H398"\w* \w and were satisfied|strong="H7646"\w*, \w and grew fat|strong="H8080"\w* and \add enjoyed themselves as a result of your amazing\add* \w goodness|strong="H2898"\w*.
+\p
+\v 26 “\add But\add* \w they disobeyed|strong="H4784"\w* \w and rebelled|strong="H4775"\w* against you, and they \add turned their backs on your \+w instructions|strong="H8451"\+w*\add*.\x + \xo 9:26-28: \xt Jdg 2:11-16.\x* \w They killed|strong="H2026"\w* \w your prophets|strong="H5030"\w* \w who|strong="H834"\w* \w testified|strong="H5749"\w* against them in order \w to bring them back|strong="H7725"\w* \w to you|strong="H413"\w* and they \add badly insulted you\add*.
+\v 27 \add So\add* you \add allowed \+w their enemies|strong="H6862"\+w* to harass and conquer\add* them. \w Then in the time of|strong="H6256"\w* \w their distress|strong="H6869"\w*, \w they cried out|strong="H6817"\w* \w to you|strong="H413"\w*, \w and you|strong="H859"\w* yourself \w heard|strong="H8085"\w* \w from heaven|strong="H8064"\w*. \add Because \+w you’re|strong="H8085"\+w* so merciful\add*, you \add \+w sent|strong="H5414"\+w*\add* saviours to them who \w rescued them|strong="H3467"\w* from \w their enemies|strong="H6862"\w*.
+\v 28 After \add they’d returned to an era of peace\add*, they reverted to \w doing|strong="H6213"\w* \w evil|strong="H7451"\w* \add again in \+w front|strong="H6440"\+w* of you\add* \w and you left them|strong="H5800"\w* to \add submit to\add* \w their enemies|strong="H341"\w* and \add the oppression that followed\add*. \w Then they’d return|strong="H7725"\w* \w and cry out to you|strong="H2199"\w*, \w and you|strong="H859"\w* \w heard|strong="H8085"\w* \w from heaven|strong="H8064"\w* \w and delivered them|strong="H5337"\w* \w many|strong="H7227"\w* \w times|strong="H6256"\w* \add because you’re merciful\add*.
+\v 29 You \add showed them their errors so they’d \+w return|strong="H7725"\+w* \+w to|strong="H413"\+w* following your instructions, \+w but|strong="H1992"\+w* instead they ignored you\add* \w and didn’t|strong="H3808"\w* \add \+w obey|strong="H8085"\+w* your \+w commands|strong="H4687"\+w*\add*. \add They ignored your values \+w which|strong="H834"\+w* would have helped them if they’d \+w lived|strong="H2421"\+w*\add* by them\x + \xo 9:29: \xt Lev 18:5.\x* and they turned a \w stubborn|strong="H5637"\w* \w shoulder|strong="H3802"\w*, \w stiffened|strong="H7185"\w* their \add \+w necks|strong="H6203"\+w*\add*, \w and|strong="H3808"\w* \add refused to listen\add*.
+\v 30 \add Yet\add* you \add put up\add* with \w them|strong="H5921"\w* for \w many|strong="H7227"\w* \w years|strong="H8141"\w*, \w and you testified|strong="H5749"\w* against them with \w your spirit|strong="H7307"\w* \add through the messages\add* of \w your prophets|strong="H5030"\w*, \w but|strong="H3808"\w* they \add still\add* \w didn’t|strong="H3808"\w* \add take any notice, so\add* you \add allowed the other \+w people|strong="H5971"\+w* groups to conquer\add* them.\x + \xo 9:30: \xt 2Ki 17:13-18; 2Ch 36:15-16.\x*
+\v 31 \add However, \+w because|strong="H3588"\+w* you’re so merciful\add*, you \w didn’t|strong="H3808"\w* \w abandon|strong="H5800"\w* them \w and|strong="H3808"\w* you didn’t \add wipe them out \+w completely|strong="H3617"\+w*\add*. \add Yes,\add* you’re \w a god|strong="H410"\w* who’s \w gracious|strong="H2587"\w* and merciful.
+\p
+\v 32 “\add \+w So now|strong="H6258"\+w*\add* God, our amazing, powerful, \w and awesome|strong="H3372"\w* God \w who keeps|strong="H8104"\w* \add his agreements due to his\add* \w loyal commitment|strong="H2617"\w*, \w don’t|strong="H408"\w* \add \+w just|strong="H2088"\+w* ignore \+w all|strong="H3605"\+w* our current \+w hardships|strong="H8513"\+w* affecting\add* us, our \w kings|strong="H4428"\w* and our \w leaders|strong="H8269"\w*, our \w priests|strong="H3548"\w* \w and our prophets|strong="H5030"\w*, \w and our ancestors|strong="H1"\w* \w and all|strong="H3605"\w* \w your people|strong="H5971"\w*, from the \add period\add* of the Assyrian \w kings|strong="H4428"\w* \w until|strong="H5704"\w* today.\x + \xo 9:32: \xt 2Ki 15:19-29; 17:3-6; Ezr 4:2,10.\x*
+\v 33 \w You|strong="H859"\w* are \add totally fair in allowing \+w all|strong="H3605"\+w* that to happen to\add* \w us|strong="H5921"\w*, \w because|strong="H3588"\w* \w you have behaved|strong="H6213"\w* \add \+w faithfully|strong="H571"\+w*\add*, \w but|strong="H587"\w* \add in contrast\add*, we \w have behaved wickedly|strong="H7561"\w*—
+\v 34 \w and|strong="H853"\w* our \w kings|strong="H4428"\w*, our \w leaders|strong="H8269"\w*, our \w priests|strong="H3548"\w*, \w and our ancestors|strong="H1"\w* haven’t \add obeyed your instructions\add* \w and|strong="H3808"\w* they haven’t \add \+w bothered with following|strong="H7181"\+w*\add* \w your commands|strong="H4687"\w* or \add taking notice of\add* your \add complaints \+w that|strong="H834"\+w* you made know to\add* them.
+\v 35 \add \+w They|strong="H1992"\+w* served \+w in their own kingdom|strong="H4438"\+w* and enjoyed \+w the incredible|strong="H7227"\+w* \+w goodness|strong="H2898"\+w* \+w that|strong="H834"\+w* you poured on\add* them and \w the wide|strong="H7342"\w* and prosperous \w land|strong="H776"\w* \w that|strong="H834"\w* you \w gave|strong="H5414"\w* them, \add but\add* they didn’t \w serve you|strong="H5647"\w*, \w and|strong="H3808"\w* they didn’t \w turn|strong="H7725"\w* away from their \w evil|strong="H7451"\w* \w actions|strong="H4611"\w*.
+\p
+\v 36 “\add Take notice of\add* us today—\w we’re|strong="H587"\w* \w servants|strong="H5650"\w*, \w and the land|strong="H776"\w* \w that|strong="H834"\w* \w you gave|strong="H5414"\w* \w to our ancestors|strong="H1"\w* \add so we could\add* \w eat|strong="H398"\w* \w its fruit|strong="H6529"\w* \w and|strong="H853"\w* its produce, \add but look at us now\add*—\w we’re|strong="H587"\w* \w servants|strong="H5650"\w* in \add \+w our own land|strong="H5921"\+w*\add*.
+\v 37 \add Now\add* its plentiful \w produce|strong="H8393"\w* belongs to the \w kings|strong="H4428"\w* \w who|strong="H834"\w* \add \+w you’ve placed|strong="H5414"\+w* \+w over us|strong="H5921"\+w* due to\add* \w our sins|strong="H2403"\w*, \w and|strong="H5921"\w* who \w rule|strong="H4910"\w* \w over|strong="H5921"\w* \w our bodies|strong="H1472"\w* \w and over our livestock|strong="H929"\w* \add just however they want to, so\add* we’re \add terribly \+w distressed|strong="H6869"\+w*\add*.
+\p
+\v 38 “\add So now\add* in \w all|strong="H3605"\w* of \w this|strong="H2063"\w*, \w we’re|strong="H587"\w* \add faithfully \+w making|strong="H3772"\+w* an \+w agreement|strong="H548"\+w*\add*, \w and|strong="H5921"\w* our \w leaders|strong="H8269"\w*, our \w Levites|strong="H3881"\w*, and our \w priests|strong="H3548"\w* will even \w write|strong="H3789"\w* it down \w on|strong="H5921"\w* a \w document|strong="H2856"\w* \add and sign it\add*.”
+\c 10
+\s1 Signing the agreement
+\p
+\v 1 \add The ones who signed the \+w document|strong="H2856"\+w*\add* were:
+\li1 \w Nehemyah|strong="H5166"\w* \add \+w (Nehemiah|strong="H5166"\+w*)\add* \w the governor|strong="H8660"\w*, \w Hakalyah’s|strong="H2446"\w* \w son|strong="H1121"\w*, \w and Tsidkiyah|strong="H6667"\w*.
+\m
+\v 2 \add The priests who signed:\add*
+\li1 \w Serayah|strong="H8304"\w*, \w Azaryah|strong="H5838"\w*, \add and\add* \w Yirmiyah|strong="H3414"\w*,
+\li1
+\v 3 \w Pashhur|strong="H6583"\w*, \w Amaryah|strong="H568"\w*, \add and\add* \w Malkiyah|strong="H4441"\w*,
+\li1
+\v 4 \w Hatush|strong="H2407"\w*, \w Shevanyah|strong="H7645"\w*, \add and\add* Malkiyah,
+\li1
+\v 5 \w Harim|strong="H2766"\w*, \w Meremot|strong="H4822"\w*, \add and\add* \w Ovadyah|strong="H5662"\w*,
+\li1
+\v 6 \w Daniyel|strong="H1840"\w*, \w Gineton|strong="H1599"\w*, \add and\add* \w Baruk|strong="H1263"\w*,
+\li1
+\v 7 \w Meshulam|strong="H4918"\w*, \w Aviyah|strong="H29"\w*, \add and\add* \w Miyamin|strong="H4326"\w*,
+\li1
+\v 8 \w Ma’azyah|strong="H4590"\w*, \w Bilgay|strong="H1084"\w*, \add and\add* \w Shemayah|strong="H8098"\w*. (\add All\add* \w priests|strong="H3548"\w*.)
+\s1 The Levites
+\p
+\v 9 \w The Levites|strong="H3881"\w* \add who signed\add*:
+\li1 \w Azanyah’s|strong="H245"\w* son \w Yeshua|strong="H3442"\w*, \w Henadad’s|strong="H1121,H2582"\w* \w son|strong="H1121"\w* \w Binuy|strong="H1131"\w*, \add and\add* \w Kadmiel|strong="H6934"\w*,
+\li1
+\v 10 \w their brothers|strong="H251"\w* \w Shevanyah|strong="H7645"\w*, \w Hodiyah|strong="H1940"\w*, \w Kelita|strong="H7042"\w*, \w Pelayah|strong="H6411"\w*, \add and\add* \w Hanan|strong="H2605"\w*,
+\li1
+\v 11 \w Mika|strong="H4316"\w*, \w Rehov|strong="H7340"\w*, \add and\add* \w Hashavyah|strong="H2811"\w*,
+\li1
+\v 12 \w Zakur|strong="H2139"\w*, \w Shereveyah|strong="H8274"\w*, \add and\add* \w Shevanyah|strong="H7645"\w*,
+\li1
+\v 13 \w Hodiyah|strong="H1940"\w*, \w Bani|strong="H1137"\w*, \add and\add* \w Beninu|strong="H1148"\w*,
+\m
+\v 14 \w The leaders|strong="H7218"\w* \add who signed\add*:
+\li1 \w Par’osh|strong="H5971,H6551"\w*, \w Pahat|strong="H6355"\w*\w -Moav|strong="H6355"\w*, \w Eylam|strong="H5867"\w*, \w Zatu|strong="H2240"\w*, \add and\add* \w Bani|strong="H1137"\w*,
+\li1
+\v 15 \w Buni|strong="H1138"\w*, \w Azgad|strong="H5803"\w*, \add and\add* \w Bevay|strong="H893"\w*,
+\li1
+\v 16 \w Adoniyah|strong="H138"\w*, \w Bigvay|strong="H902"\w*, \add and\add* \w Adin|strong="H5720"\w*,
+\li1
+\v 17 \w Ater|strong="H333"\w*, \w Hizkiyah|strong="H2396"\w*, \add and\add* \w Azur|strong="H5809"\w*,
+\li1
+\v 18 \w Hodiyah|strong="H1940"\w*, \w Hashum|strong="H2828"\w*, \add and\add* \w Betsay|strong="H1209"\w*,
+\li1
+\v 19 \w Harif|strong="H2756"\w*, \w Anatot|strong="H6068"\w*, \add and\add* \w Novay|strong="H5109"\w*,
+\li1
+\v 20 \w Magpiyeash|strong="H4047"\w*, \w Meshulam|strong="H4918"\w*, \add and\add* \w Hezir|strong="H2387"\w*,
+\li1
+\v 21 \w Mesheyzavel|strong="H4898"\w*, \w Tsadok|strong="H6659"\w*, \add and\add* \w Yadua|strong="H3037"\w*,
+\li1
+\v 22 \w Pelatyah|strong="H6410"\w*, \w Hanan|strong="H2605"\w*, \add and\add* \w Anayah|strong="H6043"\w*,
+\li1
+\v 23 \w Hoshea|strong="H1954"\w*, \w Hananyah|strong="H2608"\w*, \add and\add* \w Hashuv|strong="H2815"\w*,
+\li1
+\v 24 \w Halohesh|strong="H3873"\w*, \w Pilha|strong="H6401"\w*, \add and\add* \w Shovek|strong="H7733"\w*,
+\li1
+\v 25 \w Rehum|strong="H7348"\w*, \w Hashavnah|strong="H2812"\w*, \add and\add* \w Ma’aseyah|strong="H4641"\w*,
+\li1
+\v 26 \w Ahiyah|strong="H281"\w*, \w Hanan|strong="H2605"\w*, \add and\add* \w Anan|strong="H6052"\w*,
+\li1
+\v 27 \w Maluk|strong="H4409"\w*, \w Harim|strong="H2766"\w*, \add and\add* \w Ba’anah|strong="H1196"\w*.
+\s1 The agreement
+\p
+\v 28 \w The rest of|strong="H7605"\w* \w the people|strong="H5971"\w*, \w the priests|strong="H3548"\w*, \w the Levites|strong="H3881"\w*, \w the gatekeepers|strong="H7778"\w*, the \add \+w singers|strong="H7891"\+w*\add*, the gatekeepers, \w and all|strong="H3605"\w* the \add people who were prepared to dedicate themselves to obeying God rather than the customs of the former inhabitants of the \+w land|strong="H776"\+w*\add*, their \w wives|strong="H802"\w*, their \w sons|strong="H1121"\w* \w and their daughters|strong="H1323"\w*, \add and\add* \add everyone who was old enough to \+w understand|strong="H995"\+w*\add*,
+\v 29 were \add joining with\add* \w their brothers|strong="H251"\w*, their \add leading citizens\add*, \w and were|strong="H935"\w* \add committing to a \+w promise|strong="H7621"\+w* \+w which|strong="H834"\+w* also had\add* a \w curse|strong="H7621"\w*: to \add obey God’s \+w instructions|strong="H8451"\+w* as\add* \w given|strong="H5414"\w* by God’s \w servant|strong="H5650"\w* \w Mosheh|strong="H4872"\w* \add \+w (Moses|strong="H4872"\+w*)\add*, and to \w keep|strong="H2388"\w* \w and to do|strong="H6213"\w* \w all|strong="H3605"\w* \w the commands of|strong="H4687"\w* \w Yahweh|strong="H3068"\w* \w our master|strong="H136"\w*, \add accepting\add* \w his judgements|strong="H4941"\w* and his statutes.
+\p
+\v 30 \add They committed to\add* \w not|strong="H3808"\w* \w giving|strong="H5414"\w* their \w daughters|strong="H1323"\w* to the \add other\add* \add \+w people|strong="H5971"\+w* groups\add* in \w the land|strong="H776"\w*, \w and|strong="H853"\w* to \w not|strong="H3808"\w* \w taking|strong="H3947"\w* their daughters for their \w sons|strong="H1121"\w*.\x + \xo 10:30: \xt Exo 34:16; Deu 7:3.\x*
+\p
+\v 31 On the rest day or \add other\add* holy day, we won’t \add buy goods or \+w grain|strong="H7668"\+w*\add* from \w the peoples of|strong="H5971"\w* \w the land|strong="H776"\w* (even if they \w bring|strong="H935"\w* it \w to sell|strong="H4376"\w* it to us), and we \add won’t plant or harvest,\x + \xo 10:31: \xt Exo 23:10-11; Lev 25:1-7.\x* or reclaim debts,\x + \xo 10:31: \xt Deu 15:1-2.\x* in\add* \w the seventh|strong="H7637"\w* \w year|strong="H8141"\w*.
+\p
+\v 32 We \add will also pledge to each donate a week’s wages each \+w year|strong="H8141"\+w* to support the \+w temple|strong="H1004"\+w* functions\add*\x + \xo 10:32: \xt Exo 30:11-16.\x*
+\v 33 \add including\add* \w the bread|strong="H3899"\w* \add displayed\add* in \add \+w rows|strong="H4635"\+w*\add*, the continual \w offering|strong="H4503"\w* and the continual \w burnt offering|strong="H5930"\w*, for the rest day \add offerings\add* and \w the new moons|strong="H2320"\w*, for the appointed times and for the holy things, for the sin \w offerings|strong="H2403"\w* to cover over \w Yisrael’s|strong="H3478"\w* \add \+w (Israel’s|strong="H3478"\+w*)\add* \add guilt\add*, and for \w all|strong="H3605"\w* the \add operation\add* of \w God’s|strong="H430"\w* residence.
+\p
+\v 34 Then we \add \+w threw|strong="H5307"\+w* dice\add* \add to choose from\add* among \w the priests|strong="H3548"\w*, \w the Levites|strong="H3881"\w*, \w and the people|strong="H5971"\w* \add to create the roster for\add* \w bringing|strong="H935"\w* \add firewood \+w to the temple|strong="H1004"\+w* as an\add* \w offering|strong="H7133"\w* \add to be used\add* at the \w appointed|strong="H2163"\w* \w times|strong="H6256"\w* \add each\add* year for \w burning|strong="H1197"\w* \w on|strong="H5921"\w* \w the altar of|strong="H4196"\w* \w Yahweh|strong="H3068"\w* our god as \w written|strong="H3789"\w* in the \add scrolls\add*.
+\p
+\v 35 Every year \add we will also\add* \w bring|strong="H935"\w* the \add early produce from\add* \w our soil|strong="H127"\w* and the \add \+w first|strong="H1061"\+w* harvest from\add* \w every|strong="H3605"\w* \w fruit|strong="H6529"\w* \w tree|strong="H6086"\w* to \w Yahweh’s|strong="H3068"\w* \add \+w temple|strong="H1004"\+w*\add*.\x + \xo 10:35: \xt Exo 23:19; 34:26; Deu 26:2.\x*
+\v 36 We will \add dedicate\add* our \add eldest male\add* \w sons|strong="H1121"\w* \add at the temple\add*, and \w bring|strong="H935"\w* the eldest offspring of \w our herds|strong="H1241"\w* \w and our flocks|strong="H6629"\w* to the \w priests|strong="H3548"\w* \w who serve|strong="H8334"\w* at \w God’s|strong="H430"\w* \add residence\add*.\x + \xo 10:36: \xt Exo 13:2.\x*
+\p
+\v 37 \w We will bring|strong="H935"\w* our \w offerings|strong="H8641"\w* \w and|strong="H853"\w* \w the first of|strong="H7225"\w* \w our flour|strong="H6182"\w*, and the \w fruit of|strong="H6529"\w* \w every|strong="H3605"\w* \w tree|strong="H6086"\w*, \w wine|strong="H8492"\w*, \w and oil|strong="H3323"\w*, for the \w priests|strong="H3548"\w*, \w to|strong="H413"\w* the \add \+w temple|strong="H1004"\+w* \+w storerooms|strong="H3957"\+w*\add*, and a tenth of our \add produce\add* for the \w Levites|strong="H3881"\w*.
+\p \w The Levites|strong="H3881"\w* will \w be the ones receiving|strong="H6237"\w* a tenth \add of our cash income\add* \w in all|strong="H3605"\w* \w the towns|strong="H5892"\w* \add where we \+w work|strong="H5656"\+w*\add*.\x + \xo 10:37: \xt Num 18:21.\x*
+\v 38 A \w priest|strong="H3548"\w* who’s a \w descendant of|strong="H1121"\w* \w Aharon|strong="H175"\w* \add \+w (Aaron|strong="H175"\+w*)\add* must be \w with|strong="H5973"\w* \add them\add* when they collect the tenths, \w then the Levites|strong="H3881"\w* \w must take|strong="H5927"\w* a \w tenth of|strong="H4643"\w* that to the \add \+w temple|strong="H1004"\+w*\add* to be placed in \add their\add* \w treasury|strong="H214"\w* \w rooms|strong="H3957"\w*.\x + \xo 10:38: \xt Num 18:26.\x*
+\v 39 The \add \+w Israelis|strong="H1121,H3478"\+w*\add* and the \add \+w Levites|strong="H1121,H3878"\+w*\add* \w must bring|strong="H935"\w* \w the offerings of|strong="H8641"\w* \w grain|strong="H1715"\w*, \w wine|strong="H8492"\w*, \w and oil|strong="H3323"\w* to \w the storerooms|strong="H3957"\w*. \w There|strong="H8033"\w* must \add also\add* be \add \+w utensils|strong="H3627"\+w*\add* for \w the sanctuary|strong="H4720"\w* \w and the priests|strong="H3548"\w*, for the ones who are \w ministering|strong="H8334"\w* \w and the gatekeepers|strong="H7778"\w*, and for the \add \+w singers|strong="H7891"\+w*\add*.
+\p We mustn’t \w neglect|strong="H5800"\w* \w our god’s|strong="H430"\w* \w house|strong="H1004"\w*.
+\c 11
+\s1 The people living in Yerushalem
+\p
+\v 1 The people’s \w leaders|strong="H8269"\w* \w lived|strong="H3427"\w* in \w Yerushalem|strong="H5971,H3389"\w* \add \+w (Jerusalem|strong="H5971,H3389"\+w*)\add*, \add but\add* \w the rest of|strong="H7605"\w* \w the people|strong="H5971"\w* \add drew straws\add* to select \w one|strong="H259"\w* out \w of|strong="H4480"\w* \w ten|strong="H6235"\w* \add families\add* to reside \w in Yerushalem|strong="H3389"\w* the holy \w city|strong="H5892"\w*—\add the other \+w nine|strong="H8672"\+w* \+w settled|strong="H3427"\+w* in the \+w towns|strong="H5892"\+w*\add*,
+\v 2 then \w the people|strong="H5971"\w* \w blessed|strong="H1288"\w* the ones \w who’d|strong="H5068"\w* freely \w offered|strong="H5068"\w* \w to live|strong="H3427"\w* there \w in Yerushalem|strong="H3389"\w*.
+\v 3 \w In the towns|strong="H5892"\w* in \w Yehudah|strong="H3063"\w* \add \+w (Judah|strong="H3063"\+w*)\add*, everyone \w lived|strong="H3427"\w* on their \w own property|strong="H272"\w*. That included the \w Israelis|strong="H3478"\w*, \w the priests|strong="H3548"\w* \w and Levites|strong="H3881"\w*, \w the temple servants|strong="H5411"\w*, \w and the descendants|strong="H1121"\w* of \w Shelomoh’s|strong="H8010"\w* \add \+w (Solomon’s|strong="H8010"\+w*)\add* servants. The \w provincial|strong="H4082"\w* officials \w lived|strong="H3427"\w* \w in Yerushalem|strong="H3389"\w*,\x + \xo 11:3-4: \xt Neh 7:73.\x*
+\v 4 \add as well as\add* \w some|strong="H1121"\w* of \w Yehudah’s|strong="H1121,H3063"\w* and \w Benyamin’s|strong="H1144"\w* \w descendants|strong="H1121"\w*.
+\p \w Yehudah’s|strong="H3063"\w* \w descendants|strong="H1121"\w* \add in Yerushalem included\add*:
+\li1 \w Atayah|strong="H6265"\w* \w (son of|strong="H1121"\w* \w Uziyah|strong="H5818"\w*, \w son of|strong="H1121"\w* \w Zekaryah|strong="H2148"\w*, \w son of|strong="H1121"\w* \w Amaryah|strong="H568"\w*, \w son of|strong="H1121"\w* \w Shefatyah|strong="H8203"\w*, \w son of|strong="H1121"\w* \w Mahalalel|strong="H4111"\w*, a descendant of \w Perets|strong="H1121,H6557"\w*),
+\li1
+\v 5 \w Ma’aseyah|strong="H4641"\w* \w (son of|strong="H1121"\w* \w Baruk|strong="H1263"\w*, \w son of|strong="H1121"\w* \w Kal|strong="H3626"\w*\w -Hozeh|strong="H3626"\w*, \w son of|strong="H1121"\w* \w Hazayah|strong="H2382"\w*, \w son of|strong="H1121"\w* \w Adayah|strong="H5718"\w*, \w son of|strong="H1121"\w* \w Yoyariv|strong="H3114"\w*, \w son of|strong="H1121"\w* \w Zekaryah|strong="H2148"\w*, \w son of|strong="H1121"\w* Shiloni).
+\m
+\v 6 \add Altogether\add* 468 \add \+w strong|strong="H2428"\+w*\add* \w men|strong="H376"\w* \w who were|strong="H3427"\w* \w Perets’|strong="H6557"\w* \w descendants|strong="H1121"\w* \w lived|strong="H3427"\w* \w in Yerushalem|strong="H3389"\w*.
+\p
+\v 7 \w Benyamin’s|strong="H1144"\w* \w descendants|strong="H1121"\w* \add in Yerushalem included\add*:
+\li1 \w Salu|strong="H5543"\w* \w (son of|strong="H1121"\w* \w Meshulam|strong="H4918"\w*, \w son of|strong="H1121"\w* \w Yoed|strong="H3133"\w*, \w son of|strong="H1121"\w* \w Pedayah|strong="H6305"\w*, \w son of|strong="H1121"\w* \w Kolayah|strong="H6964"\w*, \w son of|strong="H1121"\w* \w Ma’aseyah|strong="H4641"\w*, \w son of|strong="H1121"\w* \w Itiel|strong="H384"\w*, \w son of|strong="H1121"\w* \w Yeshayah|strong="H3470"\w* \add \+w (Isaiah|strong="H3470"\+w*)\add*).
+\li1
+\v 8 \w Gabay|strong="H1373"\w* \add and\add* \w Salu|strong="H5543"\w*.
+\m A total of 928.
+\v 9 \w Zikri’s|strong="H2147"\w* son \w Yoel|strong="H3100"\w* was their \w overseer|strong="H6496"\w* in \w the city|strong="H5892"\w*, and \w Senuah’s|strong="H5574"\w* son \w Yehudah|strong="H3063"\w* was his second-in-command.
+\p
+\v 10 \w The priests|strong="H3548"\w* \add in Yerushalem included\add*:
+\li1 \w Yoyariv’s|strong="H3114"\w* \w son|strong="H1121"\w* \w Yedayah|strong="H3048"\w* \add and\add* \w Yakin|strong="H3199"\w*,
+\li1
+\v 11 \w Serayah|strong="H8304"\w* \w (son of|strong="H1121"\w* \w Hilkiyah|strong="H2518"\w*, \w son of|strong="H1121"\w* \w Meshulam|strong="H4918"\w*, \w son of|strong="H1121"\w* \w Tsadok|strong="H6659"\w*, \w son of|strong="H1121"\w* \w Merayot|strong="H4812"\w*, \w son of|strong="H1121"\w* \w Ahituv|strong="H285"\w*) \add who was the leader in \+w the temple|strong="H1004"\+w*\add*.
+\v 12 \add There were 822 of them when\add* \w their brothers|strong="H251"\w* who \w work|strong="H4399"\w* in the \add \+w temple|strong="H1004"\+w*\add* \add were included\add*.
+\li1 \w Adayah|strong="H5718"\w* \w (son of|strong="H1121"\w* \w Yeroham|strong="H3395"\w*, \w son of|strong="H1121"\w* \w Pelalyah|strong="H6421"\w*, \w son of|strong="H1121"\w* \w Amtsi|strong="H557"\w*, \w son of|strong="H1121"\w* \w Zekaryah|strong="H2148"\w*, \w son of|strong="H1121"\w* \w Pashhur|strong="H6583"\w*, \w son of|strong="H1121"\w* \w Malkiyah|strong="H4441"\w*).
+\v 13 \add There were 242 of them when\add* their \w brothers|strong="H251"\w* and family \w heads|strong="H7218"\w* \add were included\add*.
+\li1 \w Amashsay|strong="H6023"\w* \w (son of|strong="H1121"\w* \w Azarel|strong="H5832"\w*, \w son of|strong="H1121"\w* \w Ahzay|strong="H273"\w*, \w son of|strong="H1121"\w* \w Meshilemot|strong="H4919"\w*, \w son of|strong="H1121"\w* \w Imer|strong="H564"\w*),
+\v 14 and his \w brothers|strong="H251"\w* who \add were strong\add* warriors, \add came to a total of\add* 128.
+\m Haggedolim’s \w son|strong="H1121"\w* \w Zavdiyel|strong="H2068"\w* was their \w overseer|strong="H6496"\w*.
+\p
+\v 15 \w The Levites|strong="H3881"\w* \add in Yerushalem\add* \add (Jerusalem)\add* \add included\add*:
+\li1 \w Shemayah|strong="H8098"\w* \w (son of|strong="H1121"\w* \w Hashuv|strong="H2815"\w*, \w son of|strong="H1121"\w* \w Azrikam|strong="H5840"\w*, \w son of|strong="H1121"\w* \w Hashavyah|strong="H2811"\w*, \w son of|strong="H1121"\w* \w Buni|strong="H1138"\w*),
+\li1
+\v 16 \w Shabtay|strong="H7678"\w* \w and Yozavad|strong="H3107"\w* from the \w Levite|strong="H3881"\w* \w leaders|strong="H7218"\w* who \add supervised\add* \w the work|strong="H4399"\w* \w outside|strong="H2435"\w* the \add temple\add*,
+\li1
+\v 17 \w Matanyah|strong="H4983"\w* \w (son of|strong="H1121"\w* \w Mikah|strong="H4318"\w*, \w son of|strong="H1121"\w* \w Zavdi|strong="H2067"\w*, \w son of|strong="H1121"\w* \w Asaf|strong="H623"\w*) \w the leader|strong="H7218"\w* who offered the \w thanksgiving|strong="H3034"\w* \w prayer|strong="H8605"\w*,
+\li1 \w Bakbukyah|strong="H1229"\w* \add who was the assistant leader\add*, \w and Avda|strong="H5653"\w* \w (son of|strong="H1121"\w* \w Shamua|strong="H8051"\w*, \w son of|strong="H1121"\w* \w Galal|strong="H1559"\w*, \w the son of|strong="H1121"\w* \w Yedutun|strong="H3038"\w*).
+\m
+\v 18 The \add total number\add* of \w Levites|strong="H3881"\w* in the \add \+w sacred|strong="H6944"\+w*\add* \w city|strong="H5892"\w* were 284.
+\p
+\v 19 \w The gatekeepers|strong="H7778"\w* \add in Yerushalem\add* \add (Jerusalem)\add* \add included\add*:
+\li1 \w Akuv|strong="H6126"\w*, \w Talmon|strong="H2929"\w*, \w and their brothers|strong="H251"\w*.
+\m A total of 172.
+\p
+\v 20 \w The rest of|strong="H7605"\w* \w Yisrael|strong="H3478"\w* \add \+w (Israel|strong="H3478"\+w*)\add* \add and\add* the \add other\add* \w priests|strong="H3548"\w* \add and\add* \w Levites|strong="H3881"\w*, \w all|strong="H3605"\w* \add lived\add* their \add ancestral\add* \w towns|strong="H5892"\w* across \w Yehudah|strong="H3063"\w* \add \+w (Judah|strong="H3063"\+w*)\add*.
+\v 21 \w The temple|strong="H5411"\w* workers \w lived|strong="H3427"\w* \w on Ofel|strong="H6077"\w* \add hill\add*, \w and Tsiha|strong="H6727"\w* \w and Gishpa|strong="H1658"\w* \add supervised\add* \add them\add*.
+\p
+\v 22 \w The overseer of|strong="H6496"\w* \w the Levites|strong="H3881"\w* \w in Yerushalem|strong="H3389"\w* was \w Uzi|strong="H5813"\w* \w (son of|strong="H1121"\w* \w Bani|strong="H1137"\w*, \w son of|strong="H1121"\w* \w Hashavyah|strong="H2811"\w*, \w son of|strong="H1121"\w* \w Matanyah|strong="H4983"\w*, \w son of|strong="H1121"\w* \w Mika|strong="H4316"\w*)—a descendant \w of Asaf’s|strong="H623"\w* \w sons|strong="H1121"\w* who were the \add \+w temple|strong="H1004,H430"\+w* \+w singers|strong="H7891"\+w*\add*
+\v 23 \w because|strong="H3588"\w* the \add Persian\add* \w king|strong="H4428"\w* had ordered that \w the singers|strong="H7891"\w* should have \add daily\add* \add \+w provisions|strong="H548"\+w*\add* \add supplied\add*.
+\p
+\v 24 \w Petahyah|strong="H6611"\w* \w (son of|strong="H1121"\w* \w Mesheyzavel|strong="H4898"\w*, \w from the sons|strong="H1121"\w* \w of Zerah|strong="H2226"\w*, \w the son of|strong="H1121"\w* \w Yehudah|strong="H3063"\w*) was \add the intermediary with \+w the king|strong="H4428"\+w* for \+w any|strong="H3605"\+w* \+w matter|strong="H1697"\+w* that the \+w people|strong="H5971"\+w* raised\add*.
+\s1 The people in other cities and towns
+\p
+\v 25 \add Most\add* \w of Yehudah’s|strong="H3063"\w* \add \+w (Judah’s|strong="H3063"\+w*)\add* \w descendants|strong="H1121"\w* \add \+w settled|strong="H3427"\+w* in \+w the villages|strong="H2691"\+w* with their \+w fields|strong="H7704"\+w* \+w nearby|strong="H413"\+w*\add*: \w in Kiryat|strong="H7153"\w*\w -Arba|strong="H7153"\w* and the surrounding villages, \w in Divon|strong="H1769"\w* and the surrounding villages, \w and in Yekavtse’el|strong="H3343"\w* and the surrounding \w villages|strong="H2691"\w*,
+\v 26 \w in Yeshua|strong="H3442"\w*, \w in Moladah|strong="H4137"\w*, \w and in Beyt|strong="H1046"\w*\w -Pelet|strong="H1046"\w*,
+\v 27 \w in Hatsar|strong="H2705"\w*\w -Shual|strong="H2705"\w*, and in Be’er-Sheva \add (Beersheba)\add* and the surrounding villages,
+\v 28 \w in Tsiklag|strong="H6860"\w*, \w and in Mekonah|strong="H4368"\w* and the surrounding villages,
+\v 29 \w in Eyn|strong="H5884"\w*\w -Rimon|strong="H5884"\w*, \w in Tsor’ah|strong="H6881"\w*, \w and in Yarmut|strong="H3412"\w*,
+\v 30 in \w Zanoah|strong="H2182"\w* \add and\add* \w Adulam|strong="H5725"\w* and their villages, in \w Azekah|strong="H5825"\w* and its villages. \add So\add* \w they settled|strong="H2583"\w* from Be’er-Sheva \add all the way\add* \w to|strong="H5704"\w* the \w Hinom|strong="H2011"\w* \w valley|strong="H1516"\w*.
+\p
+\v 31 \w Benyamin’s|strong="H1144"\w* \w descendants|strong="H1121"\w* settled in \w Geva|strong="H1387"\w*, \w Mikmas|strong="H4363"\w*, \w Ayah|strong="H5857"\w*, \w and Beyt|strong="H1008"\w*\w -El|strong="H1008"\w* \add \+w (Bethel|strong="H1008"\+w*)\add* and its villages,
+\v 32 \add in\add* \w Anatot|strong="H6068"\w*, \w Nov|strong="H5011"\w*, \add and\add* Anayah,
+\v 33 \add in\add* \w Hatsor|strong="H2674"\w*, \w Ramah|strong="H7414"\w*, \add and\add* \w Gitayim|strong="H1664"\w*,
+\v 34 \add in\add* \w Hadid|strong="H2307"\w*, \w Tsevoim|strong="H6650"\w*, \add and\add* \w Nevalat|strong="H5041"\w*,
+\v 35 \add in\add* \w Lod|strong="H3850"\w*, \w Ono|strong="H207"\w*, \add and in\add* the Craftsmen’s valley.
+\v 36 \add \+w Also|strong="H4480"\+w*\add* some \w Levites|strong="H3881"\w* \add previously\add* \add connected with\add* \w Yehudah|strong="H3063"\w* \add \+w (Judah|strong="H3063"\+w*)\add* \add settled\add* in \w Benyamin|strong="H1144"\w*.
+\c 12
+\s1 The priests and Levites
+\p
+\v 1 \w These|strong="H428"\w* are \w the priests|strong="H3548"\w* \w and the Levites|strong="H3881"\w* \w who|strong="H834"\w* \w came|strong="H5927"\w* \add back\add* \w with|strong="H5973"\w* \w Shealtiyel’s|strong="H7597"\w* \w son|strong="H1121"\w* \w Zerubavel|strong="H2216"\w* and with \w Yeshua|strong="H3442"\w*:
+\li1 \w Serayah|strong="H8304"\w*, \w Yirmiyah|strong="H3414"\w*, \add and\add* \w Ezra|strong="H5830"\w*,
+\li1
+\v 2 \w Amaryah|strong="H568"\w*, \w Maluk|strong="H4409"\w*, \add and\add* \w Hatush|strong="H2407"\w*,
+\li1
+\v 3 \w Shekanyah|strong="H7935"\w*, \w Rehum|strong="H7348"\w*, \add and\add* \w Meremot|strong="H4822"\w*,
+\li1
+\v 4 \w Ido|strong="H5714"\w*, \w Gineton|strong="H1599"\w*, \add and\add* \w Aviyah|strong="H29"\w*,
+\li1
+\v 5 \w Miyamin|strong="H4326"\w*, \w Moeadyah|strong="H4573"\w*, \add and\add* \w Bilgah|strong="H1083"\w*,
+\li1
+\v 6 \w Shemayah|strong="H8098"\w*, \w Yoyariv|strong="H3114"\w*, \add and\add* \w Yedayah|strong="H3048"\w*,
+\li1
+\v 7 \w Salu|strong="H5543"\w*, \w Amok|strong="H5987"\w*, \w Hilkiyah|strong="H2518"\w*, \add and another\add* \w Yedayah|strong="H3048"\w*.
+\m \w Those|strong="H428"\w* were \w the leaders of|strong="H7218"\w* \w the priests|strong="H3548"\w* \w and their brothers|strong="H251"\w* in \w Yeshua’s|strong="H3442"\w* \w time|strong="H3117"\w*.
+\p
+\v 8 \w The Levites|strong="H3881"\w* \add were\add*:
+\li1 \w Yeshua|strong="H3442"\w*, \w Binuy|strong="H1131"\w*, \w Kadmiel|strong="H6934"\w*, \w Shereveyah|strong="H8274"\w*, \w Yehudah|strong="H3063"\w*, \add and\add* \w Matanyah|strong="H4983"\w* \add who led\add* the \w thanksgiving songs|strong="H1960"\w* \add along with\add* \w his brothers|strong="H251"\w*,
+\li1
+\v 9 \w Bakbukyah|strong="H1229"\w* \w and Uni|strong="H6042"\w*—\w their brothers|strong="H251"\w* who \add stood\add* opposite \w them|strong="H5048"\w* in the \add services\add*.
+\s1 The high priest Yeshua’s descendants
+\p
+\v 10 \w Yeshua|strong="H3442"\w* \w fathered|strong="H3205"\w* \w Yoyakim|strong="H3113"\w* who then \w fathered|strong="H3205"\w* \w Elyashiv|strong="H475"\w*, \w and Elyashiv|strong="H475"\w* \add fathered\add* \w Yoyada|strong="H3111"\w*.
+\v 11 \w Then Yoyada|strong="H3111"\w* \w fathered|strong="H3205"\w* \w Yonatan|strong="H3129"\w* \add \+w (Jonathan|strong="H3129"\+w*)\add* who then \w fathered|strong="H3205"\w* \w Yadua|strong="H3037"\w*.
+\s1 Leaders of priestly families
+\p
+\v 12 In \w Yoyakim’s|strong="H3113"\w* \add \+w time|strong="H3117"\+w*\add*, these \w were|strong="H1961"\w* \w the heads of|strong="H7218"\w* the \w priestly|strong="H3548"\w* families:
+\li1 \w Merayah|strong="H4811"\w* \add was the head\add* of \w Serayah’s|strong="H8304"\w* \add family\add*,
+\li1 \w Hananyah|strong="H2608"\w* for \w Yirmiyah’s|strong="H3414"\w*,
+\li1
+\v 13 \w Meshulam|strong="H4918"\w* for \w Ezra’s|strong="H5830"\w* \add family\add*,
+\li1 \w Yehohanan|strong="H3076"\w* for \w Amaryah’s|strong="H568"\w*,
+\li1
+\v 14 \w Yonatan|strong="H3129"\w* for Maluk’s \add family\add*,
+\li1 \w Yosef|strong="H3130"\w* for \w Shevanyah’s|strong="H7645"\w*,
+\li1
+\v 15 \w Adna|strong="H5733"\w* for \w Harim’s|strong="H2766"\w* \add family\add*,
+\li1 \w Helkay|strong="H2517"\w* for \w Merayot’s|strong="H4812"\w*,
+\li1
+\v 16 \w Zekaryah|strong="H2148"\w* for \w Ido’s|strong="H5714"\w* \add family\add*,
+\li1 \w Meshulam|strong="H4918"\w* for \w Gineton’s|strong="H1599"\w*,
+\li1
+\v 17 \w Zikri|strong="H2147"\w* for \w Aviyah’s|strong="H29"\w* \add family\add*,
+\li1 \w Piltay|strong="H6408"\w* for \w Moeadyah’s|strong="H4153"\w*,
+\li1
+\v 18 \w Shamua|strong="H8051"\w* for \w Bilgah’s|strong="H1083"\w* \add family\add*,
+\li1 \w Yonatan|strong="H3083"\w* \add \+w (Jonathan|strong="H3083"\+w*)\add* for \w Shemayah’s|strong="H8098"\w*,
+\li1
+\v 19 \w Matenay|strong="H4982"\w* for \w Yoyariv’s|strong="H3114"\w* \add family\add*,
+\li1 \w Uzi|strong="H5813"\w* for \w Yedayah’s|strong="H3048"\w*,
+\li1
+\v 20 \w Kalay|strong="H7040"\w* for \w Salu’s|strong="H5543"\w* \add family\add*,
+\li1 \w Ever|strong="H5677"\w* for \w Amok’s|strong="H5987"\w*,
+\li1
+\v 21 \w Hashavyah|strong="H2811"\w* for \w Hilkiyah’s|strong="H2518"\w* \add family\add*,
+\li1 \add and\add* \w Netanel|strong="H5417"\w* for \w Yedayah’s|strong="H3048"\w*.
+\s1 The records of priests and Levites
+\p
+\v 22 \w In the days of|strong="H3117"\w* \w Elyashiv|strong="H475"\w*, \w Yoyada|strong="H3111"\w*, \w Yohanan|strong="H3110"\w*, \w and Yadua|strong="H3037"\w*, during \w the reign of|strong="H4438"\w* \w Persian|strong="H6542"\w* \add King\add* \w Dareyavesh|strong="H1867"\w*, the \w heads of|strong="H7218"\w* the families of the \w Levites|strong="H3881"\w* \w and priests|strong="H3548"\w* were \w recorded|strong="H3789"\w*.
+\v 23 \add The names of\add* \w the descendants of|strong="H1121"\w* \w Levi|strong="H3878"\w* who were \w heads of|strong="H7218"\w* families were written in the \add official history \+w records|strong="H3789"\+w*\add* up till the time of \w Elyashiv’s|strong="H475"\w* \w son|strong="H1121"\w* \w Yohanan|strong="H3110"\w*.
+\s1 Various helper roles in the temple
+\p
+\v 24 \w The Levites’|strong="H3881"\w* \w leaders|strong="H7218"\w* were \w Hashavyah|strong="H2811"\w*, \w Shereveyah|strong="H8274"\w*, and \w Kadmiel’s|strong="H6934"\w* \w son|strong="H1121"\w* \w Yeshua|strong="H3442"\w* with \w their brothers|strong="H251"\w* serving opposite \w them|strong="H5048"\w* \add in each service\add* \w to praise|strong="H1984"\w* and \w give thanks|strong="H3034"\w* as had been \w commanded by|strong="H4687"\w* \w David|strong="H1732"\w*, \w the man of|strong="H376"\w* God.
+\p
+\v 25 \w Matanyah|strong="H4983"\w*, \w Bakbukyah|strong="H1229"\w*, \w Ovadyah|strong="H5662"\w*, \w Meshulam|strong="H4918"\w*, \w Talmon|strong="H2929"\w*, and \w Akuv|strong="H6126"\w* were \w gatekeepers|strong="H7778"\w* who \add stood\add* \w guard|strong="H4929"\w* \w at the storerooms|strong="H624"\w* near the \add temple\add* \w gates|strong="H8179"\w*.
+\p
+\v 26 That \w was|strong="H3117"\w* at the \add \+w time|strong="H3117"\+w*\add* of \w Yoyakim|strong="H3113"\w* \w (son of|strong="H1121"\w* \w Yeshua|strong="H3442"\w*, \w son of|strong="H1121"\w* \w Yotsadak|strong="H3136"\w*), and at the \add \+w time|strong="H3117"\+w*\add* of \w Nehemyah|strong="H5166"\w* \add \+w (Nehemiah|strong="H5166"\+w*)\add* \w the governor|strong="H6346"\w* \w and Ezra|strong="H5830"\w* \w the priest|strong="H3548"\w* and \w scribe|strong="H5608"\w*.
+\s1 The dedication of Yerushalem’s wall
+\p
+\v 27 \w At the dedication of|strong="H2598"\w* \w the wall|strong="H2346"\w* \add around\add* \w Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add*, they \add summoned\add* \w Levites|strong="H3881"\w* \w from all|strong="H3605"\w* \add over the region\add* \w to come|strong="H935"\w* \w to Yerushalem|strong="H3389"\w* to perform the \w dedication|strong="H2598"\w* with \w rejoicing|strong="H8057"\w* and \add \+w thanksgiving|strong="H8426"\+w*\add*, and with \add musical instruments and \+w singing|strong="H7892"\+w*\add*,
+\v 28 \add \+w plus|strong="H622"\+w* the next generation\add* of \w singers|strong="H7891"\w* came both \w from|strong="H4480"\w* \w Yerushalem|strong="H3389"\w* and its \w surrounds|strong="H5439"\w*, \w and from|strong="H4480"\w* the \w Netofati|strong="H5200"\w* \w villages|strong="H2691"\w*.
+\v 29 \add They also\add* \add came\add* from \w Beyt-Hagilgal|strong="H1537"\w*, \w and from the fields of|strong="H7704"\w* \w Geva|strong="H1387"\w* \w and Azmavet|strong="H5820"\w*, \w because|strong="H3588"\w* \w the singers|strong="H7891"\w* \w had built|strong="H1129"\w* \w villages|strong="H2691"\w* near \w Yerushalem|strong="H3389"\w* to live in.
+\v 30 \w The priests|strong="H3548"\w* \w and Levites|strong="H3881"\w* \add held a \+w purification|strong="H2891"\+w* ceremony for\add* \w themselves|strong="H2891"\w*, \w then they purified|strong="H2891"\w* \w the people|strong="H5971"\w* \w and|strong="H853"\w* \w the gates|strong="H8179"\w* \w and|strong="H853"\w* \w the wall|strong="H2346"\w*.
+\p
+\v 31 Then I \add assembled\add* \w Yehudah’s|strong="H3063"\w* \add \+w (Judah’s|strong="H3063"\+w*)\add* \w leaders|strong="H8269"\w* together \w up|strong="H5927"\w* on top of the \w wall|strong="H2346"\w*, and I \add \+w assigned|strong="H5975"\+w*\add* them into \w two|strong="H8147"\w* \w large|strong="H1419"\w* groups \add who would give \+w thanks|strong="H8426"\+w*\add* \add as they walked around it\add*.
+\p \add The first group\add* headed towards \w the Dung|strong="H830"\w* \w gate|strong="H8179"\w* on the \w right|strong="H3225"\w*.
+\v 32 \w Hoshayah|strong="H1955"\w* \w and half of|strong="H2677"\w* \w Yehudah’s|strong="H3063"\w* officials \add were in that group\add*
+\v 33 \add along with\add* \w Azaryah|strong="H5838"\w*, \w Ezra|strong="H5830"\w*, \w and Meshulam|strong="H4918"\w*,
+\v 34 \w Yehudah|strong="H3063"\w*, \w Benyamin|strong="H1144"\w*, \w Shemayah|strong="H8098"\w*, \w and Yirmiyah|strong="H3414"\w*,
+\v 35 \w plus some of the|strong="H1121"\w* \add next generation\add* of \w priests|strong="H3548"\w* \w with trumpets|strong="H2689"\w*: \w Zekaryah|strong="H2148"\w* \w (son of|strong="H1121"\w* \w Yonatan|strong="H3129"\w*, \w son of|strong="H1121"\w* \w Shemayah|strong="H8098"\w*, \w son of|strong="H1121"\w* \w Matanyah|strong="H4983"\w*, \w son of|strong="H1121"\w* \w Mikayah|strong="H4320"\w*, \w son of|strong="H1121"\w* \w Zakur|strong="H2139"\w*, \w son of|strong="H1121"\w* \w Asaf|strong="H623"\w*)
+\v 36 \w and his brothers|strong="H251"\w* \w Shemayah|strong="H8098"\w*, \w Azarel|strong="H5832"\w*, \w Milalay|strong="H4450"\w*, \w Gilalay|strong="H1562"\w*, \w Ma’ay|strong="H4597"\w*, \w Netanel|strong="H5417"\w*, \w Yehudah|strong="H3063"\w*, \add and\add* \w Hanani|strong="H2607"\w*. \add They used\add* \w the instruments|strong="H3627"\w* \add as per the instructions\add* of \add the late King\add* \w David|strong="H1732"\w*, \w the man of|strong="H376"\w* God. \w Ezra|strong="H5830"\w* \w the scribe|strong="H5608"\w* \add went \+w in front of them|strong="H6440"\+w*\add*.
+\v 37 \w When|strong="H5921"\w* they got to the \w Fountain|strong="H5869"\w* \w gate|strong="H8179"\w*, \w they went up|strong="H5927"\w* \w the stairs|strong="H4609"\w* at \w David’s|strong="H1732"\w* \w city|strong="H5892"\w*, \add and along the higher portion of the \+w wall|strong="H2346"\+w* by \+w David’s|strong="H1732"\+w* \+w palace|strong="H1004"\+w*\add* as far as the \w Water|strong="H4325"\w* \w gate|strong="H8179"\w* (\add on the \+w east|strong="H4217"\+w*\add* \add side of the city\add*).
+\p
+\v 38 The \add other group giving \+w thanks|strong="H8426"\+w*\add* with the other \w half of|strong="H2677"\w* \w the people|strong="H5971"\w* went in the opposite direction \add around the top of the wall\add*—\w going|strong="H1980"\w* past the \w Ovens|strong="H8574"\w* \w tower|strong="H4026"\w* \w to|strong="H5704"\w* the \add wider part\add* of the wall.
+\v 39 \add We passed\add* \w Efrayim|strong="H669"\w* \w gate|strong="H3466"\w*, the \w Old|strong="H8179"\w* \w gate|strong="H8179"\w*, \w Fish|strong="H1709"\w* gate, and \w Hananel|strong="H2606"\w* tower, the \w Hundred|strong="H3968"\w* \w tower|strong="H4026"\w*, \add \+w and|strong="H5704"\+w* all the way to\add* \w the Sheep|strong="H6629"\w* gate, and \add we\add* \add \+w stopped|strong="H5975"\+w* at\add* \w the Guard|strong="H4307"\w* gate.
+\p
+\v 40 Then \add \+w both|strong="H8147"\+w*\add* groups \add ended up at the \+w temple|strong="H1004"\+w*\add* \w and|strong="H589"\w* \w stood|strong="H5975"\w* there. \w I|strong="H589"\w* was there with \w the half of|strong="H2677"\w* the \add city\add* \w officials|strong="H5461"\w* who’d \add accompanied\add* \w me|strong="H5973"\w*,
+\v 41 \add as well as\add* \w the priests|strong="H3548"\w* with \add their\add* \w trumpets|strong="H2689"\w*: \w Elyakim|strong="H471"\w*, \w Ma’aseyah|strong="H4641"\w*, \w Minyamin|strong="H4509"\w*, \w Mikayah|strong="H4320"\w*, \w Elyehoeynay|strong="H454"\w*, \w Zekaryah|strong="H2148"\w*, \w Hananyah|strong="H2608"\w*,
+\v 42 \add another\add* \w Ma’aseyah|strong="H4641"\w*, \w Shemayah|strong="H8098"\w*, \w Eleazar|strong="H499"\w*, \w Uzi|strong="H5813"\w*, \w Yehohanan|strong="H3076"\w*, \w Malkiyah|strong="H4441"\w*, \w Eylam|strong="H5867"\w*, \w and Ezer|strong="H5829"\w*. \w The singers|strong="H7891"\w* sang loudly with \add their\add* \w leader|strong="H6496"\w* \w Yizrahyah|strong="H3156"\w*.
+\p
+\v 43 Then that \add same\add* \w day|strong="H3117"\w* they offered many \w sacrifices|strong="H2077"\w*, and they \add \+w celebrated|strong="H8055"\+w*\add* \w because|strong="H3588"\w* God \w had made them|strong="H8055"\w* very pleased. \w The women|strong="H802"\w* \w and children|strong="H3206"\w* also celebrated, \add in fact\add* the sound of the celebrations in \w Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add* was so loud that it can \w be heard|strong="H8085"\w* far away.
+\s1 Supporting the temple operation
+\p
+\v 44 Then \add still on\add* \w that|strong="H1931"\w* \add same\add* \w day|strong="H3117"\w*, \w men|strong="H376"\w* \w were appointed|strong="H6485"\w* \add to be in charge of the \+w storerooms|strong="H214"\+w*\add* for the \add one-tenth \+w contributions|strong="H8641"\+w*\add* and the \w offerings|strong="H8641"\w*. The \add percentages\add* for the priests and the Levites were \w gathered|strong="H3664"\w* from \w the fields|strong="H7704"\w* around \w the cities|strong="H5892"\w* as per the \add written\add* \w law|strong="H8451"\w*, \w because|strong="H3588"\w* \add the people of\add* \w Yehudah|strong="H3063"\w* \add \+w (Judah|strong="H3063"\+w*)\add* \add \+w were|strong="H5921"\+w* happy to have\add* \w the priests|strong="H3548"\w* \w and|strong="H5921"\w* \w the Levites|strong="H3881"\w* \add serving\add*.
+\v 45 They \add \+w served|strong="H4931"\+w* \+w God|strong="H430"\+w* with their daily duties and the \+w purification|strong="H2893"\+w* ceremonies\add*, as well as \add the duties of\add* \w the singers|strong="H7891"\w*\x + \xo 12:45: \xt 1Ch 25:1-8.\x* \w and gatekeepers|strong="H7778"\w*\x + \xo 12:45: \xt 1Ch 26:12.\x*—\add all done \+w according to the instructions|strong="H4687"\+w*\add* \add left by King\add* \w David|strong="H1732"\w* and \w his son|strong="H1121"\w* \w Shelomoh|strong="H8010"\w* \add \+w (Solomon|strong="H8010"\+w*)\add*,
+\v 46 \w because|strong="H3588"\w* it was \add handed down\add* from the original \w singers|strong="H7891"\w* who sang \add \+w songs|strong="H7892"\+w*\add* of \w praise|strong="H8416"\w* \w and thanksgiving|strong="H3034"\w* \w to God|strong="H430"\w* in the \w time of|strong="H3117"\w* \w David|strong="H1732"\w* \w and Asaf|strong="H623"\w*.
+\v 47 In \w Zerubavel|strong="H2216"\w* and \w Nehemyah’s|strong="H5166"\w* \add \+w (Nehemiah’s|strong="H5166"\+w*)\add* times, \w all|strong="H3605"\w* \w Yisrael|strong="H3478"\w* \add \+w (Israel|strong="H3478"\+w*)\add* \add \+w contributed|strong="H5414"\+w* the daily food allowance\add* for \w the singers|strong="H7891"\w* \w and gatekeepers|strong="H7778"\w*. They \add also gave a percentage\add* to \w the Levites|strong="H3881"\w* \add who then gave a percentage of that\add* to \add the priests\add* \w (Aharon’s|strong="H175"\w* \add \+w (Aaron’s|strong="H175"\+w*)\add* \w descendants|strong="H1121"\w*).
+\c 13
+\s1 Separating out the foreigners
+\p
+\v 1 That \w day|strong="H3117"\w*, \w the|strong="H1931"\w* \add \+w Mosheh|strong="H4872"\+w*\add* \add \+w (Moses|strong="H4872"\+w*)\add* \add \+w scroll|strong="H5612"\+w* \+w was read|strong="H7121"\+w* out \+w aloud|strong="H7121"\+w* to\add* \w the people|strong="H5971"\w*, \w and it was|strong="H4672"\w* \add \+w discovered|strong="H4672"\+w* \+w that|strong="H834"\+w* it had been \+w written|strong="H3789"\+w* \+w that|strong="H834"\+w* no \+w Amoni|strong="H5984"\+w* or Moavi is ever allowed to join \+w the congregation|strong="H6951"\+w*\add*\x + \xo 13:1-2: \xt Deu 23:3-5.\x*
+\v 2 \w because|strong="H3588"\w* \add instead of helping the travelling \+w Israelis|strong="H1121,H3478"\+w* \+w with food|strong="H3899"\+w*\add* \w and water|strong="H4325"\w*, they \w had hired|strong="H7936"\w* \w Bil’am|strong="H1109"\w* \add \+w (Balaam|strong="H1109"\+w*)\add* \w to curse|strong="H7043"\w* them\x + \xo 13:2: \xt Num 22:1-6.\x* (even though \w God|strong="H430"\w* had \w turned|strong="H2015"\w* that \w curse|strong="H7045"\w* \w into blessing|strong="H1293"\w*).
+\v 3 \add After\add* \w hearing|strong="H8085"\w* \add that\add*, \w they separated|strong="H914"\w* out \w all|strong="H3605"\w* of \add the foreigners\add*.
+\s1 Nehemyah’s reforms
+\p
+\v 4 \add Prior to \+w that|strong="H2088"\+w* time,\add* the high \w priest|strong="H3548"\w* \w Elyashiv|strong="H475"\w* (closely related \w to Toviyah|strong="H2900"\w*) had \w been|strong="H5414"\w* \add in \+w charge|strong="H5414"\+w* of\add* the \add \+w temple|strong="H1004"\+w* \+w storerooms|strong="H3957"\+w*\add*
+\v 5 \w and he’d|strong="H6213"\w* \add allowed\add* \add \+w Toviyah|strong="H6213"\+w*\add* to have a \w large|strong="H1419"\w* \w room|strong="H3957"\w* that had previously \w been|strong="H1961"\w* used to store \add \+w offerings|strong="H4503"\+w*\add*: \w the frankincense|strong="H3828"\w*, \w the utensils|strong="H3627"\w*, and \add donated\add* \w grain|strong="H1715"\w*, \w wine|strong="H8492"\w*, \w and oil|strong="H3323"\w*, (the percentage \w commanded|strong="H4687"\w* \add to be given to\add* \w the Levites|strong="H3881"\w*, \w the singers|strong="H7891"\w*, \w and the gatekeepers|strong="H7778"\w*), \w and the offerings|strong="H8641"\w* for \w the priests|strong="H3548"\w*.
+\v 6 \add During \+w all|strong="H3605"\+w* \+w that|strong="H2088"\+w* period,\add* I hadn’t \w been|strong="H1961"\w* \w in Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add* \w because|strong="H3588"\w* \w I’d returned|strong="H935"\w* \w to|strong="H413"\w* the Babylonian \w king|strong="H4428"\w* in the 32nd \w year|strong="H8141"\w* of \w Artahshashta’s|strong="H783"\w* \add \+w (Artaxerxes’|strong="H783"\+w*)\add* reign. \add However, after a while\add* \w I requested leave|strong="H7592"\w* \add again\add* \w from|strong="H4480"\w* \w the king|strong="H4428"\w*
+\v 7 \w and I came|strong="H935"\w* \add back\add* \w to Yerushalem|strong="H3389"\w*. \add It was then that\add* \add \+w I discovered|strong="H995"\+w* how\add* evil \w Elyashiv|strong="H475"\w* \w had|strong="H6213"\w* been by \w making|strong="H6213"\w* a storeroom \w for Toviyah|strong="H2900"\w* \w in the courtyards of|strong="H2691"\w* God’s residence.
+\v 8 \add It made me \+w very|strong="H3966"\+w* upset\add* \w and I threw|strong="H7993"\w* everything of \w Toviyah’s|strong="H1004,H2900"\w* out of \w the room|strong="H3957"\w*.
+\v 9 Then I \add \+w ordered|strong="H559"\+w* \+w the storerooms|strong="H3957"\+w* to be \+w purified|strong="H2891"\+w*\add* \add by the priests\add* \add before\add* \w I returned|strong="H7725"\w* the \add \+w temple|strong="H1004"\+w* \+w utensils|strong="H3627"\+w*\add* to the room, along with \w the grain|strong="H4503"\w* \add \+w offerings|strong="H4503"\+w*\add* and the incense.
+\p
+\v 10 I \add \+w found|strong="H3045"\+w* out\add* \w that|strong="H3588"\w* the \w Levites|strong="H3881"\w* and \w the singers|strong="H7891"\w* weren’t \w being given|strong="H5414"\w* their percentage, \add so they’d left their duties and\add* returned to \add cultivate\add* their \w own|strong="H7704"\w* \add \+w fields|strong="H7704"\+w*\add*.\x + \xo 13:10: \xt Deu 12:19.\x*
+\v 11 I \add \+w made|strong="H5975"\+w* a complaint to\add* \w the officials|strong="H5461"\w* \w asking|strong="H559"\w* \w why|strong="H4069"\w* the \add operation of the \+w temple|strong="H1004"\+w* \+w had been neglected|strong="H5800"\+w*\add*, and then I \add rounded up\add* \add \+w the Levites and the singers|strong="H6908"\+w*\add* and \add sent them back to their duties\add*.
+\v 12 \add After that,\add* \add the people of\add* \w Yehudah|strong="H3063"\w* \add \+w (Judah|strong="H3063"\+w*)\add* \add started \+w bringing|strong="H935"\+w*\add* a tenth of \add their\add* \w grain|strong="H1715"\w* \w and wine|strong="H8492"\w* \w and oil|strong="H3323"\w* to the \w storerooms|strong="H214"\w*.\x + \xo 13:12: \xt Mal 3:10.\x*
+\v 13 \w I appointed|strong="H686"\w* \add book-keepers\add* \w over|strong="H5921"\w* the \w storerooms|strong="H214"\w*: \w the priest|strong="H3548"\w* \w Shelemyah|strong="H8018"\w*, \w the scribe|strong="H5608"\w* \w Tsadok|strong="H6659"\w*, and \w the Levite|strong="H3881"\w* \w Pedayah|strong="H6305"\w* with \w Hanan|strong="H2605"\w* \w (the son of|strong="H1121"\w* \w Zakur|strong="H2139"\w*, \w the son of|strong="H1121"\w* \w Matanyah|strong="H4983"\w*) \add helping\add*. \w They were|strong="H2803"\w* \add all\add* \w considered|strong="H2803"\w* trustworthy, \w and|strong="H5921"\w* \add their job included \+w distributing|strong="H2505"\+w* the produce among their colleagues\add*.
+\mi
+\v 14 My god, \w remember|strong="H2142"\w* me \add handling all these issues\add* \w and don’t|strong="H408"\w* \w wipe out|strong="H4229"\w* \w my loyal kindness|strong="H2617"\w* for \add your \+w temple|strong="H1004"\+w* and its operation\add* \add that I’ve shown\add*.
+\s1 The rest day
+\p
+\v 15 In those \w days|strong="H3117"\w* \w I saw|strong="H7200"\w* \add people\add* \w in Yehudah|strong="H3063"\w* \add \+w (Judah|strong="H3063"\+w*)\add* \add working\add* on the rest day—\w treading|strong="H1869"\w* wine, \w bringing|strong="H935"\w* in grain, \w and loading|strong="H6006"\w* \w donkeys|strong="H2543"\w*, yes, even bringing \w wine|strong="H3196"\w*, \w grapes|strong="H6025"\w*, \w figs|strong="H8384"\w*, \w and all|strong="H3605"\w* kinds of \add \+w loads|strong="H4853"\+w*\add* into \w Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add* on the rest day. I \add complained to them when they were \+w selling|strong="H4376"\+w* the goods\add*.\x + \xo 13:15: \xt Exo 20:8-10; Deu 5:12-14; Jer 17:21-22.\x*
+\v 16 \add Also, \+w people|strong="H1121"\+w* from Tsor\add* \add (Tyre)\add* were \w bringing|strong="H935"\w* in \w fish|strong="H1709"\w* \w and all|strong="H3605"\w* kinds of \w merchandise|strong="H4377"\w* and were \w selling|strong="H4376"\w* it on the rest day to the \add \+w Israelis|strong="H1121"\+w*\add*, even \w in Yerushalem|strong="H3389"\w*.
+\v 17 \w I rebuked|strong="H7378"\w* the \w Yehudah|strong="H3063"\w* \add business leaders\add*, \w asking|strong="H559"\w* them, “\w What’s|strong="H4100"\w* \w this|strong="H2088"\w* \w evil|strong="H7451"\w* \w thing|strong="H1697"\w* \w that|strong="H834"\w* \w you’re|strong="H859"\w* all \w doing|strong="H6213"\w*—\w profaning|strong="H2490"\w* the rest \w day|strong="H3117"\w* \add by treating it like a regular day\add*?
+\v 18 \add Wasn’t that what your \+w ancestors|strong="H1"\+w* \+w did|strong="H6213"\+w*—the very reason\add* our god \w brought|strong="H935"\w* all this evil \w on us|strong="H5921"\w* \w and on|strong="H5921"\w* this \w city|strong="H5892"\w*? \add Now\add* \w you’re|strong="H859"\w* all \add making God \+w angry|strong="H2740"\+w* with\add* \w Yisrael|strong="H3478"\w* \add \+w (Israel|strong="H3478"\+w*)\add* \add again\add* \w by profaning|strong="H2490"\w* the rest day.”
+\p
+\v 19 \add So after that, when it started to get dark on Friday evenings, \+w I ordered|strong="H559"\+w* that the city gates \+w be closed|strong="H5462"\+w*, and \+w not|strong="H3808"\+w* to be \+w opened|strong="H6605"\+w* \+w until|strong="H5704"\+w* \+w after|strong="H310"\+w* the rest day\add*. I \add also \+w stationed|strong="H5975"\+w* \+w some of my|strong="H5288"\+w* young \+w men|strong="H6605"\+w* to stand \+w at|strong="H5921"\+w* \+w the gates|strong="H8179"\+w* to ensure that no \+w load|strong="H4853"\+w* could \+w enter|strong="H935"\+w* on the rest day\add*.
+\v 20 \add Some \+w traders|strong="H7402"\+w* and merchants \+w selling|strong="H4465"\+w* various goods camped \+w outside|strong="H2351"\+w* the city walls once or twice\add*,
+\v 21 \add \+w but I warned|strong="H5749"\+w*\add* them, “\w Why|strong="H4069"\w* are \w you|strong="H859"\w* \add camping there \+w outside|strong="H7971"\+w*\add* \w the wall|strong="H2346"\w*? \w If|strong="H518"\w* you \add \+w do|strong="H8138"\+w* it \+w again|strong="H8138"\+w*, \+w I’ll|strong="H7971"\+w* have you all removed\add*.” \add After \+w that|strong="H1931"\+w*\add*, they \add no longer \+w came|strong="H935"\+w* on the rest days\add*.
+\v 22 \w Then I told|strong="H559"\w* the \w Levites|strong="H3881"\w* \w that|strong="H834"\w* they should \w purify themselves|strong="H2891"\w* and then \w come|strong="H935"\w* to \w the gates|strong="H8179"\w* to \add monitor them on the rest \+w day|strong="H3117"\+w*\add*.
+\mi \w My god|strong="H430"\w*, \w remember|strong="H2142"\w* \w me|strong="H5921"\w* \add having to deal with \+w this|strong="H2063"\+w*, and show your amazing \+w loyal faithfulness|strong="H2617"\+w* towards me\add*.
+\s1 The scolding of marriage of foreigner
+\p
+\v 23 \add \+w During|strong="H3117"\+w* that \+w time|strong="H3117"\+w*\add*, I \w also|strong="H1571"\w* \w saw|strong="H7200"\w* \w Yehudim|strong="H3064"\w* \add \+w (Jews|strong="H3064"\+w*)\add* \w who’d|strong="H3427"\w* \add \+w married|strong="H3427"\+w*\add* \w women|strong="H802"\w* \add from Ashdod, Amon, and Moav\add* \add (Moab)\add*,
+\v 24 and \w half|strong="H2677"\w* \w of their children|strong="H1121"\w* \w spoke|strong="H1696"\w* \add a foreign \+w language|strong="H3956"\+w* from those other \+w people|strong="H5971"\+w* groups\add* and \add couldn’t \+w speak|strong="H1696"\+w* Hebrew\add*.
+\v 25 \add So\add* I scolded \add \+w those men|strong="H5973"\+w*\add* \w and cursed them|strong="H7043"\w* \w and hit|strong="H5221"\w* \add some of\add* them \w and pulled out their|strong="H4803"\w* hair. Then I \add forced them to \+w promise|strong="H7650"\+w* in front on \+w God|strong="H430"\+w* that they wouldn’t \+w allow|strong="H5414"\+w* their \+w daughters|strong="H1323"\+w* to marry foreign \+w men|strong="H376"\+w*, or their sons to take foreign wives\add*.
+\v 26 \add I explained,\add* “\w Didn’t|strong="H3808"\w* Yisrael’s \add (Israel’s)\add* \add own\add* \w King Shelomoh|strong="H8010"\w* \add \+w (Solomon|strong="H8010"\+w*)\add* \w sin|strong="H2398"\w* concerning that same matter? \w Among|strong="H1471"\w* \add all the \+w countries|strong="H1471"\+w*\add* \add in the world\add*, there wasn’t any other \w king|strong="H4428"\w* \w like|strong="H3644"\w*, and he was \w loved|strong="H157"\w* by his \w god|strong="H430"\w* \add who’d\add* \w placed him|strong="H5414"\w* \add there\add* as \w king|strong="H4428"\w* \w over|strong="H5921"\w* \w all|strong="H3605"\w* \w Yisrael|strong="H3478"\w*. \add But even then,\add* \w the foreign|strong="H5237"\w* \w women|strong="H802"\w* \w caused|strong="H2398"\w* him \w to sin|strong="H2398"\w*.
+\v 27 \add So do we need to\add* \w hear|strong="H8085"\w* about \w all of|strong="H3605"\w* you doing \w this|strong="H2063"\w* terrible \w evil|strong="H7451"\w* of being \w unfaithful to|strong="H4603"\w* \w God|strong="H430"\w* \w by marrying|strong="H3427"\w* \w foreign|strong="H5237"\w* \w wives|strong="H802"\w*?”
+\p
+\v 28 \add Also\add* \w one of|strong="H1121"\w* \w Yoyada’s|strong="H3111"\w* \w sons|strong="H1121"\w* (grandson of the high \w priest|strong="H3548"\w* \w Elyashiv|strong="H475"\w*) was \w a son-in-law|strong="H2860"\w* \w of Sanvalat|strong="H5571"\w* \w the Horoni|strong="H2772"\w*,\x + \xo 13:28: \xt Neh 4:1.\x* \add so I banished him \+w from|strong="H5921"\+w* my sight\add*.
+\mi
+\v 29 \w My god|strong="H430"\w*, \w remember|strong="H2142"\w* them for \add bringing shame to\add* \w the priesthood|strong="H3550"\w* and \add dishonouring the vows made by\add* the \add \+w priests|strong="H3550"\+w*\add* \w and the Levites|strong="H3881"\w*.
+\p
+\v 30 \w Then I purified them|strong="H2891"\w* from everything \add \+w foreign|strong="H5236"\+w*\add*, \add \+w established|strong="H5975"\+w* regulations for \+w each|strong="H376"\+w* part of the \+w work|strong="H4399"\+w* done by\add* the \w priests|strong="H3548"\w* and the \w Levites|strong="H3881"\w*,
+\v 31 and \add organised the \+w firewood|strong="H6086"\+w* supply at certain\add* \w times|strong="H6256"\w*, \add \+w including|strong="H1061"\+w*\add* for the \w first-fruits|strong="H1061"\w* \add celebrations\add*.
+\mi \w My god|strong="H430"\w*, \w remember|strong="H2142"\w* me \w for good|strong="H2896"\w*.

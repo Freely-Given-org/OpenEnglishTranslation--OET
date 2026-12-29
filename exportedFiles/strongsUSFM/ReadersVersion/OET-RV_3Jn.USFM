@@ -1,0 +1,53 @@
+\id 3JN - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.2.2
+\usfm 3.1
+\ide UTF-8
+\rem ESFM v0.7 JN3
+\rem WORDTABLE OET-LV_NT_word_table.tsv
+\h 3 Yohan
+\toc1 3 Yohan (John)
+\toc2 3 Yohan
+\toc3 3 Yn
+\mt2 The third letter
+\mt2 that we have, written by
+\mt1 Yohan
+\mt2 (John)
+\is1 Introduction
+\is2 The author
+\ip This the third letter we have that was written by Yohan, one of the twelve apprentices who spent the most time with Yeshua.
+\is2 This letter
+\ip This letter was sent to one of Yohan’s friends named Gaios. Yohan praises Gaios for the way he’d looked after other believers and for his living out God’s truth. Yohan also warns Gaios about a person named Diotrefes who was opposing the believers.
+\iot Main components of Yohan’s letter
+\io1 Greetings \ior 1-4\ior*
+\io1 Praising Gaios \ior 5-8\ior*
+\io1 Scolding Diotrefes \ior 9-10\ior*
+\io1 Boasting about Demetrios \ior 11-12\ior*
+\io1 The closing \ior 13-15\ior*
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
+\rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
+\c 1
+\p
+\v 1 This letter is from Yohan \add (John; Grk. Yoannes)\add* \w the|strong="G3588"\w* \w elder|strong="G4245"\w* to my \w dear|strong="G27"\w* friend \w Gaios|strong="G1050"\w*\x + \xo 1: \xt Acts 19:29; Rom 16:23; 1Cor 1:14.\x* \w who|strong="G3739"\w* \w I|strong="G1473"\w* \w love|strong="G25"\w* \add because we both\add* follow the \w truth|strong="G225"\w*.
+\p
+\v 2 My \w dear|strong="G27"\w* friend, \w I trust|strong="G2172"\w* that \w you|strong="G4771"\w* are \w healthy|strong="G5198"\w* and doing well in everything just \w as|strong="G2531"\w* \w you|strong="G4771"\w* are also doing well spiritually.
+\v 3 \w I was|strong="G5463"\w* \w very|strong="G3029"\w* \w happy|strong="G5463"\w* when some of our \add spiritual\add* \w brothers|strong="G80"\w* \w came|strong="G2064"\w* \w and|strong="G2532"\w* told us about \w your|strong="G4771"\w* faithfulness to \w the|strong="G3588"\w* \w truth|strong="G225"\w* and how \w you|strong="G4771"\w* \w are|strong="G4043"\w* living it out.
+\v 4 Nothing makes me more happy than \w hearing|strong="G191"\w* that other believers that \w I’ve|strong="G191"\w* helped \w are|strong="G191"\w* living out \w the|strong="G3588"\w* \w truth|strong="G225"\w*.
+\s1 Praising Gaios
+\p
+\v 5 My \w dear|strong="G27"\w* friend, \w you are|strong="G4160"\w* \w faithful|strong="G4103"\w* in \w what|strong="G3739"\w* \w you do|strong="G2038"\w* \w for|strong="G1519"\w* other \w believers|strong="G80"\w*. Even \w strangers|strong="G3581"\w*
+\v 6 have told \w the|strong="G3588"\w* \w assembly|strong="G1577"\w* \w about|strong="G3739"\w* your \add caring for\add* them \w before|strong="G1799"\w* \w sending|strong="G4311"\w* them on. Your actions \w will be|strong="G4160"\w* praised by \nd \+w God|strong="G2316"\+w*\nd*
+\v 7 \w because|strong="G1063"\w* \w they went out|strong="G1831"\w* to serve God, not \w getting|strong="G2983"\w* any help \w from|strong="G575"\w* \w the|strong="G3588"\w* unbelievers.
+\v 8 \w We|strong="G1473"\w* \w should|strong="G3784"\w* \w be supporting|strong="G5274"\w* believers like them \w so|strong="G3767"\w* \w that|strong="G2443"\w* \w we may|strong="G1096"\w* \add also\add* \w become|strong="G1096"\w* their workmates in sharing \w the|strong="G3588"\w* \w truth|strong="G225"\w*.
+\s1 Diotrefes and Demetrios
+\p
+\v 9 \w I wrote|strong="G1125"\w* \w something|strong="G5100"\w* \w to the|strong="G3588"\w* \w assembly|strong="G1577"\w*, \w but|strong="G235"\w* \w Diotrefes|strong="G1361"\w* \w won’t|strong="G3756"\w* listen to \w us|strong="G1473"\w*—he always wants the limelight for himself.
+\v 10 \w Because of|strong="G1223"\w* \w that|strong="G3778"\w*, \w if|strong="G1437"\w* I do end up \w coming|strong="G2064"\w*, \w I will be reminding|strong="G5279"\w* \w him|strong="G846"\w* about what \w he’s been doing|strong="G4160"\w*—\w rambling|strong="G5396"\w* on \w against|strong="G5396"\w* \w us|strong="G1473"\w* with \w evil|strong="G4190"\w* talks, \w and|strong="G2532"\w* then, \w not|strong="G3361"\w* \w being|strong="G714"\w* happy \w with|strong="G1909"\w* that, he doesn’t \w accept|strong="G1926"\w* other \w believers|strong="G80"\w* \w and|strong="G2532"\w* \w expels|strong="G1544"\w* them \w from|strong="G1537"\w* \w the|strong="G3588"\w* \w assembly|strong="G1577"\w* then \w forbids|strong="G2967"\w* others from accepting them either.
+\p
+\v 11 My \w dear|strong="G27"\w* friend, \w don’t|strong="G3361"\w* \w copy|strong="G3401"\w* \w the|strong="G3588"\w* \w evil|strong="G2556"\w* things \add that others do\add*, just \w the|strong="G3588"\w* \w good|strong="G18"\w* things. Anyone who \w does|strong="G15"\w* what is \w good|strong="G15"\w* belongs to \nd \+w God|strong="G2316"\+w*\nd*—anyone who \w does evil|strong="G2554"\w* things \w has|strong="G3708"\w* not \w seen|strong="G3708"\w* \nd \+w God|strong="G2316"\+w*\nd*.
+\p
+\v 12 \w Demetrios|strong="G1216"\w* \w has been|strong="G3140"\w* talked about \w by|strong="G5259"\w* \w everyone|strong="G3956"\w* \w and|strong="G2532"\w* even \w the|strong="G3588"\w* \w truth|strong="G225"\w* itself speaks. We have \w also|strong="G2532"\w* spoken about him, and \w you know|strong="G1492"\w* \w that|strong="G3754"\w* what we say is \w true|strong="G227"\w*.
+\s1 Closing
+\p
+\v 13 I had \w many|strong="G4183"\w* \add things\add* I \w wanted|strong="G2309"\w* \w to write|strong="G1125"\w* about, \w but|strong="G235"\w* \w won’t|strong="G3756"\w* do it by means of \w ink|strong="G3189"\w* \w and|strong="G2532"\w* \w pen|strong="G2563"\w*,
+\v 14 \w but|strong="G1161"\w* instead \w I hope|strong="G1679"\w* \w to see|strong="G3708"\w* you soon \w and|strong="G2532"\w* then we can \w speak|strong="G2980"\w* face to face.
+\p
+\v 15 Wishing all \w peace|strong="G1515"\w* and happiness for you. \add \+w Your|strong="G3588"\+w*\add* \w friends|strong="G5384"\w* here \add also\add* greet you. Please greet \add \+w our|strong="G3588"\+w*\add* \w friends|strong="G5384"\w* there \w by|strong="G2596"\w* \w name|strong="G3686"\w*.

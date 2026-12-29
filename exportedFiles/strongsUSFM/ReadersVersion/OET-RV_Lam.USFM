@@ -1,0 +1,661 @@
+\id LAM - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.3.3
+\usfm 3.1
+\ide UTF-8
+\rem ESFM v0.7 LAM
+\rem WORDTABLE OET-LV_OT_word_table.tsv
+\h Sorrows
+\toc1 Sorrows
+\toc2 Sorrows
+\toc3 Sor
+\mt1 Sorrows
+\mt3 commonly called
+\mt2 Lamentations
+\is1 Introduction
+\ip The document named \bk Sorrows\bk* (or in older English \bk Lamentations\bk*) is this collection of poems or sad songs describing the people’s sorrow at the terrible destruction that had happened to Yerushalem, and the capture of its inhabitants 586 years before Yeshua (B.C.). However, despite the sadness displayed by these compositions, it’s also possible to see hope shown through trusting Yahweh God and the hope of a better future. These poems were used by Yehudim\f + \fr 1:0 \ft The Yehudim were the descendants of Ya’akov/Jacob who was later named ‘Yisrael/Israel’. They were named Yehudim because they had lived in Yehudah/Judea long ago.\f* there in worship at times of fasting and sorrow each year, until today, in order to mourn Yerushalem’s destruction.
+\ip Several of these sorrowful chapters are acrostic poems, i.e., the first verse starts with the first Hebrew letter (א alef) and the second with the second Hebrew letter (ב beyt), etc. We have chosen to display those Hebrew letters to help the English reader understand that there is that acrostic background to the poem.
+\iot Main components of this document
+\io1 Yerushalem’s sorrows \ior 1:1-22\ior*
+\io1 Yerushalem’s punishment \ior 2:1-22\ior*
+\io1 Punishment yet hope \ior 3:1-66\ior*
+\io1 Yerushalem’s demolition \ior 4:1-22\ior*
+\io1 A prayer requesting help \ior 5:1-22\ior*
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
+\rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
+\c 1
+\s1 Yerushalem’s sorrows
+\qa \bd א\bd* (Alef)
+\q1
+\v 1 Oh dear, \w how|strong="H349"\w* she \w sits|strong="H3427"\w* \w alone|strong="H910"\w*, that \w city|strong="H5892"\w*, a mighty \w people|strong="H5971"\w*.
+\q1 \add Once\add* \w powerful|strong="H7227"\w* \w among|strong="H1471"\w* the \w nations|strong="H1471"\w*, she’s \w become|strong="H1961"\w* \w like a widow|strong="H490"\w*.
+\q1 \add From being\add* \w a princess|strong="H8282"\w* \w among|strong="H4082"\w* the \w provinces|strong="H4082"\w*, she \w became|strong="H1961"\w* a slave.
+\qa \bd ב\bd* (Beyt)
+\q1
+\v 2 She \w weeps|strong="H1058"\w* excessively in the \w night|strong="H3915"\w*, and her \w tears|strong="H1832"\w* are \w on|strong="H5921"\w* her \add \+w cheeks|strong="H3895"\+w*\add*.
+\q1 \add Despite having \+w many|strong="H3605"\+w*\add* \w lovers|strong="H157"\w*, no one brings her \w comfort|strong="H5162"\w*.
+\q1 \w All|strong="H3605"\w* her \w friends|strong="H7453"\w* \w betrayed|strong="H898"\w* her—\w they’ve become|strong="H1961"\w* her \w enemies|strong="H341"\w* \add instead\add*.
+\qa \bd ג\bd* (Gimel)
+\q1
+\v 3 \w Yehudah|strong="H3063"\w* \add \+w (Judah|strong="H3063"\+w*)\add* is \w exiled|strong="H1540"\w* \add and made to experience\add* \w suffering|strong="H6040"\w* and harsh \w slavery|strong="H5656"\w*.
+\q1 She \w sits|strong="H3427"\w* \w among|strong="H1471"\w* the \w nations|strong="H1471"\w* \add but\add* \w finds|strong="H4672"\w* no \w rest|strong="H4494"\w*.
+\q1 \w All|strong="H3605"\w* \w who pursue|strong="H7291"\w* her, \w overtake|strong="H5381"\w* her \add even in the times\add* of distress.
+\qa \bd ד\bd* (Dalet)
+\q1
+\v 4 \w The roads of|strong="H1870"\w* \w Tsiyon|strong="H6726"\w* \add \+w (Zion|strong="H6726"\+w*)\add* \w mourn|strong="H57"\w*—no one’s \w coming|strong="H935"\w* to the \add scheduled festivals\add*.
+\q1 \w All|strong="H3605"\w* her \w gates|strong="H8179"\w* are \w desolate|strong="H8074"\w*. Her \w priests|strong="H3548"\w* are \w groaning|strong="H584"\w*.
+\q1 Her young women are \w grieving|strong="H3013"\w* \w and she|strong="H1931"\w* makes herself \w bitter|strong="H4751"\w*.
+\qa \bd ה\bd* (He)
+\q1
+\v 5 Her \w enemies|strong="H6862"\w* \w have become|strong="H1961"\w* \add her \+w masters|strong="H7218"\+w*\add*—her \w enemies|strong="H341"\w* prosper
+\q1 \w because|strong="H3588"\w* \w Yahweh|strong="H3068"\w* \w has|strong="H3013"\w* made her \w suffer|strong="H3013"\w* due to her \add frequent disobedience\add*.
+\q1 Her \w children|strong="H5768"\w* \add get taken away as \+w captives|strong="H7628"\+w* by the \+w enemy|strong="H6862"\+w*\add*.
+\qa \bd ו\bd* (Vav)
+\q1
+\v 6 \w All|strong="H3605"\w* her \w splendour|strong="H1926"\w* was sent \w out|strong="H3318"\w* from the daughter that’s \w Tsiyon|strong="H6726"\w* \add \+w (Zion|strong="H6726"\+w*)\add*.
+\q1 Her \add \+w leaders|strong="H8269"\+w*\add* \w have become|strong="H1961"\w* \w like deer|strong="H354"\w*—they can’t \w find|strong="H4672"\w* a \w pasture|strong="H4829"\w*
+\q1 \add so\add* they \add \+w have|strong="H3212"\+w* very little \+w strength|strong="H3581"\+w* as they flee from\add* the \w pursuer|strong="H7291"\w*.
+\qa \bd ז\bd* (Zayin)
+\q1
+\v 7 \w Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add* \w remembers|strong="H2142"\w* \w the days of|strong="H3117"\w* her suffering and her \w homelessness|strong="H4788"\w*,
+\q1 \w all|strong="H3605"\w* her treasures \w which|strong="H834"\w* \w were|strong="H1961"\w* from former \w days|strong="H3117"\w*.
+\q1 When her \w people|strong="H5971"\w* \w fell|strong="H5307"\w* into the \w hand of|strong="H3027"\w* the \w enemy|strong="H6862"\w* \w and there|strong="H369"\w* was no one to \w help|strong="H5826"\w* her,
+\q1 her \w enemies|strong="H6862"\w* \w saw|strong="H7200"\w* her—\w they laughed|strong="H7832"\w* over her destruction.
+\qa \bd ח\bd* (Het)
+\q1
+\v 8 \w Yerushalem|strong="H3389"\w* \add \+w disobeyed|strong="H2398"\+w* terribly\add*, \w therefore|strong="H5921"\w*, she \w became|strong="H1961"\w* filth.
+\q1 \w All|strong="H3605"\w* her glory is \w scorned|strong="H2107"\w*, \w because|strong="H3588"\w* \w they’ve seen|strong="H7200"\w* her \w nakedness|strong="H6172"\w*.
+\q1 Again, she \w groans|strong="H584"\w* \w and turns away|strong="H7725"\w*.
+\qa \bd ט\bd* (Tet)
+\q1
+\v 9 Her \w uncleanness|strong="H2932"\w* \w is|strong="H7757"\w* in her \add \+w skirt|strong="H7757"\+w*\add*.
+\q1 She \w didn’t|strong="H3808"\w* \w remember|strong="H2142"\w* her end and her descent was \w marvellous|strong="H6382"\w*.
+\q1 \w There|strong="H369"\w* wasn’t any \w comforter|strong="H5162"\w* for her.
+\q1 “\w Oh|strong="H3068"\w*, \w Yahweh|strong="H3068"\w*, \w see|strong="H7200"\w* my suffering, \w because|strong="H3588"\w* the \w enemy|strong="H341"\w* is \w powerful|strong="H1431"\w*.”
+\qa \bd י\bd* (Yod)
+\q1
+\v 10 The \w enemy|strong="H6862"\w* \w spread|strong="H6566"\w* \w his hand|strong="H3027"\w* \w over|strong="H5921"\w* \w all|strong="H3605"\w* her \w treasures|strong="H4261"\w*.
+\q1 So, she \w saw|strong="H7200"\w* the \w nations|strong="H1471"\w*; they \w entered|strong="H935"\w* her \w sanctuary|strong="H4720"\w*—
+\q1 those who you \add \+w had|strong="H6680"\+w* forbidden to\add* \w enter|strong="H935"\w* into your \add \+w gathering|strong="H6951"\+w* place\add*.
+\qa \bd כ\bd* (Kaf)
+\q1
+\v 11 \w All|strong="H3605"\w* her \w people|strong="H5971"\w* are \w groaning|strong="H584"\w*, \w searching|strong="H1245"\w* for \w bread|strong="H3899"\w*.
+\q1 \w They give|strong="H5414"\w* \w their treasures|strong="H4262"\w* \w to restore|strong="H7725"\w* \w life|strong="H5315"\w* with \w food|strong="H400"\w*.
+\q1 “\w Look|strong="H5027"\w* and \w see|strong="H7200"\w*, \w Yahweh|strong="H3068"\w*, \w because|strong="H3588"\w* \w I’ve|strong="H1961"\w* become \w worthless|strong="H2151"\w*.
+\qa \bd ל\bd* (Lamed)
+\q1
+\v 12 Is it nothing \w to you|strong="H413"\w*, \w all|strong="H3605"\w* those going past on the \w road|strong="H1870"\w*?
+\q1 \w Look|strong="H5027"\w* \w and see|strong="H7200"\w* \w if|strong="H518"\w* \w there|strong="H3426"\w* is any sorrow like my sorrow, \w which|strong="H834"\w* \w has been|strong="H5953"\w* forced on me,
+\q1 \w which|strong="H834"\w* \w Yahweh|strong="H3068"\w* inflicted on the \w day|strong="H3117"\w* of his \w fierce|strong="H2740"\w* \w anger|strong="H639"\w*.
+\qa \bd מ\bd* (Mem)
+\q1
+\v 13 \w He sent|strong="H7971"\w* \w fire|strong="H784"\w* down from on \w high|strong="H4791"\w* \w into my bones|strong="H6106"\w*.
+\q1 He \w spread|strong="H6566"\w* \w a net|strong="H7568"\w* \w for my feet|strong="H7272"\w* and \w turned me|strong="H7725"\w* away.
+\q1 \w He made me|strong="H5414"\w* \w desolate|strong="H8076"\w*—\add feeling \+w faint|strong="H1739"\+w*\add* \w every|strong="H3605"\w* \w day|strong="H3117"\w*.
+\qa \bd נ\bd* (Nun)
+\q1
+\v 14 \w The yoke of|strong="H5923"\w* my \add disobedience\add* \w is bound|strong="H8244"\w*.
+\q1 \add With \+w his hand|strong="H3027"\+w* \+w it’s|strong="H8244"\+w* assembled \+w together|strong="H8276"\+w* and placed\add* \w on|strong="H5921"\w* my \w neck|strong="H6677"\w*.
+\q1 My \w strength|strong="H3581"\w* is \add gone so now I\add* stumble.
+\q1 \w My master|strong="H136"\w* \add arranged for me to be captured and I couldn’t defend myself.\add*
+\qa \bd ס\bd* (Samek)
+\q1
+\v 15 My master \w has|strong="H5541"\w* rejected \w all|strong="H3605"\w* \w my mighty|strong="H47"\w* \add warriors protecting me\add*.
+\q1 \w He has|strong="H7121"\w* \add \+w told|strong="H7121"\+w* us exactly when he plans\add* \w to destroy|strong="H7665"\w* \w my young men|strong="H970"\w*.
+\q1 \w My master|strong="H136"\w* \w has|strong="H1869"\w* \add stomped on the grapes\add* for \w Yehudah’s|strong="H3063"\w* \add \+w (Judah’s|strong="H3063"\+w*)\add* \w virgin|strong="H1330"\w* \w daughter|strong="H1323"\w*.
+\qa \bd ע\bd* (Ayin)
+\q1
+\v 16 \add As a result\add* of \w those|strong="H428"\w* \add things\add*, \w I|strong="H589"\w* \w weep|strong="H1058"\w*.
+\q1 My \w eyes|strong="H5869"\w*, oh dear, my eyes overflow with \w water|strong="H4325"\w*
+\q1 \w because|strong="H3588"\w* the \w comforter|strong="H5162"\w* \w is far|strong="H7368"\w* \w from me|strong="H4480"\w*—one \w who restores|strong="H7725"\w* my \w life|strong="H5315"\w*.
+\q1 My \w sons|strong="H1121"\w* have become \w desolate|strong="H8074"\w*, \w because|strong="H3588"\w* the \w enemy|strong="H341"\w* is made mighty.”
+\qa \bd פ\bd* (Pe)
+\q1
+\v 17 \w Tsiyon|strong="H6726"\w* \add \+w (Zion|strong="H6726"\+w*)\add* \w has spread|strong="H6566"\w* her \w hands|strong="H3027"\w* wide—\w there|strong="H369"\w* is no \w comforter|strong="H5162"\w* for her.
+\q1 \w Yahweh|strong="H3068"\w* \w commanded|strong="H6680"\w* that those \w surrounding|strong="H5439"\w* \w Ya’akov|strong="H3290"\w* \add \+w (Jacob|strong="H3290"\+w*)\add* become \w his enemies|strong="H6862"\w*.
+\q1 \w Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add* \w has become|strong="H1961"\w* \w filth in|strong="H5079"\w* \add the middle of \+w them|strong="H996"\+w*\add*.
+\qa \bd צ\bd* (Tsade)
+\q1
+\v 18 “\w Yahweh|strong="H3068"\w* is surely \w righteous|strong="H6662"\w*, \add but\add* \w I disobeyed|strong="H4784"\w* his command.
+\q1 \w Hear|strong="H8085"\w*, \w all|strong="H3605"\w* \w peoples|strong="H5971"\w*, \w and see|strong="H7200"\w* my sorrow.
+\q1 \w My young men|strong="H970"\w* and \w women|strong="H1330"\w* \w have|strong="H1980"\w* been taken \w into captivity|strong="H7628"\w*.
+\qa \bd ק\bd* (Qof)
+\q1
+\v 19 \w I called|strong="H7121"\w* \w to my lovers|strong="H157"\w* \add but\add* they \w deceived me|strong="H7411"\w*.
+\q1 \w My priests|strong="H3548"\w* \w and my elders|strong="H2205"\w* \w perished|strong="H1478"\w* in the \w city|strong="H5892"\w*,
+\q1 while \w they searched|strong="H1245"\w* \w for|strong="H3588"\w* \w food|strong="H400"\w* \add to stay \+w alive|strong="H5315"\+w*\add*.
+\qa \bd ר\bd* (Resh)
+\q1
+\v 20 \w Look|strong="H7200"\w*, \w Yahweh|strong="H3068"\w*, \w because|strong="H3588"\w* I’m engulfed—my stomach churns.
+\q1 \w My heart|strong="H3820"\w* \w is|strong="H2015"\w* undone \w within|strong="H7130"\w* me, \w because|strong="H3588"\w* \w I’ve disobeyed|strong="H4784"\w* grievously.
+\q1 Out in the street, the \w sword|strong="H2719"\w* \w bereaves|strong="H7921"\w*.
+\q1 Inside the \w house|strong="H1004"\w*, \add there’s\add* \w death|strong="H4194"\w*.
+\qa \bd ש\bd* (Sin/Shin)
+\q1
+\v 21 \add Take notice\add* \w because|strong="H3588"\w* \w I’m|strong="H589"\w* \w groaning|strong="H584"\w*.
+\q1 \w There’s|strong="H369"\w* no \w comforter|strong="H5162"\w* for me.
+\q1 \w All|strong="H3605"\w* \w my enemies|strong="H341"\w* \w heard|strong="H8085"\w* \w my trouble|strong="H7451"\w*—\w they rejoiced|strong="H7797"\w* \w that|strong="H3588"\w* you \w did|strong="H6213"\w* it.
+\q1 \w You brought|strong="H935"\w* about the \w day|strong="H3117"\w* \add of punishment\add* \w that you declared|strong="H7121"\w*,
+\q1 \add yet may those persecutors\add* become \w like me|strong="H3644"\w*.
+\qa \bd ת\bd* (Tav)
+\q1
+\v 22 \w May|strong="H935"\w* all \w their evil|strong="H7451"\w* \add be noticed by\add* you,
+\q1 \w and deal|strong="H5953"\w* with them \w just as|strong="H834"\w* \w you have dealt|strong="H5953"\w* with me because of all my \add disobedience\add*,
+\q1 \w because|strong="H3588"\w* my \w groans|strong="H585"\w* are \w many|strong="H7227"\w* \w and my heart|strong="H3820"\w* is \w faint|strong="H1742"\w*.”
+\c 2
+\s1 Yahweh’s punishment of Yerushalem
+\qa \bd א\bd* (Alef)
+\q1
+\v 1 Oh dear, \w how|strong="H349"\w* \w my master|strong="H136"\w* engulfed \w the daughter|strong="H1323"\w* that’s \w Tsiyon|strong="H6726"\w* \add \+w (Zion|strong="H6726"\+w*)\add* in his anger.
+\q1 \w He’s thrown|strong="H7993"\w* \w Yisrael’s|strong="H3478"\w* \add \+w (Israel’s|strong="H3478"\+w*)\add* \w splendour|strong="H8597"\w* down \w from heaven|strong="H8064"\w* to \w earth|strong="H776"\w*.
+\q1 \w And|strong="H3808"\w* he hasn’t \w remembered|strong="H2142"\w* \w the footstool of|strong="H1916"\w* \w his feet|strong="H7272"\w* on the \w day|strong="H3117"\w* \w of his anger|strong="H639"\w*.
+\qa \bd ב\bd* (Beyt)
+\q1
+\v 2 \w My master|strong="H136"\w* devoured—he \w didn’t|strong="H3808"\w* show \w compassion|strong="H2550"\w* on \w all|strong="H3605"\w* the pastures of \w Ya’akov|strong="H3290"\w* \add \+w (Jacob|strong="H3290"\+w*)\add*.
+\q1 In his \w fury|strong="H5678"\w*, he \add knocked\add* \w down|strong="H2040"\w* \w the fortifications of|strong="H4013"\w* \w the daughter of|strong="H1323"\w* \w Yehudah|strong="H3063"\w* \add \+w (Judah|strong="H3063"\+w*)\add*.
+\q1 \w He struck|strong="H5060"\w* the \w earth|strong="H776"\w* with disgrace—the \w kingdom|strong="H4467"\w* and its \add \+w leaders|strong="H8269"\+w*\add*.
+\qa \bd ג\bd* (Gimel)
+\q1
+\v 3 With fierce \w anger|strong="H639"\w* \w he cut off|strong="H1438"\w* \add \+w all|strong="H3605"\+w* of \+w Yisrael’s|strong="H3478"\+w* power\add*.
+\q1 He \add \+w stopped|strong="H7725"\+w* using his strength to protect her from\add* the \w enemy|strong="H341"\w*.
+\q1 \w And he has burnt|strong="H1197"\w* \w Ya’akov|strong="H3290"\w*—\w it consumed|strong="H398"\w* the surroundings \w like a fire|strong="H784"\w*.
+\qa \bd ד\bd* (Dalet)
+\q1
+\v 4 \w He’s bent|strong="H1869"\w* \w his bow|strong="H7198"\w* \w like an enemy|strong="H341"\w*.
+\q1 His \add sword\add* \w hand|strong="H3225"\w* is posed like an adversary.
+\q1 \w And he has slain|strong="H2026"\w* \w all|strong="H3605"\w* those \w precious|strong="H4261"\w* to the \w eye|strong="H5869"\w* \w in the tent of|strong="H168"\w* \w the daughter|strong="H1323"\w* that’s \w Tsiyon|strong="H6726"\w* \add \+w (Zion|strong="H6726"\+w*)\add*.
+\q1 \w He has poured out|strong="H8210"\w* \w his rage|strong="H2534"\w* \w like fire|strong="H784"\w*.
+\qa \bd ה\bd* (He)
+\q1
+\v 5 \w My master|strong="H136"\w* \w has become|strong="H1961"\w* \w like an enemy|strong="H341"\w*—\w he’s swallowed up|strong="H1104"\w* \w Yisrael|strong="H3478"\w* \add \+w (Israel|strong="H3478"\+w*)\add*.
+\q1 \w He has swallowed up|strong="H1104"\w* \w all|strong="H3605"\w* her \w palaces|strong="H759"\w*—\w he’s destroyed|strong="H7843"\w* \w its fortifications|strong="H4013"\w*.
+\q1 \w And he has multiplied|strong="H7235"\w* \w mourning|strong="H8386"\w* \w and lamentation|strong="H592"\w* within \w the daughter of|strong="H1323"\w* \w Yehudah|strong="H3063"\w* \add \+w (Judah|strong="H3063"\+w*)\add*.
+\qa \bd ו\bd* (Vav)
+\q1
+\v 6 And he was \w violent|strong="H2554"\w* with his \w garden|strong="H1588"\w* tent—\w he ruined|strong="H7843"\w* \w his appointed place|strong="H4150"\w*.
+\q1 \w Yahweh|strong="H3068"\w* \w has caused|strong="H7911"\w* the \w appointed festival|strong="H4150"\w* \w and Sabbath|strong="H7676"\w* \w to be forgotten|strong="H7911"\w* \w in Tsiyon|strong="H6726"\w* \add \+w (Zion|strong="H6726"\+w*)\add*.
+\q1 \w And he has despised|strong="H5006"\w* the \w king|strong="H4428"\w* \w and priest|strong="H3548"\w* in his \add \+w indignant|strong="H2195"\+w*\add* \w anger|strong="H639"\w*.
+\qa \bd ז\bd* (Zayin)
+\q1
+\v 7 \w My master|strong="H136"\w* \w has rejected|strong="H2186"\w* \w his altar|strong="H4196"\w*—he abandoned \w his sanctuary|strong="H4720"\w*.
+\q1 \w He has|strong="H5462"\w* \add allowed the \+w enemy|strong="H341"\+w*\add* \add to enter via\add* \w the walls of|strong="H2346"\w* \w her palaces|strong="H759"\w*.
+\q1 They raised a shout in \w Yahweh’s|strong="H3068"\w* \w house|strong="H1004"\w*, like on \w an appointed festival|strong="H4150"\w* \w day|strong="H3117"\w*.
+\qa \bd ח\bd* (Het)
+\q1
+\v 8 \w Yahweh|strong="H3068"\w* \w planned|strong="H2803"\w* \w to destroy|strong="H7843"\w* \w the wall of|strong="H2346"\w* \w the daughter|strong="H1323"\w* that’s \w Tsiyon|strong="H6726"\w*.
+\q1 \w He stretched out|strong="H5186"\w* the measuring line.
+\q1 He \w didn’t|strong="H3808"\w* withhold \w his hand|strong="H3027"\w* from devouring,
+\q1 \w and he’s|strong="H56"\w* brought the \add \+w ramparts|strong="H2426"\+w*\add* \w and wall|strong="H2346"\w* to \w mourning|strong="H56"\w*. \w Together|strong="H3162"\w* \w they wasted away|strong="H535"\w*.
+\qa \bd י\bd* (Yod)
+\q1
+\v 9 Her \w gates|strong="H8179"\w* \w sank|strong="H2883"\w* \w into the ground|strong="H776"\w*.
+\q1 \w He has destroyed|strong="H6"\w* \w and shattered|strong="H7665"\w* \add their\add* \add locking\add* \w bars|strong="H1280"\w*.
+\q1 Her \w king|strong="H4428"\w* and her \add \+w leaders|strong="H8269"\+w*\add* are \w among|strong="H1471"\w* the \w nations|strong="H1471"\w*. \w There’s|strong="H369"\w* no law.
+\q1 \w Also|strong="H1571"\w*, her \w prophets|strong="H5030"\w* \w don’t|strong="H3808"\w* \add receive any \+w visions|strong="H2377"\+w*\add* \w from Yahweh|strong="H3068"\w*.
+\qa \bd י\bd* (Yod)
+\q1
+\v 10 \w They sit|strong="H3427"\w* on the \w ground|strong="H776"\w*.
+\q1 \w The elders of|strong="H2205"\w* \w the daughter|strong="H1323"\w* that’s \w Tsiyon|strong="H6726"\w* \add \+w (Zion|strong="H6726"\+w*)\add* \w are silenced|strong="H1826"\w*.
+\q1 \w They have thrown up|strong="H5927"\w* \w dust|strong="H6083"\w* \w on|strong="H5921"\w* their heads and put on \add coarse, abrasive\add* \w sackcloth|strong="H8242"\w*.
+\q1 \w Yerushalem’s|strong="H3389"\w* \add \+w (Jerusalem’s|strong="H3389"\+w*)\add* young women \w have|strong="H3381"\w* bowed their heads to the \w ground|strong="H776"\w*.
+\qa \bd כ\bd* (Kaf)
+\q1
+\v 11 \w My eyes|strong="H5869"\w* \w have failed|strong="H3615"\w* with \w tears|strong="H1832"\w*.
+\q1 My stomach churns.
+\q1 My inner \w parts|strong="H4578"\w* \w are|strong="H2560"\w* \w poured out|strong="H8210"\w* to the \w ground|strong="H776"\w*, because of \w the destruction of|strong="H7667"\w* \w the daughter of|strong="H1323"\w* \w my people|strong="H5971"\w*,
+\q1 when \w child|strong="H5768"\w* \w and infant|strong="H3243"\w* \w faint|strong="H5848"\w* in the streets of the \w town|strong="H7151"\w*.
+\qa \bd ל\bd* (Lamed)
+\q1
+\v 12 They \add \+w ask|strong="H559"\+w*\add* their mothers, “\w Where’s|strong="H346"\w* \add our food and drink\add*?”
+\q1 \w when they faint|strong="H5848"\w* like the slain in the streets of the \w city|strong="H5892"\w*,
+\q1 when \add they die slowly\add* in \w their mothers’|strong="H517"\w* laps.
+\qa \bd מ\bd* (Mem)
+\q1
+\v 13 \w What|strong="H4100"\w* can \w I testify|strong="H5749"\w* to you?
+\q1 To \w what|strong="H4100"\w* can I compare you, \w daughter|strong="H1323"\w* \w of Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add*?
+\q1 To \w what|strong="H4100"\w* can I \w liken|strong="H1819"\w* you, \w that I may comfort you|strong="H5162"\w*, \w virgin|strong="H1330"\w* \w daughter|strong="H1323"\w* that’s \w Tsiyon|strong="H6726"\w* \add \+w (Zion|strong="H6726"\+w*)\add*?
+\q1 \w Because|strong="H3588"\w* \w your brokenness|strong="H7667"\w* is as \w great|strong="H1419"\w* as the \w sea|strong="H3220"\w*.
+\q1 \w Who|strong="H4310"\w* can \w heal|strong="H7495"\w* you?
+\qa \bd נ\bd* (Nun)
+\q1
+\v 14 \w Your prophets|strong="H5030"\w* \w have|strong="H2372"\w* ‘\w seen|strong="H2372"\w*’ false and \add worthless\add* visions for you,
+\q1 and they \w didn’t|strong="H3808"\w* \w expose|strong="H1540"\w* your \add disobedience\add*, \w to restore|strong="H7725"\w* your fortunes,
+\q1 \w but they have|strong="H2372"\w* ‘received’ false \w and enticing|strong="H4065"\w* \add messages\add* for you.
+\qa \bd ס\bd* (Samek)
+\q1
+\v 15 \w All|strong="H3605"\w* \w those passing|strong="H5674"\w* on the \w road|strong="H1870"\w* \w clap|strong="H5606"\w* their \w hands|strong="H3709"\w* at you.
+\q1 \w They hiss|strong="H8319"\w* \w and shake|strong="H5128"\w* their \add \+w heads|strong="H7218"\+w*\add* at \w the daughter of|strong="H1323"\w* \w Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add*.
+\q1 “Is \w this|strong="H2063"\w* \w the city|strong="H5892"\w* that they called ‘the fullness of \w beauty|strong="H3308"\w* \add that makes the whole \+w world|strong="H776"\+w* happy\add*’?”
+\qa \bd ע\bd* (Ayin)
+\q1
+\v 16 \w All|strong="H3605"\w* \w your enemies|strong="H341"\w* \add spoke out\add* against \w you|strong="H5921"\w*.
+\q1 \w They hiss|strong="H8319"\w* and grind \add their\add* \add \+w teeth|strong="H8127"\+w*\add*.
+\q1 \w They say|strong="H559"\w*, “\w We have devoured|strong="H1104"\w*.
+\q1 \w Surely|strong="H389"\w* \w this|strong="H2088"\w* is the \add \+w time|strong="H3117"\+w* \+w we’d|strong="H6960"\+w* longed\add* for.
+\q1 \w We have found|strong="H4672"\w*, \w we have seen|strong="H7200"\w*.”
+\qa \bd פ\bd* (Pe)
+\q1
+\v 17 \w Yahweh|strong="H3068"\w* \w has done|strong="H6213"\w* \w what|strong="H834"\w* \w he planned|strong="H2161"\w*.
+\q1 \w He’s fulfilled|strong="H1214"\w* the \w message|strong="H565"\w* \w that|strong="H834"\w* \w he commanded|strong="H6680"\w* in \w ancient|strong="H6924"\w* times.
+\q1 \w He has overthrown|strong="H2040"\w* \w and|strong="H3808"\w* shown no \w compassion|strong="H2550"\w*,
+\q1 and the \w enemy|strong="H341"\w* \w rejoiced|strong="H8055"\w* over \w you|strong="H5921"\w*.
+\q1 \w He has|strong="H7311"\w* \add enabled \+w your enemies|strong="H6862"\+w* to get stronger\add*.
+\qa \bd צ\bd* (Tsade)
+\q1
+\v 18 \w Their heart|strong="H3820"\w* \w cried out|strong="H6817"\w* \w to|strong="H413"\w* \w my master|strong="H136"\w*,
+\q1 “You \add \+w walls|strong="H2346"\+w*\add* of \w the daughter|strong="H1323"\w* that’s \w Tsiyon|strong="H6726"\w* \add \+w (Zion|strong="H6726"\+w*)\add*.”
+\q1 Like a tearful \w river|strong="H5158"\w*, \w let|strong="H1826"\w* \add your\add* \w tears|strong="H1832"\w* flow \w down|strong="H3381"\w* \w day|strong="H3119"\w* \w and night|strong="H3915"\w*.
+\q1 \w Don’t|strong="H408"\w* \add \+w allow|strong="H1826"\+w* yourself any relief from it\add*.
+\q1 Don’t \w rest|strong="H6314"\w* your \add \+w eyes|strong="H5869"\+w*\add* \add from the tears\add*.
+\qa \bd ק\bd* (Qof)
+\q1
+\v 19 \w Arise|strong="H6965"\w*, \w shout|strong="H7442"\w* in the \w night|strong="H3915"\w* at the \w beginning of|strong="H7218"\w* the night watches.
+\q1 \w Pour out|strong="H8210"\w* \w your heart|strong="H3820"\w* \w like water|strong="H4325"\w* \w in front of|strong="H5227"\w* \w my master|strong="H136"\w*.
+\q1 \w Lift up|strong="H5375"\w* your \w hands|strong="H3709"\w* \w to him|strong="H413"\w* for \w the life of|strong="H5315"\w* \w your children|strong="H5768"\w* who are \w fainting|strong="H5848"\w* with \w hunger|strong="H7458"\w* at the end of \w every|strong="H3605"\w* \w street|strong="H2351"\w*.
+\qa \bd ר\bd* (Resh)
+\q1
+\v 20 \w Look|strong="H7200"\w*, \w Yahweh|strong="H3068"\w*, \w and see|strong="H5027"\w* those \w you have dealt|strong="H5953"\w* with in this way.
+\q1 Should \w women|strong="H802"\w* \w eat|strong="H398"\w* their own newborn \w children|strong="H5768"\w*?
+\q1 Should \add \+w priests|strong="H3548"\+w* \+w and prophets|strong="H5030"\+w*\add* \w be slaughtered|strong="H2026"\w* in \w my master’s|strong="H136"\w* \w sanctuary|strong="H4720"\w*?
+\qa \bd ש\bd* (Sin/Shin)
+\q1
+\v 21 The \w young|strong="H5288"\w* and the \w old|strong="H2205"\w* \w lie down|strong="H7901"\w* in the dirt in the \w streets|strong="H2351"\w*.
+\q1 \w My young men|strong="H970"\w* and \w women|strong="H1330"\w* \w have fallen|strong="H5307"\w* by the \w sword|strong="H2719"\w*.
+\q1 \w You’ve|strong="H2026"\w* \add had them\add* struck down—\add at the \+w time|strong="H3117"\+w*\add* \w of your anger|strong="H639"\w* \w you slaughtered|strong="H2873"\w*.
+\q1 You showed no \w compassion|strong="H2550"\w*.
+\qa \bd ת\bd* (Tav)
+\q1
+\v 22 \w You’ve summoned|strong="H7121"\w* \add \+w terrors|strong="H4032"\+w* to surround me like summoning people to\add* a \w festival|strong="H4150"\w* \w day|strong="H3117"\w*,
+\q1 \w and|strong="H3808"\w* there wasn’t anyone who \w escaped|strong="H6412"\w* or \w survived|strong="H8300"\w* on the \w day|strong="H3117"\w* \w of Yahweh’s|strong="H3068"\w* \w anger|strong="H639"\w*.
+\q1 Those \w who|strong="H834"\w* \w I birthed|strong="H2946"\w* \w and multiplied|strong="H7235"\w*, \w my enemy|strong="H341"\w* \w has ended|strong="H3615"\w*.
+\c 3
+\s1 Yahweh’s love
+\qa \bd א\bd* (Alef)
+\q1
+\v 1 \w I|strong="H589"\w* am \w the man|strong="H1397"\w* \add made to suffer from\add* \w the rod of|strong="H7626"\w* \w his fury|strong="H5678"\w*.
+\q1
+\v 2 \w He led|strong="H5090"\w* me and \add \+w took|strong="H3212"\+w* me into\add* \w darkness|strong="H2822"\w*—\w not|strong="H3808"\w* \w light|strong="H216"\w*.
+\q1
+\v 3 He \w certainly|strong="H389"\w* \w turned|strong="H2015"\w* against me—\add he put the screws on me\add* \w all|strong="H3605"\w* \w day|strong="H3117"\w*.
+\qa \bd ב\bd* (Beyt)
+\q1
+\v 4 \w He made|strong="H1086"\w* my \w skin|strong="H5785"\w* and my \w flesh|strong="H1320"\w* \w waste away|strong="H1086"\w*.
+\q1 \w He shattered|strong="H7665"\w* \w my bones|strong="H6106"\w*.
+\q1
+\v 5 \w He built|strong="H1129"\w* \add a ramp\add* up against \w me|strong="H5921"\w*
+\q1 \w and besieged me|strong="H5362"\w* with bitterness \w and hardship|strong="H8513"\w*.
+\q1
+\v 6 \w He makes me live|strong="H3427"\w* in \add \+w darkness|strong="H4285"\+w*\add*
+\q1 like the \w dead of|strong="H4191"\w* long ago.
+\qa \bd ג\bd* (Gimel)
+\q1
+\v 7 He built a \w wall|strong="H1443"\w* around \w me|strong="H1157"\w* \add \+w so|strong="H3808"\+w*\add* I \w can’t|strong="H3808"\w* \add escape\add*.
+\q1 \w He made|strong="H3513"\w* my \w chains|strong="H5178"\w* \w heavy|strong="H3513"\w*.
+\q1
+\v 8 Even though \w I call out|strong="H2199"\w* \w and cry for help|strong="H7768"\w*,
+\q1 \w he shuts out|strong="H5640"\w* \w my prayer|strong="H8605"\w*.
+\q1
+\v 9 He \add made roadblocks\add* with \add large\add* cut \add stones\add*.
+\q1 He \add \+w made|strong="H5753"\+w* it difficult to get anywhere\add*.
+\qa \bd ד\bd* (Dalet)
+\q1
+\v 10 \w He’s|strong="H1931"\w* \w a bear|strong="H1677"\w* \w lying in wait|strong="H693"\w* for me—
+\q1 \w a lion|strong="H738"\w* \w hiding|strong="H4565"\w* \add ready to attack\add*.
+\q1
+\v 11 He \add obstructed\add* my \w paths|strong="H1870"\w* \w and tore me|strong="H6582"\w* apart.
+\q1 \w He’s|strong="H7760"\w* \add \+w isolated|strong="H7760"\+w*\add* me.
+\q1
+\v 12 \w He bent|strong="H1869"\w* \w his bow|strong="H7198"\w* \add back\add*
+\q1 \w and set me up|strong="H5324"\w* like a \w target|strong="H4307"\w* for an \w arrow|strong="H2671"\w*.
+\qa \bd ה\bd* (He)
+\q1
+\v 13 \w He pierced|strong="H935"\w* \w my kidneys|strong="H3629"\w*
+\q1 with the arrows from \w his quiver|strong="H827"\w*.
+\q1
+\v 14 \w I became|strong="H1961"\w* a joke \w to all|strong="H3605"\w* the \add \+w people|strong="H5971"\+w* groups\add*—
+\q1 the \add one\add* they mocked all \w day|strong="H3117"\w* \add long\add*.
+\q1
+\v 15 \w He filled me|strong="H7646"\w* with bitterness.
+\q1 \w He stuffed me|strong="H7301"\w* with \add bitter herbs\add*.
+\qa \bd ו\bd* (Vav)
+\q1
+\v 16 He made \w my teeth|strong="H8127"\w* grind \w with gravel|strong="H2687"\w*.
+\q1 \w He made me cower|strong="H3728"\w* in the dust.
+\q1
+\v 17 \add Now\add* \add I can’t find any inner\add* \w peace|strong="H7965"\w*.
+\q1 \w I’ve forgotten|strong="H5382"\w* \add what \+w prosperity|strong="H2896"\+w* is\add*.
+\q1
+\v 18 \w Then I said|strong="H559"\w*, “My \w endurance|strong="H5331"\w* has \add come to an end\add*,
+\q1 as has my \w hope|strong="H8431"\w* in \w Yahweh|strong="H3068"\w*.”
+\qa \bd ז\bd* (Zayin)
+\q1
+\v 19 \w Remember|strong="H2142"\w* my suffering and my wanderings,
+\q1 the \w wormwood|strong="H3939"\w* and bitterness.
+\q1
+\v 20 It \w continually|strong="H2142"\w* \w remembers|strong="H2142"\w*
+\q1 and my \add insides turn to butter\add*.
+\q1
+\v 21 \add \+w I bring|strong="H7725"\+w* \+w that|strong="H2063"\+w* \+w to|strong="H413"\+w* \+w mind|strong="H3820"\+w*\add*,
+\q1 \w therefore|strong="H5921"\w* I \add have \+w hope|strong="H3176"\+w*\add*.
+\qa \bd ח\bd* (Het)
+\q1
+\v 22 \w Yahweh’s|strong="H3068"\w* \w loyal commitment|strong="H2617"\w* doesn’t cease.
+\q1 \w His mercy|strong="H7356"\w* doesn’t \w end|strong="H3615"\w*.
+\q1
+\v 23 \add \+w His loyal commitment and his mercy|strong="H2319"\+w*\add* are \w new|strong="H2319"\w* morning by morning.
+\q1 \add He is very \+w faithful|strong="H530"\+w*\add*.
+\q1
+\v 24 “\w Yahweh|strong="H3068"\w* is my \w portion|strong="H2506"\w*,” \add I \+w told|strong="H559"\+w* myself\add*,
+\q1 “\w therefore|strong="H5921"\w*, \w I’ll|strong="H3176"\w* \add place my \+w hope|strong="H3176"\+w* in\add* him.”
+\qa \bd ט\bd* (Tet)
+\q1
+\v 25 \w Yahweh|strong="H3068"\w* is \w good|strong="H2896"\w* to those who \add depend on\add* him—
+\q1 to \add anyone sincerely wanting to follow\add* him.
+\q1
+\v 26 It is \w good|strong="H2896"\w* to \add be \+w silent|strong="H1748"\+w*\add* \w and wait|strong="H3175"\w*
+\q1 for \w Yahweh|strong="H3068"\w* \add to \+w rescue|strong="H8668"\+w* us\add*.
+\q2
+\v 27 It’s \w good|strong="H2896"\w* for \add \+w people|strong="H1397"\+w*\add* \add to experience hardship while they’re \+w young|strong="H5271"\+w*\add*.
+\qa \bd י\bd* (Yod)
+\q1
+\v 28 A person \w should sit|strong="H3427"\w* \w alone|strong="H910"\w* and stay \w quiet|strong="H1826"\w*
+\q1 \add when they’ve \+w been|strong="H1826"\+w* disciplined\add* \add by Yahweh\add*.
+\q1
+\v 29 \w Let him put|strong="H5414"\w* \w his mouth|strong="H6310"\w* in the \w dust|strong="H6083"\w*—
+\q1 \w perhaps|strong="H194"\w* \w there’s|strong="H3426"\w* \w hope|strong="H8615"\w*.
+\q1
+\v 30 \w Let him|strong="H5414"\w* offer his \w cheek|strong="H3895"\w* to the person \w striking him|strong="H5221"\w*.
+\q1 \w Let him be filled|strong="H7646"\w* with shame.
+\qa \bd כ\bd* (Kaf)
+\q1
+\v 31 \w My master|strong="H136"\w* \w won’t|strong="H3808"\w* \w reject|strong="H2186"\w* \add his people\add* \w forever|strong="H5769"\w*.
+\q1
+\v 32 \w Though|strong="H518"\w* he brings \w grief|strong="H3013"\w*,
+\q1 \w he will|strong="H7355"\w* be merciful \add due to the strength\add* of \w his loyal|strong="H2617"\w* commitment,
+\q1
+\v 33 \w because|strong="H3588"\w* he doesn’t \add enjoy making people \+w suffer|strong="H3013"\+w*\add*
+\q1 or \add delight\add* in making \add \+w humanity|strong="H376"\+w*\add* \w grieve|strong="H3013"\w*.
+\qa \bd ל\bd* (Lamed)
+\q1
+\v 34 \w Crushing|strong="H1792"\w* \w all|strong="H3605"\w* the \w prisoners of|strong="H615"\w* the \w earth|strong="H776"\w* \w under|strong="H8478"\w* \w his feet|strong="H7272"\w*,
+\q1
+\v 35 denying \w a person|strong="H1397"\w* \w justice|strong="H4941"\w* \w before|strong="H5048"\w* the \w highest|strong="H5945"\w* \add one\add*,
+\q1
+\v 36 \w subverting|strong="H5791"\w* a person’s \w lawsuit|strong="H7379"\w*—the \w master|strong="H136"\w* approves none of those.
+\qa \bd מ\bd* (Mem)
+\q1
+\v 37 \w Who|strong="H4310"\w* \add \+w said|strong="H559"\+w* \+w that|strong="H2088"\+w* and made it happen, if it wasn’t\add* \w my master|strong="H136"\w*?
+\q1
+\v 38 \w Didn’t|strong="H3808"\w* \add both\add* \add \+w trouble|strong="H7451"\+w*\add* \w and good|strong="H2896"\w* come from the \add command\add* of \w the highest|strong="H5945"\w* \add one\add*?
+\q1
+\v 39 How can any \w living|strong="H2416"\w* \w person|strong="H120"\w* \w complain|strong="H596"\w* \add when it’s their disobedience that they’re getting punished for\add*?
+\qa \bd נ\bd* (Nun)
+\q1
+\v 40 \w Let’s examine|strong="H2664"\w* our \add \+w behaviour|strong="H1870"\+w*\add*
+\q1 and \add then\add* \add strive to\add* \w return|strong="H7725"\w* \w to|strong="H5704"\w* \w Yahweh|strong="H3068"\w*.
+\q1
+\v 41 \w Let us lift up|strong="H5375"\w* our \add \+w hearts|strong="H3824"\+w*\add*
+\q1 with our \w hands|strong="H3709"\w* \add lifted\add* \w to|strong="H413"\w* \w God|strong="H410"\w* in \add \+w heaven|strong="H8064"\+w*\add*.
+\q1
+\v 42 \w We’ve|strong="H6586"\w* certainly \add \+w broken|strong="H6586"\+w* your rules\add* \w and disobeyed|strong="H4784"\w* \w you|strong="H859"\w*.
+\q1 You haven’t \w forgiven|strong="H5545"\w* \add us\add*.
+\qa \bd ס\bd* (Samek)
+\q1
+\v 43 \w You wrapped yourself|strong="H5526"\w* \w with anger|strong="H639"\w* \w and chased|strong="H7291"\w* after us.
+\q1 \w You killed|strong="H2026"\w* without showing any \w pity|strong="H2550"\w*.
+\q1
+\v 44 \w You enveloped|strong="H5526"\w* yourself in a \w cloud|strong="H6051"\w*,
+\q1 so that no \add \+w prayers|strong="H8605"\+w*\add* could get through.
+\q1
+\v 45 \w You cause us|strong="H7760"\w* to be considered as outcasts
+\q1 and as \w garbage|strong="H3973"\w* \w among|strong="H7130"\w* \w the nations|strong="H5971"\w*.
+\qa \bd ע\bd* (Ayin)
+\q1
+\v 46 \w All|strong="H3605"\w* \w our enemies|strong="H341"\w* \add \+w spoke|strong="H6310"\+w* out\add* against us.
+\q1
+\v 47 \w Panic|strong="H6343"\w* \w and pitfall|strong="H6354"\w* \w have come|strong="H1961"\w* for us—
+\q1 \w devastation|strong="H7612"\w* \w and destruction|strong="H7667"\w*.
+\q1
+\v 48 My \add \+w eyes|strong="H5869"\+w*\add* \w run|strong="H3381"\w* with \w streams of|strong="H6388"\w* \w water|strong="H4325"\w*
+\q1 because \w my people|strong="H5971"\w* have been destroyed.
+\qa \bd פ\bd* (Pe)
+\q1
+\v 49 My \add tears flowed continually without any\add* relief,
+\q1
+\v 50 \w until|strong="H5704"\w* \w Yahweh|strong="H3068"\w* \w looked down|strong="H8259"\w* \w from heaven|strong="H8064"\w* and \w saw|strong="H7200"\w*.
+\q1
+\v 51 \add What I see grieves my insides\add*,
+\q1 because of \add the suffering\add* of the \w city’s|strong="H5892"\w* \w daughters|strong="H1323"\w*.
+\qa \bd צ\bd* (Tsade)
+\q1
+\v 52 \w My enemies|strong="H341"\w* certainly \w hunted me|strong="H6679"\w* \w without cause|strong="H2600"\w*—
+\q1 like \add hunting\add* a \w bird|strong="H6833"\w*.
+\q1
+\v 53 They \add shut \+w down|strong="H3034"\+w* my \+w life|strong="H2416"\+w* by \+w throwing|strong="H3034"\+w* me\add* into a \w pit|strong="H953"\w*,
+\q1 and \add then\add* \add heaving \+w a rock|strong="H68"\+w* onto the top\add*.
+\q1
+\v 54 \w They made|strong="H6687"\w* \add \+w water|strong="H4325"\+w*\add* flow \w over|strong="H5921"\w* \w my head|strong="H7218"\w*.
+\q1 \w I said|strong="H559"\w*, ‘\add This must \+w be|strong="H1504"\+w* my end\add*!’
+\qa \bd ק\bd* (Qof)
+\q1
+\v 55 \w I called|strong="H7121"\w* out \w your name|strong="H8034"\w*, \w Yahweh|strong="H3068"\w*, from the depths of the \w pit|strong="H953"\w*.
+\q1
+\v 56 \w You heard|strong="H8085"\w* \w my voice|strong="H6963"\w*.
+\q1 ‘\w Don’t|strong="H408"\w* \add ignore my\add* \w cry for help|strong="H7775"\w*
+\q1 \add and my need for\add* \w relief|strong="H7309"\w*.’
+\q1
+\v 57 \w You approached|strong="H7126"\w* \add me\add* \w when I called|strong="H7121"\w* you
+\q1 \add and\add* \add \+w told|strong="H559"\+w* me \+w not|strong="H408"\+w* to be \+w afraid|strong="H3372"\+w*\add*.
+\qa \bd ר\bd* (Resh)
+\q1
+\v 58 \w My master|strong="H136"\w*, you \add helped with my internal conflict\add*.
+\q1 You \add paid out to \+w save|strong="H1350"\+w*\add* \w my life|strong="H2416"\w*.
+\q1
+\v 59 \add Yes,\add* \w Yahweh|strong="H3068"\w*, \w you saw|strong="H7200"\w* my suffering.
+\q1 \w Judge|strong="H8199"\w* my case.
+\q1
+\v 60 \w You’ve seen|strong="H7200"\w* \w all|strong="H3605"\w* their insults—
+\q1 \w all|strong="H3605"\w* \w their plots|strong="H4284"\w* against me.
+\qa \bd ש\bd* (Sin/Shin)
+\q1
+\v 61 \w You’ve heard|strong="H8085"\w* their scorn, \w Yahweh|strong="H3068"\w*—
+\q1 \w all|strong="H3605"\w* \w their plots|strong="H4284"\w* against \w me|strong="H5921"\w*.
+\q1
+\v 62 \add Those harassing me spend \+w all|strong="H3605"\+w* \+w day|strong="H3117"\+w* speaking out\add* \w against me|strong="H6965"\w*
+\q1 and \add singing\add* songs against \w me|strong="H5921"\w*.
+\q1
+\v 63 \w See|strong="H5027"\w* how, whether they’re \w sitting|strong="H3427"\w* or \w rising|strong="H7012"\w*,
+\q1 \add they have\add* \w their mocking song|strong="H4485"\w*.
+\qa \bd ת\bd* (Tav)
+\q1
+\v 64 You, \w Yahweh|strong="H3068"\w*, \w will|strong="H7725"\w* \add pay them back for what they’ve done\add*.
+\q1
+\v 65 \w Give|strong="H5414"\w* them \add over to \+w shamelessness|strong="H4044"\+w*\add*.
+\q1 May \w your curse|strong="H8381"\w* be on them.
+\q1
+\v 66 \w Chase|strong="H7291"\w* after them in your \w anger|strong="H639"\w*,
+\q1 and \add wipe them off the face of the earth\add*, \w Yahweh|strong="H3068"\w*.
+\c 4
+\s1 Tsiyon’s punishment
+\qa \bd א\bd* (Alef)
+\q1
+\v 1 Wow, \w how|strong="H349"\w* the \w gold|strong="H2091"\w* \w is|strong="H6004"\w* tarnished—the \w pure|strong="H2896"\w* \w gold|strong="H3800"\w* has \w changed|strong="H8132"\w*.
+\q1 The holy \w stones|strong="H68"\w* are \w scattered|strong="H8210"\w* on the \add corners\add* of \w every|strong="H3605"\w* \w street|strong="H2351"\w*.
+\qa \bd ב\bd* (Beyt)
+\q1
+\v 2 The \w precious|strong="H3368"\w* \w sons of|strong="H1121"\w* \w Tsiyon|strong="H6726"\w* \add \+w (Zion|strong="H6726"\+w*)\add* \w were|strong="H5537"\w* \add once comparable\add* with fine \w gold|strong="H6337"\w*.
+\q1 \add Now\add* \w they’re regarded|strong="H2803"\w* as \w clay|strong="H2789"\w* \w jars|strong="H5035"\w*—the \w work of|strong="H4639"\w* \w a potter’s|strong="H3335"\w* \w hands|strong="H3027"\w*.
+\qa \bd ג\bd* (Gimel)
+\q1
+\v 3 Even the \w jackals|strong="H8568"\w* offer \add their teats to\add* \w suckle|strong="H3243"\w* \w their cubs|strong="H1482"\w*,
+\q1 \add but\add* \w my people|strong="H5971"\w* are fierce like the ostriches in the \w wilderness|strong="H4057"\w*.
+\qa \bd ד\bd* (Dalet)
+\q1
+\v 4 The \w tongue of|strong="H3956"\w* the \w breast-feeding baby|strong="H3243"\w* \w sticks|strong="H1692"\w* \w to|strong="H413"\w* the roof of his \w mouth|strong="H2441"\w* with \w thirst|strong="H6772"\w*.
+\q1 The \w children|strong="H5768"\w* \w ask for|strong="H7592"\w* \w food|strong="H3899"\w* from those distributing \add it, but\add* \w there’s|strong="H369"\w* none for them.
+\qa \bd ה\bd* (He)
+\q1
+\v 5 Those \add used to\add* \w eating|strong="H398"\w* the finest food \w are|strong="H8074"\w* \add now\add* \w desolate|strong="H8074"\w* in the \w streets|strong="H2351"\w*.
+\q1 Those \add once\add* \add attended\add* by \add servants wearing\add* \w scarlet|strong="H8438"\w* \add now\add* \w embrace|strong="H2263"\w* \add \+w piles|strong="H830"\+w* of rubbish\add*.
+\qa \bd ו\bd* (Vav)
+\q1
+\v 6 \w The guilt|strong="H5771"\w* of \w my people|strong="H5971"\w* is \w greater|strong="H1431"\w* than \w Sedom’s|strong="H5467"\w* \add \+w (Sodom’s|strong="H5467"\+w*)\add* \w sin|strong="H2403"\w*.
+\q1 \add That city\add* \w was overthrown|strong="H2015"\w* in an \w instant|strong="H7281"\w*,\x + \xo 4:6: \xt Gen 19:24.\x* \add \+w but|strong="H3808"\+w* no one shed any tears \+w about|strong="H2342"\+w* it\add*.
+\qa \bd ז\bd* (Zayin)
+\q1
+\v 7 Her \add religious leaders\add* \w were|strong="H2141"\w* purer \w than snow|strong="H7950"\w*—whiter \w than milk|strong="H2461"\w*.
+\q1 \add Their\add* \add \+w bones|strong="H6106"\+w*\add* \w were|strong="H119"\w* redder than \add \+w coral|strong="H6443"\+w*\add*—their parts \w were sapphire|strong="H5601"\w*.
+\qa \bd ח\bd* (Het)
+\q1
+\v 8 Blackness has \w darkened|strong="H2821"\w* their form—\w they’re|strong="H5234"\w* \w not|strong="H3808"\w* \add even\add* \w recognised|strong="H5234"\w* in the \w streets|strong="H2351"\w*.
+\q1 \w Their skin|strong="H5785"\w* \w has shrivelled|strong="H6821"\w* \w on|strong="H5921"\w* their \add \+w bones|strong="H6106"\+w*\add*—\w it’s become|strong="H1961"\w* \add as \+w dry|strong="H3001"\+w* and stiff as bark\add*.
+\qa \bd ט\bd* (Tet)
+\q1
+\v 9 Those \w slain|strong="H2491"\w* by the \w sword|strong="H2719"\w* \w were|strong="H1961"\w* happier than those who died from \w hunger|strong="H7458"\w*—
+\q1 those \w who|strong="H1992"\w* slowly wasted \w away|strong="H2100"\w* as if they were \w pierced through|strong="H1856"\w* by the lack \w of produce|strong="H8570"\w* from the \w countryside|strong="H7704"\w*.
+\qa \bd י\bd* (Yod)
+\q1
+\v 10 The \w hands of|strong="H3027"\w* \w compassionate|strong="H7362"\w* \w women|strong="H802"\w* \w boiled|strong="H1310"\w* \w their children|strong="H3206"\w*.
+\q1 They became a meal for them \w during the destruction|strong="H7667"\w* of \w my people|strong="H5971"\w*.\x + \xo 4:10: \xt Deu 28:57; Eze 5:10.\x*
+\qa \bd כ\bd* (Kaf)
+\q1
+\v 11 \w Yahweh|strong="H3068"\w* brought \w his rage|strong="H2534"\w* to \add \+w completion|strong="H3615"\+w*\add*.
+\q1 \w He poured out|strong="H8210"\w* his \w fierce|strong="H2740"\w* \w anger|strong="H639"\w*
+\q1 \w and he kindled|strong="H3341"\w* \w a fire|strong="H784"\w* \w in Tsiyon|strong="H6726"\w* \add \+w (Zion|strong="H6726"\+w*)\add* that \w consumed|strong="H398"\w* \w its foundations|strong="H3247"\w*.
+\qa \bd ל\bd* (Lamed)
+\q1
+\v 12 None of the \w kings of|strong="H4428"\w* the \w earth|strong="H776"\w*, and none of the \w world’s|strong="H8398"\w* \w inhabitants|strong="H3427"\w*, \add ever\add* \w believed|strong="H539"\w*
+\q1 \w that|strong="H3588"\w* the adversary \w and enemy|strong="H341"\w* \w would|strong="H935"\w* \add get through\add* \w Yerushalem’s|strong="H3389"\w* \add \+w (Jerusalem’s|strong="H3389"\+w*)\add* \w gates|strong="H8179"\w*.
+\qa \bd מ\bd* (Mem)
+\q1
+\v 13 \add However,\add* \w the sins of|strong="H2403"\w* \w her prophets|strong="H5030"\w* were \add even\add* more than the disobedience of \w her priests|strong="H3548"\w*.
+\q1 They had \w poured|strong="H8210"\w* the \w blood of|strong="H1818"\w* \w godly|strong="H6662"\w* \add people\add* out \add right there\add* in the \w middle of|strong="H7130"\w* \add \+w the city|strong="H7130"\+w*\add*.
+\qa \bd נ\bd* (Nun)
+\q1
+\v 14 \w They stumble|strong="H5128"\w* \w blind|strong="H5787"\w* in the \w streets|strong="H2351"\w*.
+\q1 \w They’re defiled|strong="H1351"\w* with \w blood|strong="H1818"\w*.
+\q1 No one \add even\add* \add dares\add* to \w touch|strong="H5060"\w* \w their clothes|strong="H3830"\w*.
+\qa \bd ס\bd* (Samek)
+\q1
+\v 15 “Away! \w Unclean|strong="H2931"\w*!” they \w shouted|strong="H7121"\w* at them. “Away! Away! \w Don’t|strong="H408"\w* \w touch|strong="H5060"\w*!”
+\q1 So \w they fled|strong="H5132"\w* \add Yisrael\add* \add (Israel)\add*, \w wandering|strong="H5128"\w* around,
+\q1 \add but\add* it was \w said|strong="H559"\w* \w among|strong="H1471"\w* the \w nations|strong="H1471"\w*, “They can’t \w stay|strong="H1481"\w* here any longer.”
+\qa \bd ע\bd* (Ayin)
+\q1
+\v 16 \w Yahweh’s|strong="H3068"\w* \add \+w presence|strong="H6440"\+w*\add* \w scattered them|strong="H2505"\w*—he won’t \w continue|strong="H3254"\w* to watch over them.
+\q1 \add The people\add* no longer \add honoured\add* the \w priests|strong="H3548"\w*.
+\q1 They \w showed|strong="H2603"\w* no \w favour to|strong="H2603"\w* the \w elders|strong="H2205"\w*.
+\qa \bd פ\bd* (Pe)
+\q1
+\v 17 \w Our eyes|strong="H5869"\w* \w failed|strong="H3615"\w* as we waited uselessly for \add \+w help|strong="H5833"\+w*\add*.
+\q1 From our \add \+w watchtowers|strong="H6836"\+w*\add*, we \add expected \+w to|strong="H413"\+w* see\add* \add other\add* \add \+w nations|strong="H1471"\+w*\add* \add come to \+w rescue|strong="H3467"\+w* us, but no\add*.
+\qa \bd צ\bd* (Tsade)
+\q1
+\v 18 \w They tracked|strong="H6679"\w* \w our steps|strong="H6806"\w*,
+\q2 \w walking|strong="H3212"\w* in our paths.
+\q1 Our \w end|strong="H7093"\w* was coming closer.
+\q1 Our \w days|strong="H3117"\w* had \w been|strong="H4390"\w* \add numbered\add*, \w because|strong="H3588"\w* our end \w had come|strong="H935"\w*.
+\qa \bd ק\bd* (Qof)
+\q1
+\v 19 The ones \w chasing|strong="H7291"\w* after us \w were|strong="H1961"\w* faster than the \w eagles|strong="H5404"\w* in the \w sky|strong="H8064"\w*.
+\q1 They chased us over \w the mountains|strong="H2022"\w*,
+\q1 \add then\add* they \w ambushed|strong="H693"\w* us in the \w wilderness|strong="H4057"\w*.
+\qa \bd ר\bd* (Resh)
+\q1
+\v 20 A \w breath of|strong="H7307"\w* \w our nostrils|strong="H639"\w*, \w Yahweh’s|strong="H3068"\w* \w anointed|strong="H4899"\w* \add one\add* \w was captured|strong="H3920"\w* \w in their pits|strong="H7825"\w*—
+\q1 the one \w we’d spoken|strong="H559"\w* \w about|strong="H6738"\w*, \add saying\add*, “\w We’ll live|strong="H2421"\w* \w among|strong="H1471"\w* the \w nations|strong="H1471"\w* under his \add protection\add*.”
+\qa \bd ש\bd* (Sin/Shin)
+\q1
+\v 21 Celebrate and be \w glad|strong="H8055"\w*, \w Edom|strong="H123"\w*, \w living|strong="H3427"\w* there in the \w Uts|strong="H5780"\w* \add \+w (Uz|strong="H5780"\+w*)\add* \w region|strong="H776"\w*.
+\q1 The \w cup|strong="H3563"\w* \add of suffering\add* will \w also|strong="H1571"\w* \w pass|strong="H5674"\w* \w to you|strong="H5921"\w*.
+\q1 \w You’ll get drunk|strong="H7937"\w* and go around \w naked|strong="H6168"\w*.
+\qa \bd ת\bd* (Tav)
+\q1
+\v 22 \add People\add* of \w Tsiyon|strong="H6726"\w* \add \+w (Zion|strong="H6726"\+w*)\add*, your guilt will \w finish|strong="H8552"\w*—he \w won’t|strong="H3808"\w* extend your \w exile|strong="H1540"\w*.
+\q1 \w He’ll|strong="H6485"\w* \add \+w deal with|strong="H6485"\+w*\add* your guilt, \add people\add* of \w Edom|strong="H123"\w*—\w he’ll uncover|strong="H1540"\w* \w your sins|strong="H2403"\w*.
+\c 5
+\s1 The mercy of Yisrael
+\q1
+\v 1 \w Yahweh|strong="H3068"\w*, \add take notice of\add* \w what’s|strong="H4100"\w* \w happened|strong="H1961"\w* to us.
+\q1 Look \w and see|strong="H7200"\w* \w our disgrace|strong="H2781"\w*.
+\b
+\q1
+\v 2 \add The land that was\add* \w our inheritance|strong="H5159"\w* \w has been turned over|strong="H2015"\w* \w to strangers|strong="H2114"\w*—
+\q1 \w our houses|strong="H1004"\w* \w to foreigners|strong="H5237"\w*.
+\b
+\q1
+\v 3 \w We have become|strong="H1961"\w* \w orphans|strong="H3490"\w*, without \w a father|strong="H1"\w*,
+\q1 and \w our mothers|strong="H517"\w* are \w like widows|strong="H490"\w*.
+\b
+\q1
+\v 4 We \add pay to\add* \w drink|strong="H8354"\w* \w water|strong="H4325"\w*.
+\q1 We bring in our \add fire\add*\w wood|strong="H6086"\w* \w for a price|strong="H4242"\w*.
+\b
+\q1
+\v 5 We’re \add driven hard\add* \add with the yoke\add* on our \add \+w necks|strong="H6677"\+w*\add*.
+\q1 We \add work hard, yet never \+w get|strong="H3021"\+w* any\add* \w rest|strong="H5117"\w*.
+\b
+\q1
+\v 6 \w We’ve|strong="H5414"\w* \add \+w made|strong="H5414"\+w* a treaty with\add* \w Mitsrayim|strong="H4714"\w* \add \+w (Egypt|strong="H4714"\+w*)\add*,
+\q1 \add and with\add* \w Ashur|strong="H804"\w* \add \+w (Assyria|strong="H804"\+w*)\add* to \add get \+w food|strong="H3899"\+w*\add*.
+\b
+\q1
+\v 7 \w Our ancestors|strong="H1"\w* \w sinned|strong="H2398"\w* \add \+w but they’re|strong="H369"\+w* gone now\add*.
+\q1 We ourselves \w bear|strong="H5445"\w* \add the results of\add* their \add disobedience\add*.
+\b
+\q1
+\v 8 \add Babylonian\add* \w slaves|strong="H5650"\w* \w rule|strong="H4910"\w* over us.
+\q1 \w There’s|strong="H369"\w* no \w one|strong="H6561"\w* to rescue \add us\add* from their \add control\add*.
+\b
+\q1
+\v 9 \w We bring|strong="H935"\w* in our \add \+w food|strong="H3899"\+w* at the cost of\add* our \add \+w lives|strong="H5315"\+w*\add*,
+\q1 due to \w the sword|strong="H2719"\w* blades \add out there\add* in \w the wilderness|strong="H4057"\w*.
+\b
+\q1
+\v 10 \w Our skin|strong="H5785"\w* \w grows|strong="H3648"\w* as \w hot|strong="H3648"\w* as \w an oven|strong="H8574"\w*
+\q1 from the \w burning heat of|strong="H2152"\w* \w hunger|strong="H7458"\w*.
+\b
+\q1
+\v 11 \w Women|strong="H802"\w* are raped \w in Tsiyon|strong="H6726"\w* \add \+w (Zion|strong="H6726"\+w*)\add*—
+\q1 young women in \w Yehudah’s|strong="H3063"\w* \add \+w (Judah’s|strong="H3063"\+w*)\add* \w cities|strong="H5892"\w*.
+\b
+\q1
+\v 12 \w Princes|strong="H8269"\w* \w were hung|strong="H8518"\w* by their \add \+w hands|strong="H3027"\+w*\add*.
+\q1 The \add city\add* \w elders|strong="H2205"\w* \add \+w were|strong="H1921"\+w* treated with no \+w respect|strong="H1921"\+w*\add*.
+\b
+\q1
+\v 13 \w Young men|strong="H970"\w* \w lift|strong="H5375"\w* the grind stone
+\q1 and boys \w stagger|strong="H3782"\w* \add under loads of\add* \w wood|strong="H6086"\w*.
+\b
+\q1
+\v 14 The \w elders|strong="H2205"\w* \add no longer make decisions\add* at the \add city\add* \w gate|strong="H8179"\w*,
+\q1 The \w young men|strong="H970"\w* \add have stopped\add* \w their music|strong="H5058"\w*.
+\b
+\q1
+\v 15 \add We’re no longer happy and contented\add*.
+\q1 Our \w dancing|strong="H4234"\w* \w has turned|strong="H2015"\w* \w to mourning|strong="H60"\w*.
+\b
+\q1
+\v 16 \w The crown|strong="H5850"\w* \w has fallen|strong="H5307"\w* off \w our head|strong="H7218"\w*.
+\q1 \add We won’t end well\add*, \w because|strong="H3588"\w* \w we’ve sinned|strong="H2398"\w*.
+\b
+\q1
+\v 17 \add As a result of \+w that|strong="H2088"\+w*, we’ve \+w become|strong="H1961"\+w* depressed\add*.
+\q1 \w On|strong="H5921"\w* account of \w those|strong="H428"\w* \add things\add*, \w our eyes|strong="H5869"\w* \w grow dim|strong="H2821"\w*.
+\b
+\q1
+\v 18 \w On|strong="H5921"\w* account \w of Mt|strong="H2022"\w*. \w Tsiyon|strong="H6726"\w* \add \+w (Zion|strong="H6726"\+w*)\add*,
+\q1 which is \w desolate|strong="H8074"\w* with jackals roaming over it.
+\b
+\q1
+\v 19 \w You|strong="H859"\w*, \w Yahweh|strong="H3068"\w*, \add exist\add* \w forever|strong="H5769"\w*.
+\q1 \w You’ll sit|strong="H3427"\w* on \w your throne|strong="H3678"\w* throughout the generations.
+\b
+\q1
+\v 20 Why \w do you forget us|strong="H7911"\w* for so \w long|strong="H753"\w*?
+\q1 \add Why do\add* \w you abandon us|strong="H5800"\w* for many \w days|strong="H3117"\w*?
+\b
+\q1
+\v 21 Bring us back \w to yourself|strong="H413"\w*, \w Yahweh|strong="H3068"\w*, \w and we’ll|strong="H7725"\w* be \w restored|strong="H7725"\w*.
+\q1 \w Renew|strong="H2318"\w* our \add life back to what it was before\add*
+\q1
+\v 22 unless \w you’ve|strong="H3988"\w* totally \w rejected us|strong="H3988"\w*—
+\q1 \add unless\add* \w you’re angry|strong="H7107"\w* with \w us|strong="H5921"\w* beyond measure.

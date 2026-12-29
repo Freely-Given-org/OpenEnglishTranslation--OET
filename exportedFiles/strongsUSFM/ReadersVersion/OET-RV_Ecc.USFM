@@ -1,0 +1,839 @@
+\id ECC - Open English Translation—Explorers’ Edition—Readers’ Version (OET-EE-RV) v0.3.2
+\usfm 3.1
+\ide UTF-8
+\rem ESFM v0.7 ECC
+\rem WORDTABLE OET-LV_OT_word_table.tsv
+\h Reflections
+\toc1 Reflections
+\toc2 Reflections
+\toc3 Refl
+\mt1 Reflections
+\mt3 commonly called
+\mt2 Kohelet
+\mt2 (Ecclesiastes)
+\mt3 (meaning ‘The group leader’)
+\is1 Introduction
+\ip This collection of \bk Reflections\bk* (commonly called \bk Ecclesiastes\bk*), was written by a wise leader. Some of the proverbs here were written by King Shelomoh/Solomon, but there’s also proverbs from other writers. The authors of these thought carefully about the meaning of life. They looked at everything that happens here in the world (‘under the sun’) to discover its purpose and to try to understand the meaning of life. They advise that it’s necessary to respect and obey Yahweh, to strive to find happiness in our daily lives. (The meaning of Ecclesiastes is ‘The group leader’. The title commonly used in English is a Latin transliteration of the Greek translation of the Hebrew word קֹהֶלֶת.) In Hebrew texts, this document is grouped in with ‘The Writings (Ketuvim)’.
+\iot Main components of this document
+\io1 Questions about life \ior 1:1–2:26\ior*
+\io1 Truths about life \ior 3:1–11:8\ior*
+\io1 The final advice \ior 11:9–12:8\ior*
+\io1 Conclusion \ior 12:9-14\ior*
+\rem This is still an early look into the unpolished text of the \em Open English Translation of the Bible (Explorers’ Edition)\em*. Please double-check the text in advance before using in public.
+\rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.
+\c 1
+\p
+\v 1 \add The following\add* are \w the words of|strong="H1697"\w* the leader,\f + \fr 1:1 \ft We don’t have enough information to fully understand the meaning of the Hebrew word ‘קֹהֶ֣לֶת’ (Kohelet), but it probably means something like ‘leader/speaker of the assembly’, so we use ‘the leader’ throughout this document.\f* \w David’s|strong="H1732"\w* \w son|strong="H1121"\w*, \w king|strong="H4428"\w* \w in Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add*:
+\s1 Everything’s meaningless
+\q1
+\v 2 “Totally \w pointless|strong="H1892"\w*,” \w says|strong="H559"\w* the leader.
+\q1 “\add A complete waste of time\add*. \w Everything’s|strong="H3605"\w* worthless.”
+\q1
+\v 3 \w What|strong="H4100"\w* profit does \w humanity|strong="H120"\w* gain from \w all|strong="H3605"\w* \add their hard work in this world\add*?
+\q1
+\v 4 \add \+w Generations|strong="H1755"\+w* \+w come|strong="H1980"\+w*, \+w and generations|strong="H1755"\+w* \+w go|strong="H935"\+w*\add*,
+\q1 \add \+w but the world|strong="H776"\+w* just carries on \+w going|strong="H1980"\+w*\add*.
+\q1
+\v 5 \w The sun|strong="H8121"\w* \w rises|strong="H2224"\w* and \w the sun|strong="H8121"\w* sets,
+\q1 \w then|strong="H413"\w* \add rushes\add* \add around\add* \w to|strong="H413"\w* \w its place|strong="H4725"\w*, \w rising|strong="H2224"\w* \w there|strong="H8033"\w* \add again\add*.
+\q1
+\v 6 \w Going|strong="H1980"\w* \w to|strong="H413"\w* the \w south|strong="H1864"\w* then around \w to|strong="H413"\w* the \w north|strong="H6828"\w*,
+\q1 \w the wind|strong="H7307"\w* is \w going|strong="H1980"\w*, changing, turning,
+\q1 \w then|strong="H5921"\w* \add it’s\add* \w returning|strong="H7725"\w* \w on|strong="H5921"\w* its rounds.
+\q1
+\v 7 \w All|strong="H3605"\w* \w the rivers|strong="H5158"\w* \add flow \+w into|strong="H413"\+w*\add* \w the sea|strong="H3220"\w* \add but \+w it|strong="H369"\+w* never gets\add* \w full|strong="H4392"\w*.
+\q1 \w The place|strong="H4725"\w* that \w the rivers|strong="H5158"\w* are \w going|strong="H1980"\w* to, \w they|strong="H1992"\w* \add end up\add* \w going|strong="H3212"\w* \add there\add* again.
+\q1
+\v 8 Everything \w is wearisome|strong="H3023"\w*—\add \+w not|strong="H3808"\+w* even worth \+w talking|strong="H1696"\+w* \+w about|strong="H3605"\+w*\add*.
+\q1 The \add \+w eyes|strong="H5869"\+w*\add* \add never stop\add* \w seeing|strong="H7200"\w*,
+\q1 \w and|strong="H3808"\w* \add your\add* \add \+w ears|strong="H241"\+w*\add* \add never \+w fill|strong="H4390"\+w* up with everything they \+w hear|strong="H8085"\+w*\add*.
+\q1
+\v 9 \w Whatever|strong="H4100"\w* that was \add in the past\add*, it \w will be|strong="H1961"\w* \add in the future\add*,
+\q1 \w and|strong="H4100"\w* \add everything that’s happened before, \+w will|strong="H6213"\+w* happen\add* \add again\add*.
+\q1 \w There’s|strong="H369"\w* nothing \w new|strong="H2319"\w* \add in this world\add*.\f + \fr 1:9 \ft ‘Under the sun’ isn’t a natural English idiom\f*
+\q1
+\v 10 If \w someone says|strong="H559"\w*, “\w Look|strong="H7200"\w* at \w this|strong="H2088"\w*—it’s \w new|strong="H2319"\w*,”
+\q1 \add well\add*, \w it|strong="H1931"\w* was \w already|strong="H3528"\w* done \add long ago \+w before|strong="H6440"\+w* we even got here\add*.
+\q1
+\v 11 \add Things that happened in the past get forgotten\add*,
+\q1 \w and|strong="H1571"\w* \add the same will \+w also|strong="H1571"\+w* \+w happen|strong="H1961"\+w* for future events\add*.
+\q1 \add People in the future \+w will be|strong="H1961"\+w* exactly the same\add*.
+\s1 The persecution of wise
+\q1
+\v 12 I, the leader, \w was|strong="H1961"\w* \w king|strong="H4428"\w* \w over|strong="H5921"\w* \w Yisrael|strong="H3478"\w* \add \+w (Israel|strong="H3478"\+w*)\add* \w in Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add*.
+\q1
+\v 13 I \add used \+w my mind|strong="H3820"\+w* and\add* \w wisdom|strong="H2451"\w* \w to discover|strong="H8446"\w* and to explore everything \w that|strong="H834"\w* \w is done|strong="H6213"\w* \add in this world\add*.
+\q1 \w It’s|strong="H1931"\w* a difficult \w job|strong="H6045"\w* that \w God|strong="H430"\w* \w has given|strong="H5414"\w* \w humanity|strong="H120"\w* \w to be busy|strong="H6031"\w* with.
+\q1
+\v 14 \w I saw|strong="H7200"\w* everything that gets \w done|strong="H6213"\w* \add in this world\add*,
+\q1 \w and look|strong="H2009"\w*—everything’s pointless \add like\add* chasing after the \w wind|strong="H7307"\w*.
+\q1
+\v 15 \w Something|strong="H2642"\w* \w that’s bent|strong="H5791"\w* \w can’t|strong="H3808"\w* \w be|strong="H3201"\w* \w straightened|strong="H8626"\w* \add again\add*,
+\q1 and what’s \w missing|strong="H2642"\w* \w can’t|strong="H3808"\w* \w be counted|strong="H4487"\w*.
+\q1
+\v 16 \w I spoke|strong="H1696"\w* \w with|strong="H5973"\w* \add sincerity\add*, \w saying|strong="H559"\w*, “\w Look|strong="H7200"\w* at me—\w I’ve|strong="H1431"\w* become \add \+w powerful|strong="H1431"\+w*\add*,
+\q1 \w and I’ve|strong="H3254"\w* \add \+w increased|strong="H3254"\+w* in \+w wisdom|strong="H2451"\+w* relative to \+w everyone|strong="H3605"\+w* \+w who|strong="H834"\+w* ruled before me\add* \add here\add* in \w Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add*.\x + \xo 1:16: \xt 1Ki 4:29-31.\x*
+\q1 \add My mind has acquired\add* \w much|strong="H7235"\w* \w knowledge|strong="H1847"\w* and wisdom.”
+\q1
+\v 17 I \add \+w made|strong="H5414"\+w* it my aim to discover\add* \w knowledge|strong="H3045"\w* and \w wisdom|strong="H2451"\w* \add versus\add* \w madness|strong="H1947"\w* \w and folly|strong="H5531"\w*.
+\q1 I was \w aware|strong="H3045"\w* that that \w also|strong="H1571"\w* is chasing after the \w wind|strong="H7307"\w*
+\q1
+\v 18 \w because|strong="H3588"\w* \add having much \+w wisdom|strong="H2451"\+w* leads to much \+w frustration|strong="H3708"\+w*\add*
+\q1 and anyone who’s adding \w knowledge|strong="H1847"\w* is \add also\add* adding \w pain|strong="H4341"\w*.
+\c 2
+\p
+\v 1 \w I said|strong="H559"\w* \add to myself\add*,
+\q1 “\w Come|strong="H3212"\w* on, \w let me|strong="H5254"\w* \add find out what’s \+w good|strong="H2896"\+w* and enjoy the \+w pleasure|strong="H8057"\+w* from them\add*.”
+\q1 \w But look|strong="H7200"\w*, \w it|strong="H1931"\w* was \w also|strong="H1571"\w* pointless.
+\q1
+\v 2 To \w laughter|strong="H7814"\w*, \w I said|strong="H559"\w*, “\w It’s madness|strong="H1984"\w*,”
+\q1 and to \w joy|strong="H8057"\w*, “\w What’s|strong="H4100"\w* \add the point of \+w this|strong="H2090"\+w*\add*?”
+\q1
+\v 3 \w I explored|strong="H8446"\w* in myself how to \add \+w indulge|strong="H4900"\+w* my \+w body|strong="H1320"\+w*\add* \w with wine|strong="H3196"\w*, but my \add mind\add* was \w guiding|strong="H5090"\w* me in \w wisdom|strong="H2451"\w*.
+\q1 \add Also,\add* how \w to grasp|strong="H270"\w* \w foolishness|strong="H5531"\w*
+\q1 \w until|strong="H5704"\w* I could \w see|strong="H7200"\w* whether \w that’s|strong="H834"\w* \w better|strong="H2896"\w* for \w humanity|strong="H120"\w* to \w do|strong="H6213"\w* \add while they live out \+w their lives|strong="H2416"\+w* here on \+w this|strong="H2088"\+w* earth\add*.
+\b
+\q1
+\v 4 \w I expanded|strong="H1431"\w* my \add program of \+w works|strong="H4639"\+w*\add*.
+\q1 \w I built|strong="H1129"\w* \w houses|strong="H1004"\w* for myself.
+\q1 \w I planted|strong="H5193"\w* \w vineyards|strong="H3754"\w* for myself.\x + \xo 2:4-8: \xt 1Ki 10:23-27; 2Ch 9:22-27.\x*
+\q1
+\v 5 \w I made|strong="H6213"\w* \w gardens|strong="H1593"\w* for myself, and royal \w parks|strong="H6508"\w*,
+\q1 \w and I planted|strong="H5193"\w* \add \+w all|strong="H3605"\+w* different kinds\add* of \w fruit|strong="H6529"\w* \w trees|strong="H6086"\w* in them.
+\q1
+\v 6 \w I constructed|strong="H6213"\w* \w pools|strong="H1295"\w* for myself
+\q1 to \add irrigate\add* \w a forest of|strong="H3293"\w* \w growing|strong="H6779"\w* \w trees|strong="H6086"\w*.
+\q1
+\v 7 \w I acquired|strong="H7069"\w* \w male|strong="H5650"\w* \w and female servants|strong="H8198"\w*,
+\q1 and \add \+w the children|strong="H1121"\+w* born to them\add* \w belonged|strong="H1961"\w* to me.
+\q1 \w Also|strong="H1571"\w* \add a large number\add* of \w sheep and|strong="H6629"\w* cattle \w belonged|strong="H1961"\w* to me—
+\q1 more \w than all|strong="H3605"\w* \add my predecessors\add* \w in Yerushalem|strong="H3389"\w* \add \+w (Jerusalem|strong="H3389"\+w*)\add*.\x + \xo 2:7: \xt 1Ki 4:23.\x*
+\q1
+\v 8 I \w also|strong="H1571"\w* accumulated \w gold|strong="H2091"\w* and \w silver|strong="H3701"\w* for myself,
+\q1 \w and treasure|strong="H5459"\w* from \w kings|strong="H4428"\w* and from \w the provinces|strong="H4082"\w*.\x + \xo 2:8: \xt 1Ki 10:10,14-22.\x*
+\q1 \w I appointed|strong="H6213"\w* \w male|strong="H7891"\w* \w and female singers|strong="H7891"\w* for myself,
+\q1 \w and the pleasures of|strong="H8588"\w* \w the sons of|strong="H1121"\w* \w humanity|strong="H120"\w*—\add many women\add*.
+\b
+\q1
+\v 9 \add \+w So I became famous|strong="H1431"\+w*\add*,
+\q1 \w and I added|strong="H3254"\w* more \w than all|strong="H3605"\w* who \add preceded me\add* \w in Yerushalem|strong="H3389"\w*.\x + \xo 2:9: \xt 1Ch 29:25.\x*
+\q1 \w Also|strong="H637"\w* \w my wisdom|strong="H2451"\w* \w stayed|strong="H5975"\w* with me.
+\q1
+\v 10 \add \+w Everything|strong="H3605"\+w* my \+w eyes|strong="H5869"\+w* wanted\add*, I \add gave\add* them.
+\q1 I didn’t \add \+w hold|strong="H4513"\+w* back\add* from \add anything that would make me happy\add*,
+\q1 \w because|strong="H3588"\w* \add I was happy inside\add* \w from all|strong="H3605"\w* my work
+\q1 \w and that|strong="H2088"\w* \w was|strong="H1961"\w* \w my reward|strong="H2506"\w* \w from all|strong="H3605"\w* my effort.
+\q1
+\v 11 \w And I turned|strong="H6437"\w*, \w I|strong="H589"\w*, to \w all|strong="H3605"\w* \add the things that I’d \+w made|strong="H6213"\+w*\add*
+\q1 and to the \w work|strong="H5999"\w* \w that I’d|strong="H5998"\w* \w done|strong="H6213"\w*,
+\q1 \w and look|strong="H2009"\w*, \w everything|strong="H3605"\w* was pointless and chasing after the \w wind|strong="H7307"\w*,
+\q1 \w and there wasn’t|strong="H369"\w* any profit \add in anything done in this world\add*.
+\p
+\v 12 Then I \add \+w changed|strong="H6437"\+w* direction to investigate\add* \w wisdom|strong="H2451"\w* \w and madness|strong="H1947"\w* \w and folly|strong="H5531"\w*,
+\q1 \w because|strong="H3588"\w* \w what|strong="H4100"\w* could \add any future\add* \w king|strong="H4428"\w* do \w that|strong="H834"\w* hasn’t \w already|strong="H3528"\w* been \w done|strong="H6213"\w*?
+\q1
+\v 13 \w I saw|strong="H7200"\w* \w that|strong="H3426"\w* \w wisdom|strong="H2451"\w* \add is to be preferred over\add* \w folly|strong="H5531"\w*,
+\q1 just as \w light|strong="H216"\w* \add is to be preferred\add* over \w darkness|strong="H2822"\w*.
+\q1
+\v 14 \add \+w The wise|strong="H2450"\+w* person uses their\add* \w eyes|strong="H5869"\w*,
+\q1 \add but\add* \w the fool|strong="H3684"\w* \w walks|strong="H1980"\w* in the \w darkness|strong="H2822"\w*,
+\q1 and even \w I know|strong="H3045"\w* that \add the same \+w fate|strong="H4745"\+w* \+w comes|strong="H7136"\+w*\add* to both of them.
+\q1
+\v 15 \w I said|strong="H559"\w* \add to myself\add*, “\add The \+w fool’s|strong="H3684"\+w* end \+w will|strong="H7136"\+w* also \+w come|strong="H7136"\+w*\add* to me,
+\q1 \add \+w so what|strong="H4100"\+w* use was it being\add* so \w wise|strong="H2449"\w* back \w then|strong="H227"\w*?”
+\q1 Then I \add \+w told|strong="H1696"\+w* myself\add* that that \w also|strong="H1571"\w* is pointless,
+\q1
+\v 16 \w because|strong="H3588"\w* \add neither the wise \+w person|strong="H2450"\+w* nor \+w the fool|strong="H3684"\+w* will be \+w remembered|strong="H2146"\+w* forever\add*,
+\q1 \add as they’ll both \+w be forgotten|strong="H7911"\+w* in \+w the days|strong="H3117"\+w* to \+w come|strong="H935"\+w*\add*—
+\q1 \w and how|strong="H349"\w* \add strange it is\add* \w that|strong="H3528"\w* \w the wise|strong="H2450"\w* \w die|strong="H4191"\w* \add just like\add* \w the fool|strong="H3684"\w*!
+\q1
+\v 17 \w Then I hated|strong="H8130"\w* \w life|strong="H2416"\w* \w because|strong="H3588"\w* of the misfortune around \w me|strong="H5921"\w*—
+\q1 \w the work|strong="H4639"\w* \w that was done|strong="H6213"\w* \add in this world\add*,
+\q1 \w because|strong="H3588"\w* \w everything|strong="H3605"\w* \w was|strong="H1892"\w* pointless and chasing after the \w wind|strong="H7307"\w*.
+\p
+\v 18 \w Then I hated|strong="H8130"\w* \w all|strong="H3605"\w* the \w work|strong="H5999"\w* \w that I’d|strong="H589"\w* done \add in this world\add*
+\q1 \w that will|strong="H3240"\w* get \w left|strong="H3240"\w* to \add those\add* who follow \w me|strong="H310"\w* \add after I go\add*.
+\q1
+\v 19 \w And who|strong="H4310"\w* \w knows|strong="H3045"\w* whether \add my successor\add* will \w be|strong="H1961"\w* wise \w or|strong="H176"\w* \w a fool|strong="H5530"\w*?
+\q1 \w He’ll have authority|strong="H7980"\w* over \w all|strong="H3605"\w* my \add projects\add* that I \add worked hard on\add*
+\q1 \w and which I’ve|strong="H2449"\w* \add applied \+w wisdom|strong="H2449"\+w* to in \+w this|strong="H2088"\+w* world\add*.
+\q1 That \w also|strong="H1571"\w* \w was|strong="H1892"\w* pointless.
+\q1
+\v 20 Then I \add \+w changed|strong="H5437"\+w*\add* \w to despairing|strong="H2976"\w* over \w all|strong="H3605"\w* the \add projects in this world \+w that I’d|strong="H5998"\+w* worked hard on\add*,
+\q1
+\v 21 \w because|strong="H3588"\w* \w there|strong="H3426"\w* \add \+w are|strong="H3426"\+w* \+w people|strong="H120"\+w*\add* whose \w work|strong="H5999"\w* \w is|strong="H2451"\w* in \w wisdom|strong="H2451"\w* \w and knowledge|strong="H1847"\w*, and in \w skill|strong="H3788"\w*.
+\q1 \add However,\add* then a \w person|strong="H120"\w* \w who|strong="H3808"\w* hasn’t worked on it, \w will|strong="H5414"\w* \add gain it as their \+w inheritance|strong="H2506"\+w*\add*.
+\q1 \w That|strong="H2088"\w* \w also|strong="H1571"\w* is pointless and a \w great|strong="H7227"\w* misfortune
+\q1
+\v 22 \w because|strong="H3588"\w* \w what|strong="H4100"\w* does a \w person|strong="H120"\w* \w get|strong="H1933"\w* in exchange for \w all|strong="H3605"\w* their \w work|strong="H5999"\w* and \add their goals in life \+w that|strong="H1931"\+w* they work towards in this world\add*?
+\q1
+\v 23 \w Because|strong="H3588"\w* \w all|strong="H3605"\w* \w his days|strong="H3117"\w* are painful, and anger is \w his business|strong="H6045"\w*—
+\q1 even in the \w night|strong="H3915"\w*, his \add \+w mind|strong="H3820"\+w*\add* doesn’t \w rest|strong="H7901"\w*.\x + \xo 2:23: \xt Iyov 5:7; 14:1.\x*
+\q1 \w That|strong="H2088"\w* \w also|strong="H1571"\w* is pointless.
+\q1
+\v 24 \w There’s|strong="H369"\w* nothing \w better|strong="H2896"\w* for humanity other than \w eating|strong="H398"\w* \w and drinking|strong="H8354"\w*,
+\q1 and \add genuinely enjoying their hard \+w work|strong="H5999"\+w*\add*.\x + \xo 2:24: \xt Ecc 3:13; 5:18; 9:7; Isa 56:12; Luk 12:19; 1Cor 15:32.\x*
+\q1 \w Also|strong="H1571"\w* \w I saw|strong="H7200"\w* that that comes from God
+\q1
+\v 25 \w because|strong="H3588"\w* \w who|strong="H4310"\w* could \w eat|strong="H398"\w* \w and|strong="H4310"\w* \w enjoy|strong="H2363"\w* \add life\add* apart \w from|strong="H4480"\w* \add \+w him|strong="H4480"\+w*\add*?
+\q1
+\v 26 \add Yes,\add* \w he gives|strong="H5414"\w* \w wisdom|strong="H2451"\w* \w and knowledge|strong="H1847"\w* and happiness to \add \+w people|strong="H120"\+w* who are \+w good|strong="H2896"\+w* in his sight\add*.\x + \xo 2:26: \xt Iyov 32:8; Prv 2:6.\x*
+\q1 But to the \w sinner|strong="H2398"\w*, \w he gives|strong="H5414"\w* the \w job|strong="H6045"\w* of \w gathering|strong="H622"\w* and collecting \w to give|strong="H5414"\w* to the one \w who’s|strong="H2896"\w* \w good|strong="H2896"\w* \add in God’s sight\add*.
+\q1 \w That|strong="H2088"\w* \w also|strong="H1571"\w* is pointless and chasing after the \w wind|strong="H7307"\w*.
+\c 3
+\s1 A right time for everything
+\p
+\v 1 There’s \w an appointed time|strong="H2165"\w* for \w everything|strong="H3605"\w*,
+\q1 and an appropriate \w time|strong="H6256"\w* for \w every|strong="H3605"\w* activity \add in this world\add*:
+\q1
+\v 2 \w A time|strong="H6256"\w* \w to give birth|strong="H3205"\w* \w and a time|strong="H6256"\w* \w to die|strong="H4191"\w*.
+\q1 \w A time|strong="H6256"\w* \w to plant|strong="H5193"\w* \w and a time|strong="H6256"\w* \w to pull|strong="H6131"\w* out what \w was planted|strong="H5193"\w*.
+\q1
+\v 3 \w A time|strong="H6256"\w* \w to kill|strong="H2026"\w* \w and a time|strong="H6256"\w* \w to heal|strong="H7495"\w*.
+\q1 \w A time|strong="H6256"\w* \w to tear down|strong="H6555"\w* \w and a time|strong="H6256"\w* \w to build|strong="H1129"\w* up.
+\q1
+\v 4 \w A time|strong="H6256"\w* \w to cry|strong="H1058"\w* \w and a time|strong="H6256"\w* \w to laugh|strong="H7832"\w*.
+\q1 \w A time|strong="H6256"\w* \w to mourn|strong="H5594"\w* \w and a time|strong="H6256"\w* \w to dance|strong="H7540"\w*.
+\q1
+\v 5 \w A time|strong="H6256"\w* \w to throw|strong="H7993"\w* \w stones|strong="H68"\w* \w and a time|strong="H6256"\w* to pick up \w stones|strong="H68"\w*.
+\q1 \w A time|strong="H6256"\w* \w to embrace|strong="H2263"\w* \w and a time|strong="H6256"\w* to avoid \w embracing|strong="H2263"\w*.
+\q1
+\v 6 \w A time|strong="H6256"\w* \w to search|strong="H1245"\w* \w and a time|strong="H6256"\w* \w to lose|strong="H6"\w*.
+\q1 \w A time|strong="H6256"\w* \w to keep|strong="H8104"\w* \w and a time|strong="H6256"\w* \w to toss|strong="H7993"\w* out.
+\q1
+\v 7 \w A time|strong="H6256"\w* \w to tear|strong="H7167"\w* \w and a time|strong="H6256"\w* to mend.
+\q1 \w A time|strong="H6256"\w* \w to be silent|strong="H2814"\w* \w and a time|strong="H6256"\w* \w to speak|strong="H1696"\w* up.
+\q1
+\v 8 \w A time|strong="H6256"\w* \w to love|strong="H157"\w* \w and a time|strong="H6256"\w* \w to hate|strong="H8130"\w*.
+\q1 \w A time|strong="H6256"\w* for \w war|strong="H4421"\w* \w and a time|strong="H6256"\w* for \w peace|strong="H7965"\w*.
+\s1 Enjoying life and work
+\p
+\v 9 \w What|strong="H4100"\w* \add do people gain from all the \+w work|strong="H6213"\+w* they do\add*?
+\q2
+\v 10 \w I’ve seen|strong="H7200"\w* the task \w that|strong="H834"\w* \w God|strong="H430"\w* \w has given|strong="H5414"\w* \w people|strong="H120"\w* to \add keep them \+w occupied|strong="H6031"\+w*\add*.
+\q1
+\v 11 \add \+w God|strong="H6213"\+w*\add* \w makes|strong="H6213"\w* \w everything|strong="H3605"\w* \add happen at the appropriate\add* \w time|strong="H6256"\w*.
+\q1 \w Also|strong="H1571"\w*, \w he puts|strong="H5414"\w* \add the awareness of\add* \w eternity|strong="H5769"\w* into \add the human \+w mind|strong="H3820"\+w*\add*,
+\q1 yet humanity can’t grasp \add what\add* God \w has done|strong="H6213"\w* from \add the\add* \w beginning|strong="H7218"\w* \w to|strong="H5704"\w* \add the\add* \w end|strong="H5490"\w*.
+\q1
+\v 12 \w I know|strong="H3045"\w* \w that|strong="H3588"\w* \w there’s|strong="H369"\w* nothing \w better|strong="H2896"\w* for them
+\q1 than being cheerful \w and doing|strong="H6213"\w* \w good|strong="H2896"\w* \w during|strong="H2416"\w* \add their \+w lives|strong="H2416"\+w*\add*
+\q1
+\v 13 \w and|strong="H1571"\w* \w everyone|strong="H3605"\w* should \w eat|strong="H398"\w* \w and drink|strong="H8354"\w* \w and see|strong="H7200"\w* \w good|strong="H2896"\w* in \add everything they do\add*—
+\q1 that’s \w a gift|strong="H4991"\w* from \w God|strong="H430"\w*.
+\q1
+\v 14 \w I know|strong="H3045"\w* that everything God \w does|strong="H6213"\w* \w will be|strong="H1961"\w* enduring.
+\q1 \w There’s|strong="H369"\w* nothing that needs to be \w added|strong="H3254"\w* to it, or \w taken away|strong="H1639"\w*,
+\q1 \w and God|strong="H430"\w* \w has|strong="H6213"\w* \add \+w done|strong="H6213"\+w* it like that so that \+w people will respect|strong="H3372"\+w* and want to obey him\add*.
+\q1
+\v 15 \w Whatever|strong="H4100"\w* there is, it already was,
+\q1 \w and|strong="H834"\w* whatever is \w to be|strong="H1961"\w*, it already \w is|strong="H1961"\w*,
+\q1 \w and God|strong="H430"\w* \w will|strong="H1245"\w* \add watch whatever’s \+w being|strong="H7291"\+w* worked on\add*.
+\s1 Not/None correct judging here of world
+\q1
+\v 16 \w Then again|strong="H5750"\w* \w I saw|strong="H7200"\w* \add in this world\add* at \w the place of|strong="H4725"\w* judgement, there was \w wickedness|strong="H7562"\w*,
+\q1 and at \w the place of|strong="H4725"\w* \w righteousness|strong="H6664"\w*, there was \w wickedness|strong="H7562"\w*.
+\q1
+\v 17 \w I said|strong="H559"\w* \add to myself\add*, “God \w will judge|strong="H8199"\w* \w the righteous|strong="H6662"\w* \w and|strong="H853"\w* \w the wicked|strong="H7563"\w*,
+\q1 \w because|strong="H3588"\w* \w there’s|strong="H8033"\w* \w a time|strong="H6256"\w* for \w every|strong="H3605"\w* \w matter|strong="H2656"\w*, \w and|strong="H5921"\w* \add for \+w every|strong="H3605"\+w* action to be judged\add*.”
+\q1
+\v 18 \w I said|strong="H559"\w* \add to myself\add*, “God \w tests|strong="H1305"\w* \w humanity|strong="H120"\w*
+\q1 so they can \w see|strong="H7200"\w* \w that they|strong="H1992"\w* themselves are \add like\add* \w animals|strong="H929"\w*
+\q1
+\v 19 \w because|strong="H3588"\w* the \add same one thing happens to both \+w people|strong="H120"\+w* and \+w animals|strong="H929"\+w*\add*:
+\q1 \add just like one \+w dies|strong="H4194"\+w*, \+w so|strong="H3651"\+w* does the other\add*—they both have the same breath.
+\q1 \add But people have no\add* \w advantage|strong="H4195"\w* over \add \+w animals|strong="H929"\+w*\add*—\w everything|strong="H3605"\w* is pointless.
+\q1
+\v 20 Both \w go|strong="H1980"\w* \w to|strong="H413"\w* \add the same\add* \w place|strong="H4725"\w*—
+\q1 both \add came\add* \w from|strong="H4480"\w* \w the dust|strong="H6083"\w* and both \w return|strong="H7725"\w* \w to|strong="H413"\w* \w the dust|strong="H6083"\w*.
+\q1
+\v 21 \w Who|strong="H4310"\w* can \w know|strong="H3045"\w* that a \add person’s\add* \w spirit|strong="H7307"\w* is the one \w going up|strong="H5927"\w*—\w upwards|strong="H4605"\w*,
+\q1 and the animal’s spirit is the one \w going down|strong="H3381"\w*—\w downwards|strong="H4295"\w* to the \w earth|strong="H776"\w*?
+\q1
+\v 22 \w Then I saw|strong="H7200"\w* \w that|strong="H3588"\w* \w there|strong="H369"\w* is nothing \w better|strong="H2896"\w* \w than that|strong="H834"\w* \add \+w people|strong="H120"\+w*\add* \w would|strong="H8055"\w* enjoy their \w work|strong="H4639"\w*,
+\q1 because \add that’s their assignment\add*.
+\q1 \add Yes,\add* \w who|strong="H4310"\w* can \add \+w see|strong="H7200"\+w* \+w what|strong="H4100"\+w* \+w will|strong="H1961"\+w* happen to them \+w after|strong="H310"\+w* they die\add*?
+\c 4
+\p
+\v 1 \w Then I turned|strong="H7725"\w* \w and I saw|strong="H7200"\w* \w all|strong="H3605"\w* \w the oppression|strong="H6217"\w* \add around the world\add*,
+\q1 \w and|strong="H2009"\w*, look, \w see|strong="H2009"\w* \w the tears of|strong="H1832"\w* \w the oppressed|strong="H6217"\w*
+\q1 \add \+w but|strong="H369"\+w*\add* \w there|strong="H369"\w* was \add no one to comfort\add* them.
+\q1 \add The \+w oppressors|strong="H6231"\+w* exerted their \+w power|strong="H3581"\+w* against them\add*,
+\q1 \add \+w but there|strong="H369"\+w* was no one to \+w comfort|strong="H5162"\+w* the oppressed\add*.
+\q1
+\v 2 \add So\add* I praised those \add who were\add* \w dead|strong="H4191"\w*—who’ve \w already|strong="H3528"\w* \w died|strong="H4191"\w*,
+\q1 \w more than|strong="H4480"\w* \w the living|strong="H2416"\w*—those \w who|strong="H834"\w* \w are|strong="H2416"\w* \w still|strong="H5728"\w* \w alive|strong="H2416"\w*.
+\q1
+\v 3 \add But\add* \w better|strong="H2896"\w* \w than both of them|strong="H8147"\w*, is the one \w who|strong="H834"\w* hasn’t yet lived—
+\q1 \w who|strong="H834"\w* hasn’t \w seen|strong="H7200"\w* the \w evil|strong="H7451"\w* things \w that|strong="H834"\w* are being \w done|strong="H6213"\w* \add in this world\add*.
+\b
+\q1
+\v 4 Then I \add \+w noticed|strong="H7200"\+w* \+w all|strong="H3605"\+w* \+w the skills|strong="H3788"\+w* used \+w and|strong="H853"\+w* \+w the work|strong="H4639"\+w* that gets done\add*,
+\q1 \add but also\add* \add saw\add* that \w it|strong="H1931"\w* \add raised the \+w envy|strong="H7068"\+w* of others\add*.
+\q1 \w That|strong="H2088"\w* is \w also|strong="H1571"\w* pointless and chasing after the \w wind|strong="H7307"\w*.
+\q1
+\v 5 \w The fool|strong="H3684"\w* \w folds|strong="H2263"\w* \w his hands|strong="H3027"\w* \add together instead of working\add*
+\q1 and \add ends up\add* \add ruining himself\add*.
+\q1
+\v 6 A \add small handful\add* of \w quietness|strong="H5183"\w* is \w better|strong="H2896"\w*
+\q1 than \add two very full handfuls of\add* \w work|strong="H5999"\w* and chasing after the \w wind|strong="H7307"\w*.
+\q1
+\v 7 \w Then I turned|strong="H7725"\w* \w and I saw|strong="H7200"\w* a pointless thing \add in this world\add*:
+\q1
+\v 8 \add Sometimes there’s a person living alone without \+w a child|strong="H1121"\+w* or \+w a relative|strong="H251"\+w*, who works hard without stopping\add*.
+\q1 \add However, \+w wealth|strong="H6239"\+w* doesn’t \+w satisfy|strong="H7646"\+w* them because they wonder why they’re \+w working|strong="H5999"\+w* so hard \+w and not|strong="H369"\+w* sitting down to enjoy their \+w good|strong="H2896"\+w* things\add*.
+\q1 \w That|strong="H2088"\w* \w also|strong="H1571"\w* is pointless, and it’s an unpleasant \w business|strong="H6045"\w*.
+\q1
+\v 9 \w Two|strong="H8147"\w* \add people\add* are \w better|strong="H2896"\w* \w than|strong="H4480"\w* \w one|strong="H259"\w*.
+\q1 because \add their \+w working|strong="H5999"\+w* together can give a \+w better|strong="H2896"\+w* result\add*.
+\q1
+\v 10 \add Yes,\add* if \w they fall|strong="H5307"\w*, \w one|strong="H259"\w* \add person\add* can help \w his companion|strong="H2270"\w* up,
+\q1 \add but it wouldn’t end so well\add* if \w one|strong="H259"\w* \add person\add* \w falls|strong="H5307"\w* \add alone\add*
+\q1 \w and there’s|strong="H369"\w* no \w second|strong="H8145"\w* \add person\add* to \add help them\add*.
+\q1
+\v 11 Similarly, \w if|strong="H518"\w* \w two|strong="H8147"\w* \add people\add* \w lie down|strong="H7901"\w* together, they can \add help each other\add* stay \w warm|strong="H2552"\w*,
+\q1 \add but\add* \w how|strong="H349"\w* can \w one|strong="H259"\w* \add person\add* stay \w warm|strong="H3179"\w* \add by themself\add*?
+\q1
+\v 12 \w And|strong="H518"\w* even \w if|strong="H518"\w* \w one|strong="H8630"\w* \add person\add* \w would|strong="H8630"\w* be easily \w overpowered|strong="H8630"\w*,
+\q1 \w two|strong="H8147"\w* \add people\add* could \w stand|strong="H5975"\w* against \add \+w an attacker|strong="H5048"\+w*\add*.
+\q1 A \w three-stranded|strong="H8027"\w* rope \w can’t|strong="H3808"\w* \w be|strong="H5423"\w* \add easily \+w broken|strong="H5423"\+w*\add*.
+\q1
+\v 13 A \w poor|strong="H4542"\w* \w but wise|strong="H2450"\w* \w youth|strong="H3206"\w* is \w better|strong="H2896"\w* \add off\add*
+\q1 than an \w old|strong="H2205"\w* \w but foolish|strong="H3684"\w* \w king|strong="H4428"\w* \w who|strong="H834"\w* \add \+w can’t|strong="H3808"\+w* accept\add* advice,
+\q1
+\v 14 \w because|strong="H3588"\w* \add \+w coming|strong="H3318"\+w* from a \+w family|strong="H1004"\+w* who’d spent time in \+w prison|strong="H631"\+w*\add*, he \add made it\add* \w to become king|strong="H4427"\w*—yet even \w in his kingdom|strong="H4438"\w* \w he was born|strong="H3205"\w* \w poor|strong="H7326"\w*.
+\q1
+\v 15 \w I saw|strong="H7200"\w* \w all|strong="H3605"\w* those \w walking around|strong="H1980"\w* \add in this world\add* \w with|strong="H5973"\w* the next \w child|strong="H3206"\w* \w who|strong="H834"\w* \w will|strong="H5975"\w* \add rule after\add* \w him|strong="H8478"\w*—
+\q1
+\v 16 \w there was|strong="H369"\w* no \w end|strong="H7093"\w* \w to all|strong="H3605"\w* \w the people|strong="H5971"\w* \add who’ve ruled \+w before them|strong="H6440"\+w*\add*.
+\q1 Even the ones who \add follow him \+w won’t|strong="H3808"\+w* speak kindly about\add* him,
+\q1 \w because|strong="H3588"\w* even \w that|strong="H2088"\w* is pointless and chasing after the \w wind|strong="H7307"\w*.
+\c 5
+\s1 Be careful of your words
+\p
+\v 1 \add Watch your step\add* when \w you go|strong="H3212"\w* \w to|strong="H413"\w* God’s \w house|strong="H1004"\w*.
+\q1 \add Going in\add* \w to listen|strong="H8085"\w* is better than \w fools|strong="H3684"\w* who offer \add \+w sacrifices|strong="H2077"\+w*\add*,
+\q1 \w because|strong="H3588"\w* \w they don’t|strong="H369"\w* \add \+w realise|strong="H3045"\+w*\add* that what they’re \w doing|strong="H6213"\w* \add there\add* is \w evil|strong="H7451"\w*.
+\q1
+\v 2 \w Don’t|strong="H408"\w* \add \+w speak|strong="H6310"\+w* out too quickly\add*,
+\q1 and \w don’t|strong="H408"\w* \w let|strong="H4116"\w* your \add emotions \+w rush|strong="H4116"\+w* to make you request something from\add* God,
+\q1 \w because|strong="H3588"\w* God is in the \w heavens|strong="H8064"\w*,
+\q1 \w but you’re|strong="H859"\w* \w on|strong="H5921"\w* \w the earth|strong="H776"\w*, \w so|strong="H3651"\w* \w let|strong="H1961"\w* \w your words|strong="H1697"\w* be \w few|strong="H4592"\w*.
+\q1
+\v 3 A \w dream|strong="H2472"\w* \add can lead to a lot of panic\add*,
+\q1 and \w a fool’s|strong="H3684"\w* \w voice|strong="H6963"\w* brings many \w words|strong="H1697"\w*.
+\q1
+\v 4 When you \add \+w promise something|strong="H5087"\+w*\add* \w to God|strong="H430"\w*,
+\q1 don’t \add put off \+w doing|strong="H408"\+w* what you promised\add*
+\q1 \w because|strong="H3588"\w* \add no one \+w likes|strong="H2656"\+w*\add* \w fools|strong="H3684"\w*.
+\q1 Whatever \w you promise|strong="H5087"\w*, do it!\x + \xo 5:4: \xt Psa 66:13-14.\x*
+\q1
+\v 5 It’s \w better|strong="H2896"\w* \w not|strong="H3808"\w* to \add make a promise\add*
+\q1 than to promise something \w and|strong="H3808"\w* then \w not|strong="H3808"\w* do it.
+\q1
+\v 6 \w Don’t|strong="H408"\w* \w allow|strong="H5414"\w* \w your mouth|strong="H6310"\w* \w to cause|strong="H2398"\w* your \add whole\add* \w body|strong="H1320"\w* \w to sin|strong="H2398"\w*,
+\q1 \w and don’t|strong="H408"\w* \w tell|strong="H559"\w* the \add temple\add* \w messenger|strong="H4397"\w* \w that|strong="H3588"\w* \w it|strong="H1931"\w* \w was|strong="H7107"\w* an unintentional sin.
+\q1 Why \add make God \+w angry|strong="H7107"\+w* by \+w what|strong="H4100"\+w* you \+w say|strong="H559"\+w*\add*
+\q1 \w and destroy|strong="H2254"\w* the \add good\add* \add things that you’ve done\add*?
+\q1
+\v 7 \add Yes, there’s\add* many \w dreams|strong="H2472"\w* \w and pointless|strong="H1892"\w* things and many \w words|strong="H1697"\w*—
+\q1 just \add \+w respect|strong="H3372"\+w* and strive to obey\add* God.
+\s1 Not/None purpose of wealth
+\p
+\v 8 \w If|strong="H518"\w* \w you see|strong="H7200"\w* the \w extortion of|strong="H6233"\w* the \w poor|strong="H7326"\w*
+\q1 and the \add perversion\add* of \w justice|strong="H4941"\w* \w and righteousness|strong="H6664"\w* in the \add \+w provinces|strong="H4082"\+w*\add*,
+\q1 \w don’t|strong="H408"\w* \w be amazed|strong="H8539"\w* about it \w because|strong="H3588"\w* a high \add official\add* is \w watching|strong="H8104"\w* over another \add official\add*,
+\q1 and higher \add ones\add* \add are watching\add* \w over them|strong="H5921"\w*.
+\q1
+\v 9 \add \+w Land|strong="H776"\+w* is an \+w advantage|strong="H3504"\+w* for everyone—the \+w king|strong="H4428"\+w* gets \+w served|strong="H5647"\+w* from the \+w countryside|strong="H7704"\+w*\add*.
+\q1
+\v 10 A person \w who loves|strong="H157"\w* \add \+w money|strong="H3701"\+w*\add* \w won’t|strong="H3808"\w* \w be satisfied|strong="H7646"\w* with \add it\add*,
+\q1 \w and anyone|strong="H4310"\w* who \w loves|strong="H157"\w* \w wealth|strong="H1995"\w* \add \+w won’t|strong="H3808"\+w* \+w be satisfied|strong="H7646"\+w*\add* with their \w income|strong="H8393"\w*.
+\q1 That’s \w also|strong="H1571"\w* pointless.
+\q1
+\v 11 When \add material\add* \w goods|strong="H2896"\w* \w increase|strong="H7235"\w*, people’s \w consumption|strong="H398"\w* \w increases|strong="H7235"\w*,
+\q1 \w and what|strong="H4100"\w* \w advantage|strong="H3788"\w* does the \w owner|strong="H1167"\w* get \add other than just feeding\add* \w his eyes|strong="H5869"\w*?
+\q1
+\v 12 \w The labourer|strong="H5647"\w* has a pleasant sleep, \w whether|strong="H518"\w* they’ve had a lot to \w eat|strong="H398"\w* or just \w a little|strong="H4592"\w*,
+\q1 \add but\add* the \add many investments\add* of the rich person \w don’t|strong="H369"\w* \w permit|strong="H3240"\w* them \w to sleep|strong="H3462"\w*.
+\q1
+\v 13 \w There’s|strong="H3426"\w* a \add sad contradiction\add* \w that I’ve seen|strong="H7200"\w* \add in this world\add*:
+\q1 \w wealth|strong="H6239"\w* \add \+w hoarded|strong="H8104"\+w* up\add* by its \add \+w owner|strong="H1167"\+w*, but working to destroy him\add*.
+\q1
+\v 14 Then \w that|strong="H1931"\w* \w wealth|strong="H6239"\w* \add \+w was lost|strong="H6"\+w* in a failed investment\add*
+\q1 and \add although\add* he \add had\add* \w a son|strong="H1121"\w*, he had nothing left \add to live on\add*.
+\q1
+\v 15 \add He was \+w naked|strong="H6174"\+w* when he was born and \+w he’ll|strong="H935"\+w* be naked when he \+w goes|strong="H3212"\+w* again\add*,
+\q1 and \add despite all his hard \+w work|strong="H5999"\+w*\add*, he \w won’t|strong="H3808"\w* \add be able to\add* \w take|strong="H3212"\w* any \add money with him\add*.\x + \xo 5:15: \xt Iyov 1:21; Psa 49:17; 1Tim 6:7.\x*
+\q1
+\v 16 \w This|strong="H2090"\w* is \w also|strong="H1571"\w* a sickening misfortune:
+\q1 He \w will leave|strong="H3212"\w* \add this world\add* just like he entered \add it\add*,
+\q1 \w and what|strong="H4100"\w* profit belongs to him \w who will work|strong="H5998"\w* hard for the \w wind|strong="H7307"\w*?
+\q1
+\v 17 What’s more, \w all|strong="H3605"\w* his \add life\add* \w he’ll eat|strong="H398"\w* \w in darkness|strong="H2822"\w*,
+\q1 and in a lot of distress, as well as \w sickness|strong="H2483"\w* \w and anger|strong="H7110"\w*.
+\q1
+\v 18 Listen, this is what I myself \w have|strong="H7200"\w* discovered \w to be|strong="H2896"\w* good:
+\q1 It’s good \add for a person\add* \w to eat|strong="H398"\w* \w and drink|strong="H8354"\w*
+\q1 \w and to see|strong="H7200"\w* benefit \w in all|strong="H3605"\w* the hard \w work|strong="H5999"\w* that they’ll do \add in this world\add*
+\q1 during \w the number of|strong="H4557"\w* \w the days of|strong="H3117"\w* their \w life|strong="H2416"\w* \w that|strong="H834"\w* God \w has given|strong="H5414"\w* \add that person\add*,
+\q1 \w because|strong="H3588"\w* that’s their allocation \add in life\add*.
+\q1
+\v 19 \w Also|strong="H1571"\w*, each \w person|strong="H120"\w* \w who’s|strong="H834"\w* been \w given|strong="H5414"\w* \w wealth|strong="H6239"\w* and possessions by God \w and has|strong="H7980"\w* been \w empowered|strong="H7980"\w*
+\q1 \w to eat|strong="H398"\w* \w from it|strong="H4480"\w*
+\q1 \w and to accept|strong="H5375"\w* their allocation \add in life\add*
+\q1 and to enjoy their hard \w work|strong="H5999"\w*:
+\q1 that’s \w a gift|strong="H4991"\w* from \w God|strong="H430"\w*.
+\q1
+\v 20 Those people \w don’t|strong="H3808"\w* retain a memory of each \w day|strong="H3117"\w* \add that passed\add*
+\q1 \w because|strong="H3588"\w* God \w keeps|strong="H6031"\w* them full of internal happiness.
+\c 6
+\p
+\v 1 \w There’s|strong="H3426"\w* a problem \add in this world\add*
+\q1 and \w it|strong="H1931"\w* \add troubles \+w people|strong="H120"\+w*\add*:
+\q2
+\v 2 God \w gives|strong="H5414"\w* \w wealth|strong="H6239"\w* and possessions and prestige to \w someone|strong="H376"\w*,
+\q1 \w and|strong="H369"\w* \add \+w that person|strong="H369"\+w*\add* \add has access to everything they \+w want|strong="H183"\+w*\add*,
+\q1 \w but|strong="H3808"\w* God doesn’t \add allow them to enjoy\add* \w it|strong="H4480"\w*—
+\q1 instead a \w foreigner|strong="H5237"\w* will \add get to enjoy\add* it.
+\q1 \w That’s|strong="H834"\w* \add totally\add* pointless, and \w it’s|strong="H1931"\w* \add senseless and unfair\add*.
+\q1
+\v 3 \w If|strong="H518"\w* a \w man|strong="H3967"\w* should \w father|strong="H3205"\w* a \w hundred children|strong="H3967"\w*
+\q1 and \w live|strong="H2421"\w* \w many|strong="H7227"\w* \w years|strong="H8141"\w* however \add long his life might be\add*,
+\q1 but \add he’s \+w not|strong="H3808"\+w* \+w satisfied|strong="H7646"\+w* in himself\add* by his \w prosperity|strong="H2896"\w*
+\q1 \w and|strong="H1571"\w* \add he doesn’t have anywhere to be \+w buried|strong="H6900"\+w*\add*,
+\q1 \add then \+w I’d say|strong="H559"\+w* that a \+w stillborn|strong="H5309"\+w* child would have \+w been better|strong="H2896"\+w* off \+w than him|strong="H4480"\+w*\add*,
+\q1
+\v 4 \w because|strong="H3588"\w* \add \+w that child|strong="H935"\+w*\add* \w came|strong="H935"\w* for no reason
+\q1 and \w it went|strong="H3212"\w* \w in darkness|strong="H2822"\w*, and \w its name|strong="H8034"\w* will \w be covered|strong="H3680"\w* in darkness.
+\q1
+\v 5 It \w didn’t|strong="H3808"\w* even \w see|strong="H7200"\w* the \w sun|strong="H8121"\w* or \w know|strong="H3045"\w* about it.
+\q1 \w It’ll|strong="H3045"\w* rest easier \w than that man|strong="H2088"\w* will.
+\q1
+\v 6 Even \w if|strong="H432"\w* \add \+w that man|strong="H2421"\+w*\add* \w lived|strong="H2421"\w* \w a thousand|strong="H505"\w* \w years|strong="H8141"\w* twice over,
+\q1 but \add never \+w saw|strong="H7200"\+w* \+w good|strong="H2896"\+w* in anything\add*,
+\q1 aren’t they \w both|strong="H6471"\w* \w going|strong="H1980"\w* \w to|strong="H413"\w* \add the same\add* \w place|strong="H4725"\w*?
+\b
+\q1
+\v 7 \w All of|strong="H3605"\w* \w humanity’s|strong="H120"\w* \w work|strong="H5999"\w* is for their \w mouth|strong="H6310"\w*,
+\q1 \add \+w but|strong="H1571"\+w* the inner cravings \+w are|strong="H4390"\+w* never \+w fulfilled|strong="H4390"\+w*\add*.
+\q1
+\v 8 \add So\add* \w what|strong="H4100"\w* \w advantage|strong="H3148"\w* does a wise \add person\add* have over a \w fool|strong="H3684"\w*?
+\q1 \add \+w What|strong="H4100"\+w* \+w advantage|strong="H3148"\+w*\add* does a poor \add person’s\add* \add \+w knowledge|strong="H3045"\+w*\add* give them over others?
+\q1
+\v 9 \add It’s better to enjoy what’s right there than to feed the imagination\add*.
+\q1 That’s \w also|strong="H1571"\w* pointless and chasing after the \w wind|strong="H7307"\w*.
+\q1
+\v 10 Everything that existed \w has|strong="H1961"\w* \w already|strong="H3528"\w* \w been named|strong="H7121"\w*.
+\q1 \w It’s known|strong="H3045"\w* \w what|strong="H4100"\w* \w humankind|strong="H120"\w* is
+\q1 \w and|strong="H3808"\w* that \add humans\add* \w can’t|strong="H3808"\w* \w dispute|strong="H1777"\w* \w with|strong="H5973"\w* the \add one\add* \w who’s stronger|strong="H8630"\w* \w than|strong="H4480"\w* them.
+\q1
+\v 11 \add Yes,\add* \w many|strong="H7235"\w* \w words|strong="H1697"\w* \add just\add* become more pointless.
+\q1 \w What|strong="H4100"\w* \w advantage|strong="H3148"\w* is that to anyone?
+\q1
+\v 12 \w Who|strong="H4310"\w* \w knows|strong="H3045"\w* \w what’s|strong="H4100"\w* \w good|strong="H2896"\w* for a \w person|strong="H120"\w*
+\q1 for those pointless days \w that|strong="H834"\w* he/she \w lives|strong="H2416"\w*?
+\q1 \w The days|strong="H3117"\w* pass by like a \w shadow|strong="H6738"\w*
+\q1 \add but\add* \w who|strong="H4310"\w* can \w tell|strong="H5046"\w* anyone \w what|strong="H4100"\w* \w will|strong="H1961"\w* happen to them next \add in this world\add*?
+\c 7
+\s1 The life
+\p
+\v 1 A \add good\add* \add \+w reputation|strong="H8034"\+w*\add* is better than expensive \w perfume|strong="H8081"\w*,\x + \xo 7:1: \xt Prv 22:1.\x*
+\q1 \w and the day|strong="H3117"\w* you \add \+w die|strong="H4194"\+w*\add* \add is more important\add* \w than the day of|strong="H3117"\w* \add your\add* \w birth|strong="H3205"\w*.
+\q1
+\v 2 \w It’s|strong="H1931"\w* \w better|strong="H2896"\w* \w to go|strong="H3212"\w* \w to|strong="H413"\w* \w a house|strong="H1004"\w* where there’s \w mourning|strong="H60"\w* than to \w a house|strong="H1004"\w* where there’s a party,
+\q1 \w because|strong="H834"\w* \add death\add* is \w the end of|strong="H5490"\w* each \w person|strong="H120"\w*,
+\q1 and \add those\add* still \w alive|strong="H2416"\w* should consider that in \add their\add* \add \+w hearts|strong="H3820"\+w*\add*.
+\q1
+\v 3 \w Laughter|strong="H7814"\w* is \w better|strong="H2896"\w* than \w grief|strong="H3708"\w*
+\q1 \w because|strong="H3588"\w* a \add serious \+w face|strong="H6440"\+w* means that the \+w mind|strong="H3820"\+w* \+w is|strong="H3190"\+w* working\add*.
+\q1
+\v 4 \w Wise people|strong="H2450"\w* \add do their thinking at a funeral\add*,
+\q1 \add whereas \+w foolish|strong="H3684"\+w* people prefer to spend time at a party\add*.
+\q1
+\v 5 It’s \w better|strong="H2896"\w* to accept a \w rebuke|strong="H1606"\w* from \w a wise|strong="H2450"\w* \add person\add*
+\q1 than to \w listen to|strong="H8085"\w* the \add \+w songs|strong="H7892"\+w*\add* from \w foolish|strong="H3684"\w* \add people\add*,
+\q1
+\v 6 \w because|strong="H3588"\w* \w the laughter of|strong="H7814"\w* a \w fool|strong="H3684"\w*
+\q1 is like the crackling of \add burning\add* \w thorn|strong="H5518"\w* \add twigs\add* \w under|strong="H8478"\w* a cooking \w pot|strong="H5518"\w*—
+\q1 that’s \w also|strong="H1571"\w* pointless.
+\q1
+\v 7 \w Oppression|strong="H6233"\w* drives \w a wise|strong="H2450"\w* \add person\add* insane,
+\q1 and \w a bribe|strong="H4979"\w* \w destroys|strong="H6"\w* a \add person’s morals\add*.
+\q1
+\v 8 \add Finishing something is \+w better|strong="H2896"\+w* than starting it\add*,
+\q1 \add and\add* \add being patient is \+w better|strong="H2896"\+w* than being \+w proud|strong="H1362"\+w*\add*.
+\q1
+\v 9 \w Don’t|strong="H408"\w* \w be|strong="H926"\w* quick \w to get angry|strong="H3707"\w*,\x + \xo 7:9: \xt Jam 1:19.\x*
+\q1 \w because|strong="H3588"\w* \w anger|strong="H3708"\w* \add belongs in a \+w fool’s|strong="H3684"\+w* toolbox\add*.
+\q1
+\v 10 \w Don’t|strong="H408"\w* \add \+w ask|strong="H559"\+w*\add*, “What \w was it|strong="H1961"\w* about the old \w days|strong="H3117"\w* that \w were|strong="H1961"\w* \w better|strong="H2896"\w* \w than these|strong="H428"\w*?”
+\q1 \w because|strong="H3588"\w* \add that question doesn’t display\add* \w wisdom|strong="H2451"\w*.
+\q1
+\v 11 \w Wisdom|strong="H2451"\w* is \w good|strong="H2896"\w* \add when you get\add* \w an inheritance|strong="H5159"\w*,
+\q1 and it’s \w an advantage|strong="H3148"\w* to \add those doing well\add*.
+\q1
+\v 12 \w Wisdom|strong="H2451"\w* can \w protect|strong="H6738"\w* us just like \add \+w money|strong="H3701"\+w*\add* can,
+\q1 \add but\add* the \w advantage of|strong="H3504"\w* \w knowledge|strong="H1847"\w* is that \w wisdom|strong="H2451"\w* \w preserves|strong="H2421"\w* \add the life of\add* its \add \+w owner|strong="H1167"\+w*\add*.
+\q1
+\v 13 Look at God’s \w work|strong="H4639"\w*:
+\q1 \w who|strong="H4310"\w* can \w straighten|strong="H8626"\w* what \w he’s|strong="H3201"\w* \w made|strong="H8626"\w* \w crooked|strong="H5791"\w*?
+\q1
+\v 14 \w Be|strong="H1961"\w* happy on a \w good|strong="H2896"\w* day,
+\q1 \add but\add* \w on a day of|strong="H3117"\w* problems, \w consider|strong="H7200"\w* \w this|strong="H2088"\w*:
+\q1 God \add \+w caused|strong="H1700"\+w* one, as well as the other\add*—
+\q1 \w humanity|strong="H120"\w* \w can’t|strong="H3808"\w* \w discover|strong="H4672"\w* \add what’s going to come next\add*.
+\p
+\v 15 \w I’ve seen|strong="H7200"\w* everything in my \w days of|strong="H3117"\w* pointlessness:
+\q1 \w There’s|strong="H3426"\w* \add \+w godly|strong="H6662"\+w*\add* \add people\add* \add \+w dying|strong="H6"\+w* despite doing everything \+w right|strong="H6664"\+w*\add*,
+\q1 \w and there are|strong="H3426"\w* \w wicked|strong="H7563"\w* \add people\add* \add living \+w long|strong="H748"\+w* lives doing\add* \w evil|strong="H7451"\w*.
+\q1
+\v 16 \w Don’t|strong="H408"\w* \w be|strong="H1961"\w* highly \w righteous|strong="H6662"\w* or overly \w wise|strong="H2449"\w*—
+\q1 Why \add go to the trouble of\add* \w destroying yourself|strong="H8074"\w*?
+\q1
+\v 17 \w Don’t|strong="H408"\w* \w be|strong="H7561"\w* very \w wicked|strong="H7561"\w* \w and don’t|strong="H408"\w* \w be|strong="H1961"\w* \w a fool|strong="H5530"\w*—
+\q1 why should \w you die|strong="H4191"\w* when it’s \w not|strong="H3808"\w* \w your time|strong="H6256"\w*?
+\q1
+\v 18 It’s \w good|strong="H2896"\w* to \w take hold|strong="H270"\w* of \add wisdom\add* \w and|strong="H1571"\w* \w don’t|strong="H408"\w* \w rest|strong="H3240"\w* from \add \+w doing what is right|strong="H3027"\+w*\add*,
+\q1 \w because|strong="H3588"\w* the godly person should continue with both of them.
+\q1
+\v 19 \w Wisdom|strong="H2451"\w* \w gives strength|strong="H5810"\w* to the wise—
+\q1 more than the \w ten|strong="H6235"\w* most powerful men in the \w city|strong="H5892"\w*.
+\q1
+\v 20 \add But yes,\add* \w there’s|strong="H369"\w* no person \w on the earth|strong="H776"\w* \w who’s|strong="H834"\w* \add truly good\add*,
+\q1 \add only\add* \w doing|strong="H6213"\w* what is \w right|strong="H2896"\w* \w and|strong="H3808"\w* never disobeying.
+\q1
+\v 21 \w Don’t|strong="H408"\w* \w give|strong="H5414"\w* your attention to everything \w that|strong="H834"\w* \w people|strong="H1696"\w* say,
+\q1 \add otherwise\add* you might \w hear|strong="H8085"\w* \w your servant|strong="H5650"\w* \add \+w speaking|strong="H1696"\+w* against\add* you,
+\q1
+\v 22 \w because|strong="H3588"\w* \w you|strong="H859"\w* \w know|strong="H3045"\w* how often \w you’ve belittled|strong="H7043"\w* \w others|strong="H312"\w* \add yourself\add*.
+\b
+\q1
+\v 23 \w I tested|strong="H5254"\w* \w all of|strong="H3605"\w* \w that|strong="H2090"\w* with \w wisdom|strong="H2451"\w*.
+\q1 \w I said|strong="H559"\w*, “\w Let me be wise|strong="H2449"\w*,” \w but|strong="H1931"\w* it \add eluded\add* \w me|strong="H4480"\w*.
+\q1
+\v 24 \add It seemed\add* \w far away|strong="H7350"\w*
+\q1 and deeper down than anyone can \w find|strong="H4672"\w*.
+\q1
+\v 25 I \add \+w changed|strong="H5437"\+w* my mind’s direction\add* to \add try to\add* \w learn|strong="H3045"\w* and explore—
+\q1 to \w search|strong="H1245"\w* for \w wisdom|strong="H2451"\w* and \add to understand how \+w things|strong="H2808"\+w* work\add*,
+\q1 and to \add \+w understand|strong="H3045"\+w* \+w the foolishness|strong="H5531"\+w* of \+w wickedness|strong="H7562"\+w* and how that leads to\add* \w madness|strong="H1947"\w*.
+\b
+\q1
+\v 26 \w I|strong="H589"\w* \add learnt that\add* a \w woman|strong="H802"\w* \w who|strong="H834"\w* \add takes advantage\add* of you \add leads to \+w more|strong="H4194"\+w* \+w bitterness|strong="H4751"\+w* \+w than death|strong="H4194"\+w* would \+w be|strong="H4685"\+w*\add*—
+\q1 \w her heart|strong="H3820"\w* is like a \add \+w net|strong="H2764"\+w*\add* and \w her hands|strong="H3027"\w* become \w chains|strong="H612"\w*.
+\q1 Any \add person that’s\add* \w good|strong="H2896"\w* in God’s \add eyes\add* would \w escape|strong="H4422"\w* \w from her|strong="H4480"\w*,
+\q1 \add but an ungodly person\add* would \add end up\add* \w captured|strong="H3920"\w* by her.
+\q1
+\v 27 The leader \w has discovered|strong="H4672"\w* \w that|strong="H2088"\w*—
+\q1 \add adding\add* \w one|strong="H259"\w* \w thing|strong="H2808"\w* to another to \add try to\add* \w find|strong="H4672"\w* \add an explanation for everything\add*.
+\q1
+\v 28 I continually \add \+w tried|strong="H1245"\+w* to learn more\add*, \w but|strong="H3808"\w* I \w didn’t|strong="H3808"\w* find it.
+\q1 \w I found|strong="H4672"\w* \w one|strong="H120"\w* \add special\add* \w man|strong="H259"\w* out \w of a thousand|strong="H505"\w*
+\q1 but I couldn’t \w find|strong="H4672"\w* one \add such\add* \w woman|strong="H802"\w* out of \w all of|strong="H3605"\w* them.
+\q1
+\v 29 \w This|strong="H2088"\w* is the \w only|strong="H905"\w* \add conclusion\add* \w I came|strong="H4672"\w* to:
+\q1 God \w made|strong="H6213"\w* \w humankind|strong="H120"\w* to \add do \+w good|strong="H3477"\+w*, \+w but|strong="H1992"\+w*\add* \add instead\add* \w they’ve come up|strong="H1245"\w* with \w many|strong="H7227"\w* \add other kinds of\add* \w schemes|strong="H2810"\w*.
+\c 8
+\p
+\v 1 \w Who’s|strong="H4310"\w* \w like the wise|strong="H2450"\w* \add person\add* \w and|strong="H4310"\w* \add understands what’s going on\add*?
+\q1 A person’s \w wisdom|strong="H2451"\w* \add \+w makes|strong="H215"\+w* their \+w face|strong="H6440"\+w* lighten up\add*
+\q1 and \add gives their \+w face|strong="H6440"\+w* a certain firmness\add*.
+\q1
+\v 2 Follow the \w king’s|strong="H4428"\w* orders
+\q1 because of your \w promise|strong="H7621"\w* to \w God|strong="H430"\w*.
+\q1
+\v 3 \w Don’t|strong="H408"\w* rush away from \add the king’s\add* presence
+\q1 \add or\add* \w take|strong="H3212"\w* a \w stand|strong="H5975"\w* on an \w evil|strong="H7451"\w* \w matter|strong="H1697"\w*
+\q1 \w because|strong="H3588"\w* whatever \w he wants|strong="H2654"\w* to do, \w he’ll do|strong="H6213"\w*.
+\q1
+\v 4 \w A king’s|strong="H4428"\w* \w word|strong="H1697"\w* is authoritative—
+\q1 \w who’ll|strong="H4310"\w* \w ask|strong="H559"\w* him \add what he thinks\add* \w he’s|strong="H559"\w* \w doing|strong="H6213"\w*?
+\q1
+\v 5 \add Those\add* who follow \add \+w commands|strong="H4687"\+w*\add* will \add stay out of trouble\add*,
+\q1 and a \w wise|strong="H2450"\w* \add person\add* \w will know|strong="H3045"\w* \add the right \+w time|strong="H6256"\+w* and place\add* for something
+\q1
+\v 6 \w because|strong="H3588"\w* \w there’s|strong="H3426"\w* a \w time|strong="H6256"\w* and a \add right way to do everything\add*,
+\q1 \add otherwise\add* \w humanity’s|strong="H120"\w* \w misery|strong="H7451"\w* will \w be|strong="H7227"\w* severe.
+\q1
+\v 7 No one \w knows|strong="H3045"\w* \add \+w what|strong="H4100"\+w* the future will bring\add*
+\q1 \add so\add* no one can \w tell|strong="H5046"\w* you \add what will happen\add* \add next\add*.
+\q1
+\v 8 \add Just as\add* no person \w has|strong="H7989"\w* control \w over|strong="H7307"\w* the \w wind|strong="H7307"\w* to be able to \w restrain|strong="H3607"\w* it,
+\q1 nor does \w anyone|strong="H120"\w* have authority over the \w day|strong="H3117"\w* of \add their\add* \w death|strong="H4194"\w*.
+\q1 \add Just as\add* no one can \w be|strong="H369"\w* \w discharged|strong="H4917"\w* in \add the middle of a\add* war,
+\q1 nor can \add being \+w wicked|strong="H7562"\+w*\add* \w rescue|strong="H4422"\w* \add you\add* \add from your situation\add*.
+\p
+\v 9 \w I saw|strong="H7200"\w* all that and applied my \add \+w mind|strong="H3820"\+w*\add* to \add \+w everything|strong="H3605"\+w* that happens in \+w this|strong="H2088"\+w* world\add*.
+\q1 \add \+w I saw|strong="H7200"\+w*\add* \w that|strong="H834"\w* sometimes \w a person|strong="H120"\w* can dominate \add someone else to that person’s detriment\add*.
+\q1
+\v 10 \w I’ve seen|strong="H7200"\w* \w wicked|strong="H7563"\w* \add people\add* \w being buried|strong="H6912"\w*—
+\q1 being \add carried\add* out from a \w sacred|strong="H6918"\w* \w place|strong="H4725"\w*,
+\q1 and \add what they’d done\add* there in the \w city|strong="H5892"\w* was \add just\add* \w forgotten|strong="H7911"\w*.
+\q1 That’s \w also|strong="H1571"\w* pointless.
+\q1
+\v 11 When an \w evil|strong="H7451"\w* activity \w isn’t|strong="H369"\w* \w quickly|strong="H4120"\w* condemned,
+\q1 then \w humanity|strong="H120"\w* will become totally determined to \w do|strong="H6213"\w* \w evil|strong="H7451"\w*.
+\q1
+\v 12 \add Even if\add* \add an ungodly person\add* \w does|strong="H6213"\w* some \w evil|strong="H7451"\w* thing \w a hundred times|strong="H3967"\w* \add over\add* and \add goes on to\add* live a \w long|strong="H748"\w* time,
+\q1 \w I|strong="H589"\w* \w know|strong="H3045"\w* \w that|strong="H834"\w* things \w will|strong="H1961"\w* go \w better|strong="H2896"\w* \add for those \+w who|strong="H834"\+w* \+w respect|strong="H3372"\+w* and obey\add* God.
+\q1
+\v 13 It won’t \w go|strong="H1961"\w* well for the \w wicked|strong="H7563"\w* \w and|strong="H3808"\w* \add what they do\add* \add won’t help them live longer\add*
+\q1 because they’ve shown no \w respect|strong="H3373"\w* for \w God’s|strong="H430"\w* \w presence|strong="H6440"\w*.
+\q1
+\v 14 \w There’s|strong="H3426"\w* something else strange \w that|strong="H834"\w* happens in \w this|strong="H2088"\w* \w world|strong="H776"\w*:
+\q1 when bad things \w happen|strong="H5060"\w* to godly \add people\add*
+\q1 \w and|strong="H3426"\w* when good things \w happen|strong="H5060"\w* to evil \w people|strong="H559"\w*.
+\q1 \w That’s also|strong="H1571"\w* hard to understand.
+\q1
+\v 15 \w Then I recommended|strong="H7623"\w* \w enjoyment|strong="H8057"\w*
+\q1 \w because|strong="H3588"\w* \w there’s|strong="H369"\w* nothing \w better|strong="H2896"\w* for a \w person|strong="H120"\w* \add in this world\add* than \w to eat|strong="H398"\w* \w and drink|strong="H8354"\w* and be cheery,
+\q1 \w then|strong="H1931"\w* \add that attitude\add* \w will|strong="H3867"\w* be with them as they \w work|strong="H5999"\w*
+\q1 \w during|strong="H5999"\w* \w the days of|strong="H3117"\w* their \w life|strong="H2416"\w* \w that|strong="H834"\w* God \w gives|strong="H5414"\w* them \add in this world\add*.
+\p
+\v 16 So when I \add \+w set|strong="H5414"\+w* \+w my mind|strong="H3820"\+w*\add* on gaining \w wisdom|strong="H2451"\w*
+\q1 and observing all \w the business|strong="H6045"\w* \w done|strong="H6213"\w* \w on|strong="H5921"\w* this \w earth|strong="H776"\w*,
+\q1 \w because|strong="H3588"\w* \w day|strong="H3117"\w* \w and night|strong="H3915"\w* there’s someone \w not|strong="H369"\w* \w sleeping|strong="H8142"\w*,
+\q1
+\v 17 \w and I saw|strong="H7200"\w* everything that God does—
+\q1 realising that humanity can’t \w discover|strong="H4672"\w* everything \w that’s|strong="H834"\w* \w done|strong="H6213"\w* \add \+w in|strong="H7945"\+w* this world\add*—
+\q1 they’ll \w try|strong="H1245"\w* to \w discover|strong="H4672"\w* it \w but|strong="H1571"\w* fail.
+\q1 Even \w if|strong="H518"\w* a \w wise|strong="H2450"\w* \add person\add* claimed \w to know|strong="H3045"\w*,
+\q1 they wouldn’t \w be able|strong="H3201"\w* \w to discover|strong="H4672"\w* it.
+\c 9
+\p
+\v 1 \add Indeed \+w I set|strong="H5414"\+w* \+w my mind|strong="H3820"\+w*\add* to examine \w all|strong="H3605"\w* \w this|strong="H2088"\w*
+\q1 and concluded \w that|strong="H834"\w* \w godly|strong="H6662"\w* \w and wise|strong="H2450"\w* \add people\add* and their work \w is in|strong="H3027"\w* God’s \add \+w hands|strong="H3027"\+w*\add*.
+\q1 Being \w loved|strong="H160"\w* or being \w hated|strong="H8135"\w*, \w humankind|strong="H120"\w* doesn’t \w know|strong="H3045"\w* what’s \w ahead of them|strong="H6440"\w*.
+\q1
+\v 2 We all have the same \w fate|strong="H4745"\w* whether \w godly|strong="H6662"\w* or \w wicked|strong="H7563"\w*,
+\q1 or \w good|strong="H2896"\w* or pure or \w impure|strong="H2931"\w*,
+\q1 whether you \w sacrifice|strong="H2076"\w* or \w not|strong="H369"\w*,
+\q1 or you’re good or disobedient,
+\q1 or you \add make a promise\add* or you’re \add the subject of\add* a promise.
+\q1
+\v 3 There’s \w evil|strong="H7451"\w* in everything \w that’s|strong="H834"\w* \w done|strong="H6213"\w* \add in \+w this|strong="H2088"\+w* world\add*:
+\q1 that same \add final event\add* \w for|strong="H3588"\w* \w everyone|strong="H3605"\w*.
+\q1 Yes, \w humankind’s|strong="H120"\w* minds \w are full|strong="H4390"\w* of \w evil|strong="H7451"\w* \w and madness|strong="H1947"\w* \w during their|strong="H3824"\w* \w lifetimes|strong="H2416"\w*,
+\q1 \w and after|strong="H310"\w* that \add they join\add* \w the dead|strong="H4191"\w*.
+\q1
+\v 4 \add \+w Anyone|strong="H834"\+w*\add* \w who’s|strong="H834"\w* \w joined|strong="H977"\w* \w to|strong="H413"\w* \w the living|strong="H2416"\w* has \w hope|strong="H986"\w*,
+\q1 \w because|strong="H3588"\w* \w a dog|strong="H3611"\w* that’s \w alive|strong="H2416"\w* is \w better|strong="H2896"\w* \w than|strong="H4480"\w* a \w lion|strong="H738"\w* that’s \w dead|strong="H4191"\w*,
+\q1
+\v 5 \w because|strong="H3588"\w* \w the living|strong="H2416"\w* \w know|strong="H3045"\w* that \add \+w we’ll|strong="H4191"\+w*\add* \w die|strong="H4191"\w*
+\q1 \add but\add* \w the dead|strong="H4191"\w* \w don’t|strong="H369"\w* \w know|strong="H3045"\w* \w anything|strong="H3972"\w*
+\q1 \w and|strong="H369"\w* have no further \w reward|strong="H7939"\w* \w because|strong="H3588"\w* \w their memory|strong="H2143"\w* \w is forgotten|strong="H7911"\w*.
+\q1
+\v 6 \w Their love|strong="H160"\w* and \w hatred|strong="H8135"\w* and their \w envy|strong="H7068"\w* will have \w already|strong="H3528"\w* \w perished|strong="H6"\w*,
+\q1 and they no longer have \w a part|strong="H2506"\w* in everything \w that’s|strong="H834"\w* \w done|strong="H6213"\w* \add in this world\add*.
+\q1
+\v 7 \add So\add* \w go|strong="H3212"\w* and enjoy \w eating|strong="H398"\w* \w your food|strong="H3899"\w* \w and drinking|strong="H8354"\w* \w your wine|strong="H3196"\w*
+\q1 \w because|strong="H3588"\w* God has \w already|strong="H3528"\w* approved \add what you’ve been doing\add*.
+\q1
+\v 8 Always \w let|strong="H1961"\w* \w your clothes|strong="H899"\w* be \add clean and\add* \w white|strong="H3836"\w*,
+\q1 and \w don’t|strong="H408"\w* \add spare the use of lotion\add* on \w your head|strong="H7218"\w*.
+\q1
+\v 9 \add \+w Live|strong="H2416"\+w*\add* together \w with|strong="H5973"\w* the \w wife|strong="H802"\w* that \w you love|strong="H157"\w*
+\q1 for \w all|strong="H3605"\w* the length of your pointless life \w that|strong="H834"\w* you’re \w given|strong="H5414"\w* \add in this world\add*,
+\q1 \w because|strong="H3588"\w* that’s your allocation in your \w life|strong="H2416"\w*
+\q1 and in the \w work|strong="H5999"\w* \w that|strong="H834"\w* \w you’re|strong="H859"\w* doing \add in this world\add*.
+\q1
+\v 10 Everything \w that|strong="H834"\w* you \w find|strong="H4672"\w* to \w do|strong="H6213"\w*, \w do|strong="H6213"\w* it \add well\add*,
+\q1 \w because|strong="H3588"\w* in \add the grave\add* \w where|strong="H834"\w* \w you’ll|strong="H859"\w* \w be going|strong="H1980"\w*,
+\q1 \w there’s|strong="H369"\w* no \w work|strong="H4639"\w* or \w planning|strong="H2808"\w* or \w knowledge|strong="H1847"\w* or \w wisdom|strong="H2451"\w*.
+\b
+\q1
+\v 11 I again \w saw|strong="H7200"\w* \add in this world\add*
+\q1 \w that|strong="H3588"\w* the fastest \add ones\add* \w don’t|strong="H3808"\w* \add always\add* win \w the race|strong="H4793"\w*,
+\q1 the most powerful \add side\add* doesn’t \add always\add* win the war,
+\q1 wise \add people\add* \w don’t|strong="H3808"\w* \add always\add* have enough to eat,
+\q1 intelligent \add people\add* \w don’t|strong="H3808"\w* \add always\add* get \w wealthy|strong="H6239"\w*,
+\q1 \w and|strong="H1571"\w* people with \w understanding|strong="H995"\w* \w don’t|strong="H3808"\w* \add always\add* win \w favour|strong="H2580"\w*,
+\q1 \w because|strong="H3588"\w* \w chance|strong="H6294"\w* and timing affects \w them all|strong="H3605"\w*.
+\q1
+\v 12 \add You see,\add* \w humanity|strong="H120"\w* doesn’t \w know|strong="H3045"\w* \add when their \+w time|strong="H6256"\+w* is \+w about|strong="H6256"\+w* to be up\add*:
+\q1 \add just\add* like a \w fish|strong="H1709"\w* getting \w caught|strong="H270"\w* in a deadly \w net|strong="H4685"\w*,
+\q1 or \w birds|strong="H6833"\w* that get \w caught|strong="H270"\w* in a \w trap|strong="H6341"\w*,
+\q1 \add so too\add* \w people|strong="H120"\w* can get caught out when trouble \w suddenly|strong="H6597"\w* hits them.
+\s1 Wisdom is better than stupidity
+\p
+\v 13 I \w also|strong="H1571"\w* \w saw|strong="H7200"\w* \w this|strong="H2090"\w* \add about\add* \w wisdom|strong="H2451"\w* \add in this world\add*
+\q1 and found \w it|strong="H1931"\w* \w powerful|strong="H1419"\w*:
+\v 14 There was a \w small|strong="H6996"\w* \add walled\add* \w city|strong="H5892"\w* with \add not so many inhabitants\add* and a powerful \w king|strong="H4428"\w* \add decided to\add* attack \w it|strong="H413"\w* \add so he\add* \w surrounded|strong="H5437"\w* \w it|strong="H853"\w* \w and built|strong="H1129"\w* large \w siege|strong="H4685"\w* ramps against \add the walls\add*.
+\v 15 There was a poor man in \add the city\add* who was \w wise|strong="H2450"\w* and used \w his wisdom|strong="H2451"\w* to \w save|strong="H4422"\w* it \add from that king\add*, \add but \+w the people|strong="H376"\+w* soon\add* \add forgot\add* \add \+w about|strong="H2451"\+w*\add* \w that|strong="H1931"\w* poor man.
+\v 16 \add So I concluded\add* that wisdom is \w better|strong="H2896"\w* \w than strength|strong="H1369"\w* and yet \w the poor|strong="H4542"\w* person’s wisdom \add wasn’t appreciated and his \+w words|strong="H1697"\+w* \+w were|strong="H8085"\+w* soon forgotten\add*.
+\q1
+\v 17 The \w words of|strong="H1697"\w* \w wise|strong="H2450"\w* \add people\add* are \add \+w quietly|strong="H5183"\+w*\add* heeded—
+\q1 \w more than|strong="H2201"\w* those of \w a ruler|strong="H4910"\w* \w shouting|strong="H2201"\w* at a \add bunch of\add* \w fools|strong="H3684"\w*.
+\q1
+\v 18 It’s better to \w be|strong="H2896"\w* \w wise|strong="H2451"\w* than to have many \w weapons|strong="H3627"\w*,
+\q1 \add but\add* \w one|strong="H259"\w* disobedient person \w will destroy|strong="H6"\w* a lot of \w good|strong="H2896"\w*.
+\c 10
+\p
+\v 1 Dead \w flies|strong="H2070"\w* \w make|strong="H887"\w* \w a perfumer’s|strong="H7543"\w* \add product\add* \w stink|strong="H887"\w*.
+\q1 \add Similarly\add*, \w a little|strong="H4592"\w* \w foolishness|strong="H5531"\w* can ruin \add all\add* \add your\add* \w wisdom|strong="H2451"\w* or \w honour|strong="H3519"\w*.
+\q1
+\v 2 \w A wise|strong="H2450"\w* person’s \add thoughts\add* lead to \add protection\add*,
+\q1 \add but\add* \w a fool’s|strong="H3684"\w* \add thoughts\add* lead to \add vulnerability\add*
+\q1
+\v 3 \w and|strong="H1571"\w* while they’re \w walking|strong="H1980"\w* along the \w road|strong="H1870"\w*,
+\q1 \add the fool\add* \w lacks|strong="H2638"\w* \add common\add* sense
+\q1 and \w everyone|strong="H3605"\w* \add is aware of what \+w a fool|strong="H5530"\+w* they are\add*.
+\q1
+\v 4 \w If|strong="H518"\w* a \w ruler|strong="H4910"\w* \add gets upset with\add* \w you|strong="H5921"\w*, \w don’t|strong="H408"\w* quit \w your position|strong="H4725"\w*,
+\q1 \w because|strong="H3588"\w* calmness \w will|strong="H3240"\w* \add smooth over \+w large|strong="H1419"\+w* offenses\add*.
+\q1
+\v 5 \w I saw|strong="H7200"\w* \add another\add* \add misfortune in this world\add*:
+\q1 where \w an error|strong="H7684"\w* happened in \w front|strong="H6440"\w* of a \w ruler|strong="H7989"\w*.
+\q1
+\v 6 \w Foolishness|strong="H5529"\w* can happen even in high positions,
+\q1 \w and wealthy|strong="H6223"\w* \add people\add* can be in low positions.
+\q1
+\v 7 \w I’ve seen|strong="H7200"\w* \w slaves|strong="H5650"\w* riding \w horses|strong="H5483"\w*
+\q1 \w and princes|strong="H8269"\w* \w walking|strong="H1980"\w* \w on|strong="H5921"\w* \w the ground|strong="H776"\w* \w like slaves|strong="H5650"\w*.
+\q1
+\v 8 A person \w who digs|strong="H2658"\w* \w a pit|strong="H1475"\w* can \w fall|strong="H5307"\w* into it,\x + \xo 10:8: \xt Psa 7:15; Prv 26:27.\x*
+\q1 and \add an attacker who\add* \w breaks through|strong="H6555"\w* \w a wall|strong="H1447"\w* gets \w bitten|strong="H5391"\w* by \w a snake|strong="H5175"\w*.
+\q1
+\v 9 A person who pulls out \w rocks|strong="H68"\w* might \w be hurt|strong="H6087"\w* by them.
+\q1 \w Someone who splits|strong="H1234"\w* \w wood|strong="H6086"\w* might get injured by it.
+\q1
+\v 10 \w If|strong="H518"\w* \add your\add* \w iron axe|strong="H1270"\w* head gets \w blunt|strong="H6949"\w* \w and|strong="H1931"\w* \add the owner\add* doesn’t \w sharpen|strong="H7043"\w* it,
+\q1 then he has to use lots of \w strength|strong="H2428"\w*,
+\q1 \add so use \+w wisdom|strong="H2451"\+w* if you want \+w to succeed|strong="H3787"\+w*\add*.
+\q1
+\v 11 \w If|strong="H518"\w* a snake \w bites|strong="H5391"\w* before \w it’s|strong="H5391"\w* \w charmed|strong="H3908"\w*,
+\q1 \w the snake|strong="H5175"\w* charmer \add \+w won’t|strong="H3808"\+w* \+w be|strong="H369"\+w* able to charge\add* \add for the show\add*.
+\q1
+\v 12 \w A wise|strong="H2450"\w* person’s \w words|strong="H1697"\w* earn them \w favour|strong="H2580"\w*,
+\q1 but \w a fool’s|strong="H3684"\w* \w lips|strong="H8193"\w* destroy him—
+\q1
+\v 13 \add as soon as he opens \+w his mouth|strong="H6310"\+w*, \+w foolishness|strong="H5531"\+w* comes out\add*,
+\q1 \w and the end of|strong="H319"\w* his chatter is \w wicked|strong="H7451"\w* \w madness|strong="H1948"\w*.
+\q1
+\v 14 \w Then the fool|strong="H5530"\w* \add continues again with more nonsense\add*.
+\b
+\q1 No one \w knows|strong="H3045"\w* \w what|strong="H4100"\w* will happen \add next\add*.
+\q1 \w Who|strong="H4310"\w* can \w tell|strong="H5046"\w* \add you\add* what \add will happen in the future\add*?
+\q1
+\v 15 A \w foolish|strong="H3684"\w* person’s \w work|strong="H5999"\w* \w wears him|strong="H3021"\w* out,
+\q1 because he doesn’t \w know|strong="H3045"\w* how to get \w to|strong="H413"\w* \w a city|strong="H5892"\w*.
+\q1
+\v 16 \add A \+w country|strong="H776"\+w* won’t end well\add*
+\q1 if its \w king|strong="H4428"\w* is \w young|strong="H5288"\w* and its \w princes|strong="H8269"\w* feast in the \w morning|strong="H1242"\w*.
+\q1
+\v 17 \add A \+w country|strong="H776"\+w* is \+w blessed|strong="H835"\+w* if its \+w king|strong="H4428"\+w* comes from a \+w noble|strong="H2715"\+w* family\add*
+\q1 and its \w princes|strong="H8269"\w* \w eat|strong="H398"\w* \add and drink\add* \w for strength|strong="H1369"\w* \w and not|strong="H3808"\w* for \add \+w drunkenness|strong="H8358"\+w*\add*.
+\q1
+\v 18 With \add a lazy owner\add*, \w the roof|strong="H4746"\w* beams will sag.
+\q1 Idle \w hands|strong="H3027"\w* \add will result in a leaky \+w house|strong="H1004"\+w*\add*.
+\q1
+\v 19 \add There’s \+w laughter|strong="H7814"\+w* around the meal table\add*,
+\q1 \w wine|strong="H3196"\w* \w makes|strong="H8055"\w* \w people|strong="H6213"\w* \w glad|strong="H8055"\w*,
+\q1 \w and money|strong="H3701"\w* is the \w answer|strong="H6030"\w* to \w everything|strong="H3605"\w*.
+\q1
+\v 20 \w Don’t|strong="H408"\w* \w curse|strong="H7043"\w* the \w king|strong="H4428"\w* even in your \w mind|strong="H4093"\w*,
+\q1 and \w don’t|strong="H408"\w* \w curse|strong="H7043"\w* the \w rich|strong="H6223"\w* even in your \w bedroom|strong="H2315"\w*,
+\q1 \w because|strong="H3588"\w* a \add little \+w birdie|strong="H5775"\+w*\add* \w will carry|strong="H3212"\w* \add your words\add*
+\q1 and some \add feathered critter\add* \w will|strong="H5046"\w* pass on \add what you said\add*.
+\c 11
+\s1 The to do of wise
+\p
+\v 1 Throw \w your bread|strong="H3899"\w* \add out\add* onto \w the waters|strong="H4325"\w*
+\q1 \w because|strong="H3588"\w* \w you’ll find it|strong="H4672"\w* \add again\add* in several \w days|strong="H3117"\w*.
+\q1
+\v 2 \add \+w Share|strong="H2506"\+w* it around\add* \w seven|strong="H7651"\w* or \w eight|strong="H8083"\w* \add others\add*
+\q1 \w because|strong="H3588"\w* you \w don’t|strong="H3808"\w* \w know|strong="H3045"\w* \w when|strong="H1571"\w* a \w calamity|strong="H7451"\w* \w will|strong="H1961"\w* hit \add your area\add*.
+\q1
+\v 3 \w If|strong="H518"\w* \w the clouds|strong="H5645"\w* \w are filled|strong="H4390"\w* with \w rain|strong="H1653"\w*, \w they’ll pour|strong="H7324"\w* it \w out|strong="H7324"\w*,
+\q1 \w and if|strong="H518"\w* \w a tree|strong="H6086"\w* \w falls|strong="H5307"\w* to the \w north|strong="H6828"\w* or the \w south|strong="H1864"\w*,
+\q1 \w wherever it falls|strong="H5307"\w*, that’s \w where|strong="H5307"\w* \w it’ll|strong="H1933"\w* be.
+\q1
+\v 4 A person who \add worries \+w about|strong="H8104"\+w*\add* the \w wind|strong="H7307"\w*,
+\q2 \w won’t|strong="H3808"\w* \w sow|strong="H2232"\w* \add any seed\add*,
+\q1 \w and someone who|strong="H7200"\w* \add keeps\add* \w looking|strong="H7200"\w* at the \w clouds|strong="H5645"\w*,
+\q2 \w will|strong="H7114"\w* never \w harvest|strong="H7114"\w* \add their crop\add*.
+\q1
+\v 5 \w Just as|strong="H834"\w* \w you|strong="H369"\w* don’t \w know|strong="H3045"\w* \add how the \+w winds|strong="H7307"\+w* \+w work|strong="H4639"\+w*\add*,
+\q1 \add or how\add* the \w bones|strong="H6106"\w* get into a pregnant woman’s \w womb|strong="H990"\w*,
+\q1 nor do \w you know|strong="H3045"\w* how God does \w everything|strong="H3605"\w* \w that|strong="H834"\w* he does.
+\q1
+\v 6 \w Sow|strong="H2232"\w* \w your seed|strong="H2233"\w* in the \w morning|strong="H1242"\w*
+\q2 and don’t stop planting until the \w evening|strong="H6153"\w*,
+\q1 \w because|strong="H3588"\w* \w you|strong="H369"\w* don’t \w know|strong="H3045"\w* which \add areas\add* \w will|strong="H3787"\w* grow well,
+\q1 or whether it will all \add \+w succeed|strong="H3787"\+w*\add* equally.
+\b
+\q1
+\v 7 \w Light|strong="H216"\w* is \w sweet|strong="H4966"\w*
+\q2 and it’s \w good|strong="H2896"\w* for \add your\add* \w eyes|strong="H5869"\w* \w to see|strong="H7200"\w* \w the sun|strong="H8121"\w*.
+\q1
+\v 8 Even if a \w person|strong="H120"\w* \w lives|strong="H2421"\w* for many \w years|strong="H8141"\w*,
+\q1 they \w should take pleasure|strong="H8055"\w* \w in all of them|strong="H3605"\w*,
+\q1 \add but\add* \w remember|strong="H2142"\w* the \add \+w dark|strong="H2822"\+w*\add* \w days|strong="H3117"\w*
+\q1 \w because|strong="H3588"\w* everything that happens is pointless.
+\s1 Advice to young people
+\p
+\v 9 \w Young|strong="H970"\w* \add \+w people|strong="H970"\+w*\add*, enjoy \add being \+w young|strong="H3208"\+w* and strong\add*
+\q1 and stay cheerful \w during|strong="H3117"\w* \add that \+w youthful|strong="H979"\+w* stage\add*.
+\q1 \w Follow|strong="H1980"\w* your \add ambitions\add* and your \add desires\add*
+\q1 \add but\add* be \w aware|strong="H3045"\w* \w that|strong="H3588"\w* God \add \+w will|strong="H935"\+w* \+w judge|strong="H4941"\+w*\add* \w you concerning|strong="H935"\w* \w all|strong="H3605"\w* \w those|strong="H428"\w* \add things\add*.
+\b
+\q1
+\v 10 \add Don’t allow yourself to be controlled by anger\add*
+\q1 and keep your \w body|strong="H1320"\w* \w away|strong="H5674"\w* from \w evil|strong="H7451"\w*,
+\q1 \w because|strong="H3588"\w* \w youth|strong="H3208"\w* and \add good looks\add* are a vapour \add that passes\add*.
+\c 12
+\p
+\v 1 \add \+w Think about|strong="H2142"\+w*\add* \w your creator|strong="H1254"\w* \add while you’re still \+w young|strong="H979"\+w*\add*,
+\q1 before \add troubling times\add* \w come|strong="H935"\w*
+\q1 and the \w years|strong="H8141"\w* \w arrive|strong="H5060"\w* when \w you’ll say|strong="H559"\w* \w that|strong="H834"\w* you no longer \add find\add* \w pleasure|strong="H2656"\w* in them.
+\q1
+\v 2 \add Yes,\add* before \w the sun|strong="H8121"\w* \w and the light|strong="H216"\w*, \w and the moon|strong="H3394"\w* \w and the stars|strong="H3556"\w* \add seem\add* \w darker|strong="H2821"\w*,
+\q1 and \w the clouds|strong="H5645"\w* \w return|strong="H7725"\w* \w after|strong="H310"\w* \w the rain|strong="H1653"\w*.
+\q1
+\v 3 That \w day|strong="H3117"\w* when the \w guards|strong="H8104"\w* of \w the house|strong="H1004"\w* \w will|strong="H5791"\w* \w get|strong="H4591"\w* the \w trembles|strong="H2111"\w*
+\q1 and the \add \+w strong|strong="H2428"\+w*\add* \w men|strong="H376"\w* will be \w bent|strong="H5791"\w* over,
+\q1 and the \add women\add* \w grinding|strong="H2912"\w* \add grain\add* \w will stop|strong="H988"\w* \w because|strong="H3588"\w* there’s only a \w few|strong="H4591"\w* of them \add left\add*,
+\q1 and the \add women\add* \w looking|strong="H7200"\w* out the \w windows|strong="H699"\w* will no longer see clearly.\f + \fr 12:3 \ft This may also be referring to the failing body, e.g., the guards being the arms, the stooping being the legs, the grinders being few would refer to the teeth, and the windows might refer to the eyes.\f*
+\q1
+\v 4 Then the \w doors|strong="H1817"\w* in the \w street|strong="H7784"\w* \w will be shut|strong="H5462"\w*
+\q1 so that \w the grinding|strong="H2913"\w* that \add gets louder\add* with the first birdsong will be \add barely heard\add*
+\q1 and \w all|strong="H3605"\w* \w the girls|strong="H1323"\w* \w singing|strong="H7892"\w* will be \add quietened\add*.
+\q1
+\v 5 The \w people will|strong="H3372"\w* \w also|strong="H1571"\w* become \w afraid|strong="H3372"\w* of \w heights|strong="H1364"\w*
+\q1 and the \w road|strong="H1870"\w* will have \add its\add* \w terrors|strong="H2849"\w*.
+\q1 \w The almond|strong="H8247"\w* \add \+w trees|strong="H8247"\+w*\add* \w will blossom|strong="H5006"\w*
+\q1 and the locusts \w will drag|strong="H5445"\w* themselves \w along|strong="H5445"\w*.
+\q1 Normal desires \w will|strong="H6565"\w* be lost
+\q1 \w because|strong="H3588"\w* you’ll \w be|strong="H1980"\w* heading for your \add \+w eternal|strong="H5769"\+w*\add* home
+\q1 and the \w mourners|strong="H5594"\w* \w will|strong="H5437"\w* be in the \add \+w streets|strong="H7784"\+w*\add*.
+\q1
+\v 6 \add Think about God\add* before \w the silver|strong="H3701"\w* \w cord|strong="H2256"\w* gets broken
+\q1 and the \w golden|strong="H2091"\w* \w bowl|strong="H1543"\w* \w breaks|strong="H7665"\w*,
+\q1 the pitcher shatters \w at|strong="H5921"\w* the \w well|strong="H953"\w*
+\q1 and \w the wheel|strong="H1534"\w* \w is crushed|strong="H7533"\w* at the cistern,
+\q1
+\v 7 \w the dust|strong="H6083"\w* \w returns|strong="H7725"\w* \w to|strong="H5921"\w* \w the earth|strong="H776"\w* \w as it was|strong="H1961"\w*
+\q1 \w and the spirit|strong="H7307"\w* \w returns|strong="H7725"\w* \w to|strong="H413"\w* God \w who|strong="H834"\w* \w gave it|strong="H5414"\w*.
+\q1
+\v 8 “\add Nothing but a puff of air\add*,” \w says|strong="H559"\w* the leader. “\w Everything|strong="H3605"\w* is \w pointless|strong="H1892"\w*.”
+\s1 Conclusion
+\p
+\v 9 Besides the fact that the leader \w was|strong="H1961"\w* \w wise|strong="H2450"\w*, he still \w taught|strong="H3925"\w* \w the people|strong="H5971"\w* \w knowledge|strong="H1847"\w*, and he \w searched|strong="H2713"\w* and evaluated. He \add \+w arranged|strong="H8626"\+w* and edited\add* \w many|strong="H7235"\w* \w proverbs|strong="H4912"\w*.
+\v 10 The leader \w searched|strong="H1245"\w* for \w pleasing|strong="H2656"\w* \w words|strong="H1697"\w*, \w and wrote|strong="H3789"\w* down many \w truthful|strong="H571"\w* \w words|strong="H1697"\w* \add that would lead to\add* godliness.
+\q1
+\v 11 The \w words of|strong="H1697"\w* \w wise|strong="H2450"\w* \add people\add* \add can \+w prod|strong="H1861"\+w*\add* \add others along\add*,
+\q1 and they’re \w like nails|strong="H4930"\w* holding things \w firm|strong="H5193"\w*.
+\q1 \w They’re|strong="H5414"\w* \add all\add* \w given|strong="H5414"\w* by \w one|strong="H259"\w* \w shepherd|strong="H7462"\w*.
+\q1
+\v 12 \w My son|strong="H1121"\w*, \w be|strong="H2094"\w* careful of anything in addition to these,
+\q1 because \w there’s|strong="H369"\w* no \w end|strong="H7093"\w* to producing \w books|strong="H5612"\w*
+\q1 and \add too \+w much|strong="H7235"\+w* \+w study|strong="H3854"\+w* wears you out\add*.
+\q1
+\v 13 \add So after \+w listening|strong="H8085"\+w* to \+w everything|strong="H3605"\+w*, here’s the final \+w conclusion|strong="H5490"\+w*\add*:
+\q1 \add \+w Respect|strong="H3372"\+w* God and strive to follow him\add* and obey \w his commands|strong="H4687"\w*,
+\q1 \w because|strong="H3588"\w* that’s \w humanity’s|strong="H120"\w* \w whole|strong="H3605"\w* \add duty\add*.
+\q1
+\v 14 \add Yes,\add* God \w will|strong="H935"\w* \add \+w judge|strong="H4941"\+w* \+w everything|strong="H3605"\+w* we do\add*
+\q1 \add \+w including|strong="H518"\+w* everything that’s been\add* \w hidden|strong="H5956"\w*
+\q1 \w whether|strong="H518"\w* \w good|strong="H2896"\w* or bad.
