@@ -8,11 +8,11 @@
   "transliteration": {
     "package": "bible-transliterations",
     "version": "0.8.0",
-    "implementation_sha256": "ee84ce620135a07347554bc630467d9d02db51b5fc1756bf7cebb4b3f0cfff5a"
+    "implementation_sha256": "51ce98d0328914c5ce243438033611f9e9a6eff60577c93c4ed6ff51de2f0274"
   },
   "spelling": {
     "editor": "ScriptedBibleEditor",
-    "editor_sha256": "153005a3716889bf808d66196e3dc3f0558144c007a90c7646c71b0b5580e7db",
+    "editor_sha256": "eed2a0e537b0decb6395b9e8139a0579adccf363ffea7e3ad83411199d93b3ca",
     "control_sha256": "6ab8dfa7e83725e8f9dbc873bd0442344c349b43159126d77100650df592a0f5",
     "table": "changeFromUSSpelling.commandTable.tsv",
     "table_sha256": "4499486a013cc0c8dbb8a4d9ceef2163a66ebe3e02097efd7909442334c43535",

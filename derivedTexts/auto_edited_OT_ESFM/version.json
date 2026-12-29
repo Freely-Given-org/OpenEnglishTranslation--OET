@@ -5,7 +5,7 @@
   "version": "v0.2.0",
   "version_policy": "manual release; independent of the content fingerprint",
   "content": {
-    "sha256": "0369a347df2e9f871f28790b04c368eb14c3ba5eba7e2f9fe2be498cf8d1bff3",
+    "sha256": "8a980d7fd4c545343a3f4d2d3b3faf9eb9b7a52353e7f6432fedc5542bd49519",
     "files": {
       "OET-LV_AMO.ESFM": "bc4955cf0d4d96be70f43c5ecada3a6a045130cdac24c46d03c8f266a14f8698",
       "OET-LV_CH1.ESFM": "a90e3e0aeb14c03949a271add3ff4c3f533d4755305a8f5e31b31017975d7737",
@@ -40,7 +40,7 @@
       "OET-LV_OBA.ESFM": "04360de57e54ddb8617a3a34618a62922b008a53eb3b97bec935eb7ec00cc4af",
       "OET-LV_OT_lemma_table.tsv": "c1584a0784bdc4f1775680d695467185eda4085f4be2ece9ddc1f5a89367aaff",
       "OET-LV_OT_morpheme_table.tsv": "fbb546eda27fd09167f899c93915a8fff8fd414bca3a76ae1c1922e504828269",
-      "OET-LV_OT_word_table.tsv": "b49cd0d890552494d99447e56d355b576c1f2279fc60b6c35703be09b910dce3",
+      "OET-LV_OT_word_table.tsv": "1d5f24dcc590c4249b3dcfe817eb65d88f8f7287d6ab6db9a7d0a20a7468859f",
       "OET-LV_PRO.ESFM": "155a52b80b510746debc43e5d4622f968e5813fb6c7dc49eace9dadb9317e9f2",
       "OET-LV_PSA.ESFM": "27328b0166c8393a1840b9493ac55ef4700122d76e120cf4234ff240e69446a2",
       "OET-LV_RUT.ESFM": "103955e5c4956e9d0613b995aeba07885891f4ba8c534f75e8a234443b04aa69",
@@ -125,7 +125,7 @@
     },
     "tools": {
       "BibleOrgSys": {
-        "version": "0.16.1",
+        "version": "0.24.0",
         "version_source": "BibleOrgSys/pyproject.toml"
       },
       "BibleTransliterations": {
@@ -134,7 +134,7 @@
       },
       "ScriptedBibleEditor": {
         "version": "0.8.3",
-        "sha256": "153005a3716889bf808d66196e3dc3f0558144c007a90c7646c71b0b5580e7db"
+        "sha256": "eed2a0e537b0decb6395b9e8139a0579adccf363ffea7e3ad83411199d93b3ca"
       }
     },
     "files": {

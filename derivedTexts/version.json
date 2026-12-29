@@ -5,9 +5,9 @@
   "version": "v0.2.0",
   "version_policy": "manual release; independent of the content fingerprint",
   "content": {
-    "sha256": "f38f53f9a7af237631d48c63a238adcae416756b0f8e69c1679a8f6cf5d2f3e2",
+    "sha256": "9bae5d5699d64d80bafe574f33f0b330207ad952f2720d8f33b85559aebf791e",
     "files": {
-      "OET-LV_names_table.tsv": "788c40b101cf5378b198b880636dab422552952324ce1f9babd9b08731899632"
+      "OET-LV_names_table.tsv": "2763f03b40d1fa28482123df2e890e85c2cc3d1d6590e1bd4b2c833840966724"
     },
     "normalisation": "ESFM generated creation/editor header remarks excluded; all other bytes retained"
   },
@@ -21,7 +21,7 @@
     "source_repositories": {},
     "tools": {
       "BibleOrgSys": {
-        "version": "0.16.1",
+        "version": "0.24.0",
         "version_source": "BibleOrgSys/pyproject.toml"
       },
       "BibleTransliterations": {
@@ -37,7 +37,7 @@
         "sha256": "df6f00bdb11f3a48b08daef5c0a7b41b53ba60b74800d4c11cf6255029fb31c2"
       },
       "derivedTexts/auto_edited_DC_ESFM/OET-LV_DC_word_table.tsv": {
-        "sha256": "15be38cf1200dd8a0bd2e74b891fbbec45a4bb64c0004c3940dc2bfe4f266b6c"
+        "sha256": "09782d28a4dd059b1ba01c296cf522e95ed0a92bc9fc80e574f4b7429158f643"
       },
       "scripts/ScriptedOTUpdates/restoreNames.commandTable.tsv": {
         "sha256": "4ea4ea413e129e8a0d3e7181be6c62a7f6060dde574ec413144ea9a93764cd9a"

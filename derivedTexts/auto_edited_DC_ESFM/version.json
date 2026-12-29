@@ -5,25 +5,25 @@
   "version": "v0.2.0",
   "version_policy": "manual release; independent of the content fingerprint",
   "content": {
-    "sha256": "3b40dae490f23e8adda4ecd27b3b1700330df1f1ca3809afce327677c18f4f56",
+    "sha256": "0a96b53ac6363e7dd4fa069b64212e823ff2487fdf464ec611c30af3c8090a06",
     "files": {
-      "OET-LV_BAR.ESFM": "6f39900c1163b039c8dd12c20dcae2fc1c2e512fc7f52358f47180702210346f",
-      "OET-LV_DC_word_table.tsv": "15be38cf1200dd8a0bd2e74b891fbbec45a4bb64c0004c3940dc2bfe4f266b6c",
-      "OET-LV_DNG.ESFM": "2efc437455ff121f8750722c16b6ab4cf806840f285e0bdf2c6edb67be151115",
-      "OET-LV_ESG.ESFM": "3e8f9effd8566f4f406c628f80922417371b1d5cb4bf56041c520da36e99d4a7",
-      "OET-LV_GES.ESFM": "a599ed67dd5495d4dd40572c42bd7c944b33cbc833dccecbc4094eba3c8b7a8a",
-      "OET-LV_JDT.ESFM": "8ff6f462eacca8f844b70f3eec03953f85bce46f0c1c417962a8972fda48f512",
+      "OET-LV_BAR.ESFM": "276453ebdede946e4ed49feabe7c650d5e14997d56860a715e33197eab75d403",
+      "OET-LV_DC_word_table.tsv": "09782d28a4dd059b1ba01c296cf522e95ed0a92bc9fc80e574f4b7429158f643",
+      "OET-LV_DNG.ESFM": "b802df1de0e15cb865125add510a5afb9e4d5f69af8a2735eaffcf82b5386df9",
+      "OET-LV_ESG.ESFM": "ddce147b55e0d1daa4f56e8e1d6ff7492d468b87c027a32645c324add85ab0ab",
+      "OET-LV_GES.ESFM": "7664419ee80062f9f73fea16df77c71615d582bdf31b60f3c777d9f3bc7e60e0",
+      "OET-LV_JDT.ESFM": "022bba3ec5f138baebe35143257a89243fdafe077354039b0112a41a98b3f834",
       "OET-LV_LAO.ESFM": "7f585c94d20395cb00e60634152efb8c10fafe3ffd25e6fd6db11c3b02f6e457",
-      "OET-LV_MA1.ESFM": "e8bdc3f1aa9d50bffc0b3316b6fef777e435755a35adee0a414385b8a1fcc98c",
-      "OET-LV_MA2.ESFM": "8a4465415a2b4308acf506ea0c7476e010252e219da1f0d10cbdf55f49c7449d",
-      "OET-LV_MA3.ESFM": "47aa42a4a589bf8b70a4eef8cbf4af3ac75cf4a621c079da19667530477ccbd2",
-      "OET-LV_MA4.ESFM": "28b6eb35b346797ef61a9ab03d3ff85ba88b4bb9cf95aa7ae3cc971e0cb0cfdb",
+      "OET-LV_MA1.ESFM": "754b358543da82a779f166f2aff101a96c00cb228ff90ede8df131634a2c732e",
+      "OET-LV_MA2.ESFM": "0d569747b9b35edea543d18d3ebfdbc637b70a023725d11940a3c424bdf11b8d",
+      "OET-LV_MA3.ESFM": "216fa0c92ede3d785a65c3d577cb7301e26b36671f5e9474c91d2e7750af751a",
+      "OET-LV_MA4.ESFM": "a324b7631da136fe9a05d9dee76f304bd7a14f81fb669b2a598a37b5d60a9137",
       "OET-LV_MAN.ESFM": "b070ec732081cb6114bc2c7b0fdfc36a8fdd54424751e21e2caf9c8780f2e2f2",
       "OET-LV_ODE.ESFM": "688958df0965af8d1c4c180442a75e1d014bf07965d83004f7ed5bc8eff74c67",
       "OET-LV_PS2.ESFM": "2a0f8630a2d56c7da52a00c6ec60ddc60ef8b45b148a98895b59386f5675d230",
       "OET-LV_PSS.ESFM": "32ed512ccae149428a7c8c58949a42052ff77f66904e19d817d18d553860a487",
-      "OET-LV_SIR.ESFM": "237eee599dcb7ae554f15dcdd8dd479bfe7191fa091bccb98ff3dceebad68281",
-      "OET-LV_TOB.ESFM": "22508675fdab46d07acf08b9ac8dd7e9b4f9dc91d9e6250b83ade0ba03017119",
+      "OET-LV_SIR.ESFM": "5a626fe85f6c570ba58ce5d04e2a4025defa933e19a5fc3d8e120a85684cff6e",
+      "OET-LV_TOB.ESFM": "6ec3e3b0321181b60088197a89599b56ca8a52a9f34fe28370f63e69c946cded",
       "OET-LV_WIS.ESFM": "b02fe397f96f80dea77feb851332eac170a2355bf0ec1054be24ea2635886d24"
     },
     "normalisation": "ESFM generated creation/editor header remarks excluded; all other bytes retained"
@@ -42,7 +42,7 @@
       },
       "ScriptedBibleEditor": {
         "version": "0.8.3",
-        "sha256": "153005a3716889bf808d66196e3dc3f0558144c007a90c7646c71b0b5580e7db"
+        "sha256": "eed2a0e537b0decb6395b9e8139a0579adccf363ffea7e3ad83411199d93b3ca"
       }
     },
     "source_manifest": {
@@ -156,11 +156,11 @@
       "transliteration": {
         "package": "bible-transliterations",
         "version": "0.8.0",
-        "implementation_sha256": "ee84ce620135a07347554bc630467d9d02db51b5fc1756bf7cebb4b3f0cfff5a"
+        "implementation_sha256": "51ce98d0328914c5ce243438033611f9e9a6eff60577c93c4ed6ff51de2f0274"
       },
       "spelling": {
         "editor": "ScriptedBibleEditor",
-        "editor_sha256": "153005a3716889bf808d66196e3dc3f0558144c007a90c7646c71b0b5580e7db",
+        "editor_sha256": "eed2a0e537b0decb6395b9e8139a0579adccf363ffea7e3ad83411199d93b3ca",
         "control_sha256": "6ab8dfa7e83725e8f9dbc873bd0442344c349b43159126d77100650df592a0f5",
         "table": "changeFromUSSpelling.commandTable.tsv",
         "table_sha256": "4499486a013cc0c8dbb8a4d9ceef2163a66ebe3e02097efd7909442334c43535",

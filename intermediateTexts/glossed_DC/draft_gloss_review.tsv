@@ -55,7 +55,7 @@ SourceWord	Gloss	Status	Occurrences	FirstRef
 Ὀλοφέρνου	Olofernou	name-transliteration-candidate	21	JDT_5:22w25
 Τωβὶτ	Tōbit	name-transliteration	20	TOB_1:1w3
 ἐκάλεσε	to call	movable-nu-candidate	20	TOB_7:13w2
-Ἰουδαίᾳ	Youdaia	name-transliteration	20	JDT_4:1w10
+Ἰουδαίᾳ	Youdaiaᵢ	name-transliteration	20	JDT_4:1w10
 πρότερον	before/previously	draft-alternatives	20	JDT_5:7w4
 Δαυὶδ	Dawid	name-transliteration	20	SIR_45:25w4
 ἔθνεσι	Gentile nation	movable-nu-candidate	19	JDT_1:8w5
@@ -153,7 +153,7 @@ in	in	latin-editorial-draft	11	LAO_1:3w11
 Ἰωακὶμ	Yōakim	name-transliteration	9	JDT_4:6w3
 Ὀζίας	Ozias	name-transliteration	9	JDT_6:15w7
 παρεμβολῇ	barracks	unaccented-candidate	9	JDT_10:18w7
-Μαρδοχαίῳ	Mardoⱪaiōi	name-transliteration-candidate	9	ESG_1:1qw5
+Μαρδοχαίῳ	Mardoⱪaiōᵢ	name-transliteration-candidate	9	ESG_1:1qw5
 Ἀρταξέρξης	Artaxerxaʸs	name-transliteration	9	ESG_1:1sw13
 ἄρχουσι	ruler	movable-nu-candidate	9	ESG_1:3w23
 Ἀαρὼν	Aʼarōn	name-transliteration	9	SIR_36:22w10
@@ -187,7 +187,7 @@ Et	And	latin-editorial-draft	9	LAO_1:5w1
 Ἀλεξάνδρου	Alexandrou	name-transliteration	8	MA1_10:4w13
 Δημήτριον	Daʸmaʸtrion	name-transliteration-candidate	8	MA1_10:52w20
 Ἐλεάζαρος	Eleazaros	name-transliteration	8	MA4_5:4w11
-Γαλιλαίᾳ	Galilaia	name-transliteration	7	TOB_1:2w20
+Γαλιλαίᾳ	Galilaiaᵢ	name-transliteration	7	TOB_1:2w20
 Νινευή	Nineuaʸ	name-transliteration	7	TOB_1:3w32
 ἐβασίλευσε	to reign	movable-nu-candidate	7	TOB_1:15w5
 ὑπέδειξε	to show	movable-nu-candidate	7	TOB_1:19w7
@@ -257,12 +257,12 @@ Et	And	latin-editorial-draft	9	LAO_1:5w1
 τῆν	the/this/who	unaccented-candidate	6	MA4_12:7w3
 Λευίταις	Leuitais	name-transliteration-candidate	6	GES_1:3w4
 πατριὰς	family line	unaccented-candidate	6	GES_1:4w25
-Συρίᾳ	Suria	name-transliteration	6	GES_2:17w26
-Φοινίκῃ	Foinikaʸ	name-transliteration	6	GES_2:17w28
+Συρίᾳ	Suriaᵢ	name-transliteration	6	GES_2:17w26
+Φοινίκῃ	Foinikaᵢʸ	name-transliteration	6	GES_2:17w28
 ἱνατί	why?	headword-fallback-candidate	5	TOB_3:15w48
 Σάῤῥα	Saɽɽa	name-transliteration	5	TOB_3:17w46
 ποιοῦσι	to do/make	movable-nu-candidate	5	TOB_4:6w15
-Μωυσῇ	Mōusaʸ	name-transliteration	5	TOB_6:12w38
+Μωυσῇ	Mōusaᵢʸ	name-transliteration	5	TOB_6:12w38
 εὐλόγησε	to praise/bless	movable-nu-candidate	5	TOB_8:15w2
 Μανασσῆς	Manassaʸs	name-transliteration	5	TOB_14:10w53
 Ἀρφαξὰδ	Arfaxad	name-transliteration	5	JDT_1:1w18
@@ -299,7 +299,7 @@ Et	And	latin-editorial-draft	9	LAO_1:5w1
 δυνάμεσι	power	movable-nu-candidate	5	MA1_7:14w12
 Ἐλεαζάρου	Eleazarou	name-transliteration-candidate	5	MA1_8:17w13
 Ῥώμην	Ɽōmaʸn	name-transliteration	5	MA1_8:17w18
-Βαιθσούρᾳ	Baithsoura	name-transliteration	5	MA1_9:52w7
+Βαιθσούρᾳ	Baithsouraᵢ	name-transliteration	5	MA1_9:52w7
 Γάζαρα	Gazara	name-transliteration	5	MA1_9:52w10
 Συρίαν	Surian	name-transliteration	5	MA1_11:2w4
 Ἰωάννης	Yōannaʸs	name-transliteration	5	MA1_16:1w3
@@ -344,7 +344,7 @@ per	through	latin-editorial-draft	5	LAO_1:1w7
 ποιήσαι	to do/make	unaccented-candidate	4	JDT_13:20w2
 Σοὶ	you/your	draft-alternatives	4	JDT_16:14w1
 Βενιαμὶν	Beniamin	name-transliteration	4	ESG_1:1w24
-Ἀρταξέρξῃ	Artaxerxaʸ	name-transliteration-candidate	4	ESG_1:1nw18
+Ἀρταξέρξῃ	Artaxerxaᵢʸ	name-transliteration-candidate	4	ESG_1:1nw18
 Ἀστὶν	Astin	name-transliteration	4	ESG_1:9w2
 Ἀρταξέρξην	Artaxerxaʸn	name-transliteration-candidate	4	ESG_2:16w5
 Ἀμαδαθοῦ	Amadathou	name-transliteration	4	ESG_3:1w9
@@ -376,18 +376,18 @@ per	through	latin-editorial-draft	5	LAO_1:1w7
 ἐξήνεγκε	to bring/carry out	movable-nu-candidate	4	DNG_5:2w20
 ἀπέλυσε	to release	movable-nu-candidate	4	DNG_13:36w23
 Βήλ	Baʸl	name-transliteration	4	DNG_14:4w28
-Ῥώμῃ	Ɽōmaʸ	name-transliteration	4	MA1_1:10w17
+Ῥώμῃ	Ɽōmaᵢʸ	name-transliteration	4	MA1_1:10w17
 Χασελεῦ	Ⱪaseleu	name-transliteration	4	MA1_1:54w5
 πόλεσι	city	movable-nu-candidate	4	MA1_1:58w17
 Γοργίαν	Gorgian	name-transliteration-candidate	4	MA1_3:38w10
 Ἰδουμαίας	Idoumaias	name-transliteration	4	MA1_4:15w18
-Ἰούδᾳ	Youda	name-transliteration	4	MA1_5:20w11
+Ἰούδᾳ	Youdaᵢ	name-transliteration	4	MA1_5:20w11
 Ἄλκιμον	Alkimon	name-transliteration-candidate	4	MA1_7:9w5
 ἔπεσε	to collapse	movable-nu-candidate	4	MA1_7:44w8
 Ἰωάννην	Yōannaʸn	name-transliteration	4	MA1_9:36w9
 Ἀπολλώνιον	Apollōnion	name-transliteration-candidate	4	MA1_10:69w4
 Ἰόππης	Yoppaʸs	name-transliteration	4	MA1_10:76w11
-Πτολεμαίῳ	Ptolemaiōi	name-transliteration-candidate	4	MA1_11:17w12
+Πτολεμαίῳ	Ptolemaiōᵢ	name-transliteration-candidate	4	MA1_11:17w12
 Ὀνίας	Onias	name-transliteration	4	MA1_12:8w3
 ἧττον	worse, less	unaccented-candidate	4	MA2_4:40w25
 τελευτᾷν	to decease	unaccented-candidate	4	MA2_6:30w5
@@ -403,7 +403,7 @@ vos	you_all	latin-editorial-draft	4	LAO_1:4w3
 Ἐνεμεσσάρου	Enemessarou	name-transliteration-candidate	3	TOB_1:2w5
 Μηδίαν	Maʸdian	name-transliteration	3	TOB_1:14w5
 Σενναχηρὶμ	Sennaⱪaʸrim	name-transliteration	3	TOB_1:15w6
-Τωβίᾳ	Tōbia	name-transliteration	3	TOB_3:17w18
+Τωβίᾳ	Tōbiaᵢ	name-transliteration	3	TOB_3:17w18
 Νῶε	Nōe	name-transliteration	3	TOB_4:7ew34
 Ἁβραάμ	Habraʼam	name-transliteration	3	TOB_4:7ew35
 Τωβίτ	Tōbit	name-transliteration	3	TOB_5:20w4
@@ -412,22 +412,22 @@ vos	you_all	latin-editorial-draft	4	LAO_1:4w3
 ἐπέθηκε	to put/lay on	movable-nu-candidate	3	TOB_8:2w15
 ἀπέθανε	to die	movable-nu-candidate	3	TOB_10:2w6
 ἀπήγγειλε	to announce	movable-nu-candidate	3	TOB_11:15w19
-Μηδίᾳ	Maʸdia	name-transliteration	3	TOB_11:15w30
+Μηδίᾳ	Maʸdiaᵢ	name-transliteration	3	TOB_11:15w30
 ἤγγισε	to come near	movable-nu-candidate	3	TOB_11:17w13
 ἐθεράπευσε	to serve/heal	movable-nu-candidate	3	TOB_12:3w10
 ἐξομολογοῦμαι	to agree	unaccented-candidate	3	TOB_13:6w66
 οἰκοδομηθῇ	to build	unaccented-candidate	3	TOB_13:7cw16
 Εὐφράτην	Eufrataʸn	name-transliteration	3	JDT_1:6w15
-Σαμαρείᾳ	Samareia	name-transliteration	3	JDT_1:9w5
+Σαμαρείᾳ	Samareiaᵢ	name-transliteration	3	JDT_1:9w5
 Κιλικίας	Kilikias	name-transliteration	3	JDT_1:12w26
-Αἰγύπτῳ	Aiguptōi	name-transliteration	3	JDT_1:12w54
+Αἰγύπτῳ	Aiguptōᵢ	name-transliteration	3	JDT_1:12w54
 Ὀλοφέρνην	Olofernaʸn	name-transliteration-candidate	3	JDT_2:4w13
 χειμάῤῥους	ravine	unaccented-candidate	3	JDT_2:8w10
 ἄκρα	Akra/tip	draft-alternatives	3	JDT_2:9w8
 Ἐφραὶμ	Efraim	name-transliteration	3	JDT_6:2w10
 σον	your	unaccented-candidate	3	JDT_6:9w6
 Ἀσσούρ	Assour	name-transliteration	3	JDT_6:17w21
-Βετυλούᾳ	Betuloua	name-transliteration	3	JDT_7:6w20
+Βετυλούᾳ	Betulouaᵢ	name-transliteration	3	JDT_7:6w20
 Ὀζίαν	Ozian	name-transliteration	3	JDT_7:23w7
 ὡραία	beautiful/timely	unaccented-candidate	3	JDT_8:7w7
 Μανασσῆ	Manassaʸ	name-transliteration	3	JDT_10:3w53
@@ -494,8 +494,8 @@ vos	you_all	latin-editorial-draft	4	LAO_1:4w3
 δεκάτῃ	tenth	unaccented-candidate	3	BAR_1:8w19
 ἐξήγαγε	to lead out	movable-nu-candidate	3	BAR_1:19w5
 ποιήσωσι	to do/make	movable-nu-candidate	3	BAR_6:38w8
-Ἀνανίᾳ	Anania	name-transliteration	3	DNG_1:7w12
-Ἀζαρίᾳ	Azaria	name-transliteration	3	DNG_1:7w20
+Ἀνανίᾳ	Ananiaᵢ	name-transliteration	3	DNG_1:7w12
+Ἀζαρίᾳ	Azariaᵢ	name-transliteration	3	DNG_1:7w20
 Ἀβδεναγώ	Abdenagō	name-transliteration	3	DNG_1:7w21
 Ἀζαρίαν	Azarian	name-transliteration-candidate	3	DNG_1:11w14
 οἶς	which	unaccented-candidate	3	DNG_3:27w6
@@ -512,7 +512,7 @@ vos	you_all	latin-editorial-draft	4	LAO_1:4w3
 ἀνήνεγκε	to carry up	movable-nu-candidate	3	MA1_2:24w12
 πολεμῶν	war	unaccented-candidate	3	MA1_3:12w14
 Εὐφράτου	Eufratou	name-transliteration-candidate	3	MA1_3:32w19
-Λυσίᾳ	Lusia	name-transliteration-candidate	3	MA1_4:26w9
+Λυσίᾳ	Lusiaᵢ	name-transliteration-candidate	3	MA1_4:26w9
 Λυσίου	Lusiou	name-transliteration-candidate	3	MA1_4:34w9
 Γαλιλαίας	Galilaias	name-transliteration	3	MA1_5:14w12
 Γαλααδίτιν	Galaʼaditin	name-transliteration	3	MA1_5:17w32
@@ -548,7 +548,7 @@ vos	you_all	latin-editorial-draft	4	LAO_1:4w3
 Βαβυλωνίας	Babulōnias	name-transliteration-candidate	3	GES_4:53w7
 Σισίννης	Sisinnaʸs	name-transliteration	3	GES_6:3w8
 Σαθραβουζάνης	Sathrabouzanaʸs	name-transliteration	3	GES_6:3w15
-Ἔσδρᾳ	Esdra	name-transliteration	3	GES_8:9w3
+Ἔσδρᾳ	Esdraᵢ	name-transliteration	3	GES_8:9w3
 Μελχίας	Melⱪias	name-transliteration	3	GES_9:26w12
 εὺλογεῖτε	to praise/bless	unaccented-candidate	3	PSS_2:37w1
 πενίᾳ	poverty	unaccented-candidate	3	PSS_4:7w15
@@ -562,11 +562,11 @@ facite	do	latin-editorial-draft	3	LAO_1:10w10
 Γαβαήλ	Gabaaʸl	name-transliteration	2	TOB_1:1w11
 Ἰεροσολύμων	Yerosolumōn	name-transliteration	2	TOB_1:4w26
 Λευὶ	Leui	name-transliteration	2	TOB_1:7w6
-Γαβαήλῳ	Gabaaʸlōi	name-transliteration-candidate	2	TOB_1:14w8
-Νινευῇ	Nineuaʸ	name-transliteration	2	TOB_1:19w6
+Γαβαήλῳ	Gabaaʸlōᵢ	name-transliteration-candidate	2	TOB_1:14w8
+Νινευῇ	Nineuaᵢʸ	name-transliteration	2	TOB_1:19w6
 Σαχερδονὸς	Saⱪerdonos	name-transliteration	2	TOB_1:21w22
 Ἀχιάχαρον	Aⱪiaⱪaron	name-transliteration-candidate	2	TOB_1:21w29
-Σάῤῥᾳ	Saɽɽa	name-transliteration	2	TOB_3:7w9
+Σάῤῥᾳ	Saɽɽaᵢ	name-transliteration	2	TOB_3:7w9
 ἀποκτεῖναί	to kill	unaccented-candidate	2	TOB_3:15w56
 ἐλεῆσαί	to have mercy	unaccented-candidate	2	TOB_3:15w64
 Ῥαφαήλ	Ɽafaaʸl	name-transliteration	2	TOB_3:17w1
@@ -591,12 +591,12 @@ facite	do	latin-editorial-draft	3	LAO_1:10w10
 ἀριστερᾷ	left	unaccented-candidate	2	JDT_2:21w22
 Μεσοποταμίαν	Mesopotamian	name-transliteration	2	JDT_2:24w8
 Δαμασκοῦ	Damaskou	name-transliteration-candidate	2	JDT_2:27w5
-Τύρῳ	Turōi	name-transliteration	2	JDT_2:28w19
+Τύρῳ	Turōᵢ	name-transliteration	2	JDT_2:28w19
 Ἐσδρηλὼν	Esdraʸlōn	name-transliteration	2	JDT_3:9w5
 Βαιθωρὼν	Baithōrōn	name-transliteration	2	JDT_4:4w10
 θλίψιν	pressure	unaccented-candidate	2	JDT_4:13w10
-Ὀλοφέρνῃ	Olofernaʸ	name-transliteration-candidate	2	JDT_5:1w3
-Μεσοποταμίᾳ	Mesopotamia	name-transliteration	2	JDT_5:7w7
+Ὀλοφέρνῃ	Olofernaᵢʸ	name-transliteration-candidate	2	JDT_5:1w3
+Μεσοποταμίᾳ	Mesopotamiaᵢ	name-transliteration	2	JDT_5:7w7
 πεσῇ	to collapse	unaccented-candidate	2	JDT_6:6w19
 εἴπερ	if so/since	headword-fallback-candidate	2	JDT_6:9w2
 Ἀμμών	Ammōn	name-transliteration	2	JDT_7:18w8
@@ -609,7 +609,7 @@ facite	do	latin-editorial-draft	3	LAO_1:10w10
 μέλλουσι	to ensue	movable-nu-candidate	2	JDT_10:12w26
 ἐπιστήμῃ	higher knowledge	unaccented-candidate	2	JDT_11:8w27
 ἀπέναντί	opposite	unaccented-candidate	2	JDT_11:19w37
-Βαγώᾳ	Bagōa	name-transliteration-candidate	2	JDT_12:11w3
+Βαγώᾳ	Bagōaᵢ	name-transliteration-candidate	2	JDT_12:11w3
 συνέκλεισε	to confine	movable-nu-candidate	2	JDT_13:1w12
 ἔδειξε	to show	movable-nu-candidate	2	JDT_13:15w8
 ἀποστείλαντα	to send	unaccented-candidate	2	JDT_14:5w25
@@ -778,9 +778,9 @@ facite	do	latin-editorial-draft	3	LAO_1:10w10
 ὦσι	to be	movable-nu-candidate	2	MA1_10:24w11
 Σαμαρείτιδος	Samareitidos	name-transliteration	2	MA1_10:30w41
 νομοὺς	law	unaccented-candidate	2	MA1_10:38w4
-Ἰαμνείᾳ	Yamneia	name-transliteration	2	MA1_10:69w17
+Ἰαμνείᾳ	Yamneiaᵢ	name-transliteration	2	MA1_10:69w17
 Δαγὼν	Dagōn	name-transliteration	2	MA1_10:84w20
-Δημητρίῳ	Daʸmaʸtriōi	name-transliteration	2	MA1_11:12w9
+Δημητρίῳ	Daʸmaʸtriōᵢ	name-transliteration	2	MA1_11:12w9
 ἵστημί	to stand	unaccented-candidate	2	MA1_11:57w9
 Γάζαν	Gazan	name-transliteration	2	MA1_11:61w5
 Νουμήνιον	Noumaʸnion	name-transliteration-candidate	2	MA1_12:16w3
@@ -799,7 +799,7 @@ facite	do	latin-editorial-draft	3	LAO_1:10w10
 Ἀβούβου	Aboubou	name-transliteration-candidate	2	MA1_16:11w5
 Χασελεὺ	Ⱪaseleu	name-transliteration	2	MA2_1:9w10
 συνέβαινε	to happen	movable-nu-candidate	2	MA2_3:2w1
-Ἡλιοδώρῳ	Haʸliodōrōi	name-transliteration-candidate	2	MA2_3:25w19
+Ἡλιοδώρῳ	Haʸliodōrōᵢ	name-transliteration-candidate	2	MA2_3:25w19
 Ταχὺ	quick/quickly	draft-alternatives	2	MA2_3:31w1
 πνοῇ	wind/breath	unaccented-candidate	2	MA2_3:31w22
 Ἰεροσόλυμα	Yerosoluma	name-transliteration	2	MA2_4:21w34
@@ -808,8 +808,8 @@ facite	do	latin-editorial-draft	3	LAO_1:10w10
 ἐκοινώνησε	to participate	movable-nu-candidate	2	MA2_5:20w17
 Γαριζὶν	Garizin	name-transliteration	2	MA2_5:23w3
 Διὸς	Dios	name-transliteration	2	MA2_6:2w10
-Διονύσῳ	Dionusōi	name-transliteration-candidate	2	MA2_6:7w27
-Βαβυλωνίᾳ	Babulōnia	name-transliteration	2	MA2_8:20w5
+Διονύσῳ	Dionusōᵢ	name-transliteration-candidate	2	MA2_6:7w27
+Βαβυλωνίᾳ	Babulōniaᵢ	name-transliteration	2	MA2_8:20w5
 βοηθείᾳ	help	unaccented-candidate	2	MA2_8:35w12
 ἀναθήμασι	devoted	movable-nu-candidate	2	MA2_9:16w8
 κοινοῦ	to profane	unaccented-candidate	2	MA2_10:8w4
@@ -852,7 +852,7 @@ facite	do	latin-editorial-draft	3	LAO_1:10w10
 Ἀνὰν	Anan	name-transliteration	2	GES_5:30w12
 Ὀζίου	Oziou	name-transliteration	2	GES_5:31w12
 Μανὶ	Mani	name-transliteration	2	GES_5:31w22
-Δαρείῳ	Dareiōi	name-transliteration-candidate	2	GES_6:6w9
+Δαρείῳ	Dareiōᵢ	name-transliteration-candidate	2	GES_6:6w9
 Ἔσδρα	Esdra	name-transliteration	2	GES_8:23w3
 Ἰεζήλου	Yezaʸlou	name-transliteration-candidate	2	GES_8:32w6
 Βηβαῒ	Baʸbai	name-transliteration	2	GES_8:37w6
@@ -957,7 +957,7 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 Ἰωνὰς	Yōnas	name-transliteration	1	TOB_14:4w10
 πληρωθῶσι	to fulfill	movable-nu-candidate	1	TOB_14:5w22
 τεκνον	child	unaccented-candidate	1	TOB_14:10w16
-Ἀχιαχάρῳ	Aⱪiaⱪarōi	name-transliteration-candidate	1	TOB_14:10w21
+Ἀχιαχάρῳ	Aⱪiaⱪarōᵢ	name-transliteration-candidate	1	TOB_14:10w21
 Ἀπῆλθε	to go away	movable-nu-candidate	1	TOB_14:12w11
 εἱκοσιεπτὰ	twenty-seven	unaccented-candidate	1	TOB_14:14w5
 Ὑδάσπην	Hudaspaʸn	name-transliteration-candidate	1	JDT_1:6w21
@@ -987,7 +987,7 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 Σοὺρ	Sour	name-transliteration	1	JDT_2:28w23
 Ὀκινὰ	Okina	name-transliteration	1	JDT_2:28w25
 Ἱεμναάν	Hiemnaʼan	name-transliteration	1	JDT_2:28w30
-Ἀζώτῳ	Azōtōi	name-transliteration-candidate	1	JDT_2:28w35
+Ἀζώτῳ	Azōtōᵢ	name-transliteration-candidate	1	JDT_2:28w35
 Δωταίας	Dōtaias	name-transliteration-candidate	1	JDT_3:9w8
 Γαιβαὶ	Gaibai	name-transliteration	1	JDT_3:10w4
 Κωνὰς	Kōnas	name-transliteration-candidate	1	JDT_4:4w8
@@ -1115,7 +1115,7 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 Εὗρε	to find/meet	movable-nu-candidate	1	ESG_6:2w1
 ἐκήρυσσε	to preach	movable-nu-candidate	1	ESG_6:11w27
 Ἁμὰν	Haman	name-transliteration	1	ESG_6:12w8
-Ζωσάρᾳ	Zōsara	name-transliteration	1	ESG_6:13w7
+Ζωσάρᾳ	Zōsaraᵢ	name-transliteration	1	ESG_6:13w7
 Εἴσῆλθε	to enter	unaccented-candidate	1	ESG_7:1w1
 ἀξίωμά	a petition	unaccented-candidate	1	ESG_7:2w24
 ἐτόλμησε	be bold	movable-nu-candidate	1	ESG_7:5w8
@@ -1291,7 +1291,7 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 ἥμαρτε	to sin	movable-nu-candidate	1	SIR_23:11w21
 θερμὴ	heat	unaccented-candidate	1	SIR_23:16w11
 ἔκτισέ	to create	unaccented-candidate	1	SIR_24:9w6
-Λιβάνῳ	Libanōi	name-transliteration-candidate	1	SIR_24:13w5
+Λιβάνῳ	Libanōᵢ	name-transliteration-candidate	1	SIR_24:13w5
 Ἀερμών	Aermōn	name-transliteration	1	SIR_24:13w11
 φοῖνιξ	palm	common-word-candidate	1	SIR_24:14w2
 Ἱεριχῶ	Hieriⱪō	name-transliteration	1	SIR_24:14w11
@@ -1396,7 +1396,7 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 Ἱεροβοὰμ	Hieroboam	name-transliteration	1	SIR_47:23w28
 Ναβὰτ	Nabat	name-transliteration	1	SIR_47:23w30
 Ἠλία	Aʸlia	name-transliteration	1	SIR_48:4w3
-Σινᾷ	Sina	name-transliteration	1	SIR_48:7w4
+Σινᾷ	Sinaᵢ	name-transliteration	1	SIR_48:7w4
 Χωρὴβ	Ⱪōraʸb	name-transliteration	1	SIR_48:7w8
 Ἐλισαιὲ	Elisaie	name-transliteration	1	SIR_48:12w7
 ἐπροφήτευσε	to prophesy	movable-nu-candidate	1	SIR_48:13w9
@@ -1586,7 +1586,7 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 Ἀπφοῦς	Apfous	name-transliteration	1	MA1_2:5w8
 Ἱνατί	why?	headword-fallback-candidate	1	MA1_2:13w1
 εἰπον	to say	unaccented-candidate	1	MA1_2:17w8
-Ματταθίᾳ	Mattathia	name-transliteration-candidate	1	MA1_2:17w10
+Ματταθίᾳ	Mattathiaᵢ	name-transliteration-candidate	1	MA1_2:17w10
 ἀκουσόμεθα	to hear	unaccented-candidate	1	MA1_2:22w6
 δραμῶν	to run	unaccented-candidate	1	MA1_2:24w18
 Σαλώμ	Salōm	name-transliteration	1	MA1_2:26w11
@@ -1602,7 +1602,7 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 Ἰδουμαίαν	Idoumaian	name-transliteration-candidate	1	MA1_4:29w5
 Σαοὺλ	Saʼoul	name-transliteration	1	MA1_4:30w38
 συντριβῇ	a breaking	unaccented-candidate	1	MA1_4:32w12
-Ἰδουμαίᾳ	Idoumaia	name-transliteration	1	MA1_5:3w10
+Ἰδουμαίᾳ	Idoumaiaᵢ	name-transliteration	1	MA1_5:3w10
 Βαιὰν	Baian	name-transliteration	1	MA1_5:4w6
 Ἰαζὴρ	Yazaʸr	name-transliteration	1	MA1_5:8w4
 Ἰούδαίαν	Jewish/Judea	draft-alternatives	1	MA1_5:8w13
@@ -1624,7 +1624,7 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 Ἐλυμαῒς	Elumais	name-transliteration	1	MA1_6:1w13
 Ἕλλησι	a Greek	movable-nu-candidate	1	MA1_6:2w31
 Ἰνδὸς	Indos	name-transliteration	1	MA1_6:37w29
-Ἀλκίμῳ	Alkimōi	name-transliteration-candidate	1	MA1_7:20w6
+Ἀλκίμῳ	Alkimōᵢ	name-transliteration-candidate	1	MA1_7:20w6
 Χαφαρσαλαμά	Ⱪafarsalama	name-transliteration	1	MA1_7:31w18
 κρῖνον	lily	unaccented-candidate	1	MA1_7:42w21
 Γάζηρα	Gazaʸra	name-transliteration	1	MA1_7:45w13
@@ -1657,7 +1657,7 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 ἀπολύω	to release: divorce/to release: release	draft-alternatives	1	MA1_10:29w3
 δωρέαν	free gift/freely	draft-alternatives	1	MA1_10:33w16
 πρῶτοις	first	unaccented-candidate	1	MA1_10:41w15
-Ἀλεξάνδρῳ	Alexandrōi	name-transliteration-candidate	1	MA1_10:47w4
+Ἀλεξάνδρῳ	Alexandrōᵢ	name-transliteration-candidate	1	MA1_10:47w4
 ἄξιά	worthy	unaccented-candidate	1	MA1_10:54w25
 Κλεοπάτρα	Kleopatra	name-transliteration	1	MA1_10:57w8
 Ἀλεξανδρος	Alexandros	name-transliteration	1	MA1_10:58w4
@@ -1665,13 +1665,13 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 Κρήτης	Kraʸtaʸs	name-transliteration	1	MA1_10:67w14
 πέποιθας	to persuade	unaccented-candidate	1	MA1_10:71w4
 δυνάμεσί	power	unaccented-candidate	1	MA1_10:71w7
-Ἰόππῃ	Yoppaʸ	name-transliteration	1	MA1_10:75w15
+Ἰόππῃ	Yoppaᵢʸ	name-transliteration	1	MA1_10:75w15
 Βηθδαγὼν	Baʸthdagōn	name-transliteration	1	MA1_10:83w15
 συγγενέσι	kindred	draft-alternatives	1	MA1_10:89w11
 Ἀκκαρὼν	Akkarōn	name-transliteration	1	MA1_10:89w18
 ἑκάστῃ	each	unaccented-candidate	1	MA1_11:3w13
 Ἐλευθέρου	Eleutherou	name-transliteration-candidate	1	MA1_11:7w12
-Κιλικίᾳ	Kilikia	name-transliteration	1	MA1_11:14w7
+Κιλικίᾳ	Kilikiaᵢ	name-transliteration	1	MA1_11:14w7
 Ἀραβίαν	Arabian	name-transliteration	1	MA1_11:16w6
 ἀφειλε	to remove	unaccented-candidate	1	MA1_11:17w2
 Ζαβδιὴλ	Zabdiaʸl	name-transliteration	1	MA1_11:17w3
@@ -1692,16 +1692,16 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 της	the/this/who	unaccented-candidate	1	MA1_11:73w19
 ὑμων	you	unaccented-candidate	1	MA1_12:11w17
 Ἀντίπατρον	Antipatron	name-transliteration-candidate	1	MA1_12:16w6
-Ὀνίᾳ	Onia	name-transliteration-candidate	1	MA1_12:20w3
+Ὀνίᾳ	Oniaᵢ	name-transliteration-candidate	1	MA1_12:20w3
 Ἐλεύθερον	Eleutheron	name-transliteration-candidate	1	MA1_12:30w13
 Δαμασκόν	Damaskon	name-transliteration	1	MA1_12:32w5
 Χαφεναθά	Ⱪafenatha	name-transliteration	1	MA1_12:37w20
-Σεφήλᾳ	Sefaʸla	name-transliteration	1	MA1_12:38w8
+Σεφήλᾳ	Sefaʸlaᵢ	name-transliteration	1	MA1_12:38w8
 ἀπολυσαι	to release	unaccented-candidate	1	MA1_12:40w21
 τᾶς	the/this/who	unaccented-candidate	1	MA1_12:52w22
 λαλοῦσι	to speak	movable-nu-candidate	1	MA1_13:17w6
 Ἄδωρα	Adōra	name-transliteration	1	MA1_13:20w19
-Βασκαμᾷ	Baskama	name-transliteration	1	MA1_13:23w5
+Βασκαμᾷ	Baskamaᵢ	name-transliteration	1	MA1_13:23w5
 ἔστηκε	to stand	movable-nu-candidate	1	MA1_13:38w6
 ᾔρθη	to take up	unaccented-candidate	1	MA1_13:41w5
 αὐτὴς	he/she/it/self/my/your/him-self	draft-alternatives	1	MA1_13:47w28
@@ -1726,9 +1726,9 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 ἐλεύθερα	free/freedom	unaccented-candidate	1	MA1_15:7w7
 Ἀντιοχος	Antioⱪos	name-transliteration	1	MA1_15:13w3
 Λεύκιος	Leukios	name-transliteration	1	MA1_15:16w1
-Ἀττάλῳ	Attalōi	name-transliteration-candidate	1	MA1_15:22w9
-Ἀριαράθῃ	Ariarathaʸ	name-transliteration-candidate	1	MA1_15:22w10
-Ἀρσάκῃ	Arsakaʸ	name-transliteration-candidate	1	MA1_15:22w12
+Ἀττάλῳ	Attalōᵢ	name-transliteration-candidate	1	MA1_15:22w9
+Ἀριαράθῃ	Ariarathaᵢʸ	name-transliteration-candidate	1	MA1_15:22w10
+Ἀρσάκῃ	Arsakaᵢʸ	name-transliteration-candidate	1	MA1_15:22w12
 Μύνδον	Mundon	name-transliteration-candidate	1	MA1_15:23w15
 Καρίαν	Karian	name-transliteration-candidate	1	MA1_15:23w22
 Σάμον	Samon	name-transliteration	1	MA1_15:23w25
@@ -1750,12 +1750,12 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 Σαβάτ	Sabat	name-transliteration	1	MA1_16:14w40
 Δὼκ	Dōk	name-transliteration	1	MA1_16:15w12
 ἀπέδωκε	to pay	movable-nu-candidate	1	MA1_16:17w6
-Ἰωάννῃ	Yōannaʸ	name-transliteration	1	MA1_16:21w5
+Ἰωάννῃ	Yōannaᵢʸ	name-transliteration	1	MA1_16:21w5
 ἀπέσταλκε	to send	movable-nu-candidate	1	MA1_16:21w19
 ΤΟΙΣ	the/this/who	unaccented-candidate	1	MA2_1:1w1
 ἀγαθοποιήσαι	to do good/to do/make	draft-alternatives	1	MA2_1:2w2
 Ιουδαῖοι	Jewish	unaccented-candidate	1	MA2_1:7w9
-Ἀριστοβούλῳ	Aristoboulōi	name-transliteration-candidate	1	MA2_1:10w19
+Ἀριστοβούλῳ	Aristoboulōᵢ	name-transliteration-candidate	1	MA2_1:10w19
 σεσωσμένοι	to save	unaccented-candidate	1	MA2_1:11w7
 Ναναίας	Nanaias	name-transliteration-candidate	1	MA2_1:13w20
 Ναναίαν	Nanaian	name-transliteration-candidate	1	MA2_1:13w27
@@ -1787,7 +1787,7 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 Κυπρίων	Kupriōn	name-transliteration-candidate	1	MA2_4:29w19
 Ταρσεῖς	Tarseis	name-transliteration	1	MA2_4:30w5
 παλλακῇ	a concubine	unaccented-candidate	1	MA2_4:30w13
-Ἀνδρονίκῳ	Andronikōi	name-transliteration-candidate	1	MA2_4:32w16
+Ἀνδρονίκῳ	Andronikōᵢ	name-transliteration-candidate	1	MA2_4:32w16
 Ἀνδρονίκου	Andronikou	name-transliteration-candidate	1	MA2_4:38w8
 Μενελάου	Menelaou	name-transliteration	1	MA2_4:39w13
 Λυσίμαχος	Lusimaⱪos	name-transliteration	1	MA2_4:40w11
@@ -1808,7 +1808,7 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 ἐπίστασις	insurrection/stoppage	draft-alternatives	1	MA2_6:3w10
 Διονυσίων	Dionusiōn	name-transliteration-candidate	1	MA2_6:7w18
 Πτολεμαίων	Ptolemaiōn	name-transliteration-candidate	1	MA2_6:8w9
-Φιλίππῳ	Filippōi	name-transliteration	1	MA2_6:11w14
+Φιλίππῳ	Filippōᵢ	name-transliteration	1	MA2_6:11w14
 Ἐλεάζαρός	Eleazaros	name-transliteration	1	MA2_6:18w1
 τύχῃ	good luck	unaccented-candidate	1	MA2_6:22w14
 ἐρωτᾷν	to ask	unaccented-candidate	1	MA2_7:2w10
@@ -1820,7 +1820,7 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 ἔφερε	to bear/lead	movable-nu-candidate	1	MA2_7:20w20
 παρήνει	to urge	unaccented-candidate	1	MA2_7:25w11
 ἐτελεύτησε	to decease	movable-nu-candidate	1	MA2_7:41w7
-Ἰουδαϊσμῷ	Youdaismōi	name-transliteration	1	MA2_8:1w22
+Ἰουδαϊσμῷ	Youdaismōᵢ	name-transliteration	1	MA2_8:1w22
 Πατρόκλου	Patroklou	name-transliteration-candidate	1	MA2_8:9w8
 πείραν	test	unaccented-candidate	1	MA2_8:9w37
 δει	be necessary	unaccented-candidate	1	MA2_8:13w2
@@ -1837,7 +1837,7 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 Μάκρων	Makrōn	name-transliteration	1	MA2_10:12w5
 Ζακχαῖον	Zakⱪaion	name-transliteration-candidate	1	MA2_10:19w13
 εἴασάν	to allow	unaccented-candidate	1	MA2_10:20w20
-Μακκαβαίῳ	Makkabaiōi	name-transliteration-candidate	1	MA2_10:21w4
+Μακκαβαίῳ	Makkabaiōᵢ	name-transliteration-candidate	1	MA2_10:21w4
 Χαιρέου	Ⱪaireou	name-transliteration-candidate	1	MA2_10:32w15
 Χαιρέαν	Ⱪairean	name-transliteration-candidate	1	MA2_10:37w13
 Ἀπολλοφάνη	Apollofanaʸ	name-transliteration-candidate	1	MA2_10:37w16
@@ -1881,7 +1881,7 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 Βέροιαν	Beroian	name-transliteration	1	MA2_13:4w34
 ἐκομισατο	to bring/be repaid	unaccented-candidate	1	MA2_13:8w23
 Ῥόδοκος	Ɽodokos	name-transliteration	1	MA2_13:21w7
-Ἀντιοχείᾳ	Antioⱪeia	name-transliteration	1	MA2_13:23w6
+Ἀντιοχείᾳ	Antioⱪeiaᵢ	name-transliteration	1	MA2_13:23w6
 Δεσσαού	Dessaou	name-transliteration-candidate	1	MA2_14:16w13
 ἀγῶσιν	to bring	unaccented-candidate	1	MA2_14:18w19
 ἔπεμψε	to send	movable-nu-candidate	1	MA2_14:19w2
@@ -1898,11 +1898,11 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 Ἔλεγε	to speak	movable-nu-candidate	1	MA2_15:22w1
 Ἑζεκίου	Hezekiou	name-transliteration	1	MA2_15:22w14
 πανοπλίᾳ	complete armour	unaccented-candidate	1	MA2_15:28w15
-Συριακῇ	Suriakaʸ	name-transliteration	1	MA2_15:36w24
+Συριακῇ	Suriakaᵢʸ	name-transliteration	1	MA2_15:36w24
 ΔΕ	but/and	unaccented-candidate	1	MA3_1:1w2
 Θεόδοτος	Theodotos	name-transliteration	1	MA3_1:2w1
 Δριμύλου	Drimulou	name-transliteration-candidate	1	MA3_1:3w6
-Ἀντιόχῳ	Antioⱪōi	name-transliteration-candidate	1	MA3_1:4w11
+Ἀντιόχῳ	Antioⱪōᵢ	name-transliteration-candidate	1	MA3_1:4w11
 Ἀρσινόη	Arsinoaʸ	name-transliteration	1	MA3_1:4w14
 εὐπρεπείᾳ	beauty	unaccented-candidate	1	MA3_1:9w30
 μονῳ	alone	unaccented-candidate	1	MA3_1:11w23
@@ -1970,7 +1970,7 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 κακοηθείᾀ	malice	unaccented-candidate	1	MA4_3:4w12
 ἰσχυσεν	be strong	unaccented-candidate	1	MA4_4:1w26
 κακῶσαι	to harm	unaccented-candidate	1	MA4_4:1w27
-Σελεύκῳ	Seleukōi	name-transliteration-candidate	1	MA4_4:3w25
+Σελεύκῳ	Seleukōᵢ	name-transliteration-candidate	1	MA4_4:3w25
 οἷόν	such as	unaccented-candidate	1	MA4_4:7w23
 ἀρπαγὴν	plunder	unaccented-candidate	1	MA4_4:10w13
 πᾶσίν	all	unaccented-candidate	1	MA4_4:12w9
@@ -2076,7 +2076,7 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 Ταβέλλιος	Tabellios	name-transliteration	1	GES_2:16w24
 Βεέλτεθμος	Beʼeltethmos	name-transliteration	1	GES_2:16w28
 ἀγορὰς	marketplace	unaccented-candidate	1	GES_2:18w28
-Βεελτέθμῳ	Beʼeltethmōi	name-transliteration-candidate	1	GES_2:25w11
+Βεελτέθμῳ	Beʼeltethmōᵢ	name-transliteration-candidate	1	GES_2:25w11
 ἐπάκουστός	be obeyed	unaccented-candidate	1	GES_4:12w10
 ἀφίησι	to release	movable-nu-candidate	1	GES_4:21w5
 Βαρτάκου	Bartakou	name-transliteration-candidate	1	GES_4:29w7
@@ -2195,8 +2195,8 @@ quae	what	latin-editorial-draft	2	LAO_1:15w2
 ῷ	oh!/to be/which	draft-alternatives	1	GES_6:23w27
 ἀπήνεγκεν	to carry off	unaccented-candidate	1	GES_6:26w23
 Προσέταξε	to order	movable-nu-candidate	1	GES_6:27w1
-Σισίννῃ	Sisinnaʸ	name-transliteration-candidate	1	GES_6:27w4
-Σαθραβουζάνῃ	Sathrabouzanaʸ	name-transliteration-candidate	1	GES_6:27w10
+Σισίννῃ	Sisinnaᵢʸ	name-transliteration-candidate	1	GES_6:27w4
+Σαθραβουζάνῃ	Sathrabouzanaᵢʸ	name-transliteration-candidate	1	GES_6:27w10
 Ἀγγαίου	Angaiou	name-transliteration	1	GES_7:3w8
 Σαλήμου	Salaʸmou	name-transliteration-candidate	1	GES_8:1w18
 Σαδδούκου	Saddoukou	name-transliteration-candidate	1	GES_8:2w2
