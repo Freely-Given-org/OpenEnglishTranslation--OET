@@ -42,7 +42,7 @@ It still requires human editorial review.
 
 ## Licences
 
-Copyright (c) 2010-2026 Robert Hunt.
+Copyright © 2010-2026 Robert Hunt ([Freely-Given.org](https://Freely-Given.org)).
 
 Our _OET-RV_ Bible text is licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en) (Creative Commons Attribution-ShareAlike 4.0 International).
 The full licence text is in the [LICENSE](LICENSE) file in this folder.
