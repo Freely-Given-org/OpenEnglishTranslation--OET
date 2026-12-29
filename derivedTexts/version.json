@@ -5,9 +5,9 @@
   "version": "v0.2.0",
   "version_policy": "manual release; independent of the content fingerprint",
   "content": {
-    "sha256": "9bae5d5699d64d80bafe574f33f0b330207ad952f2720d8f33b85559aebf791e",
+    "sha256": "e6557cbe588a81b20e9891abf553bfbb3b63c8b53aaee0375dd75da94604b446",
     "files": {
-      "OET-LV_names_table.tsv": "2763f03b40d1fa28482123df2e890e85c2cc3d1d6590e1bd4b2c833840966724"
+      "OET-LV_names_table.tsv": "76e5140af6fd94140fbfcd3bf147e4adf5af0a5523807bbf568c83a4fe498796"
     },
     "normalisation": "ESFM generated creation/editor header remarks excluded; all other bytes retained"
   },
@@ -31,13 +31,13 @@
     },
     "files": {
       "../BibleTransliterations/sourceTables/Greek.tsv": {
-        "sha256": "e91efff7b90c10334f1b2392d4f29e3679d24f7ae27da912942ab31c9db98a2c"
+        "sha256": "cb3ba8780039d78e7013da19ace49dea92591b97587a5fff7950757f73b8d432"
       },
       "../BibleTransliterations/sourceTables/Hebrew.tsv": {
         "sha256": "df6f00bdb11f3a48b08daef5c0a7b41b53ba60b74800d4c11cf6255029fb31c2"
       },
       "derivedTexts/auto_edited_DC_ESFM/OET-LV_DC_word_table.tsv": {
-        "sha256": "09782d28a4dd059b1ba01c296cf522e95ed0a92bc9fc80e574f4b7429158f643"
+        "sha256": "533f3ffa7b827bfc5219d7afbdf444c920bbcb429bea423e5a6be684a63501db"
       },
       "scripts/ScriptedOTUpdates/restoreNames.commandTable.tsv": {
         "sha256": "4ea4ea413e129e8a0d3e7181be6c62a7f6060dde574ec413144ea9a93764cd9a"

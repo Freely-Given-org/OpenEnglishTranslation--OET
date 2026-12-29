@@ -5,17 +5,17 @@
   "version": "v0.2.0",
   "version_policy": "manual release; independent of the content fingerprint",
   "content": {
-    "sha256": "0a96b53ac6363e7dd4fa069b64212e823ff2487fdf464ec611c30af3c8090a06",
+    "sha256": "7f8b124a8ef0e9fe62594a07b0acc00f900ba634b1834b79c7f74217d0e4ae7d",
     "files": {
-      "OET-LV_BAR.ESFM": "276453ebdede946e4ed49feabe7c650d5e14997d56860a715e33197eab75d403",
-      "OET-LV_DC_word_table.tsv": "09782d28a4dd059b1ba01c296cf522e95ed0a92bc9fc80e574f4b7429158f643",
-      "OET-LV_DNG.ESFM": "b802df1de0e15cb865125add510a5afb9e4d5f69af8a2735eaffcf82b5386df9",
-      "OET-LV_ESG.ESFM": "ddce147b55e0d1daa4f56e8e1d6ff7492d468b87c027a32645c324add85ab0ab",
-      "OET-LV_GES.ESFM": "7664419ee80062f9f73fea16df77c71615d582bdf31b60f3c777d9f3bc7e60e0",
-      "OET-LV_JDT.ESFM": "022bba3ec5f138baebe35143257a89243fdafe077354039b0112a41a98b3f834",
+      "OET-LV_BAR.ESFM": "342651e38c7a1b062802e528d4752a9ecacc8f3ecb428fe2ab7f44cd1504e1d6",
+      "OET-LV_DC_word_table.tsv": "533f3ffa7b827bfc5219d7afbdf444c920bbcb429bea423e5a6be684a63501db",
+      "OET-LV_DNG.ESFM": "e18c38300b3a56a7202cb0d223bfd6a034e801107570f396bcf22d36a470214c",
+      "OET-LV_ESG.ESFM": "66b88478ac88e85fc5442936622fcffcdaa7b08d9c3ea2d66da6bffa349a1d3d",
+      "OET-LV_GES.ESFM": "3a2dc892da46dc10da6c20ce04a2026113581c3e85eee169a93d3d389b2439f8",
+      "OET-LV_JDT.ESFM": "193285395cd330fb4148c3ed893b47fce809e16cbd5c6d9711753cef9bc28628",
       "OET-LV_LAO.ESFM": "7f585c94d20395cb00e60634152efb8c10fafe3ffd25e6fd6db11c3b02f6e457",
-      "OET-LV_MA1.ESFM": "754b358543da82a779f166f2aff101a96c00cb228ff90ede8df131634a2c732e",
-      "OET-LV_MA2.ESFM": "0d569747b9b35edea543d18d3ebfdbc637b70a023725d11940a3c424bdf11b8d",
+      "OET-LV_MA1.ESFM": "ae24664d7f4cc4ab5c0cfdfb60997c5ef74741ee9895aa2db2e514a804903d9a",
+      "OET-LV_MA2.ESFM": "7b2c656f19cd4e48984336a3057689f380663f8e96beea3388d25d753dbba2b4",
       "OET-LV_MA3.ESFM": "216fa0c92ede3d785a65c3d577cb7301e26b36671f5e9474c91d2e7750af751a",
       "OET-LV_MA4.ESFM": "a324b7631da136fe9a05d9dee76f304bd7a14f81fb669b2a598a37b5d60a9137",
       "OET-LV_MAN.ESFM": "b070ec732081cb6114bc2c7b0fdfc36a8fdd54424751e21e2caf9c8780f2e2f2",
@@ -23,7 +23,7 @@
       "OET-LV_PS2.ESFM": "2a0f8630a2d56c7da52a00c6ec60ddc60ef8b45b148a98895b59386f5675d230",
       "OET-LV_PSS.ESFM": "32ed512ccae149428a7c8c58949a42052ff77f66904e19d817d18d553860a487",
       "OET-LV_SIR.ESFM": "5a626fe85f6c570ba58ce5d04e2a4025defa933e19a5fc3d8e120a85684cff6e",
-      "OET-LV_TOB.ESFM": "6ec3e3b0321181b60088197a89599b56ca8a52a9f34fe28370f63e69c946cded",
+      "OET-LV_TOB.ESFM": "a0dc7da95ac847a9f8e3f583169701c5301b5542383b66d3ac65ebad1da669b2",
       "OET-LV_WIS.ESFM": "b02fe397f96f80dea77feb851332eac170a2355bf0ec1054be24ea2635886d24"
     },
     "normalisation": "ESFM generated creation/editor header remarks excluded; all other bytes retained"
@@ -42,7 +42,7 @@
       },
       "ScriptedBibleEditor": {
         "version": "0.8.3",
-        "sha256": "eed2a0e537b0decb6395b9e8139a0579adccf363ffea7e3ad83411199d93b3ca"
+        "sha256": "75341b78e6dda571b5e91d748eae649d59ebf8631734bc0fcdb2df11e5d349ee"
       }
     },
     "source_manifest": {
@@ -156,11 +156,11 @@
       "transliteration": {
         "package": "bible-transliterations",
         "version": "0.8.0",
-        "implementation_sha256": "51ce98d0328914c5ce243438033611f9e9a6eff60577c93c4ed6ff51de2f0274"
+        "implementation_sha256": "bffd418d6fa1abd4fe9c3d5bf4d2a38c235d610f59106d6eac11b7add4aaa7f2"
       },
       "spelling": {
         "editor": "ScriptedBibleEditor",
-        "editor_sha256": "eed2a0e537b0decb6395b9e8139a0579adccf363ffea7e3ad83411199d93b3ca",
+        "editor_sha256": "75341b78e6dda571b5e91d748eae649d59ebf8631734bc0fcdb2df11e5d349ee",
         "control_sha256": "6ab8dfa7e83725e8f9dbc873bd0442344c349b43159126d77100650df592a0f5",
         "table": "changeFromUSSpelling.commandTable.tsv",
         "table_sha256": "4499486a013cc0c8dbb8a4d9ceef2163a66ebe3e02097efd7909442334c43535",
@@ -171,7 +171,7 @@
     },
     "files": {
       "../BibleTransliterations/sourceTables/Greek.tsv": {
-        "sha256": "e91efff7b90c10334f1b2392d4f29e3679d24f7ae27da912942ab31c9db98a2c"
+        "sha256": "cb3ba8780039d78e7013da19ace49dea92591b97587a5fff7950757f73b8d432"
       },
       "scripts/DC/LAO_latin_glosses.tsv": {
         "sha256": "76da96c3082c2e337398ea3411a27b9efbf22459310ae41d258406f230f5942e"

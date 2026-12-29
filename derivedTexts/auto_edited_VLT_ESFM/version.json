@@ -5,9 +5,9 @@
   "version": "v0.2.0",
   "version_policy": "manual release; independent of the content fingerprint",
   "content": {
-    "sha256": "b8e018065d0d6d22b071e3037c7d0b19a223bbf737d1c63f3932f260a1244771",
+    "sha256": "03f0f8ede6fb3608bb9f228afec9ab7a11128c9b84d394cf340eac11b10920a6",
     "files": {
-      "OET-LV_ACT.ESFM": "87ed6a91b72ef6e808043dff50db244fd8022fda97c6d2e3873eac19896623d7",
+      "OET-LV_ACT.ESFM": "a3c71d31f4c63b3731c78eb8f9e1903b0218aef9556217c57ac37defff2f2de9",
       "OET-LV_CO1.ESFM": "27f145d884c30fa3c763533fddb2e5475ef5177392c115f5a0502cc082c98f88",
       "OET-LV_CO2.ESFM": "5bf50a3d6aaabc7a1c1cc442151a8921f215c0ba2d07b2f5a716c5b1b95edb57",
       "OET-LV_COL.ESFM": "b6394f53116bd85b91d5e3490af1017c5b1b3fffa068cb2188f865ab1e4e18db",
@@ -23,7 +23,7 @@
       "OET-LV_LUK.ESFM": "b98666bd8ba09c03be82d21305d27519a178bde33e5dac2c7655b7e91048addf",
       "OET-LV_MAT.ESFM": "10677ff1d1bb38469c009a253128fa5c8043d681ca15a6732f6932129a62b3da",
       "OET-LV_MRK.ESFM": "6e6e4e5da34430330d0c0d53c37167764d24a3b71ad27bf15f21bb457e3dff22",
-      "OET-LV_NT_word_table.tsv": "e4ebdaa4e6d69d71cff3e1ef049dd73029d1ed0b97ab755efb1c0054d8c28150",
+      "OET-LV_NT_word_table.tsv": "b2c49d632719793d77e5c3ddea73569d310444b9aecf423500984b369fa7370b",
       "OET-LV_PE1.ESFM": "26b26223dc69ad92030f21bcb44f98604755c8764ca716efe47fc0214082fdb3",
       "OET-LV_PE2.ESFM": "a5394fe40f642c6131c00c72e9b24c4e1bd22c461dc3044fc2474aaeaf7598a8",
       "OET-LV_PHM.ESFM": "fa5385a6bb31520664b61726c61e3e81e5d1f054081b407be21ab7c1938a7b89",
@@ -121,12 +121,12 @@
       },
       "ScriptedBibleEditor": {
         "version": "0.8.3",
-        "sha256": "eed2a0e537b0decb6395b9e8139a0579adccf363ffea7e3ad83411199d93b3ca"
+        "sha256": "75341b78e6dda571b5e91d748eae649d59ebf8631734bc0fcdb2df11e5d349ee"
       }
     },
     "files": {
       "../BibleTransliterations/sourceTables/Greek.tsv": {
-        "sha256": "e91efff7b90c10334f1b2392d4f29e3679d24f7ae27da912942ab31c9db98a2c"
+        "sha256": "cb3ba8780039d78e7013da19ace49dea92591b97587a5fff7950757f73b8d432"
       },
       "../BibleTransliterations/sourceTables/Hebrew.tsv": {
         "sha256": "df6f00bdb11f3a48b08daef5c0a7b41b53ba60b74800d4c11cf6255029fb31c2"
