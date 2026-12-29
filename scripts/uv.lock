@@ -3,7 +3,7 @@ revision = 3
 requires-python = ">=3.14"
 
 [options]
-exclude-newer = "2026-12-20T23:17:04.717450225Z"
+exclude-newer = "2026-12-22T04:06:21.833856038Z"
 exclude-newer-span = "P7D"
 
 [[package]]
@@ -21,7 +21,7 @@ source = { editable = "../../BibleTransliterations/Rust" }
 
 [[package]]
 name = "bibleorgsys"
-version = "0.16.1"
+version = "0.24.0"
 source = { editable = "../../BibleOrgSys" }
 dependencies = [
     { name = "bibleorgsys-rust" },
