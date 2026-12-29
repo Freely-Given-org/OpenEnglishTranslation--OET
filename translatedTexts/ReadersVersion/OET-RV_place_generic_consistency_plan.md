@@ -72,7 +72,7 @@ Leave plurals and people-group genitives (`the cities of Yehudah`, `the city of 
 
 ## Exclusions
 
-* `\rem` (and `\zalt_…`) lines: never edited.
+* `\rem` (and `\zalt…`) lines: never edited.
 * Footnotes that explain a traditional name (e.g. JHN 6:1 ‘Lake Tiberias’ rather than ‘Lake Galilee’) stay as they are. Other footnote hits are optional.
 * `\x` cross-references: no change.
 * Sentence-initial *The* + generic (`The Sea`, `The River`) used alone: no change.

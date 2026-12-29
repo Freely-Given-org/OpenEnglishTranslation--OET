@@ -14,7 +14,7 @@
 # Rule B: a known idiom whose other (adjacent) source word is untagged, e.g.,
 #   'angry¦193979' (וַיִּחַר אַף) -> 'angry¦193977+193979'.
 # Lines that seem to translate the other source word separately are skipped,
-#   as are \rem and \zalt_… lines and deuterocanonical books.
+#   as are \rem and \zalt… lines and deuterocanonical books.
 #
 # Run without arguments for a dry run; with --apply to rewrite the ESFM files
 #   (bumping the \id version unless it's already bumped relative to git HEAD).
@@ -64,7 +64,7 @@ for fn in sorted(glob.glob(D+'/OET-RV_*.ESFM')):
     nt=bk in NTB; t=NT if nt else OT; tab='NT' if nt else 'OT'
     lines=open(fn,encoding='utf-8').read().split('\n'); nChanged=0
     for li,line in enumerate(lines):
-        if line.startswith(('\\rem','\\zalt_')) or '¦' not in line: continue
+        if line.startswith(('\\rem','\\zalt')) or '¦' not in line: continue
         body=re.sub(r'\\f .*?\\f\*|\\x .*?\\x\*',lambda m:'\0'*len(m[0]),line)   # same length: keeps offsets
         toks=[m for m in TOK.finditer(body) if '+' not in m['num']]
         nums=collections.Counter(int(m['num']) for m in TOK.finditer(body) for _ in [0] if '+' not in m['num'])

@@ -1509,7 +1509,7 @@ def addNumberToRVWord( BBB:str, c:int,v:int, word:str, wordNumber:int ) -> bool 
         except ValueError: marker, rest = line, '' # Only a marker
         if (DEBUGGING_THIS_MODULE) or BibleOrgSysGlobals.debugFlag or BibleOrgSysGlobals.verbosityLevel >= 4:
             dPrint( 'Verbose', DEBUGGING_THIS_MODULE, f"addNumberToRVWord A searching {BBB} {C}:{V} {marker}='{rest}'" )
-        if marker in ('\\s1','\\s2','\\s3','\\r','\\rem') or marker.startswith( '\\zalt_' ) or not rest:
+        if marker in ('\\s1','\\s2','\\s3','\\r','\\rem') or marker.startswith( '\\zalt' ) or not rest:
             continue # Skip these fields (so we don't add word numbers to headings, etc.)
         if marker == '\\c':
             C = int(rest)

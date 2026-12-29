@@ -40,7 +40,7 @@ def render_entries(verseData, VV, BBB):
         elif marker == 'v=': pass # Ignore the verse number (not to be printed) that the next field(s) (usually a section heading) logically belong together with
         elif marker == 'd': verseText += '¦' + cleanText + '¦'
         elif marker in ('list',): pass
-        elif marker == 'rem' or marker.startswith('zalt_'): pass # zalt_ ones are additional headings
+        elif marker == 'rem' or marker.startswith('zalt'): pass # zalt ones are additional headings
         elif marker in ('ms1','mr','sr'): pass
         elif marker in ('s1','s2','s3','s4','r'): pass
         elif marker in ('b','nb','pc'): pass # pc is only used for decorative dividers

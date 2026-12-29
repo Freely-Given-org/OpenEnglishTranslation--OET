@@ -1800,7 +1800,7 @@ def buildLearntVerbRenderings() -> None:
         if testament not in state.wordTable:
             continue
         for lineNumber, line in enumerate(filepath.read_text(encoding='utf-8').split('\n')):
-            if '¦' not in line or line.startswith(('\\rem ','\\zalt_')):
+            if '¦' not in line or line.startswith(('\\rem ','\\zalt')):
                 continue
             for token in tokenize(line, lineNumber):
                 if token.number is None or not token.linkable or token.code is not None:
@@ -2028,7 +2028,7 @@ def countWordsAndWordNumbers( rvESFMLines:List[str] ) -> Tuple[int,int]:
     for line in rvESFMLines:
         try: marker, rest = line.split( ' ', 1 )
         except ValueError: marker, rest = line, '' # Only a marker
-        if not rest or marker in nonTextLineMarkers or marker.startswith('\\zalt_'): continue # zalt_ ones are additional headings
+        if not rest or marker in nonTextLineMarkers or marker.startswith('\\zalt'): continue # zalt ones are additional headings
         if marker == '\\c': foundVerse = False # A new chapter, so any verse of the last one is finished
         elif marker == '\\v':
             _verseNumber,_separator,rest = rest.partition( ' ' ) # Drop the verse number

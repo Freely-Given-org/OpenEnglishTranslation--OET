@@ -159,8 +159,12 @@ As well as [ESFM](https://github.com/Freely-Given-org/ESFM), our source files us
 (USFM reserves markers starting with `z` for custom use.)
 They're all removed from our USFM exports.
 
+They're all defined in `markers.ext` (see the [USFM 3.2 extensions page](https://docs.usfm.bible/usfm/3.2/extensions.html)).
+There are identical copies in `translatedTexts/ReadersVersion/` and in the three `derivedTexts/auto_edited_*_ESFM/` folders,
+so if a custom marker is added or changed, update all four.
+
 - `\zuntr …\zuntr*` (OET-LV): an original word that's not normally translated, e.g., `\zuntr DOM\zuntr*`. (It was `\untr` before 29-12-2026.)
-- `\zalt_s1 …` (OET-RV): additional section headings from other translations, or at a different place, separated by semicolons. Also `\zalt_s2`, `\zalt_s3`, `\zalt_r`, and `\zalt_d`. They're used in the OpenBibleData section lists. (They were `\rem /s1`, etc. before 29-12-2026.)
+- `\zalts1 …` (OET-RV): additional section headings from other translations, or at a different place, separated by semicolons. Also `\zalts2`, `\zalts3`, `\zaltr`, and `\zaltd`. They're used in the OpenBibleData section lists. (They were `\rem /s1`, etc. before 29-12-2026, and briefly `\zalt_s1`, etc.)
 - `\z0` to `\z5`, `\zr`, `\z1hilite …\z1hilite*`, etc. (OET-RV): colours for parallel lines in poetry.
 
 ## To Do

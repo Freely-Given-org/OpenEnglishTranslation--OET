@@ -29,7 +29,7 @@ CHANGELOG:
     2023-08-21 Add lemma pages
     2026-05-08 Upgraded to bos_books_codes_py
     2026-12-29 Rename the untr class to zuntr (like the new marker name)
-                    and ignore the additional headings, which are now \\zalt_s1, etc. instead of \\rem /s1, etc.
+                    and ignore the additional headings, which are now \\zalts1, etc. instead of \\rem /s1, etc.
 """
 from gettext import gettext as _
 from typing import List, Tuple, Optional
@@ -1714,7 +1714,7 @@ def extract_and_combine_simple_HTML( BBB:str, rvUSFM:str, rvHTML:str, lvHTML:str
         if marker in ('id','usfm','ide','h','toc2','toc3'):
             if marker == 'h': book_h_field = rest
             continue # We don't need to map those markers to HTML
-        if marker.startswith( 'zalt_' ): continue # Additional headings from other versions or at different spots
+        if marker.startswith( 'zalt' ): continue # Additional headings from other versions or at different spots
         if marker == 'rem':
             if not startedChapters:
                 rest = rest.replace('\\em ','<em>').replace('\\em*','</em>')

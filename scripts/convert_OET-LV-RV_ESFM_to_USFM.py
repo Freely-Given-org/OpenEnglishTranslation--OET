@@ -47,7 +47,7 @@ CHANGELOG:
     2026-12-27 Handle $ (updated measure) \\add format, and stop if any unknown \\add format character is left
     2026-12-28 Also write USFM files with Strong's numbers into exportedFiles/strongsUSFM/
     2026-12-29 Rename the \\untr (untranslated word) marker to \\zuntr, because USFM reserves \\z… for custom markers
-                    and the additional headings are now \\zalt_s1, etc. instead of \\rem /s1, etc.
+                    and the additional headings are now \\zalts1, etc. instead of \\rem /s1, etc.
 """
 from pathlib import Path
 import re
@@ -237,7 +237,7 @@ def cleanESFMText( VV:str, BBB:str, adjText:str ) -> str:
         inESB = False
         newLines = []
         for line in adjText.split( '\n' ):
-            if line.startswith( '\\zalt_' ): # our additional section headings, etc.
+            if line.startswith( '\\zalt' ): # our additional section headings, etc.
                 continue # drop these
             if line == '\\ie': # introduction end
                 newLines.append( '\\rem NOTE: This USFM file was exported from the ESFM source file with some loss of features, so don’t edit this derived file.' )

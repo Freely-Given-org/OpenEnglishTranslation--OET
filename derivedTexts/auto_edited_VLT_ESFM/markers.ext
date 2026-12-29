@@ -1,0 +1,75 @@
+\marker zalts1
+\category sectionpara
+\description Alternative section headings (level 1) from other Bible translations, separated by semicolons. Not for display with the Bible text. (OET-RV)
+
+\marker zalts2
+\category sectionpara
+\description Alternative section headings (level 2) from other Bible translations, separated by semicolons. Not for display with the Bible text. (OET-RV)
+
+\marker zalts3
+\category sectionpara
+\description Alternative section headings (level 3) from other Bible translations, separated by semicolons. Not for display with the Bible text. (OET-RV)
+
+\marker zaltr
+\category sectionpara
+\description Alternative section cross-references from other Bible translations. Not for display with the Bible text. (OET-RV)
+
+\marker zaltd
+\category sectionpara
+\description Alternative descriptive title from other Bible translations. Not for display with the Bible text. (OET-RV)
+
+\marker zuntr
+\category char
+\description Original language word that is not usually translated into English, e.g., the Hebrew direct object marker (DOM). (OET-LV)
+
+\marker z0
+\category standalone
+\description End of the coloured segments of a poem that finishes before the end of its chapter. (OET-RV)
+
+\marker z1
+\category standalone
+\description Start of a segment of a poem in structural colour 1. Continues until the next segment marker, z0, or the end of the chapter. (OET-RV)
+
+\marker z2
+\category standalone
+\description Start of a segment of a poem in structural colour 2. Continues until the next segment marker, z0, or the end of the chapter. (OET-RV)
+
+\marker z3
+\category standalone
+\description Start of a segment of a poem in structural colour 3. Continues until the next segment marker, z0, or the end of the chapter. (OET-RV)
+
+\marker z4
+\category standalone
+\description Start of a segment of a poem in structural colour 4. Continues until the next segment marker, z0, or the end of the chapter. (OET-RV)
+
+\marker z5
+\category standalone
+\description Start of a segment of a poem in structural colour 5. Continues until the next segment marker, z0, or the end of the chapter. (OET-RV)
+
+\marker zr
+\category standalone
+\description Start of a refrain in a poem. Continues until the next segment marker, z0, or the end of the chapter. (OET-RV)
+
+\marker z1hilite
+\category char
+\description Highlighted word or words in a poem in structural colour 1. (OET-RV)
+
+\marker z2hilite
+\category char
+\description Highlighted word or words in a poem in structural colour 2. (OET-RV)
+
+\marker z3hilite
+\category char
+\description Highlighted word or words in a poem in structural colour 3. (OET-RV)
+
+\marker z4hilite
+\category char
+\description Highlighted word or words in a poem in structural colour 4. (OET-RV)
+
+\marker z5hilite
+\category char
+\description Highlighted word or words in a poem in structural colour 5. (OET-RV)
+
+\marker zrhilite
+\category char
+\description Highlighted word or words in a poem in the refrain colour. (OET-RV)

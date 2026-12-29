@@ -41,7 +41,7 @@ CHANGELOG:
     2026-11-22 OET-RV names table 'Explanation' column split into 'NotesExplanation' (without the \\add !(…)\\add* markup) and 'CanonicalExplanation' (the inserted text)
     2026-11-25 Explicitly remove all four OET-RV line-start characters (≈ ^ → ⇔), not just ⇔
     2026-11-25 Handle the ! (alternate name) \\add format, and treat no-break spaces (e.g., between ’ and ”) as spaces
-    2026-12-29 The additional headings are now \\zalt_s1, etc. instead of \\rem /s1, etc.
+    2026-12-29 The additional headings are now \\zalts1, etc. instead of \\rem /s1, etc.
 """
 from gettext import gettext as _
 # from typing import List, Tuple, Optional
@@ -366,7 +366,7 @@ def spellCheckFile( BBB:str, filepath:str|Path, nameSet:set[str] ) -> bool:
             except ValueError: marker, rest = line, None # No space in the line
             if marker in ('id','toc3'): # We don't spell-check these lines
                 continue
-            elif marker == 'zalt_s1':
+            elif marker == 'zalts1':
                 continue # Don't check headings from other versions
             elif marker == 'c':
                 C, V = rest, '0'

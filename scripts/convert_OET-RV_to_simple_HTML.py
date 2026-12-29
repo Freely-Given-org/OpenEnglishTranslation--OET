@@ -51,7 +51,7 @@ CHANGELOG:
     2026-05-31 Handle (remove) Psalm/Song thematic colouring markers
     2026-10-17 Fix handling of (longer) \\bdit character marker
     2026-11-25 Style the line-start parallelism characters (≈ ^ →) and remove the line-start ⇔ (reordered verse) character
-    2026-12-29 The additional headings are now \\zalt_s1, etc. instead of \\rem /s1, etc.
+    2026-12-29 The additional headings are now \\zalts1, etc. instead of \\rem /s1, etc.
 """
 from gettext import gettext as _
 from typing import List, Tuple, Optional
@@ -1047,12 +1047,12 @@ def convert_ESFM_to_simple_HTML( BBB:str, usfm_text:str, word_table:Optional[Lis
             rest = rest.replace( '\\z0 ', '' ).replace( '\\zr ', '' ).replace( '\\z1 ', '' ).replace( '\\z2 ', '' ).replace( '\\z3 ', '' ).replace( '\\z4 ', '' ).replace( '\\z5 ', '' ) \
                         .replace( '\\zrhilite ', '' ).replace( '\\z1hilite ', '' ).replace( '\\z2hilite ', '' ).replace( '\\z3hilite ', '' ).replace( '\\z4hilite ', '' ).replace( '\\z5hilite ', '' ) \
                         .replace( '\\zrhilite*', '' ).replace( '\\z1hilite*', '' ).replace( '\\z2hilite*', '' ).replace( '\\z3hilite*', '' ).replace( '\\z4hilite*', '' ).replace( '\\z5hilite*', '' )
-        if marker == 'rem' or marker.startswith( 'zalt_' ):
+        if marker == 'rem' or marker.startswith( 'zalt' ):
             # print( f"{BBB} {C}:{V} {inRightDiv=} {inParagraph=} {inTable} {marker}={rest}" )
             # assert not inRightDiv, f"{BBB} {C}:{V} {inRightDiv=} {inParagraph=} {inTable} {marker}={rest}"
             # assert not inTable, f"{BBB} {C}:{V} rem inside table" # but we ignore it!!!
             if marker != 'rem': # it's a section heading, etc. from another version, or at a different spot
-                given_marker = marker[5:]
+                given_marker = marker[4:]
                 assert given_marker in ('s1','r','s2','s3','d','qa'), f"{BBB} {C}:{V} {marker}={rest}"
                 marker = f"added_{given_marker}" # Sets the html <p> class below
             else: assert not inRightDiv, f"{BBB} {C}:{V} {inRightDiv=} {inParagraph=} {inTable} {marker}={rest}"
