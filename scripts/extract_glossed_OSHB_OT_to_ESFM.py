@@ -69,6 +69,7 @@ CHANGELOG:
     2026-11-30 Insert a buffered subject before the stem of a verb that has pronoun suffixes, e.g., 'and= the king =he_struck=him'
                     and put an infinitive's subject suffix first (GlossInsert '<'), e.g., 'after returned÷he' -> 'after he÷returned'
     2026-12-08 Write ESFM v0.7 header (spec now allows '+'-joined word numbers)
+    2026-12-30 Use our own \\toc3 abbreviations instead of the USFM book codes
 """
 from gettext import gettext as _
 from typing import Dict, List, Tuple
@@ -86,10 +87,10 @@ import bos_books_codes_py
 from ot_gloss_fallbacks import fix_known_gloss_duplication, recover_missing_word_glosses, select_gloss
 
 
-LAST_MODIFIED_DATE = '2026-12-17' # by RJH
+LAST_MODIFIED_DATE = '2026-12-30' # by RJH
 SHORT_PROGRAM_NAME = "extract_glossed_OSHB_OT_to_ESFM"
 PROGRAM_NAME = "Extract glossed OSHB OT ESFM files"
-PROGRAM_VERSION = '1.0.13'
+PROGRAM_VERSION = '1.0.14'
 PROGRAM_NAME_VERSION = f'{SHORT_PROGRAM_NAME} v{PROGRAM_VERSION}'
 
 DEBUGGING_THIS_MODULE = False
@@ -102,6 +103,17 @@ MACULA_MORPHEME_TABLE_FILEPATH = INTERMEDIATE_FOLDER.joinpath( 'Clear.Bible_deri
 OT_ESFM_OUTPUT_FOLDERPATH = INTERMEDIATE_FOLDER.joinpath( 'modified_source_glossed_OSHB_ESFM/' )
 
 TAB = '\t'
+# These go in the \toc3 lines, so they follow the names as they end up in the finished OET-LV
+#   (ScriptedBibleEditor only changes the full names, so it doesn't alter these)
+BOOK_ABBREVIATION_MAP = {
+    'GEN': 'Gen', 'EXO': 'Exo', 'LEV': 'Lev', 'NUM': 'Num', 'DEU': 'Deu',
+    'JOS': 'Yəhōsh', 'JDG': 'Jdg', 'RUT': 'Rūt', 'SA1': '1Shə', 'SA2': '2Shə',
+    'KI1': '1Ki', 'KI2': '2Ki', 'CH1': '1Ch', 'CH2': '2Ch', 'EZR': 'Ezr', 'NEH': 'Nəḩ', 'EST': 'Eşt',
+    'JOB': 'Iyy', 'PSA': 'Psa', 'PRO': 'Prv', 'ECC': 'Qoh', 'SNG': 'Sng',
+    'ISA': 'Yəsh', 'JER': 'Yir', 'LAM': 'Lam', 'EZE': 'Yəḩez', 'DAN': 'Dān',
+    'HOS': 'Hōsh', 'JOL': 'Yōʼ', 'AMO': 'Āmō', 'OBA': 'Oⱱad', 'JNA': 'Yōn', 'MIC': 'Mīk',
+    'NAH': 'Naḩ', 'HAB': 'Ḩab', 'ZEP': 'Tsəf', 'HAG': 'Ḩag', 'ZEC': 'Zək', 'MAL': 'Mal'}
+
 FOOTNOTE_START = '\\f '
 XREF_START = '\\x '
 
@@ -353,7 +365,7 @@ def export_literal_English_gloss_esfm() -> bool:
 \\h {English_book_name}
 \\toc1 {English_book_name}
 \\toc2 {English_book_name}
-\\toc3 {USFM_book_code}
+\\toc3 {BOOK_ABBREVIATION_MAP[BBB]}
 \\mt1 {'Songs/Psalms' if English_book_name=='Psalms' else English_book_name}"""
 #\\ie"""
             last_BBB = BBB

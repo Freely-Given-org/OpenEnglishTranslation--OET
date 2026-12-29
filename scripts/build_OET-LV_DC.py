@@ -64,6 +64,11 @@ BOOKS = {
     'ODE': ('ODA', 'Biblical Odes', []),
     'LAO': ('LAO', 'Letter to the Laodiceans', []),
 }
+BOOK_ABBREVIATIONS = {  # For the \toc3 lines
+    'TOB': 'Tob', 'JDT': 'Jdt', 'ESG': 'EsG', 'WIS': 'Wis', 'SIR': 'Sir', 'BAR': 'Bar', 'DNG': 'DaG',
+    'MA1': '1Ma', 'MA2': '2Ma', 'MA3': '3Ma', 'MA4': '4Ma', 'GES': '1Es', 'MAN': 'Man', 'PS2': 'Ps2',
+    'PSS': 'PsS', 'ODE': 'Ode', 'LAO': 'Lao',
+}
 BOOK_LANGUAGES = {'LAO': 'lat'}  # Other current DC inputs are Ancient Greek (grc).
 TEI_SOURCES = {
     'PSS': ('tlg0527.tlg035.1st1K-grc1.xml', 18),
@@ -790,7 +795,7 @@ def render_books(verses: dict, rows: list[dict]) -> dict[str, str]:
                  '\\rem Changes: lexical lookup, source-based book assembly, OET overrides, ScriptedBibleEditor spelling, ESFM conversion.',
                  '\\rem Source verse labels are retained except documented book assembly and Sirach prologue handling.',
                  '\\rem No verse or word alignment to OET-RV is asserted. See build_report.json and scripts/DC/README.md.',
-                 f'\\h {title}', f'\\toc1 {title}', f'\\toc2 {title}', f'\\toc3 {book}', f'\\mt1 {title}']
+                 f'\\h {title}', f'\\toc1 {title}', f'\\toc2 {title}', f'\\toc3 {BOOK_ABBREVIATIONS[book]}', f'\\mt1 {title}']
         if book in TEI_SOURCES:
             lines[13:13] = [
                 '\\rem Digitisation: Harvard College Library; Digital Divide Data. See scripts/DC/source_manifest.json for the pinned XML.',

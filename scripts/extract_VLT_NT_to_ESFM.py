@@ -26,6 +26,7 @@ Puts markers around one gloss word inserted near another:
 Changes periods in morphology to middle dots
 
 CHANGELOG:
+    2026-12-30 Use our own \\toc3 abbreviations, not the ones from the CNTR book table
     2026-12-17 Write \\usfm 3.1 header (was 3.0)
     2026-10-31 Preserve unchanged ESFM contents and timestamps, including build remarks.
     2023-03-22 Added word numbers to refs in
@@ -57,10 +58,10 @@ import BibleOrgSysGlobals
 from BibleOrgSysGlobals import fnPrint, vPrint, dPrint
 
 
-LAST_MODIFIED_DATE = '2026-12-17' # by RJH
+LAST_MODIFIED_DATE = '2026-12-30' # by RJH
 SHORT_PROGRAM_NAME = "Extract_VLT_NT_to_ESFM"
 PROGRAM_NAME = "Extract VLT NT ESFM files from TSV"
-PROGRAM_VERSION = '1.0.3'
+PROGRAM_VERSION = '1.0.4'
 PROGRAM_NAME_VERSION = f'{SHORT_PROGRAM_NAME} v{PROGRAM_VERSION}'
 
 DEBUGGING_THIS_MODULE = False
@@ -104,6 +105,12 @@ BOOK_NAME_MAP = {
     58: 'Hebrews',
     59: 'James',    60: '1 Peter',    61: '2 Peter',    62: '1 John',    63: '2 John',    64: '3 John',    65: 'Jude',
     66: 'Revelation'}
+# These go in the \toc3 lines, so they follow the names as they end up in the finished OET-LV
+#   (ScriptedBibleEditor only changes the full names above, so it doesn't alter these)
+BOOK_ABBREVIATION_MAP = {
+    40: 'Mat', 41: 'Mrk', 42: 'Louk', 43: 'Yōa', 44: 'Acts',
+    45: 'Ɽōm', 46: '1Kor', 47: '2Kor', 48: 'Gal', 49: 'Eph', 50: 'Filip', 51: 'Col', 52: '1Th', 53: '2Th', 54: '1Tim', 55: '2Tim', 56: 'Tit', 57: 'Filaʸ',
+    58: 'Heb', 59: 'Yak', 60: '1Pet', 61: '2Pet', 62: '1Yōa', 63: '2Yōa', 64: '3Yōa', 65: 'Youd', 66: 'Rev'}
 NEWLINE = '\n'
 BACKSLASH = '\\'
 
@@ -484,7 +491,7 @@ def export_esfm_literal_English_gloss() -> bool:
 \\h {BOOK_NAME_MAP[book_number]}
 \\toc1 {BOOK_NAME_MAP[book_number]}
 \\toc2 {BOOK_NAME_MAP[book_number]}
-\\toc3 {book_csv_rows[book_number-1]['eAbbreviation']}
+\\toc3 {BOOK_ABBREVIATION_MAP[book_number]}
 \\mt1 {BOOK_NAME_MAP[book_number]}"""
 #\\ie"""
                 last_book_number = book_number
